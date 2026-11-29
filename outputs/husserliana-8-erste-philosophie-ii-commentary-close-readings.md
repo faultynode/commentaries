@@ -5,6 +5,45 @@ title: "Husserl, Erste Philosophie (1923/24), Second Part: close readings of key
 
 # Husserl, *Erste Philosophie* (1923/24), Second Part: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Lecture 28, Hua VIII 7: the ego as first summit](#lecture-28-hua-viii-7-the-ego-as-first-summit)
+- [Lecture 30, Hua VIII 19: primal founding as self-creation](#lecture-30-hua-viii-19-primal-founding-as-self-creation)
+- [Lecture 31, Hua VIII 29–30: archaeology as the science of origins](#lecture-31-hua-viii-2930-archaeology-as-the-science-of-origins)
+- [Lecture 31, Hua VIII 33–34: adequacy as an idea](#lecture-31-hua-viii-3334-adequacy-as-an-idea)
+- [Lecture 31, Hua VIII 35: apodicticity defined by the test of negation](#lecture-31-hua-viii-35-apodicticity-defined-by-the-test-of-negation)
+- [Lecture 32, Hua VIII 36: the absolute ideal as a principle of the beginning](#lecture-32-hua-viii-36-the-absolute-ideal-as-a-principle-of-the-beginning)
+- [Lecture 32, Hua VIII 42: "I am" as the principle of all principles](#lecture-32-hua-viii-42-i-am-as-the-principle-of-all-principles)
+- [Lecture 33, Hua VIII 48–49: the world dissolving into a "swarm"](#lecture-33-hua-viii-4849-the-world-dissolving-into-a-swarm)
+- [Lecture 33, Hua VIII 50: empirical and apodictic indubitability](#lecture-33-hua-viii-50-empirical-and-apodictic-indubitability)
+- [Lecture 34, Hua VIII 53–54: transcendental semblance](#lecture-34-hua-viii-5354-transcendental-semblance)
+- [Lecture 35, Hua VIII 62–63: appresentation and perception through interpretation](#lecture-35-hua-viii-6263-appresentation-and-perception-through-interpretation)
+- [Lecture 36, Hua VIII 66: solipsism "in a good sense"](#lecture-36-hua-viii-66-solipsism-in-a-good-sense)
+- [Lecture 37, Hua VIII 71: two meanings of "I"](#lecture-37-hua-viii-71-two-meanings-of-i)
+- [Lecture 38, Hua VIII 75–76: not a residuum but made visible](#lecture-38-hua-viii-7576-not-a-residuum-but-made-visible)
+- [Lecture 38, Hua VIII 80: phenomenological and apodictic reduction](#lecture-38-hua-viii-80-phenomenological-and-apodictic-reduction)
+- [Lecture 39, Hua VIII 85: the double transcendental reduction](#lecture-39-hua-viii-85-the-double-transcendental-reduction)
+- [Lecture 40, Hua VIII 90: latent and patent](#lecture-40-hua-viii-90-latent-and-patent)
+- [Lecture 42, Hua VIII 105: value-ception](#lecture-42-hua-viii-105-value-ception)
+- [Lecture 43, Hua VIII 108: a "phenomenological" epoché, by no means transcendental](#lecture-43-hua-viii-108-a-phenomenological-epoché-by-no-means-transcendental)
+- [Lecture 43, Hua VIII 111: the bracket as index](#lecture-43-hua-viii-111-the-bracket-as-index)
+- [Lecture 44, Hua VIII 118–119: the quasi-epoché](#lecture-44-hua-viii-118119-the-quasi-epoché)
+- [Lecture 45, Hua VIII 123: world-childhood and the phenomenological child](#lecture-45-hua-viii-123-world-childhood-and-the-phenomenological-child)
+- [Lecture 46, Hua VIII 128: a purity "not yet transcendental", and Husserl's "No"](#lecture-46-hua-viii-128-a-purity-not-yet-transcendental-and-husserls-no)
+- [Lecture 47, Hua VIII 134–135: "an ego, but another"](#lecture-47-hua-viii-134135-an-ego-but-another)
+- [Lecture 48, Hua VIII 141: inner experience is not receptivity](#lecture-48-hua-viii-141-inner-experience-is-not-receptivity)
+- [Lecture 48, Hua VIII 142: "natural universality"](#lecture-48-hua-viii-142-natural-universality)
+- [Lecture 49, Hua VIII 149: the horizon as a form of validity](#lecture-49-hua-viii-149-the-horizon-as-a-form-of-validity)
+- [Lecture 51, Hua VIII 159–160: not even possible non-being](#lecture-51-hua-viii-159160-not-even-possible-non-being)
+- [Lecture 51, Hua VIII 162–163: the reduction at one stroke, its field at eternal distance](#lecture-51-hua-viii-162163-the-reduction-at-one-stroke-its-field-at-eternal-distance)
+- [Lecture 52, Hua VIII 166: the universe of being of the child of the world](#lecture-52-hua-viii-166-the-universe-of-being-of-the-child-of-the-world)
+- [Lecture 53a, Hua VIII 169–170: transcendental naivety](#lecture-53a-hua-viii-169170-transcendental-naivety)
+- [Lecture 53b, Hua VIII 174–175: "for years I saw no possibility"](#lecture-53b-hua-viii-174175-for-years-i-saw-no-possibility)
+- [Lecture 53b, Hua VIII 175–176: the other "as other" given originally](#lecture-53b-hua-viii-175176-the-other-as-other-given-originally)
+- [Lecture 54, Hua VIII 190: absolute being as being-a-subject](#lecture-54-hua-viii-190-absolute-being-as-being-a-subject)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-8-erste-philosophie-ii-commentary-key-passages.md) and read them for their wording. Each heading links to the block of the [main commentary](../commentaries/husserl/husserliana-8-erste-philosophie-ii-commentary.md) that it extends. The German is quoted from the Husserliana edition of the second part of the lectures *Erste Philosophie* (Hua VIII, ed. Rudolf Boehm, 1959) in `faultynode/sources` (`sources/husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md`). The commentary has no § numbers and cites no pages; it proceeds lecture by lecture, and a unit there is a block under a lecture heading ("Lecture 31.17" is the seventeenth block under Lecture 31; Lecture 53 has two sub-headings, a and b). Headings here give the lecture and the Hua VIII page, taken from the page markers in the file. A marker can sit inside a long line, so a page can be off by one.
 
 All English renderings of Husserl, and of the Greek and Latin he uses, are working renderings. They stay close to the German so that its structure shows, and they are not taken from a published translation.

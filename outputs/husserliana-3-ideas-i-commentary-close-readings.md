@@ -5,6 +5,34 @@ title: "Husserl, Ideen I: close readings of key passages"
 
 # Husserl, *Ideen I*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§111, Hua III/1 250–252: two universalities of "merely thinking to oneself"](#111-hua-iii1-250252-two-universalities-of-merely-thinking-to-oneself)
+- [§112, Hua III/1 253: the "of" that no thinning produces](#112-hua-iii1-253-the-of-that-no-thinning-produces)
+- [§114, Hua III/1 259–261: the shadow that cannot deceive](#114-hua-iii1-259261-the-shadow-that-cannot-deceive)
+- [§114, Hua III/1 262: positionality as a potentiality](#114-hua-iii1-262-positionality-as-a-potentiality)
+- [§117, Hua III/1 272: all acts "objectivating", only one actually](#117-hua-iii1-272-all-acts-objectivating-only-one-actually)
+- [§119, Hua III/1 276–277: nominalization as the logical face of a conversion](#119-hua-iii1-276277-nominalization-as-the-logical-face-of-a-conversion)
+- [§124, Hua III/1 285–286: Bedeutung kept for words, Sinn for every act](#124-hua-iii1-285286-bedeutung-kept-for-words-sinn-for-every-act)
+- [§124, Hua III/1 287–288: expression "not productive", or productive only of the concept](#124-hua-iii1-287288-expression-not-productive-or-productive-only-of-the-concept)
+- [§129, Hua III/1 297–299: the noema's own "content" and "object"](#129-hua-iii1-297299-the-noemas-own-content-and-object)
+- [§131, Hua III/1 302–303: the determinable X](#131-hua-iii1-302303-the-determinable-x)
+- [§133, Hua III/1 305–306: sense narrowed, Satz widened](#133-hua-iii1-305306-sense-narrowed-satz-widened)
+- [§135, Hua III/1 312–313: what "actual" means for an object given through senses](#135-hua-iii1-312313-what-actual-means-for-an-object-given-through-senses)
+- [§136, Hua III/1 316: reason as motivated belonging](#136-hua-iii1-316-reason-as-motivated-belonging)
+- [§137, Hua III/1 317–318: Evidenz for the genus, Einsicht for apodicticity](#137-hua-iii1-317318-evidenz-for-the-genus-einsicht-for-apodicticity)
+- [§142, Hua III/1 329: true being and the idea of a perfect reason-thesis](#142-hua-iii1-329-true-being-and-the-idea-of-a-perfect-reason-thesis)
+- [§143, Hua III/1 330–331: the thing's perfect givenness as "Idea"](#143-hua-iii1-330331-the-things-perfect-givenness-as-idea)
+- [§145, Hua III/1 334: evidence is no voice from a better world](#145-hua-iii1-334-evidence-is-no-voice-from-a-better-world)
+- [§146, Hua III/1 337: intentionality as the problem-title of all phenomenology](#146-hua-iii1-337-intentionality-as-the-problem-title-of-all-phenomenology)
+- [§149, Hua III/1 347: "boundlessness in progression" and the "etc."](#149-hua-iii1-347-boundlessness-in-progression-and-the-etc)
+- [§150, Hua III/1 351: perspectival givenness "even for God"](#150-hua-iii1-351-perspectival-givenness-even-for-god)
+- [§152, Hua III/1 354–355: founded and novel](#152-hua-iii1-354355-founded-and-novel)
+- [§153, Hua III/1 359: ontology as index, not ground](#153-hua-iii1-359-ontology-as-index-not-ground)
+- [§153, Hua III/1 359: a complete phenomenology of reason "would coincide" with phenomenology](#153-hua-iii1-359-a-complete-phenomenology-of-reason-would-coincide-with-phenomenology)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-3-ideas-i-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-3-ideas-i-commentary.md) covers §§111–153 of the First Book at equal depth. Each reading here follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds that meaning, what the passage does between its neighbours, and where the understanding leads in the rest of the book and in his other works. Each heading links to the section of the main commentary that holds the block it reads; unit references such as "§114.3" name the third paragraph of the commentary under § 114.
 
 The German is quoted from Husserliana III/1, *Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie, Erstes Buch*, edited by Karl Schuhmann, in `faultynode/sources` (`sources/husserl/husserl-hua-3-1-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie-recheck.md`). The commentary cites § numbers only. Headings here add the Hua III/1 page, taken from the running heads in the file. The file also carries the pages of the first edition of 1913 in brackets, and Husserl's own cross-references ("S. 233") use those; where a reading cites one, it says "1913 p.". All English renderings of Husserl are working translations, kept close to the German so that its structure shows. They are not Kersten's or Boyce Gibson's. Kersten's translation (Collected Works II) is in the corpus and was used to check the sense of every passage quoted; it is cited only where it departs from the German in a way that matters.

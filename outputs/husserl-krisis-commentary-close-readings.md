@@ -5,6 +5,38 @@ title: "Husserl, Krisis: close readings of key passages"
 
 # Husserl, *Die Krisis der europäischen Wissenschaften und die transzendentale Phänomenologie*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§2, Hua VI 4–5: "mere" sciences of fact](#2-hua-vi-45-mere-sciences-of-fact)
+- [§3, Hua VI 7: the residual concept, and the beheading](#3-hua-vi-7-the-residual-concept-and-the-beheading)
+- [§5, Hua VI 10: primal institution](#5-hua-vi-10-primal-institution)
+- [§5, Hua VI 10–11: making oneself true](#5-hua-vi-1011-making-oneself-true)
+- [§6, Hua VI 13–14: the entelechy of humanity](#6-hua-vi-1314-the-entelechy-of-humanity)
+- [§9a, Hua VI 23–24: limit-shapes and ideal praxis](#9a-hua-vi-2324-limit-shapes-and-ideal-praxis)
+- [§9h, Hua VI 49: the substitution of the substructed world](#9h-hua-vi-49-the-substitution-of-the-substructed-world)
+- [§9h, Hua VI 51–52: the garb of ideas](#9h-hua-vi-5152-the-garb-of-ideas)
+- [§9h, Hua VI 53: discovering and concealing genius](#9h-hua-vi-53-discovering-and-concealing-genius)
+- [§14, Hua VI 70: transcendentalism and what is "first in itself"](#14-hua-vi-70-transcendentalism-and-what-is-first-in-itself)
+- [§15, Hua VI 73–74: final institution](#15-hua-vi-7374-final-institution)
+- [§18, Hua VI 81: the ego is no residuum](#18-hua-vi-81-the-ego-is-no-residuum)
+- [§25 (commentary §24.1), Hua VI 99–100: Hume's problem, the world-riddle](#25-commentary-241-hua-vi-99100-humes-problem-the-world-riddle)
+- [§26, Hua VI 100–101: "transcendental" as a motive](#26-hua-vi-100101-transcendental-as-a-motive)
+- [§30, Hua VI 116: Kant's mythical discourse](#30-hua-vi-116-kants-mythical-discourse)
+- [§32, Hua VI 121–122: surface life and the depth dimension](#32-hua-vi-121122-surface-life-and-the-depth-dimension)
+- [§35, Hua VI 140: from vocation to conversion](#35-hua-vi-140-from-vocation-to-conversion)
+- [§36, Hua VI 143–144: the a priori that is "in itself earlier"](#36-hua-vi-143144-the-a-priori-that-is-in-itself-earlier)
+- [§37, Hua VI 146: the world's uniqueness](#37-hua-vi-146-the-worlds-uniqueness)
+- [§48 note (commentary §46.2), Hua VI 169–170: the correlation a priori and its two breakthroughs](#48-note-commentary-462-hua-vi-169170-the-correlation-a-priori-and-its-two-breakthroughs)
+- [§49, Hua VI 170–171: constitution as the only real explaining](#49-hua-vi-170171-constitution-as-the-only-real-explaining)
+- [§§53–54, Hua VI 183–188: the I that is "I" only by equivocation](#5354-hua-vi-183188-the-i-that-is-i-only-by-equivocation)
+- [§55, Hua VI 190–191: the second epoché and the mute ego](#55-hua-vi-190191-the-second-epoché-and-the-mute-ego)
+- [§58, Hua VI 207–210: twinning](#58-hua-vi-207210-twinning)
+- [§68, Hua VI 235–237: intentionality as a character and as a problem](#68-hua-vi-235237-intentionality-as-a-character-and-as-a-problem)
+- [§72, Hua VI 265–266: the subjectivity that objectivates itself in the human](#72-hua-vi-265266-the-subjectivity-that-objectivates-itself-in-the-human)
+- [⟨§73⟩, Hua VI 269–276 and 519: an ending supplied by the editor](#73-hua-vi-269276-and-519-an-ending-supplied-by-the-editor)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserl-krisis-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserl-krisis-commentary.md) works through the main text of the *Krisis* paragraph by paragraph. Each reading here follows one understanding that a passage carries instead: what Husserl means by a term or a claim, how his wording builds it, what the passage does between its neighbours, and where the understanding leads in the rest of the book and, where the corpus allows, in his other works.
 
 The text is the German of Husserliana VI, edited by Walter Biemel, from the converted file in `faultynode/sources` (`sources/husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md`). The main commentary cites only by §. These readings add the printed page, "Hua VI n", taken from the nearest running head in the file. The file joins print lines into long paragraph lines, so a head can fall a little after the start of the page it marks, and a page number can be off by one. Where two heads stand together with no text between them, the citation gives both pages. Unit references such as "§2.3" name the third paragraph of the main commentary under § 2. All English renderings of Husserl and of other authors are my working translations, kept close to the German so that its structure shows. No published English translation of the *Krisis* is in the corpus, so the readings compare none.

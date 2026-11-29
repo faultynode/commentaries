@@ -5,6 +5,37 @@ title: "Husserl, Vorlesungen über Ethik und Wertlehre (Hua XXVIII), Part A: clo
 
 # Husserl, *Vorlesungen über Ethik und Wertlehre 1908–1914* (Hua XXVIII), Part A: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§1, Hua XXVIII 4: the "must" of the parallel](#1-hua-xxviii-4-the-must-of-the-parallel)
+- [§4(b), Hua XXVIII 29: practical countersense](#4b-hua-xxviii-29-practical-countersense)
+- [§5(b), Hua XXVIII 43: "however 'formal'": formal as non-prejudging](#5b-hua-xxviii-43-however-formal-formal-as-non-prejudging)
+- [§5(c), Hua XXVIII 47–48: the good as the existential value](#5c-hua-xxviii-4748-the-good-as-the-existential-value)
+- [§6, Hua XXVIII 55: formal but not analytic](#6-hua-xxviii-55-formal-but-not-analytic)
+- [§7, Hua XXVIII 64: the emotions mean](#7-hua-xxviii-64-the-emotions-mean)
+- [§8, Hua XXVIII 68–69: mute and blind reason](#8-hua-xxviii-6869-mute-and-blind-reason)
+- [§9, Hua XXVIII 72: directed upon values](#9-hua-xxviii-72-directed-upon-values)
+- [§10, Hua XXVIII 76: the axiological "and"](#10-hua-xxviii-76-the-axiological-and)
+- [§10, Hua XXVIII 79–80: consequence without objectivity](#10-hua-xxviii-7980-consequence-without-objectivity)
+- [§11(a), Hua XXVIII 86: bad is not not-good](#11a-hua-xxviii-86-bad-is-not-not-good)
+- [§11(b), Hua XXVIII 87–88: the law of excluded fourth](#11b-hua-xxviii-8788-the-law-of-excluded-fourth)
+- [§12(b), Hua XXVIII 96: value-production](#12b-hua-xxviii-96-value-production)
+- [§14, Hua XXVIII 105–106: "it may be", "it shall be"](#14-hua-xxviii-105106-it-may-be-it-shall-be)
+- [§15, Hua XXVIII 107: "because I will it, it will be"](#15-hua-xxviii-107-because-i-will-it-it-will-be)
+- [§16, Hua XXVIII 110–111: willing wells out of willing](#16-hua-xxviii-110111-willing-wells-out-of-willing)
+- [§17(d), Hua XXVIII 124–125: the plain "I will" is not a "yes"](#17d-hua-xxviii-124125-the-plain-i-will-is-not-a-yes)
+- [§18(b), Hua XXVIII 130–131: "minderwertig": lower in value becomes bad](#18b-hua-xxviii-130131-minderwertig-lower-in-value-becomes-bad)
+- [§18(b), Hua XXVIII 134–135: convenience, and the ought as a figure of speech](#18b-hua-xxviii-134135-convenience-and-the-ought-as-a-figure-of-speech)
+- [§18(b), Hua XXVIII 135–137: absorption, and the categorical imperative as what cannot be absorbed](#18b-hua-xxviii-135137-absorption-and-the-categorical-imperative-as-what-cannot-be-absorbed)
+- [§19, Hua XXVIII 139–141: "the better is the enemy of the good": formal only as logic is formal](#19-hua-xxviii-139141-the-better-is-the-enemy-of-the-good-formal-only-as-logic-is-formal)
+- [§21, Hua XXVIII 149: "what someone cannot do, he also ought not": the ought gets a subject](#21-hua-xxviii-149-what-someone-cannot-do-he-also-ought-not-the-ought-gets-a-subject)
+- [§21, Hua XXVIII 153: "if your willing is right, it is not yet valuable": the twofold imperative](#21-hua-xxviii-153-if-your-willing-is-right-it-is-not-yet-valuable-the-twofold-imperative)
+- [Beilage I, Hua XXVIII 155: "in the lectures I identified the two": valuing is not joy](#beilage-i-hua-xxviii-155-in-the-lectures-i-identified-the-two-valuing-is-not-joy)
+- [Beilage I, Hua XXVIII 157: "a word is lacking here": the fiat and the three kinds of thesis](#beilage-i-hua-xxviii-157-a-word-is-lacking-here-the-fiat-and-the-three-kinds-of-thesis)
+- [Beilage II, Hua XXVIII 157–158: empty possibilities "are to be set as zeros"](#beilage-ii-hua-xxviii-157158-empty-possibilities-are-to-be-set-as-zeros)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary-key-passages.md) and read them for their wording. Each heading links to the block of the [main commentary](../commentaries/husserl/husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary.md) that it extends. They cover Part A of that commentary only: the 1914 course *Grundfragen zur Ethik und Wertlehre*, §§1–21, with Beilagen I and II (Hua XXVIII 3–162). The German is quoted from the Husserliana edition (Hua XXVIII, ed. Ullrich Melle) in `faultynode/sources` (`sources/husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1914-lectures.md`). The commentary cites § numbers only. Headings here add the Hua XXVIII page, taken from the running-head comments in the file. Many even pages carry a running head without a number, so their numbers are counted from the neighbours, and a page can be off by one.
 
 All English renderings of Husserl are working renderings. They stay close to the German so that its structure shows, and they are not taken from a published translation. Where the file gives the editor's angle brackets as LaTeX markup, the quotations print them as ⟨…⟩.

@@ -20,6 +20,18 @@ title: "Husserl, Vorlesungen zur Phänomenologie des inneren Zeitbewußtseins: c
 - [§11, Hua X 29–30: primal impression, "source-point" and "production"](#11-hua-x-2930-primal-impression-source-point-and-production)
 - [§12, Hua X 31: retention is no image](#12-hua-x-31-retention-is-no-image)
 - [§17, Hua X 41–42: "presentatively, not representatively"](#17-hua-x-4142-presentatively-not-representatively)
+- [§18, Hua X 43–44: the prime on the dash](#18-hua-x-4344-the-prime-on-the-dash)
+- [§25, Hua X 54: "implicitly" up to the living present](#25-hua-x-54-implicitly-up-to-the-living-present)
+- [§31, Hua X 64: "Time is rigid, and yet time flows"](#31-hua-x-64-time-is-rigid-and-yet-time-flows)
+- [§31, Hua X 67: what the word "now" says](#31-hua-x-67-what-the-word-now-says)
+- [§34, Hua X 73: three levels, counted from the top](#34-hua-x-73-three-levels-counted-from-the-top)
+- [§35, Hua X 74: neither change nor rest](#35-hua-x-74-neither-change-nor-rest)
+- [§36, Hua X 75: named after what is constituted](#36-hua-x-75-named-after-what-is-constituted)
+- [§37, Hua X 75–76: what was called an "act"](#37-hua-x-7576-what-was-called-an-act)
+- [§38, Hua X 78: "together" is not "simultaneous"](#38-hua-x-78-together-is-not-simultaneous)
+- [§39, Hua X 81–82: longitudinal and transverse intentionality](#39-hua-x-8182-longitudinal-and-transverse-intentionality)
+- [§39, Hua X 83: the flow appears to itself, "and yet"](#39-hua-x-83-the-flow-appears-to-itself-and-yet)
+- [§40, Hua X 84: primal consciousness, which is no content](#40-hua-x-84-primal-consciousness-which-is-no-content)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-10-inneres-zeitbewusstsein-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-10-inneres-zeitbewusstsein-commentary.md) works through Part One of the lectures at equal depth. Each reading here follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds it, what the passage does between its neighbours, and where the understanding goes in the rest of the lectures and in the manuscripts printed with them.

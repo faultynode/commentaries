@@ -5,6 +5,51 @@ title: "Husserl, Zur Phänomenologie der Intersubjektivität II (1921–1928): c
 
 # Husserl, *Zur Phänomenologie der Intersubjektivität. Zweiter Teil: 1921–1928*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction, Hua XIV XXII; No. 13, 260: monads with windows](#introduction-hua-xiv-xxii-no-13-260-monads-with-windows)
+- [No. 1, Hua XIV 6: the second birth of the foreign body](#no-1-hua-xiv-6-the-second-birth-of-the-foreign-body)
+- [No. 1, Hua XIV 7: the only fully original bodily apperception](#no-1-hua-xiv-7-the-only-fully-original-bodily-apperception)
+- [No. 1, Hua XIV 8–9: the first true transcendence](#no-1-hua-xiv-89-the-first-true-transcendence)
+- [No. 1, Hua XIV 10: one world before two constitutions](#no-1-hua-xiv-10-one-world-before-two-constitutions)
+- [No. 2, Hua XIV 12: compossibility prescribed by a fact](#no-2-hua-xiv-12-compossibility-prescribed-by-a-fact)
+- [No. 2, Hua XIV 28–29: the ego becomes there for itself](#no-2-hua-xiv-2829-the-ego-becomes-there-for-itself)
+- [No. 2, Hua XIV 32–33: character as principle of individuation, struck](#no-2-hua-xiv-3233-character-as-principle-of-individuation-struck)
+- [Appendix I, Hua XIV 38: static, typological, individual](#appendix-i-hua-xiv-38-static-typological-individual)
+- [Appendix III, Hua XIV 48–50: the self against extended consciousness](#appendix-iii-hua-xiv-4850-the-self-against-extended-consciousness)
+- [Appendix IV, Hua XIV 51: the objective as Gegenwurf](#appendix-iv-hua-xiv-51-the-objective-as-gegenwurf)
+- [No. 3 §4, Hua XIV 62–63: empathy is not insertion](#no-3-4-hua-xiv-6263-empathy-is-not-insertion)
+- [No. 3 §5, Hua XIV 63–64: the detour through the other](#no-3-5-hua-xiv-6364-the-detour-through-the-other)
+- [No. 3 §8, Hua XIV 73: the intellectus agens as the limit of physiology](#no-3-8-hua-xiv-73-the-intellectus-agens-as-the-limit-of-physiology)
+- [Appendix VI, Hua XIV 75–76: the body doubly constituted for itself](#appendix-vi-hua-xiv-7576-the-body-doubly-constituted-for-itself)
+- [No. 4, Hua XIV 98: from experiencing another to another's existing](#no-4-hua-xiv-98-from-experiencing-another-to-anothers-existing)
+- [No. 4, Hua XIV 102: no nature that is not animal nature](#no-4-hua-xiv-102-no-nature-that-is-not-animal-nature)
+- [No. 5, Hua XIV 109: objectivity for everyone as categorial form](#no-5-hua-xiv-109-objectivity-for-everyone-as-categorial-form)
+- [No. 5, Hua XIV 111: two concepts of objectivity](#no-5-hua-xiv-111-two-concepts-of-objectivity)
+- [No. 6, Hua XIV 118: "tout comme chez nous"](#no-6-hua-xiv-118-tout-comme-chez-nous)
+- [No. 6, Hua XIV 119: dismantling as construction](#no-6-hua-xiv-119-dismantling-as-construction)
+- [Appendix XIII, Hua XIV 126: the primal apperception as norm](#appendix-xiii-hua-xiv-126-the-primal-apperception-as-norm)
+- [Appendix XIV, Hua XIV 133: the universe of one-sided empathy](#appendix-xiv-hua-xiv-133-the-universe-of-one-sided-empathy)
+- [No. 7, Hua XIV 141: first exhibit the achievement of empathy](#no-7-hua-xiv-141-first-exhibit-the-achievement-of-empathy)
+- [Appendix XVII, Hua XIV 143: coincidence without comparison](#appendix-xvii-hua-xiv-143-coincidence-without-comparison)
+- [Appendix XX, Hua XIV 155: contingent in being-so, not in being](#appendix-xx-hua-xiv-155-contingent-in-being-so-not-in-being)
+- [Appendix XX, Hua XIV 157: the ego "always thinks"](#appendix-xx-hua-xiv-157-the-ego-always-thinks)
+- [Appendix XXII, Hua XIV 160: re-imagining presupposes the factual other](#appendix-xxii-hua-xiv-160-re-imagining-presupposes-the-factual-other)
+- [No. 8, Hua XIV 162: the other as analogue, "an unclear word"](#no-8-hua-xiv-162-the-other-as-analogue-an-unclear-word)
+- [No. 8, Hua XIV 163–164: apperceptive support, not "images for"](#no-8-hua-xiv-163164-apperceptive-support-not-images-for)
+- [No. 9 §2, Hua XIV 167: the I–Thou relation as relation of effect](#no-9-2-hua-xiv-167-the-ithou-relation-as-relation-of-effect)
+- [No. 9 §4, Hua XIV 170–172: self-consciousness gained in the I–Thou relation](#no-9-4-hua-xiv-170172-self-consciousness-gained-in-the-ithou-relation)
+- [No. 9 §9, Hua XIV 182: the personal whole as community of will](#no-9-9-hua-xiv-182-the-personal-whole-as-community-of-will)
+- [Appendix XXIV, Hua XIV 185: sympathy modelled on memory](#appendix-xxiv-hua-xiv-185-sympathy-modelled-on-memory)
+- [Appendix XXIV, Hua XIV 186: empathy itself is putting oneself into the other](#appendix-xxiv-hua-xiv-186-empathy-itself-is-putting-oneself-into-the-other)
+- [No. 10 §5, Hua XIV 199: presentification as consciousness mirroring itself in consciousness](#no-10-5-hua-xiv-199-presentification-as-consciousness-mirroring-itself-in-consciousness)
+- [No. 10 §5, Hua XIV 199–200: acts that reach over acts](#no-10-5-hua-xiv-199200-acts-that-reach-over-acts)
+- [No. 10 §6, Hua XIV 203: the communal person as truly personal](#no-10-6-hua-xiv-203-the-communal-person-as-truly-personal)
+- [Appendix XXVI, Hua XIV 211: self-determination as a practical act](#appendix-xxvi-hua-xiv-211-self-determination-as-a-practical-act)
+- [Appendix XXVI, Hua XIV 211: seeing his eyes and looking him in the eyes](#appendix-xxvi-hua-xiv-211-seeing-his-eyes-and-looking-him-in-the-eyes)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md) works through Iso Kern's introduction and the texts of Section I as far as Appendix XXVI, block by block. Each reading here follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds it, what the passage does between its neighbours, and where the understanding goes in the rest of the volume and in Husserl's other works.
 
 The text is Husserliana XIV, *Zur Phänomenologie der Intersubjektivität*, second part, 1921–1928, edited by Iso Kern (Nijhoff, 1973). It is quoted from the converted German file in `faultynode/sources` (`sources/husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md`). Passages are cited by text number (No.) or appendix and by Hua XIV page, roman for Kern's introduction. Unit references such as "No. 3 §4.5" name the fifth paragraph of the commentary under § 4 of No. 3, as the key-passage list defines them. All English renderings of Husserl and of Kern are my working translations, kept close to the German so that its structure shows.

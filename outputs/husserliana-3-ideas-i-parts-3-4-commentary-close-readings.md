@@ -5,6 +5,43 @@ title: "Husserl, Ideen I, Parts Three and Four: close readings of key passages"
 
 # Husserl, *Ideen I*, Parts Three and Four: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§65, Hua III/1 139: phenomenology under its own norms](#65-hua-iii1-139-phenomenology-under-its-own-norms)
+- [§67, Hua III/1 142: clarity as givenness, from zero to one](#67-hua-iii1-142-clarity-as-givenness-from-zero-to-one)
+- [§70, Hua III/1 148: "fiction" as the vital element of eidetic science](#70-hua-iii1-148-fiction-as-the-vital-element-of-eidetic-science)
+- [§72, Hua III/1 152: the "definite" manifold](#72-hua-iii1-152-the-definite-manifold)
+- [§74, Hua III/1 155–156: exact and morphological essences](#74-hua-iii1-155156-exact-and-morphological-essences)
+- [§79, Hua III/1 172–173: Watt's doubt restated as an essence-doubt](#79-hua-iii1-172173-watts-doubt-restated-as-an-essence-doubt)
+- [§79, Hua III/1 176: reflection as a necessity that binds even God](#79-hua-iii1-176-reflection-as-a-necessity-that-binds-even-god)
+- [§81, Hua III/1 182: the "Absolute" that is not the last](#81-hua-iii1-182-the-absolute-that-is-not-the-last)
+- [§83, Hua III/1 186: the stream of experience grasped as an Idea](#83-hua-iii1-186-the-stream-of-experience-grasped-as-an-idea)
+- [§85, Hua III/1 194: hyle, noesis, and the word Nus](#85-hua-iii1-194-hyle-noesis-and-the-word-nus)
+- [§86, Hua III/1 197: consciousness "through and through 'consciousness'"](#86-hua-iii1-197-consciousness-through-and-through-consciousness)
+- [§88, Hua III/1 205: the noema as the "perceived as such"](#88-hua-iii1-205-the-noema-as-the-perceived-as-such)
+- [§89, Hua III/1 205: the same words, a reversed sign](#89-hua-iii1-205-the-same-words-a-reversed-sign)
+- [§90, Hua III/1 208: no second tree](#90-hua-iii1-208-no-second-tree)
+- [§94, Hua III/1 217–218: the passed judgment as noema](#94-hua-iii1-217218-the-passed-judgment-as-noema)
+- [§98, Hua III/1 230: esse as percipi, against Berkeley](#98-hua-iii1-230-esse-as-percipi-against-berkeley)
+- [§104, Hua III/1 242: Urdoxa, the primal form of belief](#104-hua-iii1-242-urdoxa-the-primal-form-of-belief)
+- [§109, Hua III/1 248: neutralization, named by subtraction](#109-hua-iii1-248-neutralization-named-by-subtraction)
+- [§110 and note 110, Hua III/1 250, 254: assuming is a positing](#110-and-note-110-hua-iii1-250-254-assuming-is-a-positing)
+- [§117, Hua III/1 271–272: every act harbours a "logical"](#117-hua-iii1-271272-every-act-harbours-a-logical)
+- [§124, Hua III/1 285: Bedeutung kept for expression, Sinn for every act](#124-hua-iii1-285-bedeutung-kept-for-expression-sinn-for-every-act)
+- [§129, Hua III/1 297–298: "content" taken back from the act](#129-hua-iii1-297298-content-taken-back-from-the-act)
+- [§131, Hua III/1 303: the sense as the object in the "how" of its determinations](#131-hua-iii1-303-the-sense-as-the-object-in-the-how-of-its-determinations)
+- [§135, Hua III/1 310: the switched-off world "represented" by senses](#135-hua-iii1-310-the-switched-off-world-represented-by-senses)
+- [§136, Hua III/1 316: evidence as a positing with its ground](#136-hua-iii1-316-evidence-as-a-positing-with-its-ground)
+- [§142, Hua III/1 329: true being as the correlate of an Idea of consciousness](#142-hua-iii1-329-true-being-as-the-correlate-of-an-idea-of-consciousness)
+- [§143, Hua III/1 330–331: perfect thing-givenness as "Idea"](#143-hua-iii1-330331-perfect-thing-givenness-as-idea)
+- [§145, Hua III/1 334: evidence is no voice without a title](#145-hua-iii1-334-evidence-is-no-voice-without-a-title)
+- [§148, Hua III/1 343: Kant's "analytic" and its formal analogue](#148-hua-iii1-343-kants-analytic-and-its-formal-analogue)
+- [§149, Hua III/1 347–348: "Idea"-beholding and Kant's pure intuition](#149-hua-iii1-347348-idea-beholding-and-kants-pure-intuition)
+- [§150, Hua III/1 351: orientation as essence, "even for God"](#150-hua-iii1-351-orientation-as-essence-even-for-god)
+- [§153, Hua III/1 359: constitution, reason and phenomenology as one title](#153-hua-iii1-359-constitution-reason-and-phenomenology-as-one-title)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-3-ideas-i-parts-3-4-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-3-ideas-i-parts-3-4-commentary.md) covers §§63–153 of the First Book, Parts Three and Four. Each reading follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds that meaning, what the passage does between its neighbours, and where the understanding leads in the rest of the book and in his other works. Each heading links to the section of the main commentary that holds the block it reads. Unit references such as "§85.6" name the sixth paragraph of the commentary under § 85. The commentary sets the titles of §79 and §80 as plain paragraphs rather than headings, so readings of §79 link to the nearest heading above, § 78. A separate commentary on §§111–153 has its own [close readings](husserliana-3-ideas-i-commentary-close-readings.md); where a passage was read there too, the reading here says so but is written afresh.
 
 The German is quoted from Husserliana III/1, *Ideen zu einer reinen Phänomenologie und phänomenologischen Philosophie, Erstes Buch*, edited by Karl Schuhmann, in `faultynode/sources` (`sources/husserl/husserl-hua-3-1-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie-recheck.md`). The commentary cites § numbers only. Headings here add the Hua III/1 page, taken from the running heads in the file, and so accurate to about a page. The file also carries the pages of the first edition of 1913 in brackets, and Husserl's own cross-references ("S. 233") use those; where a reading cites one, it says "1913 p.". All English renderings of Husserl are working translations, kept close to the German so that its structure shows. They are not Kersten's or Boyce Gibson's. Kersten's translation (Collected Works II) is in the corpus, itself badly scanned, and was used to check the sense of every passage quoted; it is cited only where it departs from the German in a way that matters or settles a damaged reading.

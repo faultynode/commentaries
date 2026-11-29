@@ -22,6 +22,23 @@ title: "Husserl, Cartesianische Meditationen: close readings of key passages"
 - [§15, Hua I 73: the disinterested spectator](#15-hua-i-73-the-disinterested-spectator)
 - [§16, Hua I 77: mute experience and its first expression](#16-hua-i-77-mute-experience-and-its-first-expression)
 - [§20, Hua I 83–86: intentional analysis as disclosure of implied potentialities](#20-hua-i-8386-intentional-analysis-as-disclosure-of-implied-potentialities)
+- [§22, Hua I 90–91: the system of objects as a regulative idea, not an "as if"](#22-hua-i-9091-the-system-of-objects-as-a-regulative-idea-not-an-as-if)
+- [§23, Hua I 91–92: being as a character of sense, and crossed-out being](#23-hua-i-9192-being-as-a-character-of-sense-and-crossed-out-being)
+- [§27, Hua I 95–96: the "in itself" as the ego's "I can always again"](#27-hua-i-9596-the-in-itself-as-the-egos-i-can-always-again)
+- [§28, Hua I 96–97: the world as correlate-idea of a perfect experiential evidence](#28-hua-i-9697-the-world-as-correlate-idea-of-a-perfect-experiential-evidence)
+- [§33, Hua I 102–103: the monad, "with Leibniz's word"](#33-hua-i-102103-the-monad-with-leibnizs-word)
+- [§34, Hua I 105: the eidos floating "in the air of pure conceivabilities"](#34-hua-i-105-the-eidos-floating-in-the-air-of-pure-conceivabilities)
+- [§37, Hua I 109–110: motivation, genesis and the ego's "so to speak" history](#37-hua-i-109110-motivation-genesis-and-the-egos-so-to-speak-history)
+- [§39, Hua I 113–114: association as a title of intentionality](#39-hua-i-113114-association-as-a-title-of-intentionality)
+- [§41, Hua I 116–119: transcendental idealism as self-interpretation, and the countersense of transcendence](#41-hua-i-116119-transcendental-idealism-as-self-interpretation-and-the-countersense-of-transcendence)
+- [§42, Hua I 121–122: the solus ipse objection and the refusal of dialectic](#42-hua-i-121122-the-solus-ipse-objection-and-the-refusal-of-dialectic)
+- [§44, Hua I 127–128: the living body as the one body I govern](#44-hua-i-127128-the-living-body-as-the-one-body-i-govern)
+- [§50, Hua I 139–141: appresentation, an apperception and not an inference](#50-hua-i-139141-appresentation-an-apperception-and-not-an-inference)
+- [§54, Hua I 147–148: the other as an ego in the mode There](#54-hua-i-147148-the-other-as-an-ego-in-the-mode-there)
+- [§60, Hua I 166–168: compossibility without creation](#60-hua-i-166168-compossibility-without-creation)
+- [§61, Hua I 173: a transcendental aesthetic without a transcendental analytic](#61-hua-i-173-a-transcendental-aesthetic-without-a-transcendental-analytic)
+- [§62, Hua I 175–177: the other mirrored in me, and not as original](#62-hua-i-175177-the-other-mirrored-in-me-and-not-as-original)
+- [§64, Hua I 182–183: losing the world to regain it](#64-hua-i-182183-losing-the-world-to-regain-it)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/husserliana-1-cartesianische-meditationen-commentary-key-passages.md) and read them for their wording. Each heading links to the block of the [main commentary](../commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.md) that it extends. The German is quoted from the Husserliana edition (Hua I, ed. S. Strasser) in `faultynode/sources` (`sources/husserl/husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md`). That file holds the whole volume, and the *Paris Lectures* (*Pariser Vorträge*) that precede the Meditations share much of their wording. Every passage here is quoted from the Meditations; where a reading compares the lecture version, it says so. The commentary cites § numbers only. Headings here add the Hua I page, taken from the page markers in the file. Odd pages are usually numbered there and even pages often are not, so a page can be off by one.
