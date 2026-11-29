@@ -3,10 +3,13 @@
 Skill: paragraph-by-paragraph-comparative-commentary
 
 Commentary R (reading text): commentaries/lacan/lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary.md
-  Covers sessions I–VII only (Introduction; "Beyond the Pleasure Principle, Repetition"). Units: its numbered sections per session,
-  plus the unnumbered opening. Session VII is one unsectioned block, the least reliable part. No page numbers.
+  Complete since 2026-11-29 (sessions I–XXIV; commit 5e0bcc8 on main). Units: its numbered sections per session, plus the
+  unnumbered opening. From session VII on, each session gives its date and Points-edition page range (record it at the session's lead).
+  Session VII was rewritten in that revision (Merleau-Ponty, entropy, Gribouille, Kierkegaard, circulating message). The earlier VII
+  (fort-da, Lucretius as pedagogy, analyst's resistance) no longer exists, and the fort-da is not discussed anywhere in CR.
   Known garbles: "Eldorado" (V.3, an analyst's name); "der Kern unseres Wesen" (IV.1, SA reads *Wesens*);
-  "nutritional hygiene" in Pontalis's report (II.2; no match in JLP); "the two phonemes" of the fort-da (VII; Freud reports o–o–o–o and "Da").
+  "nutritional hygiene" in Pontalis's report (II.2; no match in JLP).
+  CR's own corrections (keep, attributed to CR): "Karlus Mayer" (VII.2), libido section dated 1915 (VIII.1), "von Frisch" for von Uexküll (VIII.1).
 Commentary P (read text): none for the pivot text. Existing maps for auxiliary works:
   commentaries/freud/freud-das-unbewusste-commentary.md (GW X 264–303)
   commentaries/freud/freud-gw-13-massenpsychologie-und-ich-analyse-commentary.md (GW XIII; stops at ch. VI)
@@ -17,14 +20,17 @@ Source P: not in the sources repo. Fetched 2026-11-29 from Projekt Gutenberg-DE 
   - sigmund-freud-jenseits-des-lustprinzips (chapters 1–7 = I–VII). Inline page numbers 217–272 appear to be SA III (not confirmed in print).
     A number before a word marks the start of that page. The online text omits Rückert's closing verse.
   - sigmund-freud-das-ich-und-das-es (chapter/2 = II … chapter/5 = V; SA III 283–330). Ch. III's opening note (296 n.) has no inline marker.
-  - sigmund-freud-die-traumdeutung (chapter/7 = VII, SA II 488–588).
+  - sigmund-freud-die-traumdeutung (chapter/7 = VII, SA II 488–588; chapter/2 = II, the Irma dream, SA II 100–141).
+    Inline numbers in TD also include cited page numbers (e.g. Fechner "520 f." at TD 512): check the marker by context.
   Not available: Entwurf, Fliess letters, Psychopathologie des Alltagslebens, Die Verneinung, Totem und Tabu, Abriß,
-  Das ökonomische Problem des Masochismus; Massenpsychologie VII–XII.
+  Das ökonomische Problem des Masochismus; Massenpsychologie VII–XII; Triebe und Triebschicksale; Zur Einführung des Narzißmus;
+  Notiz über den Wunderblock; Das Motiv der Kästchenwahl; Vorlesungen; TD ch. VI (castle dream). Wikisource rate-limits;
+  archive.org, gutenberg.org, zeno.org, textlog.de are blocked by the network policy.
   Consider adding these Freud texts to faultynode/sources (corpus map in the same commit); not done in this run.
 R cites P in: German and the French *Essais de psychanalyse* (S2 II.2); Lacan's French not available, so no rendering is weighed
   except terms Commentary R records (*insistance*, *automatisme de répétition*).
 Languages: R French; P German. Translations are working renderings; English first, German in parentheses only where wording carries the point.
-Range of R: sessions I–VII (complete). Sessions VIII–XXIV need Commentary R extended first (and the *Entwurf* for VIII–XI).
+Range of R: whole seminar, sessions I–XXIV.
 Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 
 ## Pair-specific notes
@@ -40,6 +46,10 @@ Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 7. Freud's "Bildersprache" (268) is Freud's claim, not yet the autonomy of the symbolic; Freud expects biology to call the figures in (268–269).
 8. "Kernel": TD 573 (kernel of our being = unconscious wishes, genetic reason) / JLP 229 (kernel of the ego unconscious) / IE 296 n. (kernel of the ego = Pcpt-Cs). Do not treat as one doctrine.
 9. "Inertia" in JLP (246) names the drive's conservatism, not the regulative principle (= Konstanzprinzip, 219).
+10. Repetition in JLP is restoration of an earlier state (246, 266; TD 539). Lacan's reminiscence/repetition split (VII.4) divides one Freudian concept; do not read it back as Freud's.
+11. The Entwurf is unavailable: test Lacan's Entwurf claims only where TD VII or JLP IV restate the apparatus (TD 512–518, 539, 547, 571; JLP 234–238).
+12. Freud keeps the psychic locality "auf psychologischem Boden" (TD 512); his optical figure gives "ideelle Örtlichkeiten" (512–513). Lacan's "not psychic" (XI.3) contests this.
+13. Freud's regression predates the 1900 schema (TD 518 n. Albertus Magnus; 521, the 1896 paranoia case).
 
 ### Glossary (fixed for this run)
 
@@ -70,9 +80,25 @@ Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 15. JLP 264: Herabsetzung, Konstanterhaltung, Aufhebung = Nirwanaprinzip, expressed in the pleasure principle.
 16. JLP 248: "Das Ziel alles Lebens ist der Tod".
 17. JLP 234 / 267–268: speculation; "ich weiß nicht, wie weit ich an sie glaube"; advocatus diaboli.
-18. JLP 224–227: fort-da (o–o–o–o read as "fort" by mother and observer; "Da"; Triebverzicht; mastery, revenge; "keine sichere Entscheidung"; play presupposes the pleasure principle).
+18. JLP 246 / 266 / TD 539: repetition as restoration of an earlier state (against Lacan's reminiscence/repetition split, VII.4).
+19. IE 301–303: superego double imperative ("So (wie der Vater) darfst du nicht sein ... manches bleibt ihm vorbehalten"); heir of the Oedipus complex; phylogenetic heritage.
+20. JLP 224–227: fort-da (o–o–o–o read as "fort" by mother and observer; "Da"; Triebverzicht; mastery, revenge; "keine sichere Entscheidung"; play presupposes the pleasure principle). Not discussed in CR's Seminar II; used as a silence (VII).
+21. TD 503 / 130: the navel ("netzartige Verstrickung unserer Gedankenwelt"; Irma note at the three women).
+22. IE 303: "das höhere Wesen ... Ichideal oder Über-Ich"; the deepest becomes the highest (against S2 X.1).
+23. TD 512–513: microscope/camera, "ideelle Örtlichkeiten"; "feste Reihenfolge ... zeitlichen Folge".
+24. TD 493: "behandelt wie einen heiligen Text".
+25. TD 495 n.: "nur ... eine technische Regel"; the father's death is not a resistance; resistance in the "Ausnützung".
+26. TD 512: Fechner's other "Schauplatz"; "psychische Lokalität"; "auf psychologischem Boden".
+27. TD 552: "wem?"; "Summation von zwei Personen"; the fairy tale of the couple's three wishes.
+28. TD 518 n. / 521: regression in Albertus Magnus and in the 1896 paranoia case.
+29. TD 120–121 / 127: "Auflösung und Lösung"; the "Lösung" in quotation marks.
+30. IE 297: "der Charakter des Ichs ein Niederschlag der aufgegebenen Objektbesetzungen"; "Skala der Resistenzfähigkeit".
+31. TD 135–136: trimethylamine leads to Fliess's sexual chemistry and to sexuality.
 
-Also used: JLP 230 n. (suggestion aids repetition), 232–233 (fate compulsion; rarely pure; "ursprünglicher, elementarer"), 241–242 (accident dreams, binding prior to the pleasure principle), 245–246 (pleasurable repetition vs transference; unbound traces), 259 (Schopenhauer), 264–266 (sexual drive, Aristophanes myth), 268–269 (biology); TD 539, 571 (perceptual/thought identity), 580, 587 (psychical reality); IE 296 n., 308; GW X 270 (via commentary).
+Also used: TD 125–139 (Irma text, Mathilde 131, shoulder 132, wish 137, kettle 138–139), 495 (doubt), 496 (Kanal), 513–518 (schema, Er-systems 515–516, Vbw 517), 542 and n. (Jackson; symptom); JLP 217–218, 219–220, 229–230 (Spiegelung; Sexualforschung), 245, 260–261, 270; IE 308 (musculature). JLP 230 n. (suggestion aids repetition), 232–233 (fate compulsion; rarely pure; "ursprünglicher, elementarer"), 241–242 (accident dreams, binding prior to the pleasure principle), 245–246 (pleasurable repetition vs transference; unbound traces), 259 (Schopenhauer), 264–266 (sexual drive, Aristophanes myth), 268–269 (biology); TD 539, 571 (perceptual/thought identity), 580, 587 (psychical reality); IE 296 n., 308; GW X 270 (via commentary).
 
 ## Progress
-Last completed unit: S2 VII (whole session, Commentary R's single block), with the closing paragraph of "Beyond the Pleasure Principle, Repetition". Range I–VII complete.
+Last completed unit: S2 XIV.3, with the closing paragraph of "The Freudian Schemas of the Psychic Apparatus" (sessions VIII–XIV).
+Next: S2 XV ("Beyond the Imaginary, the Symbolic, or From the Little to the Big Other", CR from line ~1051), then "Final" (XXII–XXIV).
+Revision 2026-11-29: S2 VII rewritten from CR's revised account; closing paragraph of "Beyond the Pleasure Principle, Repetition" revised
+(Lacan does confront JLP ch. VII in VII.2, by attributing its conclusion to the analysts); KP 18–20 renumbered (Kierkegaard 18, superego 19, fort-da 20).
