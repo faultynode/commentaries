@@ -6,6 +6,44 @@ wordpress_id: 397
 
 # Aristoteles Περὶ ψυχῆς
 
+<!-- toc:start -->
+**Contents**
+
+- [Book I](#book-i)
+  - [Chapter 1](#chapter-1)
+  - [Chapter 2](#chapter-2)
+  - [Chapter 3](#chapter-3)
+  - [Chapter 4](#chapter-4)
+  - [Chapter 5](#chapter-5)
+- [Book II](#book-ii)
+  - [Chapter 1](#chapter-1-1)
+  - [Chapter 2](#chapter-2-1)
+  - [Chapter 3](#chapter-3-1)
+  - [Chapter 4](#chapter-4-1)
+  - [Chapter 5](#chapter-5-1)
+  - [Chapter 6](#chapter-6)
+  - [Chapter 7](#chapter-7)
+  - [Chapter 8](#chapter-8)
+  - [Chapter 9](#chapter-9)
+  - [Chapter 10](#chapter-10)
+  - [Chapter 11](#chapter-11)
+  - [Chapter 12](#chapter-12)
+- [Book III](#book-iii)
+  - [Chapter 1](#chapter-1-2)
+  - [Chapter 2](#chapter-2-2)
+  - [Chapter 3](#chapter-3-2)
+  - [Chapter 4](#chapter-4-2)
+  - [Chapter 5](#chapter-5-2)
+  - [Chapter 6](#chapter-6-1)
+  - [Chapter 7](#chapter-7-1)
+  - [Chapter 8](#chapter-8-1)
+  - [Chapter 9](#chapter-9-1)
+  - [Chapter 10](#chapter-10-1)
+  - [Chapter 11](#chapter-11-1)
+  - [Chapter 12](#chapter-12-1)
+  - [Chapter 13](#chapter-13)
+<!-- toc:end -->
+
 ## **Book I**
 
 ### **Chapter 1**

@@ -1,5 +1,17 @@
 # Freud, *Das Unbewußte* (1915): Commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [I. The Justification of the Unconscious](#i-the-justification-of-the-unconscious)
+- [II. The Ambiguity of the Unconscious and the Topographical Point of View](#ii-the-ambiguity-of-the-unconscious-and-the-topographical-point-of-view)
+- [III. Unconscious Feelings](#iii-unconscious-feelings)
+- [IV. Topography and Dynamics of Repression](#iv-topography-and-dynamics-of-repression)
+- [V. The Special Characteristics of the System Ucs.](#v-the-special-characteristics-of-the-system-ucs)
+- [VI. Communication between the Two Systems](#vi-communication-between-the-two-systems)
+- [VII. Identifying the Unconscious](#vii-identifying-the-unconscious)
+<!-- toc:end -->
+
 Page references are to *Gesammelte Werke* X (1946), 264–303. Ucs., Pcs. and Cs. render Freud's system abbreviations Ubw, Vbw and Bw; "cathexis" renders *Besetzung* (with "hypercathexis" for *Überbesetzung* and "anticathexis" for *Gegenbesetzung*); "drive" renders *Trieb*; "idea" renders *Vorstellung* in general, and "thing-presentation" and "word-presentation" render *Sachvorstellung* and *Wortvorstellung*. Quotations are given in the original, followed by an English rendering.
 
 Six misreadings beset this text, and the commentary guards against them throughout. The unconscious is not the repressed: the repressed is a subset of it. The descriptive sense of "unconscious" (not now conscious) is not the systematic sense (belonging to the system Ucs.), and Freud's latency arguments establish only the first. The Ucs. is not a second, hidden subject or a "subconsciousness": Freud explicitly refuses that model. Psychical topography is not cerebral localization. "Unconscious affect" is not symmetrical with "unconscious idea": only ideas persist as formations in the Ucs. Finally, the word-presentation thesis of section VII does not say that words make an idea conscious; it says that linkage to words makes an idea capable of consciousness and thereby defines the system Pcs.

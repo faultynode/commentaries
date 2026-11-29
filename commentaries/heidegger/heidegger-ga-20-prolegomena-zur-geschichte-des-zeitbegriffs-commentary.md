@@ -4,6 +4,23 @@ wordpress_id: 368
 
 # Commentary on Heidegger, *Prolegomena zur Geschichte des Zeitbegriffs* (GA 20)
 
+<!-- toc:start -->
+**Contents**
+
+- [Orientation and standing misreading-guards](#orientation-and-standing-misreading-guards)
+- [Introduction: The Theme of the Lecture Course and Its Manner of Treatment](#introduction-the-theme-of-the-lecture-course-and-its-manner-of-treatment)
+  - [§ 1. Nature and history as object-domains for the sciences](#-1-nature-and-history-as-object-domains-for-the-sciences)
+  - [§ 2. Prolegomena to a phenomenology of history and nature guided by the history of the concept of time](#-2-prolegomena-to-a-phenomenology-of-history-and-nature-guided-by-the-history-of-the-concept-of-time)
+  - [§ 3. Outline of the lecture course](#-3-outline-of-the-lecture-course)
+- [Preparatory Part: The Sense and Task of Phenomenological Research](#preparatory-part-the-sense-and-task-of-phenomenological-research)
+  - [Chapter One: The origination and first breakthrough of phenomenological research](#chapter-one-the-origination-and-first-breakthrough-of-phenomenological-research)
+  - [Chapter Two: The fundamental discoveries of phenomenology, its principle, and the clarification of its name](#chapter-two-the-fundamental-discoveries-of-phenomenology-its-principle-and-the-clarification-of-its-name)
+  - [Chapter Three: The first formation of phenomenological research and the necessity of a radical reflection in it and out of it](#chapter-three-the-first-formation-of-phenomenological-research-and-the-necessity-of-a-radical-reflection-in-it-and-out-of-it)
+- [Main Part: Analysis of the Time-Phenomenon and Winning of the Concept of Time](#main-part-analysis-of-the-time-phenomenon-and-winning-of-the-concept-of-time)
+  - [First Section: Preparatory description of the field in which the phenomenon of time becomes visible](#first-section-preparatory-description-of-the-field-in-which-the-phenomenon-of-time-becomes-visible)
+  - [Second Section: The laying-free of time itself](#second-section-the-laying-free-of-time-itself)
+<!-- toc:end -->
+
 *Marburg lecture course, Summer Semester 1925. Cited by the printed pagination of the Klostermann edition (ed. Petra Jaeger), which is the standard scholarly reference for this volume. Section numbers (§) are Heidegger's own.*
 
 ## Orientation and standing misreading-guards

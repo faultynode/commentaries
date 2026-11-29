@@ -12,6 +12,7 @@ API v1.1, which (unlike the wp/v2 proxy) works on every plan tier.
 import glob
 import html as html_module
 import os
+import re
 import sys
 from urllib.parse import urlparse
 
@@ -71,6 +72,8 @@ def to_gutenberg_html(markdown_text):
     works when manually added inside a post's content, not when
     synced programmatically or placed in a shared template.
     """
+    # The inline contents list (scripts/add_toc.py) duplicates the collapsible one below.
+    markdown_text = re.sub(r"<!-- toc:start -->.*?<!-- toc:end -->\n*", "", markdown_text, flags=re.S)
     raw_html = markdown.markdown(markdown_text, extensions=MARKDOWN_EXTENSIONS)
     soup = BeautifulSoup(raw_html, "html.parser")
 

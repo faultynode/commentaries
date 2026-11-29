@@ -5,6 +5,19 @@ title: 'The Appearing of Appearing: Phenomenality in Michel Henry''s Phénoméno
 
 # The Appearing of Appearing
 
+<!-- toc:start -->
+**Contents**
+
+- [Phenomenality in Michel Henry's Phénoménologie de la vie](#phenomenality-in-michel-henrys-phénoménologie-de-la-vie)
+- [I. The object of phenomenology and its indeterminacy](#i-the-object-of-phenomenology-and-its-indeterminacy)
+- [II. Husserl: making-seen and the appearing of intentionality](#ii-husserl-making-seen-and-the-appearing-of-intentionality)
+- [III. Heidegger: the appearing of the world at its highest elaboration](#iii-heidegger-the-appearing-of-the-world-at-its-highest-elaboration)
+- [IV. The matter of phenomenality: self-appearing as pathos](#iv-the-matter-of-phenomenality-self-appearing-as-pathos)
+- [V. Duality or foundation: two accounts of one relation](#v-duality-or-foundation-two-accounts-of-one-relation)
+  - [Essays cited](#essays-cited)
+  - [Limits](#limits)
+<!-- toc:end -->
+
 ## Phenomenality in Michel Henry's *Phénoménologie de la vie*
 
 *A note on citation.* Henry is cited from the three volumes of *Phénoménologie de la vie* held as files in this repository's source folder, by a short name for the essay and the line number of the file, for example [PL, l. 493]. The short names are listed at the end. Line numbers are not pagination; they are given so that each claim can be checked against the text I checked it against. All translations from Henry's French are mine. Husserl's lectures on time are quoted from the English of the *Collected Works* edition held in the same folder, and *Sein und Zeit* is translated by me from the German file, each with its line number.
