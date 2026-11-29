@@ -410,7 +410,7 @@ Through the connected analyses and pre-delineations, we have gained fundamental 
 
 ### § 60. Metaphysical Results of Our Interpretation of the Experience of Others
 
-These results are metaphysical, if it is true that ultimate cognitions of being are to be called metaphysical. But nothing less than metaphysics in the usual sense is here in question. My ego, apodictically given to me, can a priori only be a world-experiencing ego by being in community with others of its kind. There can therefore be only a single community of monads — that of all coexisting monads — and accordingly only a single objective world, only one objective time, only one objective space, only one nature. Leibniz is right that infinitely many monads and groups of monads are conceivable, but not all these possibilities are compossible, and not multiple worlds can exist simultaneously.
+These results are metaphysical, if it is true that ultimate cognitions of being are to be called metaphysical. But metaphysics in the usual sense is anything but what is in question here. My ego, apodictically given to me, can a priori only be a world-experiencing ego by being in community with others of its kind. There can therefore be only a single community of monads — that of all coexisting monads — and accordingly only a single objective world, only one objective time, only one objective space, only one nature. Leibniz is right that infinitely many monads and groups of monads are conceivable, but not all these possibilities are compossible, and not multiple worlds can exist simultaneously.
 
 ### § 61. The Traditional Problems of "Psychological Origin" and Their Phenomenological Clarification
 
