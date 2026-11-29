@@ -3445,7 +3445,7 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `henry-phenomenologie-de-la-vie-1-commentary` - 227 term hits, no record
+- `henry-phenomenologie-de-la-vie-1-commentary` - 229 term hits, no record
 - `husserl-hua15-commentary` - 186 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 121 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 116 term hits, no record

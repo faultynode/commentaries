@@ -305,8 +305,8 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `heidegger-sein-und-zeit-commentary` - 915 term hits, no record
-- `heidegger-being-and-time-commentary` - 253 term hits, no record
-- `henry-the-essence-of-manifestation-commentary` - 227 term hits, no record
+- `heidegger-being-and-time-commentary` - 273 term hits, no record
+- `henry-the-essence-of-manifestation-commentary` - 229 term hits, no record
 - `bernet-la-vie-du-sujet-commentary` - 138 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 83 term hits, no record
 - `husserl-hua15-commentary` - 79 term hits, no record
@@ -319,19 +319,19 @@
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 59 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 59 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 58 term hits, no record
+- `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 52 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 51 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 50 term hits, no record
+- `henry-philosophie-et-phenomenologie-du-corps-commentary` - 49 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 47 term hits, no record
-- `henry-philosophie-et-phenomenologie-du-corps-commentary` - 47 term hits, no record
-- `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 46 term hits, no record
-- `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 44 term hits, no record
+- `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 46 term hits, no record
+- `husserl-transzendentaler-idealismus-commentary` - 43 term hits, no record
+- `husserliana-19-1-fifth-logical-investigation-commentary` - 42 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 41 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 41 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 41 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 41 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 39 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 37 term hits, no record
-- `husserliana-19-1-fifth-logical-investigation-commentary` - 36 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 36 term hits, no record
 - `husserl-formal-and-transcendental-logic-commentary` - 34 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 30 term hits, no record
@@ -341,17 +341,17 @@
 - `descartes-discours-de-la-methode-commentary` - 25 term hits, no record
 - `husserliana-9-phenomenological-psychology-commentary` - 25 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 23 term hits, no record
-- `husserliana-4-ideas-ii-commentary` - 21 term hits, no record
+- `husserliana-4-ideas-ii-commentary` - 23 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
+- `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 19 term hits, no record
 - `husserl-krisis-commentary` - 19 term hits, no record
-- `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 17 term hits, no record
+- `picht-de-anima-commentary` - 18 term hits, no record
 - `husserliana-39-die-lebenswelt-commentary` - 17 term hits, no record
 - `franck-chair-et-corps-commentary` - 16 term hits, no record
 - `husserl-prolegomena-commentary` - 16 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 16 term hits, no record
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 15 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 14 term hits, no record
-- `picht-de-anima-commentary` - 14 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 13 term hits, no record
 - `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary` - 13 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 12 term hits, no record
@@ -360,9 +360,9 @@
 - `husserliana-5-ideas-iii-commentary` - 11 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 10 term hits, no record
 - `husserl-erfahrung-und-urteil-commentary` - 10 term hits, no record
+- `husserl-natur-und-geist-commentary` - 10 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 9 term hits, no record
 - `fichte-science-of-knowing-commentary` - 8 term hits, no record
-- `husserl-natur-und-geist-commentary` - 8 term hits, no record
 - `kern-husserl-and-kant-commentary` - 6 term hits, no record
 - `freud-das-unbewusste-commentary` - 3 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 3 term hits, no record
