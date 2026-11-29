@@ -8,8 +8,9 @@ title: "Henry's Génealogie on Heidegger's Kantbuch: a comparative commentary"
 <!-- toc:start -->
 **Contents**
 
-- [Chapter III. The Insertion of the "Ego Cogito" into the "History of Western Metaphysics"](#chapter-iii-the-insertion-of-the-ego-cogito-into-the-history-of-western-metaphysics)
-- [Chapter IV. Empty Subjectivity and Lost Life: The Kantian Critique of the "Soul"](#chapter-iv-empty-subjectivity-and-lost-life-the-kantian-critique-of-the-soul)
+- [Michel Henry, Généalogie de la psychanalyse, Chapters III and IV, read against Heidegger's Kant und das Problem der Metaphysik (GA 3)](#michel-henry-généalogie-de-la-psychanalyse-chapters-iii-and-iv-read-against-heideggers-kant-und-das-problem-der-metaphysik-ga-3)
+  - [Chapter III. The Insertion of the "Ego Cogito" into the "History of Western Metaphysics"](#chapter-iii-the-insertion-of-the-ego-cogito-into-the-history-of-western-metaphysics)
+  - [Chapter IV. Empty Subjectivity and Lost Life: The Kantian Critique of the "Soul"](#chapter-iv-empty-subjectivity-and-lost-life-the-kantian-critique-of-the-soul)
 <!-- toc:end -->
 
 Written for: readers of the two existing commentaries who want to know what the *Généalogie* owes to, and does with, the Kantbuch.

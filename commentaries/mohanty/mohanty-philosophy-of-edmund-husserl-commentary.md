@@ -9,10 +9,11 @@ wordpress_id: 203
 <!-- toc:start -->
 **Contents**
 
-- [Paragraph-by-Paragraph Commentary](#paragraph-by-paragraph-commentary)
-- [Preface](#preface)
-- [Part I. Anticipations: The Halle Period, 1886–1900](#part-i-anticipations-the-halle-period-18861900)
-- [1. Toward a Philosophy of Mathematics](#1-toward-a-philosophy-of-mathematics)
+- [J. N. Mohanty, The Philosophy of Edmund Husserl: A Historical Development](#j-n-mohanty-the-philosophy-of-edmund-husserl-a-historical-development)
+  - [Paragraph-by-Paragraph Commentary](#paragraph-by-paragraph-commentary)
+  - [Preface](#preface)
+  - [Part I. Anticipations: The Halle Period, 1886–1900](#part-i-anticipations-the-halle-period-18861900)
+  - [1. Toward a Philosophy of Mathematics](#1-toward-a-philosophy-of-mathematics)
 <!-- toc:end -->
 
 ## Paragraph-by-Paragraph Commentary

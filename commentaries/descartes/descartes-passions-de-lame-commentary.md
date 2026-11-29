@@ -8,16 +8,17 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [Preface](#preface)
-  - [Notice from One of the Author’s Friends](#notice-from-one-of-the-authors-friends)
-  - [First Letter, to Monsieur Descartes](#first-letter-to-monsieur-descartes)
-  - [Reply to the Preceding Letter](#reply-to-the-preceding-letter)
-  - [Second Letter, to Monsieur Descartes](#second-letter-to-monsieur-descartes)
-  - [Reply to the Second Letter](#reply-to-the-second-letter)
-- [Part One. On the Passions in General, and Incidentally on the Whole Nature of Man](#part-one-on-the-passions-in-general-and-incidentally-on-the-whole-nature-of-man)
-- [Part Two. On the Number and Order of the Passions, and the Explanation of the Six Primitive Ones](#part-two-on-the-number-and-order-of-the-passions-and-the-explanation-of-the-six-primitive-ones)
-  - [The Order and Enumeration of the Passions](#the-order-and-enumeration-of-the-passions)
-- [Part Three. On the Particular Passions](#part-three-on-the-particular-passions)
+- [Descartes, The Passions of the Soul — Commentary](#descartes-the-passions-of-the-soul--commentary)
+  - [Preface](#preface)
+    - [Notice from One of the Author’s Friends](#notice-from-one-of-the-authors-friends)
+    - [First Letter, to Monsieur Descartes](#first-letter-to-monsieur-descartes)
+    - [Reply to the Preceding Letter](#reply-to-the-preceding-letter)
+    - [Second Letter, to Monsieur Descartes](#second-letter-to-monsieur-descartes)
+    - [Reply to the Second Letter](#reply-to-the-second-letter)
+  - [Part One. On the Passions in General, and Incidentally on the Whole Nature of Man](#part-one-on-the-passions-in-general-and-incidentally-on-the-whole-nature-of-man)
+  - [Part Two. On the Number and Order of the Passions, and the Explanation of the Six Primitive Ones](#part-two-on-the-number-and-order-of-the-passions-and-the-explanation-of-the-six-primitive-ones)
+    - [The Order and Enumeration of the Passions](#the-order-and-enumeration-of-the-passions)
+  - [Part Three. On the Particular Passions](#part-three-on-the-particular-passions)
 <!-- toc:end -->
 
 The text is the 1649 edition as reproduced in Adam–Tannery XI, 301–488: a Preface of four letters with a short notice (AT XI 301–326), then 212 numbered articles in three Parts. The paragraph is the unit in the Preface and the article in the treatise; both are cited by AT XI page. The Latin version of 1650, *Passiones animae* by "H. D. M.", was made without Descartes' knowledge, and AT prints only its translator's preface (AT XI 489–490). Latin readings are therefore discussed where the volume supplies them: Descartes' own Latin quoted in the Preface, the translator's choice of *passiones* (art. 1), his theological gloss (reply of 14 August 1649), and the editors' note at art. 160. Five misreadings are guarded against throughout. First, "passion" has two senses: any perception whatever, insofar as the soul receives it (art. 17), and the narrow class of perceptions the soul refers to itself (art. 25). Descartes moves between them on purpose, and collapsing them makes the definition of art. 27 look either trivial or arbitrary. Second, the physiology of spirits, heart-heat and gland gives the passion's proximate cause, not its nature. A passion is a thought; the mechanism explains why it arises and why it persists. The prefatory letter of 14 August 1649 says the passions are treated "as a physicist" (*en physicien*), and this means a causal account of something that remains mental, not a reduction of it. Third, the small gland is where the soul exercises its functions immediately, not where it is located; art. 30 makes the soul joined to the whole body and without relation to extension. Fourth, the soul has no parts. What tradition calls the conflict of reason and appetite is a conflict between the soul and the body pushing the same gland, and the treatise is built against the scholastic division into sensitive and rational, concupiscible and irascible powers. Fifth, mastery of the passions is not their extirpation. It works indirectly, through representation and habit, and the work ends (arts. 211–212) by calling the passions good in their use.

@@ -8,16 +8,17 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [To the Most Wise and Distinguished Dean and Doctors of the Sacred Faculty of Theology of Paris](#to-the-most-wise-and-distinguished-dean-and-doctors-of-the-sacred-faculty-of-theology-of-paris)
-- [Preface to the Reader](#preface-to-the-reader)
-- [Synopsis of the Six Following Meditations](#synopsis-of-the-six-following-meditations)
-- [Meditations on First Philosophy, in Which the Existence of God and the Distinction of the Soul from the Body Are Demonstrated](#meditations-on-first-philosophy-in-which-the-existence-of-god-and-the-distinction-of-the-soul-from-the-body-are-demonstrated)
-  - [First Meditation: What Can Be Called into Doubt](#first-meditation-what-can-be-called-into-doubt)
-  - [Second Meditation: The Nature of the Human Mind, and That It Is Better Known than the Body](#second-meditation-the-nature-of-the-human-mind-and-that-it-is-better-known-than-the-body)
-  - [Third Meditation: Of God, That He Exists](#third-meditation-of-god-that-he-exists)
-  - [Fourth Meditation: Of the True and the False](#fourth-meditation-of-the-true-and-the-false)
-  - [Fifth Meditation: Of the Essence of Material Things, and Again of God, That He Exists](#fifth-meditation-of-the-essence-of-material-things-and-again-of-god-that-he-exists)
-  - [Sixth Meditation: Of the Existence of Material Things, and of the Real Distinction of the Mind from the Body](#sixth-meditation-of-the-existence-of-material-things-and-of-the-real-distinction-of-the-mind-from-the-body)
+- [Descartes, Meditationes de prima philosophia (AT VII): A Commentary](#descartes-meditationes-de-prima-philosophia-at-vii-a-commentary)
+  - [To the Most Wise and Distinguished Dean and Doctors of the Sacred Faculty of Theology of Paris](#to-the-most-wise-and-distinguished-dean-and-doctors-of-the-sacred-faculty-of-theology-of-paris)
+  - [Preface to the Reader](#preface-to-the-reader)
+  - [Synopsis of the Six Following Meditations](#synopsis-of-the-six-following-meditations)
+  - [Meditations on First Philosophy, in Which the Existence of God and the Distinction of the Soul from the Body Are Demonstrated](#meditations-on-first-philosophy-in-which-the-existence-of-god-and-the-distinction-of-the-soul-from-the-body-are-demonstrated)
+    - [First Meditation: What Can Be Called into Doubt](#first-meditation-what-can-be-called-into-doubt)
+    - [Second Meditation: The Nature of the Human Mind, and That It Is Better Known than the Body](#second-meditation-the-nature-of-the-human-mind-and-that-it-is-better-known-than-the-body)
+    - [Third Meditation: Of God, That He Exists](#third-meditation-of-god-that-he-exists)
+    - [Fourth Meditation: Of the True and the False](#fourth-meditation-of-the-true-and-the-false)
+    - [Fifth Meditation: Of the Essence of Material Things, and Again of God, That He Exists](#fifth-meditation-of-the-essence-of-material-things-and-again-of-god-that-he-exists)
+    - [Sixth Meditation: Of the Existence of Material Things, and of the Real Distinction of the Mind from the Body](#sixth-meditation-of-the-existence-of-material-things-and-of-the-real-distinction-of-the-mind-from-the-body)
 <!-- toc:end -->
 
 References are to AT VII by page and line ("AT 25,12"). The main text is the Meditations with the dedicatory letter, the preface and the synopsis; the seven sets of Objections and Replies and the geometrical exposition appended to the Second Replies are folded into the units they bear on, cited by set and AT page. Neither the 1641 nor the 1642 edition breaks the letter or the preface into paragraphs, and both mark the Meditations' paragraphs only by blank intervals; the units below follow Adam–Tannery's paragraphing for the Meditations and divide the two unparagraphed pieces by argumentative step.

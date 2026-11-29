@@ -11,19 +11,20 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [Preface](#preface)
-- [Chapter One: Self-Givenness and Incarnate Givenness](#chapter-one-self-givenness-and-incarnate-givenness)
-- [Chapter Two: Science as Egology](#chapter-two-science-as-egology)
-- [Chapter Three: Flesh and Body in Perception](#chapter-three-flesh-and-body-in-perception)
-- [Chapter Four: Constitutive Analysis](#chapter-four-constitutive-analysis)
-- [Chapter Five: Eidetic Reduction and Archi-Facticity](#chapter-five-eidetic-reduction-and-archi-facticity)
-- [Chapter Six: Phenomenological Idealism](#chapter-six-phenomenological-idealism)
-- [Chapter Seven: The Objection of Solipsism](#chapter-seven-the-objection-of-solipsism)
-- [Chapter Eight: Flesh and the Sphere of Ownness](#chapter-eight-flesh-and-the-sphere-of-ownness)
-- [Chapter Nine: Flesh, Ego, Psyche](#chapter-nine-flesh-ego-psyche)
-- [Chapter Ten: The Alteration of Ownness](#chapter-ten-the-alteration-of-ownness)
-- [Chapter Eleven: The Incarnation of Another Body](#chapter-eleven-the-incarnation-of-another-body)
-- [Chapter Twelve: Pairing and Resemblance](#chapter-twelve-pairing-and-resemblance)
+- [Chair et corps: Sur la phénoménologie de Husserl (1981)](#chair-et-corps-sur-la-phénoménologie-de-husserl-1981)
+  - [Preface](#preface)
+  - [Chapter One: Self-Givenness and Incarnate Givenness](#chapter-one-self-givenness-and-incarnate-givenness)
+  - [Chapter Two: Science as Egology](#chapter-two-science-as-egology)
+  - [Chapter Three: Flesh and Body in Perception](#chapter-three-flesh-and-body-in-perception)
+  - [Chapter Four: Constitutive Analysis](#chapter-four-constitutive-analysis)
+  - [Chapter Five: Eidetic Reduction and Archi-Facticity](#chapter-five-eidetic-reduction-and-archi-facticity)
+  - [Chapter Six: Phenomenological Idealism](#chapter-six-phenomenological-idealism)
+  - [Chapter Seven: The Objection of Solipsism](#chapter-seven-the-objection-of-solipsism)
+  - [Chapter Eight: Flesh and the Sphere of Ownness](#chapter-eight-flesh-and-the-sphere-of-ownness)
+  - [Chapter Nine: Flesh, Ego, Psyche](#chapter-nine-flesh-ego-psyche)
+  - [Chapter Ten: The Alteration of Ownness](#chapter-ten-the-alteration-of-ownness)
+  - [Chapter Eleven: The Incarnation of Another Body](#chapter-eleven-the-incarnation-of-another-body)
+  - [Chapter Twelve: Pairing and Resemblance](#chapter-twelve-pairing-and-resemblance)
 <!-- toc:end -->
 
 ## **Preface**

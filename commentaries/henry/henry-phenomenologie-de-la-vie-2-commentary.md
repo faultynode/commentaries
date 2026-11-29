@@ -3,16 +3,17 @@
 <!-- toc:start -->
 **Contents**
 
-- [Foreword (Jean-Luc Marion)](#foreword-jean-luc-marion)
-- [I. The Critique of the Subject](#i-the-critique-of-the-subject)
-- [II. Philosophy and Subjectivity](#ii-philosophy-and-subjectivity)
-- [III. The Cogito and the Idea of Phenomenology](#iii-the-cogito-and-the-idea-of-phenomenology)
-- [IV. On the Ego of the Cogito](#iv-on-the-ego-of-the-cogito)
-- [V. Descartes' Cogito and the Idea of an Ideal Phenomenology](#v-descartes-cogito-and-the-idea-of-an-ideal-phenomenology)
-- [VI. Schopenhauer: A First Philosophy](#vi-schopenhauer-a-first-philosophy)
-- [VII. The Question of Repression in Schopenhauer](#vii-the-question-of-repression-in-schopenhauer)
-- [VIII. On Nietzsche's Saying: "We the Good… the Happy"](#viii-on-nietzsches-saying-we-the-good-the-happy)
-- [IX. Ricoeur and Freud: Between Psychoanalysis and Phenomenology](#ix-ricoeur-and-freud-between-psychoanalysis-and-phenomenology)
+- [Michel Henry, Phénoménologie de la vie II: De la subjectivité — A Commentary](#michel-henry-phénoménologie-de-la-vie-ii-de-la-subjectivité--a-commentary)
+  - [Foreword (Jean-Luc Marion)](#foreword-jean-luc-marion)
+  - [I. The Critique of the Subject](#i-the-critique-of-the-subject)
+  - [II. Philosophy and Subjectivity](#ii-philosophy-and-subjectivity)
+  - [III. The Cogito and the Idea of Phenomenology](#iii-the-cogito-and-the-idea-of-phenomenology)
+  - [IV. On the Ego of the Cogito](#iv-on-the-ego-of-the-cogito)
+  - [V. Descartes' Cogito and the Idea of an Ideal Phenomenology](#v-descartes-cogito-and-the-idea-of-an-ideal-phenomenology)
+  - [VI. Schopenhauer: A First Philosophy](#vi-schopenhauer-a-first-philosophy)
+  - [VII. The Question of Repression in Schopenhauer](#vii-the-question-of-repression-in-schopenhauer)
+  - [VIII. On Nietzsche's Saying: "We the Good… the Happy"](#viii-on-nietzsches-saying-we-the-good-the-happy)
+  - [IX. Ricoeur and Freud: Between Psychoanalysis and Phenomenology](#ix-ricoeur-and-freud-between-psychoanalysis-and-phenomenology)
 <!-- toc:end -->
 
 Citations are to the pages of the PUF "Épiméthée" edition (2003). Quotations are given in Henry's French.

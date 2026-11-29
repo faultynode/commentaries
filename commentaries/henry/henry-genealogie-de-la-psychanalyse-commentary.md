@@ -3,17 +3,18 @@
 <!-- toc:start -->
 **Contents**
 
-- [A Late Heir](#a-late-heir)
-- [Chapter I. "Videre videor"](#chapter-i-videre-videor)
-- [Chapter II. The Decline of the Phenomenological Absolutes](#chapter-ii-the-decline-of-the-phenomenological-absolutes)
-- [Chapter III. The Insertion of the "Ego Cogito" into the "History of Western Metaphysics"](#chapter-iii-the-insertion-of-the-ego-cogito-into-the-history-of-western-metaphysics)
-- [Chapter IV. Empty Subjectivity and Lost Life: The Kantian Critique of the "Soul"](#chapter-iv-empty-subjectivity-and-lost-life-the-kantian-critique-of-the-soul)
-- [Chapter V. Life Regained: The World as Will](#chapter-v-life-regained-the-world-as-will)
-- [Chapter VI. Life and Its Properties. Repression](#chapter-vi-life-and-its-properties-repression)
-- [Chapter VII. Life and Affectivity according to Nietzsche](#chapter-vii-life-and-affectivity-according-to-nietzsche)
-- [Chapter VIII. The Gods Are Born and Die Together](#chapter-viii-the-gods-are-born-and-die-together)
-- [Chapter IX. Man's Ape: The Unconscious](#chapter-ix-mans-ape-the-unconscious)
-- [Potentiality](#potentiality)
+- [Michel Henry, Généalogie de la psychanalyse. Le commencement perdu — Commentary](#michel-henry-généalogie-de-la-psychanalyse-le-commencement-perdu--commentary)
+  - [A Late Heir](#a-late-heir)
+  - [Chapter I. "Videre videor"](#chapter-i-videre-videor)
+  - [Chapter II. The Decline of the Phenomenological Absolutes](#chapter-ii-the-decline-of-the-phenomenological-absolutes)
+  - [Chapter III. The Insertion of the "Ego Cogito" into the "History of Western Metaphysics"](#chapter-iii-the-insertion-of-the-ego-cogito-into-the-history-of-western-metaphysics)
+  - [Chapter IV. Empty Subjectivity and Lost Life: The Kantian Critique of the "Soul"](#chapter-iv-empty-subjectivity-and-lost-life-the-kantian-critique-of-the-soul)
+  - [Chapter V. Life Regained: The World as Will](#chapter-v-life-regained-the-world-as-will)
+  - [Chapter VI. Life and Its Properties. Repression](#chapter-vi-life-and-its-properties-repression)
+  - [Chapter VII. Life and Affectivity according to Nietzsche](#chapter-vii-life-and-affectivity-according-to-nietzsche)
+  - [Chapter VIII. The Gods Are Born and Die Together](#chapter-viii-the-gods-are-born-and-die-together)
+  - [Chapter IX. Man's Ape: The Unconscious](#chapter-ix-mans-ape-the-unconscious)
+  - [Potentiality](#potentiality)
 <!-- toc:end -->
 
 References are to the PUF/Épiméthée edition (1985; 2nd ed. 2003), cited by page. Freud is cited as Henry cites him, by French translation and *Gesammelte Werke* (GW, volume, page). The book grew out of seminars given at Osaka University in October–December 1983 and lectures at Osaka, Tokyo and Kyoto; it is dedicated to Yorihiro Yamagata.

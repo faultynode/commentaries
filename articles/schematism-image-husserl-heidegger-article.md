@@ -8,20 +8,22 @@ title: 'The Look and the Rule: Schema and Image in Husserl and in Heidegger''s R
 <!-- toc:start -->
 **Contents**
 
-- [Schema and Image in Husserl and in Heidegger's Reading of Kant](#schema-and-image-in-husserl-and-in-heideggers-reading-of-kant)
-- [1. Sensibilization and the three senses of "image": Heidegger, 1929](#1-sensibilization-and-the-three-senses-of-image-heidegger-1929)
-- [2. The pure image and the formation of concepts: Heidegger, 1929](#2-the-pure-image-and-the-formation-of-concepts-heidegger-1929)
-- [3. Number is not the presentation of counting: Husserl on Kant's schema, 1887–1924](#3-number-is-not-the-presentation-of-counting-husserl-on-kants-schema-18871924)
-- [4. The rule of possible appearances: Husserl, 1901–1913](#4-the-rule-of-possible-appearances-husserl-19011913)
-- [5. Image-consciousness and the intuition of time: Husserl's two refusals](#5-image-consciousness-and-the-intuition-of-time-husserls-two-refusals)
-- [6. Look and rule: the confrontation](#6-look-and-rule-the-confrontation)
-- [1. Works and passages used](#1-works-and-passages-used)
-- [2. Desiderata](#2-desiderata)
-- [3. Points resting on the index's commentary alone](#3-points-resting-on-the-indexs-commentary-alone)
-- [4. Where the article departs from the index](#4-where-the-article-departs-from-the-index)
-- [5. Pointers corrected](#5-pointers-corrected)
-- [6. Citation gaps](#6-citation-gaps)
-- [7. Style-guide notes](#7-style-guide-notes)
+- [The Look and the Rule](#the-look-and-the-rule)
+  - [Schema and Image in Husserl and in Heidegger's Reading of Kant](#schema-and-image-in-husserl-and-in-heideggers-reading-of-kant)
+  - [1. Sensibilization and the three senses of "image": Heidegger, 1929](#1-sensibilization-and-the-three-senses-of-image-heidegger-1929)
+  - [2. The pure image and the formation of concepts: Heidegger, 1929](#2-the-pure-image-and-the-formation-of-concepts-heidegger-1929)
+  - [3. Number is not the presentation of counting: Husserl on Kant's schema, 1887–1924](#3-number-is-not-the-presentation-of-counting-husserl-on-kants-schema-18871924)
+  - [4. The rule of possible appearances: Husserl, 1901–1913](#4-the-rule-of-possible-appearances-husserl-19011913)
+  - [5. Image-consciousness and the intuition of time: Husserl's two refusals](#5-image-consciousness-and-the-intuition-of-time-husserls-two-refusals)
+  - [6. Look and rule: the confrontation](#6-look-and-rule-the-confrontation)
+- [Research Register](#research-register)
+  - [1. Works and passages used](#1-works-and-passages-used)
+  - [2. Desiderata](#2-desiderata)
+  - [3. Points resting on the index's commentary alone](#3-points-resting-on-the-indexs-commentary-alone)
+  - [4. Where the article departs from the index](#4-where-the-article-departs-from-the-index)
+  - [5. Pointers corrected](#5-pointers-corrected)
+  - [6. Citation gaps](#6-citation-gaps)
+  - [7. Style-guide notes](#7-style-guide-notes)
 <!-- toc:end -->
 
 ## Schema and Image in Husserl and in Heidegger's Reading of Kant

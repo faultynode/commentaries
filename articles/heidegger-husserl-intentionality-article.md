@@ -8,20 +8,22 @@ title: 'Intentionality Objectivated: Heidegger''s Terminological Inheritance, 19
 <!-- toc:start -->
 **Contents**
 
-- [Heidegger's Terminological Inheritance, 1921–1927](#heideggers-terminological-inheritance-19211927)
-- ["Intentionality objectivated"](#intentionality-objectivated-1)
-- [The paratextual ledger](#the-paratextual-ledger)
-- [What Husserl was already doing to his own terms](#what-husserl-was-already-doing-to-his-own-terms)
-- [The morphology of the transfer](#the-morphology-of-the-transfer)
-- [Sachlichkeit, or the word that hides by being ordinary](#sachlichkeit-or-the-word-that-hides-by-being-ordinary)
-- [The strongest case for suppression](#the-strongest-case-for-suppression)
-- [1923/24: the date the direction of grounding reverses](#192324-the-date-the-direction-of-grounding-reverses)
-- [The remainder that cannot be renamed](#the-remainder-that-cannot-be-renamed)
-- [1. Works and passages used](#1-works-and-passages-used)
-- [2. Desiderata](#2-desiderata)
-- [3. Load-bearing points resting on the notes' commentary with no primary](#3-load-bearing-points-resting-on-the-notes-commentary-with-no-primary)
-- [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
-- [5. Places the notes appear wrong or internally in tension](#5-places-the-notes-appear-wrong-or-internally-in-tension)
+- [Intentionality Objectivated](#intentionality-objectivated)
+  - [Heidegger's Terminological Inheritance, 1921–1927](#heideggers-terminological-inheritance-19211927)
+  - ["Intentionality objectivated"](#intentionality-objectivated-1)
+  - [The paratextual ledger](#the-paratextual-ledger)
+  - [What Husserl was already doing to his own terms](#what-husserl-was-already-doing-to-his-own-terms)
+  - [The morphology of the transfer](#the-morphology-of-the-transfer)
+  - [Sachlichkeit, or the word that hides by being ordinary](#sachlichkeit-or-the-word-that-hides-by-being-ordinary)
+  - [The strongest case for suppression](#the-strongest-case-for-suppression)
+  - [1923/24: the date the direction of grounding reverses](#192324-the-date-the-direction-of-grounding-reverses)
+  - [The remainder that cannot be renamed](#the-remainder-that-cannot-be-renamed)
+- [Research Register](#research-register)
+  - [1. Works and passages used](#1-works-and-passages-used)
+  - [2. Desiderata](#2-desiderata)
+  - [3. Load-bearing points resting on the notes' commentary with no primary](#3-load-bearing-points-resting-on-the-notes-commentary-with-no-primary)
+  - [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
+  - [5. Places the notes appear wrong or internally in tension](#5-places-the-notes-appear-wrong-or-internally-in-tension)
 <!-- toc:end -->
 
 ## Heidegger's Terminological Inheritance, 1921–1927
