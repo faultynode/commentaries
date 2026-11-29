@@ -6,6 +6,25 @@ wordpress_id: 356
 
 # Commentary on Michel Henry, *Philosophie et phénoménologie du corps: essai sur l'ontologie biranienne*
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction. The Apparent Contingency of the Question Concerning the Body and the Necessity of an Ontological Analysis of the Body](#introduction-the-apparent-contingency-of-the-question-concerning-the-body-and-the-necessity-of-an-ontological-analysis-of-the-body)
+- [Chapter I. The Philosophical Presuppositions of the Biranian Analysis of the Body](#chapter-i-the-philosophical-presuppositions-of-the-biranian-analysis-of-the-body)
+  - [§ 1. The Phenomenological Presuppositions of Biranian Ontology](#-1-the-phenomenological-presuppositions-of-biranian-ontology)
+  - [§ 2. The Transcendental Deduction of the Categories](#-2-the-transcendental-deduction-of-the-categories)
+  - [§ 3. The Theory of the Ego and the Problem of the Soul](#-3-the-theory-of-the-ego-and-the-problem-of-the-soul)
+- [Chapter II. The Subjective Body](#chapter-ii-the-subjective-body)
+- [Chapter III. Movement and Sensing](#chapter-iii-movement-and-sensing)
+  - [§ 1. The Unity of the Senses and the Problem of the Relation Between Our Images and Our Movements](#-1-the-unity-of-the-senses-and-the-problem-of-the-relation-between-our-images-and-our-movements)
+  - [§ 2. The Unity of the Body Interpreted as That of a Knowing. Habit and Memory](#-2-the-unity-of-the-body-interpreted-as-that-of-a-knowing-habit-and-memory)
+  - [§ 3. The Individuality of Human Reality as Sensible Individuality](#-3-the-individuality-of-human-reality-as-sensible-individuality)
+- [Chapter IV. The Double Use of Signs and the Problem of the Constitution of One's Own Body](#chapter-iv-the-double-use-of-signs-and-the-problem-of-the-constitution-of-ones-own-body)
+- [Chapter V. Cartesian Dualism](#chapter-v-cartesian-dualism)
+- [Chapter VI. Critique of Maine de Biran's Thought: The Problem of Passivity](#chapter-vi-critique-of-maine-de-birans-thought-the-problem-of-passivity)
+- [Conclusion. The Ontological Theory of the Body and the Problem of Incarnation: Flesh and Spirit](#conclusion-the-ontological-theory-of-the-body-and-the-problem-of-incarnation-flesh-and-spirit)
+<!-- toc:end -->
+
 Citation is by the pagination of the Presses Universitaires de France edition (Épiméthée; 1st ed. 1965, 4th ed. 2001), given in the form (PPC 12). References to Maine de Biran follow Henry's own sigla: E for the *Essai sur les fondements de la psychologie* (Tisserand edition, vols. VIII–IX), D followed by volume and page for the Tisserand *Œuvres*.
 
 Four misreadings dog this book, and the commentary guards against each throughout. First, Henry's "subjective body" is not the lived body of Merleau-Ponty or the *Leib* of Husserl's *Ideen II*; Henry insists in the preface to the second edition that he wrote in ignorance of Merleau-Ponty and that his conception is opposed to both German and French phenomenology on precisely this point. The subjective body is not a body given in a privileged mode of experience but a body that is not given at all in the sense of appearing at a distance. Second, the "transcendental body" is not a Kantian condition of possibility standing over against the empirical body; it is the ego itself, and the identification is strict. Third, Henry's "ontology" is not regional ontology in Husserl's sense, and his "phenomenology" does not name the study of phenomena as they show themselves in the world — his central move is to deny that the original mode of manifestation involves showing at all. Fourth, "effort" in Maine de Biran is not a psychological datum recovered by introspection; Henry's whole polemic against the nineteenth-century French reception turns on refusing to read Biran as a psychologist of inner life.

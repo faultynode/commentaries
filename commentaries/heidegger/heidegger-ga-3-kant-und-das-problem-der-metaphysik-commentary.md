@@ -6,6 +6,27 @@ wordpress_id: 443
 
 # **Commentary on Heidegger, *Kant und das Problem der Metaphysik* (GA 3)**
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction: The Theme of the Investigation and Its Articulation](#introduction-the-theme-of-the-investigation-and-its-articulation)
+- [First Section: The Laying of the Ground of Metaphysics in Its Starting Point](#first-section-the-laying-of-the-ground-of-metaphysics-in-its-starting-point)
+  - [§ 1. The Traditional Concept of Metaphysics](#-1-the-traditional-concept-of-metaphysics)
+  - [§ 2. The Starting Point of the Laying of the Ground of Traditional Metaphysics](#-2-the-starting-point-of-the-laying-of-the-ground-of-traditional-metaphysics)
+  - [§ 3. The Laying of the Ground of Metaphysics as "Critique of Pure Reason"](#-3-the-laying-of-the-ground-of-metaphysics-as-critique-of-pure-reason)
+- [Second Section: The Laying of the Ground of Metaphysics in Its Execution](#second-section-the-laying-of-the-ground-of-metaphysics-in-its-execution)
+  - [A. The Characterization of the Dimension of Regress for the Execution of the Laying of the Ground of Metaphysics](#a-the-characterization-of-the-dimension-of-regress-for-the-execution-of-the-laying-of-the-ground-of-metaphysics)
+  - [B. The Stages of the Execution of the Projection of the Inner Possibility of Ontology](#b-the-stages-of-the-execution-of-the-projection-of-the-inner-possibility-of-ontology)
+- [Third Section: The Laying of the Ground of Metaphysics in Its Originality](#third-section-the-laying-of-the-ground-of-metaphysics-in-its-originality)
+  - [A. The Explicit Characterization of the Ground Laid in the Laying of the Ground](#a-the-explicit-characterization-of-the-ground-laid-in-the-laying-of-the-ground)
+  - [B. The Transcendental Imagination as the Root of the Two Stems](#b-the-transcendental-imagination-as-the-root-of-the-two-stems)
+  - [C. The Transcendental Imagination and the Problem of Human Pure Reason](#c-the-transcendental-imagination-and-the-problem-of-human-pure-reason)
+- [Fourth Section: The Laying of the Ground of Metaphysics in a Retrieval](#fourth-section-the-laying-of-the-ground-of-metaphysics-in-a-retrieval)
+  - [A. The Laying of the Ground of Metaphysics in Anthropology](#a-the-laying-of-the-ground-of-metaphysics-in-anthropology)
+  - [B. The Problem of Finitude in the Human Being and the Metaphysics of Dasein](#b-the-problem-of-finitude-in-the-human-being-and-the-metaphysics-of-dasein)
+  - [C. The Metaphysics of Dasein as Fundamental Ontology](#c-the-metaphysics-of-dasein-as-fundamental-ontology)
+<!-- toc:end -->
+
 A paragraph-by-paragraph commentary on the *Kantbuch* of 1929, covering the main text (GA 3, pp. 1–246) — the Introduction and all four Sections, through §45. The six appendices (pp. 249–311), including the *Davoser Disputation* with Cassirer, are not included here; they are a different genre and would need their own treatment.
 
 Citations give the GA 3 page. Kant is cited as Heidegger cites him, by the A and B pagination of the *Critique of Pure Reason*. Translations are working renderings, not a published edition. Two recurring choices could mislead if left unmarked. *Grundlegung* is rendered "laying of the ground" rather than "foundation," because Heidegger's whole polemic turns on refusing the picture of a foundation slid under a finished building. *Enthüllung* and *Offenbarkeit* are kept apart as "unveiling" (of being) and "manifestness" (of beings): the pair carries in Kantian idiom exactly the distinction that *Sein und Zeit* §44 carries as disclosedness and uncoveredness, and collapsing them destroys the book's central claim about truth.

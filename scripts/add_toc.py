@@ -2,7 +2,7 @@
 """Insert or refresh a table of contents in the close-reading files.
 
 Usage:
-    python scripts/add_toc.py                 # all outputs/*close-readings.md
+    python scripts/add_toc.py                 # every .md under articles/, commentaries/, outputs/
     python scripts/add_toc.py FILE [FILE...]  # specific files
     python scripts/add_toc.py --check         # exit 1 if any TOC is stale
 
@@ -18,7 +18,9 @@ from pathlib import Path
 START, END = "<!-- toc:start -->", "<!-- toc:end -->"
 TITLE = "Contents"
 MAX_LEVEL = 3  # include ## and ###
-DEFAULT_GLOB = "outputs/*close-readings.md"
+DEFAULT_DIRS = ("articles", "commentaries", "outputs")
+# Folder guides, not published texts.
+EXCLUDE_NAMES = {"CLAUDE.md", "README.md"}
 HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$")
 
 
@@ -99,7 +101,10 @@ def main(argv):
     check = "--check" in argv
     files = [Path(a) for a in argv if not a.startswith("--")]
     if not files:
-        files = sorted(Path(".").glob(DEFAULT_GLOB))
+        files = sorted(
+            f for d in DEFAULT_DIRS for f in Path(d).rglob("*.md")
+            if f.name not in EXCLUDE_NAMES
+        )
     stale = 0
     for f in files:
         old = f.read_text(encoding="utf-8")

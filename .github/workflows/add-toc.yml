@@ -1,6 +1,6 @@
 name: Add table of contents
 
-# The close-reading files in outputs/ arrive through the web uploader as often
+# The markdown files in articles/, commentaries/ and outputs/ arrive through the web uploader as often
 # as through git, so the table of contents is added here, on the server, the
 # same way normalize-filenames.yml enforces the filename convention.
 # scripts/add_toc.py is idempotent: a file whose TOC is already current is left
@@ -13,7 +13,9 @@ on:
   push:
     branches: [main]
     paths:
-      - "outputs/*close-readings.md"
+      - "articles/**/*.md"
+      - "commentaries/**/*.md"
+      - "outputs/**/*.md"
       - "scripts/add_toc.py"
   workflow_dispatch: {}
 
@@ -43,7 +45,7 @@ jobs:
         id: toc
         run: |
           python3 scripts/add_toc.py
-          if ! git diff --quiet -- outputs; then
+          if ! git diff --quiet -- articles commentaries outputs; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
@@ -52,8 +54,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -- outputs
-          git commit -m "Update close-reading tables of contents [skip ci]"
+          git add -- articles commentaries outputs
+          git commit -m "Update tables of contents [skip ci]"
           for delay in 0 2 4 8 16; do
             sleep "$delay"
             git pull --rebase origin main && git push && exit 0

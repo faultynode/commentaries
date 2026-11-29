@@ -1,5 +1,15 @@
 # Commentary on Husserl, Lectures on the Phenomenology of Internal Time-Consciousness (Hua X)
 
+<!-- toc:start -->
+**Contents**
+
+- [Part One: The Lectures on Internal Time-Consciousness from the Year 1905](#part-one-the-lectures-on-internal-time-consciousness-from-the-year-1905)
+  - [Introduction](#introduction)
+  - [Section One: Brentano's Theory of the Origin of Time](#section-one-brentanos-theory-of-the-origin-of-time)
+  - [Section Two: Analysis of Time-Consciousness](#section-two-analysis-of-time-consciousness)
+  - [Section Three: The Levels of Constitution of Time and Temporal Objects](#section-three-the-levels-of-constitution-of-time-and-temporal-objects)
+<!-- toc:end -->
+
 ## Part One: The Lectures on Internal Time-Consciousness from the Year 1905
 
 ### Introduction

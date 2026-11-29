@@ -5,6 +5,49 @@ title: 'Is the World Something Subjective? The Concept of World in Husserl and H
 
 # Is the World Something Subjective?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Concept of World in Husserl and Heidegger](#the-concept-of-world-in-husserl-and-heidegger)
+- [1. The world as thesis: Husserl, 1913](#1-the-world-as-thesis-husserl-1913)
+  - [1.1 The world of the natural attitude](#11-the-world-of-the-natural-attitude)
+  - [1.2 The general thesis](#12-the-general-thesis)
+  - [1.3 The world as correlate and the one world](#13-the-world-as-correlate-and-the-one-world)
+  - [1.4 The annihilation of the world and the world as sense](#14-the-annihilation-of-the-world-and-the-world-as-sense)
+- [2. The world as ground: Husserl, 1912–1936](#2-the-world-as-ground-husserl-19121936)
+  - [2.1 The surrounding world of the person](#21-the-surrounding-world-of-the-person)
+  - [2.2 World-belief and transcendental illusion](#22-world-belief-and-transcendental-illusion)
+  - [2.3 The one world of experience](#23-the-one-world-of-experience)
+  - [2.4 The world as phenomenon of validity and as idea](#24-the-world-as-phenomenon-of-validity-and-as-idea)
+  - [2.5 Pregivenness, ground and horizon](#25-pregivenness-ground-and-horizon)
+- [3. The world as significance and as for-the-sake-of: Heidegger, 1925–1929](#3-the-world-as-significance-and-as-for-the-sake-of-heidegger-19251929)
+  - [3.1 The world that is encountered](#31-the-world-that-is-encountered)
+  - [3.2 The world as a character of Dasein](#32-the-world-as-a-character-of-dasein)
+  - [3.3 Agreement and question: the letter of October 1927](#33-agreement-and-question-the-letter-of-october-1927)
+  - [3.4 The world as for-the-sake-of, as freedom and as nothing](#34-the-world-as-for-the-sake-of-as-freedom-and-as-nothing)
+- [4. The opposing reading: the world as nature on hand](#4-the-opposing-reading-the-world-as-nature-on-hand)
+  - [4.1 The reading at full strength](#41-the-reading-at-full-strength)
+  - [4.2 The replies](#42-the-replies)
+  - [4.3 A placing that Heidegger does not make](#43-a-placing-that-heidegger-does-not-make)
+- [5. Validity and possibility](#5-validity-and-possibility)
+  - [5.1 Four agreements](#51-four-agreements)
+  - [5.2 Four differences](#52-four-differences)
+  - [5.3 The root](#53-the-root)
+  - [5.4 Objections](#54-objections)
+  - [5.5 What the question has received](#55-what-the-question-has-received)
+- [1. Works and passages used](#1-works-and-passages-used)
+- [2. Desiderata](#2-desiderata)
+- [3. Load-bearing points resting on the notes alone](#3-load-bearing-points-resting-on-the-notes-alone)
+- [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
+- [5. Places where the notes appear wrong or in tension](#5-places-where-the-notes-appear-wrong-or-in-tension)
+- [6. What the primary texts changed](#6-what-the-primary-texts-changed)
+- [7. Pointers that failed](#7-pointers-that-failed)
+- [8. Citation gaps](#8-citation-gaps)
+- [9. Acquisition queue](#9-acquisition-queue)
+- [10. Style-guide and prompt deviations](#10-style-guide-and-prompt-deviations)
+- [11. Word counts](#11-word-counts)
+<!-- toc:end -->
+
 ## The Concept of World in Husserl and Heidegger
 
 It is commonly held that Husserl and Heidegger mean opposite things by the word "world". For Husserl, on this view, the world is the totality of real things. It stands over against consciousness as its correlate, and consciousness would survive its annihilation. For Heidegger the world is that in which a human existence lives, a whole of significance that belongs to the being of this existence, so that a subject without a world is a fiction. The view has texts on its side, and the sharpest of them are Heidegger's. *Being and Time* says that the relations of significance are "no network of forms that a worldless subject slips over a material" (SZ 366), and the lecture course of 1925 says that what Husserl describes as the natural attitude is "not natural at all" (GA 20, 155). Yet the view leaves several sentences unexplained. In 1913 Husserl writes that the world is not exhausted by what is there for me, that only its "form" is prefigured, and that "reality and world" are "titles for certain valid unities of sense" (Hua III/1, 57, 120). In the *Crisis* he writes that the world does not exist "as a being, as an object" exists (Hua VI, 146). Heidegger, for his part, asks in 1927 whether the world then becomes "something 'subjective'", and he answers that it does (SZ 64, 366). In October of the same year he writes to Husserl that the two of them agree on the main point: what Husserl calls world cannot be clarified by going back to a being of the same kind (Hua IX, 601).[^1]

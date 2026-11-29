@@ -6,6 +6,53 @@ wordpress_id: 194
 
 # Ideas Pertaining to a Pure Phenomenology and to a Phenomenological Philosophy — Third Book: Phenomenology and the Foundations of the Sciences
 
+<!-- toc:start -->
+**Contents**
+
+- [First Chapter](#first-chapter)
+  - [The Different Regions of Reality (Material Thing, Body, Soul), the Correlative Fundamental Kinds of Apperception, and the Sciences Arising Therefrom](#the-different-regions-of-reality-material-thing-body-soul-the-correlative-fundamental-kinds-of-apperception-and-the-sciences-arising-therefrom)
+  - [§1. Material Thing, Material Perception, Material Natural Science (Physics)](#1-material-thing-material-perception-material-natural-science-physics)
+  - [§2. Body, Bodily Apprehension, and Somatology](#2-body-bodily-apprehension-and-somatology)
+  - [§3. The Delimitation of Somatology and Psychology](#3-the-delimitation-of-somatology-and-psychology)
+  - [§4. The “Communities” in Natural-Scientific Consideration](#4-the-communities-in-natural-scientific-consideration)
+- [Second Chapter](#second-chapter)
+  - [The Relations between Psychology and Phenomenology](#the-relations-between-psychology-and-phenomenology)
+  - [§5. The Relation of Phenomenology to the Sciences](#5-the-relation-of-phenomenology-to-the-sciences)
+  - [§6. The Ontological Foundation of the Empirical Sciences](#6-the-ontological-foundation-of-the-empirical-sciences)
+  - [§7. Regional Concepts and “Genus”-Concepts](#7-regional-concepts-and-genus-concepts)
+  - [§8. Rational Psychology and Phenomenology — Experimental Psychology](#8-rational-psychology-and-phenomenology--experimental-psychology)
+  - [§9. The Significance of Phenomenological Description for the Domain of Experience](#9-the-significance-of-phenomenological-description-for-the-domain-of-experience)
+  - [§10. The Relation of Phenomenology to the Writings of Bolzano, Lotze, and Brentano](#10-the-relation-of-phenomenology-to-the-writings-of-bolzano-lotze-and-brentano)
+  - [§11. Differences in the Relations of Physics and Psychology to Their Ontological Foundations. The Significance of Description in Both Sciences](#11-differences-in-the-relations-of-physics-and-psychology-to-their-ontological-foundations-the-significance-of-description-in-both-sciences)
+  - [§12. Further Clarification of the Relation of Rational Psychology and Phenomenology](#12-further-clarification-of-the-relation-of-rational-psychology-and-phenomenology)
+- [Third Chapter](#third-chapter)
+  - [The Relation of Phenomenology and Ontology](#the-relation-of-phenomenology-and-ontology)
+  - [§13. The Field of Phenomenological Research](#13-the-field-of-phenomenological-research)
+  - [§14. The Inclusion of the Ontologies in Phenomenology](#14-the-inclusion-of-the-ontologies-in-phenomenology)
+  - [§15. The Significance of Ontological Determinations for Phenomenology and the Difference of Attitude in Both Sciences](#15-the-significance-of-ontological-determinations-for-phenomenology-and-the-difference-of-attitude-in-both-sciences)
+  - [§16. Noema and Essence](#16-noema-and-essence)
+  - [§17. The Significance of Ontological Concepts for Psychology](#17-the-significance-of-ontological-concepts-for-psychology)
+- [Fourth Chapter](#fourth-chapter)
+  - [The Method of Clarification](#the-method-of-clarification)
+  - [§18. The Need for Clarification of the Dogmatic Sciences](#18-the-need-for-clarification-of-the-dogmatic-sciences)
+  - [§19. Clarification of the Conceptual Material](#19-clarification-of-the-conceptual-material)
+  - [§20. Elucidation and Clarification](#20-elucidation-and-clarification)
+- [Supplements](#supplements)
+  - [Supplement I: Draft of the Second Book from 1912](#supplement-i-draft-of-the-second-book-from-1912)
+  - [Supplement II (to p. 11): The Personal I and the Body](#supplement-ii-to-p-11-the-personal-i-and-the-body)
+  - [Supplement III (to p. 17): Identity of the Thing and Identity of the Soul](#supplement-iii-to-p-17-identity-of-the-thing-and-identity-of-the-soul)
+  - [Supplement IV (to §§7–9): Type — Empirical Classification](#supplement-iv-to-79-type--empirical-classification)
+- [Afterword](#afterword)
+  - [Preliminary Remark](#preliminary-remark)
+  - [Section 1](#section-1)
+  - [Section 2](#section-2)
+  - [Section 3](#section-3)
+  - [Section 4](#section-4)
+  - [Section 5](#section-5)
+  - [Section 6](#section-6)
+  - [Section 7](#section-7)
+<!-- toc:end -->
+
 *The Third Book rests exclusively on the second part of Husserl's original pencil manuscript of 1912, written immediately after the manuscript of the First Book, which appeared in 1913. The edition collates that manuscript against two transcriptions, among them the Landgrebe version of the* Ideas III*, in which Husserl entered numerous additions and marginal remarks. Edited by Marly Biemel (Husserliana V).*
 
 ## First Chapter
