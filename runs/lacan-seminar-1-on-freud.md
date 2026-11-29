@@ -19,20 +19,14 @@ Source P: Freud's German, read on Projekt Gutenberg-DE (projekt-gutenberg.org/au
   SA I (Vorlesungen, Neue Folge), SA II (Traumdeutung), SA III (Das Ich und das Es),
   SA VIII (Wolf Man), SA Ergänzungsband (Die endliche und die unendliche Analyse, "SA Erg.").
   The SA identification is inferred from publisher, year and page numbers, not confirmed on a title page.
-  Since 2026-11-29 the retrieved works are in the sources repo, sources/freud/ (unreviewed conversions,
-  `[S. n]` = SA page; missing chapters marked GAP; see that repo's docs/corpus-map.md "freud/"):
-  freud-die-traumdeutung.md (I, IV, VI, VII), freud-vorlesungen-zur-einfuhrung-in-die-psychoanalyse.md
-  (all but 5, 10, 15, 17, 24), freud-neue-folge-der-vorlesungen-zur-einfuhrung-in-die-psychoanalyse.md
-  (complete, incl. XXXI), freud-das-ich-und-das-es.md (complete),
-  freud-aus-der-geschichte-einer-infantilen-neurose.md (all but III),
-  freud-die-endliche-und-die-unendliche-analyse.md (complete). Read these, not the website.
-  Retrieved and checked (2026-11-29): Traumdeutung ch. VII; Das Ich und das Es I, II, III, V;
-  Vorlesungen XIX, XX, XXVIII; Die endliche und die unendliche Analyse I-VIII; Wolf Man V.
-  NOT retrieved (site rate limit or broken links): Studien über Hysterie, the short technical papers
-  (Zur Dynamik der Übertragung, Erinnern Wiederholen und Durcharbeiten, Ratschläge, Zur Einleitung der
-  Behandlung, Bemerkungen über die Übertragungsliebe), Die Verdrängung, Zur Einführung des Narzißmus,
-  Die Verneinung, Neue Folge XXXI, Konstruktionen in der Analyse, Die Ichspaltung im Abwehrvorgang,
-  Traumdeutung chs. II-V (only the opening page of ch. I). Claims about these are marked unverified.
+  Since 2026-11-29 the retrieved works are in the sources repo, sources/freud/ (fourteen files; unreviewed
+  conversions, `[S. n]` = SA page; see that repo's docs/corpus-map.md "freud/"). Complete: Traumdeutung,
+  Vorlesungen, Neue Folge, Das Ich und das Es, Wolf Man, Endliche Analyse, Massenpsychologie (SA IX), Rat Man
+  (SA VII), Hemmung Symptom und Angst (SA VI), Zur Psychotherapie der Hysterie (SA Erg. 49-97), Erinnern
+  (unpaginated). Partial: Dora (chs. II-IV, SA VI 136-186), Schreber (§III missing, SA VII), Jenseits (II, V
+  missing, SA III). Still NOT in the corpus: Zur Dynamik der Übertragung, the other technique papers,
+  Zur Einführung des Narzißmus, Die Verneinung, Die Verdrängung, Triebe und Triebschicksale, Konstruktionen,
+  Die Ichspaltung, Psychopathologie des Alltagslebens, Totem und Tabu. Claims about these stay marked unverified.
 R cites P in: French (PUF *La Technique psychanalytique*, 1953; Jankélévitch's *Introduction à la
   psychanalyse*), English (*Collected Papers*; the Brill/American *Studies on Hysteria*), and German
   (GW, the Imago edition of the Traumdeutung). The speakers' page numbers (Mannoni's "p. 119", "p. 310",
