@@ -19,8 +19,13 @@ Source P: Freud's German, read on Projekt Gutenberg-DE (projekt-gutenberg.org/au
   SA I (Vorlesungen, Neue Folge), SA II (Traumdeutung), SA III (Das Ich und das Es),
   SA VIII (Wolf Man), SA Ergänzungsband (Die endliche und die unendliche Analyse, "SA Erg.").
   The SA identification is inferred from publisher, year and page numbers, not confirmed on a title page.
-  Texts were fetched to the session scratchpad only (not committed: the sources repo takes reviewed
-  conversions, and these are not).
+  Since 2026-11-29 the retrieved works are in the sources repo, sources/freud/ (unreviewed conversions,
+  `[S. n]` = SA page; missing chapters marked GAP; see that repo's docs/corpus-map.md "freud/"):
+  freud-die-traumdeutung.md (I, IV, VI, VII), freud-vorlesungen-zur-einfuhrung-in-die-psychoanalyse.md
+  (all but 5, 10, 15, 17, 24), freud-neue-folge-der-vorlesungen-zur-einfuhrung-in-die-psychoanalyse.md
+  (complete, incl. XXXI), freud-das-ich-und-das-es.md (complete),
+  freud-aus-der-geschichte-einer-infantilen-neurose.md (all but III),
+  freud-die-endliche-und-die-unendliche-analyse.md (complete). Read these, not the website.
   Retrieved and checked (2026-11-29): Traumdeutung ch. VII; Das Ich und das Es I, II, III, V;
   Vorlesungen XIX, XX, XXVIII; Die endliche und die unendliche Analyse I-VIII; Wolf Man V.
   NOT retrieved (site rate limit or broken links): Studien über Hysterie, the short technical papers
