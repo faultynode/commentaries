@@ -6,6 +6,24 @@ wordpress_id: 207
 
 # Fichte's *The Science of Knowing* (1804 Lectures on the *Wissenschaftslehre*)
 
+<!-- toc:start -->
+**Contents**
+
+- [First Lecture](#first-lecture)
+- [Second Lecture](#second-lecture)
+- [Third Lecture](#third-lecture)
+- [Fourth Lecture](#fourth-lecture)
+- [Fifth Lecture](#fifth-lecture)
+- [Sixth Lecture](#sixth-lecture)
+- [Seventh Lecture](#seventh-lecture)
+- [Eighth Lecture](#eighth-lecture)
+- [Ninth Lecture](#ninth-lecture)
+- [Tenth Lecture](#tenth-lecture)
+- [Eleventh Lecture](#eleventh-lecture)
+- [Twelfth Lecture](#twelfth-lecture)
+- [Thirteenth Lecture](#thirteenth-lecture)
+<!-- toc:end -->
+
 ## First Lecture
 
 Fichte opens the lectures with a direct address to his audience — "Honorable Guests" — establishing from the first word that these are public lectures, not private seminars. The form of address signals the mixed, educated, non-specialist audience he is speaking to: courtiers, professionals, and citizens, not merely fellow academics.

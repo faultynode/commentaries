@@ -5,6 +5,25 @@ title: 'The Look and the Rule: Schema and Image in Husserl and in Heidegger''s R
 
 # The Look and the Rule
 
+<!-- toc:start -->
+**Contents**
+
+- [Schema and Image in Husserl and in Heidegger's Reading of Kant](#schema-and-image-in-husserl-and-in-heideggers-reading-of-kant)
+- [1. Sensibilization and the three senses of "image": Heidegger, 1929](#1-sensibilization-and-the-three-senses-of-image-heidegger-1929)
+- [2. The pure image and the formation of concepts: Heidegger, 1929](#2-the-pure-image-and-the-formation-of-concepts-heidegger-1929)
+- [3. Number is not the presentation of counting: Husserl on Kant's schema, 1887–1924](#3-number-is-not-the-presentation-of-counting-husserl-on-kants-schema-18871924)
+- [4. The rule of possible appearances: Husserl, 1901–1913](#4-the-rule-of-possible-appearances-husserl-19011913)
+- [5. Image-consciousness and the intuition of time: Husserl's two refusals](#5-image-consciousness-and-the-intuition-of-time-husserls-two-refusals)
+- [6. Look and rule: the confrontation](#6-look-and-rule-the-confrontation)
+- [1. Works and passages used](#1-works-and-passages-used)
+- [2. Desiderata](#2-desiderata)
+- [3. Points resting on the index's commentary alone](#3-points-resting-on-the-indexs-commentary-alone)
+- [4. Where the article departs from the index](#4-where-the-article-departs-from-the-index)
+- [5. Pointers corrected](#5-pointers-corrected)
+- [6. Citation gaps](#6-citation-gaps)
+- [7. Style-guide notes](#7-style-guide-notes)
+<!-- toc:end -->
+
 ## Schema and Image in Husserl and in Heidegger's Reading of Kant
 
 It seems to be generally accepted that Husserl has nothing to set beside the interpretation of the Schematism chapter that stands at the centre of Heidegger's Kant book of 1929. Husserl dismissed Kant's doctrine of the schematism in his first publication, he later counted it among the constructions of a philosophy that deduces where it ought to exhibit, and the word hardly occurs in him. On this view the comparison is either impossible, since the two authors share no term, or decided in advance. Heidegger's reading rests on the claim that time is a "pure image" and that every concept needs an image of its own kind. Husserl holds that perception is not a consciousness of images and that the intuition of the past "cannot itself be a rendering in images". The dispute would then come down to the word "image", and Husserl's old argument against the image-theory of consciousness would settle it. This picture leaves two things unexplained. In *Ideas I* Husserl describes the givenness of a thing as governed by "an a priori rule" that pre-forms the type of infinitely many possible appearances, and he gives this rule a Kantian name. Heidegger, for his part, says that a photograph is only a "transcription" of what shows itself directly, and that the primary sense of "image" is the look a being itself offers.[^1]

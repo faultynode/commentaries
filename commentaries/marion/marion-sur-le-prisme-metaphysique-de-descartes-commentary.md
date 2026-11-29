@@ -1,5 +1,42 @@
 # Jean-Luc Marion, *Sur le prisme métaphysique de Descartes* — Commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [The Closure of a Question](#the-closure-of-a-question)
+- [I. Metaphysics](#i-metaphysics)
+  - [§ 1. An Indeterminate Question](#-1-an-indeterminate-question)
+  - [§ 2. Metaphysics as Transgression](#-2-metaphysics-as-transgression)
+  - [§ 3. Two Decisions for a First Philosophy](#-3-two-decisions-for-a-first-philosophy)
+  - [§ 4. Primacy and Universality — Order and Being](#-4-primacy-and-universality--order-and-being)
+  - [§ 5. The Other First](#-5-the-other-first)
+- [II. Onto-theo-logy](#ii-onto-theo-logy)
+  - [§ 6. A Nothing of Ontology](#-6-a-nothing-of-ontology)
+  - [§ 7. Principle and causa sui](#-7-principle-and-causa-sui)
+  - [§ 8. The First Word on the Being of Beings: cogitatio](#-8-the-first-word-on-the-being-of-beings-cogitatio)
+  - [§ 9. The Second Word on the Being of Beings: causa](#-9-the-second-word-on-the-being-of-beings-causa)
+  - [§ 10. A Redoubled Onto-theo-logy](#-10-a-redoubled-onto-theo-logy)
+- [III. Ego](#iii-ego)
+  - [§ 11. The "cogito, sum" as Protocol Statement](#-11-the-cogito-sum-as-protocol-statement)
+  - [§ 12. The Indeterminate Equivalence of Being and Thought](#-12-the-indeterminate-equivalence-of-being-and-thought)
+  - [§ 13. The Egological Deduction of Substance](#-13-the-egological-deduction-of-substance)
+  - [§ 14. The Subsistent Temporality of the Ego](#-14-the-subsistent-temporality-of-the-ego)
+  - [§ 15. The Ego Outside Subsistence](#-15-the-ego-outside-subsistence)
+- [IV. God](#iv-god)
+  - [§ 16. The Question of the Divine Names](#-16-the-question-of-the-divine-names)
+  - [§ 17. Substance and the Infinite](#-17-substance-and-the-infinite)
+  - [§ 18. Power and Perfections](#-18-power-and-perfections)
+  - [§ 19. The System of Contradictions](#-19-the-system-of-contradictions)
+  - [§ 20. The Name Out of Play](#-20-the-name-out-of-play)
+- [V. Overcoming](#v-overcoming)
+  - [§ 21. Pascal According to Cartesian Metaphysics](#-21-pascal-according-to-cartesian-metaphysics)
+  - [§ 22. Descartes Useless and Uncertain](#-22-descartes-useless-and-uncertain)
+  - [§ 23. The Distance Between the Orders](#-23-the-distance-between-the-orders)
+  - [§ 24. The Ego Undone and the Decentring of the Self](#-24-the-ego-undone-and-the-decentring-of-the-self)
+  - [§ 25. The Destitution of Metaphysics](#-25-the-destitution-of-metaphysics)
+- [The Question of an Opening](#the-question-of-an-opening)
+<!-- toc:end -->
+
 References are to the pagination of the PUF/Épiméthée edition (Paris, 1986); Descartes is cited by Adam-Tannery volume, page and line, following Marion's own convention (AT; DM for the *Discours*; the volume number omitted for the *Meditationes* and *Responsiones*).
 
 Four confusions beset this book's reception and are worth naming in advance. First, Marion's "metaphysics" is a measured concept, drawn from Aristotle, the Jesuit commentators and the German school manuals, and then from Heidegger's onto-theo-logical model; the question is never whether Descartes "has a metaphysics" in the loose sense historians use, but whether his thought satisfies criteria fixed independently of it. Second, onto-theo-logy does not mean "a metaphysics that includes a God." It requires that one and the same foundational logic ground being twice over — in the most common being and in the supreme being — each grounding the other in a determinate order; readers who take the term as a synonym for rational theology will find chapter II unintelligible, and will miss that Descartes turns out to sustain not one such constitution but two. Third, the prism is an instrument, not a result: onto-theo-logy is achromatic, and the "grey ontology" and "white theology" of the earlier volumes are the colours it separates out, not rival names for it. Fourth, *clôture* is not termination. To close Descartes' metaphysical constitution is to fix its limits, and fixing a limit is what makes an overcoming thinkable — which is the business of chapter V, not a concession appended to it. To these should be added a caution about the word "transgression," which throughout carries the schoolmen's sense of *post physicam seu ultra physicam*: metaphysics oversteps a science by founding it, and therefore confirms what it demotes.

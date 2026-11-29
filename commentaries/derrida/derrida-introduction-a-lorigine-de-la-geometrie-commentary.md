@@ -6,6 +6,23 @@ wordpress_id: 399
 
 # **Jacques Derrida, *Introduction* to Husserl's *L'Origine de la géométrie***
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction](#introduction)
+- [I](#i)
+- [II](#ii)
+- [III](#iii)
+- [IV](#iv)
+- [V](#v)
+- [VI](#vi)
+- [VII](#vii)
+- [VIII](#viii)
+- [IX](#ix)
+- [X](#x)
+- [XI](#xi)
+<!-- toc:end -->
+
 **Text:** Jacques Derrida, "Introduction," in Edmund Husserl, *L'Origine de la géométrie*, traduction et introduction par Jacques Derrida (Paris: PUF, coll. « Épiméthée »), pp. 3–171 of the present edition. The Introduction is dated "Juillet 1961." 
 
 ## **Introduction**

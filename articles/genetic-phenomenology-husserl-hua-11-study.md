@@ -5,6 +5,61 @@ title: 'Genesis without History? The Genetic Method at Work in Husserl''s Lectur
 
 # Genesis without History?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Genetic Method at Work in Husserl's Lectures on Passive Synthesis](#the-genetic-method-at-work-in-husserls-lectures-on-passive-synthesis)
+- [1. The word and the layers](#1-the-word-and-the-layers)
+  - [1.1 Four senses of "genetic"](#11-four-senses-of-genetic)
+  - [1.2 One course in three versions](#12-one-course-in-three-versions)
+  - [1.3 Where the word stands](#13-where-the-word-stands)
+  - [1.4 The course's own account of its task](#14-the-courses-own-account-of-its-task)
+  - [1.5 The texts of 1921 as a reflection on the course](#15-the-texts-of-1921-as-a-reflection-on-the-course)
+- [2. Genesis seen: the version of 1920/21](#2-genesis-seen-the-version-of-192021)
+  - [2.1 A question of truth](#21-a-question-of-truth)
+  - [2.2 The example and its variants](#22-the-example-and-its-variants)
+  - [2.3 "No theory"](#23-no-theory)
+  - [2.4 The steps back](#24-the-steps-back)
+  - [2.5 The retrospect of § 48](#25-the-retrospect-of--48)
+- [3. Genesis built: the version of 1925/26](#3-genesis-built-the-version-of-192526)
+  - [3.1 The new opening of § 26](#31-the-new-opening-of--26)
+  - [3.2 The laws of passive genesis](#32-the-laws-of-passive-genesis)
+  - [3.3 The present built from below](#33-the-present-built-from-below)
+  - [3.4 "We act as if"](#34-we-act-as-if)
+  - [3.5 The rule of § 34](#35-the-rule-of--34)
+  - [3.6 Gradation, the null and the theoretical conception](#36-gradation-the-null-and-the-theoretical-conception)
+  - [3.7 February 1926](#37-february-1926)
+- [4. The programme of 1921 and its readers](#4-the-programme-of-1921-and-its-readers)
+  - [4.1 The treatise](#41-the-treatise)
+  - [4.2 Beilage I of Hua XIV](#42-beilage-i-of-hua-xiv)
+  - [4.3 Where the lectures stand](#43-where-the-lectures-stand)
+  - [4.4 Holenstein](#44-holenstein)
+  - [4.5 Bégout](#45-bégout)
+  - [4.6 Steinbock, Welton, and the received view](#46-steinbock-welton-and-the-received-view)
+  - [4.7 A test on a text not yet read](#47-a-test-on-a-text-not-yet-read)
+- [5. History after all? The opposing reading and what remains](#5-history-after-all-the-opposing-reading-and-what-remains)
+  - [5.1 The opposing reading](#51-the-opposing-reading)
+  - [5.2 What is right in it](#52-what-is-right-in-it)
+  - [5.3 What does not follow](#53-what-does-not-follow)
+  - [5.4 The vocabulary, dated](#54-the-vocabulary-dated)
+  - [5.5 What the lectures leave undone](#55-what-the-lectures-leave-undone)
+- [Research Register](#research-register)
+  - [1. Works and passages used](#1-works-and-passages-used)
+  - [2. Desiderata](#2-desiderata)
+  - [3. Load-bearing points resting on commentary with no primary text behind them](#3-load-bearing-points-resting-on-commentary-with-no-primary-text-behind-them)
+  - [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
+  - [5. Places where the notes and readers appear wrong or in tension](#5-places-where-the-notes-and-readers-appear-wrong-or-in-tension)
+  - [6. What the primary texts changed](#6-what-the-primary-texts-changed)
+  - [7. Pointers that failed, and pages corrected](#7-pointers-that-failed-and-pages-corrected)
+  - [8. Citation gaps](#8-citation-gaps)
+  - [9. Acquisition queue](#9-acquisition-queue)
+  - [10. Style-guide and prompt deviations](#10-style-guide-and-prompt-deviations)
+  - [11. Word counts](#11-word-counts)
+  - [12. The prediction](#12-the-prediction)
+  - [13. The review](#13-the-review)
+  - [14. Write-back](#14-write-back)
+<!-- toc:end -->
+
 ## The Genetic Method at Work in Husserl's Lectures on Passive Synthesis
 
 It is generally accepted that the lectures printed in the eleventh volume of the Husserliana are the place where Husserl first put his genetic phenomenology to work. The volume also prints the short text of 1921, "Static and Genetic Phenomenological Method", in which the distinction is drawn, and the lectures are read as its execution: static analysis describes finished constitutive systems with the object as its clue, genetic analysis asks how these systems and the habits of the ego came to be. Bernet, Kern and Marbach give the classic statement of the view; Anthony Steinbock, in the introduction to his translation, calls the lectures "exemplary" of the genetic method and places the matter of that method in "monadic individuation and its genesis"; Donn Welton calls them Husserl's "attempt to apply his newly found genetic analysis to both perception and theory of judgment".[^1] Yet the volume does not support the view in the form in which it is held. Its main text is not one lecture course but the last of three versions of one, given in the winter of 1920/21, the summer of 1923 and the winter of 1925/26, and printed "in the version of 1925/26", with pages of the earlier versions left standing in it.[^2] The sentences that name the genetic method are not all of one year; several of them were written before the text of 1921 that is supposed to state the method they apply. And at the place where the lectures go furthest towards a genesis, in their analysis of affection, Husserl states a principle that ties every motive of a genetic theory to what is evident in "the, so to speak, finished living present".[^3] A method bound by that principle cannot be the narration of a history, of the monad or of its objects. The question is what it is instead.

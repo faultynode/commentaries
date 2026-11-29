@@ -1,5 +1,11 @@
 # Commentary on Husserl, *Zur Phänomenologie der Intersubjektivität*, Erster Teil: 1905–1920 (Husserliana XIII)
 
+<!-- toc:start -->
+**Contents**
+
+- [Editor's Introduction (Iso Kern)](#editors-introduction-iso-kern)
+<!-- toc:end -->
+
 ## Editor's Introduction (Iso Kern)
 
 Kern opens with Husserl's own note in *Formal and Transcendental Logic* (1929): the main lines for solving the problem of intersubjectivity and overcoming transcendental solipsism were already worked out in the Göttingen lectures of winter semester 1910/11, though carrying them through required detailed investigations that came much later; the *Cartesian Meditations* would give a short account of the theory, and the explicit investigations belonging to it were to follow (XVII). The promise was never kept — Husserl's later years went to other projects — and Kern presents the three volumes of *Zur Phänomenologie der Intersubjektivität* as the posthumous discharge of it. The framing is not merely pious. It fixes two things at once: that Husserl himself dated the decisive methodological breakthrough to 1910/11, and that the manuscript of those very lectures, printed here as Text No. 6, is among the papers he can scarcely have had in mind when he made the promise. Kern's edition therefore both fulfils and exceeds Husserl's plan, reaching forward past 1930 and back to material Husserl had left behind. The footnote's dating matters: Husserl wrote the note while correcting proofs in summer 1929, after drafting the *Cartesian Meditations* in spring of that year, with the main text of *Formal and Transcendental Logic* just behind him in winter 1928/29 — so the retrospective claim about 1910/11 belongs to the same burst of self-assessment as the Paris lectures.

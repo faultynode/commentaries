@@ -5,6 +5,28 @@ title: 'What Transcendence Surpasses: Husserl and Heidegger, 1907–1936'
 
 # What Transcendence Surpasses
 
+<!-- toc:start -->
+**Contents**
+
+- [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
+- [1. The transcendent as what is not really contained: Husserl, 1907–1913](#1-the-transcendent-as-what-is-not-really-contained-husserl-19071913)
+- [2. The first transcendent displaced: Husserl, 1920–1936](#2-the-first-transcendent-displaced-husserl-19201936)
+- [3. From target to concept: Heidegger, 1923–1927](#3-from-target-to-concept-heidegger-19231927)
+- [4. The doctrine of 1928–29 and its retraction](#4-the-doctrine-of-192829-and-its-retraction)
+- [5. What the two concepts share](#5-what-the-two-concepts-share)
+- [6. The root of the difference](#6-the-root-of-the-difference)
+- [1. Works and passages used](#1-works-and-passages-used)
+- [2. Desiderata](#2-desiderata)
+- [3. Load-bearing points resting on the index's commentary alone](#3-load-bearing-points-resting-on-the-indexs-commentary-alone)
+- [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
+- [5. Places the index appears wrong or in tension](#5-places-the-index-appears-wrong-or-in-tension)
+- [6. What the primary texts changed](#6-what-the-primary-texts-changed)
+- [7. Pointers that failed](#7-pointers-that-failed)
+- [8. Citation gaps](#8-citation-gaps)
+- [9. Acquisition queue](#9-acquisition-queue)
+- [10. Style-guide deviations](#10-style-guide-deviations)
+<!-- toc:end -->
+
 ## Husserl and Heidegger, 1907–1936
 
 It is generally accepted that Heidegger reverses the reference of the word "transcendence". For Husserl, on this view, the transcendent is the object, the thing that is not a part of the experience in which it is perceived. For Heidegger the transcendent is the one who perceives: "Objects and things are never transcendent," as the lecture course of 1927 puts it. The received view then draws one of two conclusions. Either the two authors share a word and no concept, so that there is nothing to compare, or their concepts are mirror images, immanence grounding transcendence in the one and transcendence grounding immanence in the other. Both conclusions leave the same facts unexplained. Husserl himself assigns transcendence to the pure I in 1913, to the stream of consciousness in the lectures of the 1920s, and in 1931 to an ego that "transcends its own being". He calls the transcendence of one's own conscious past a "primal transcendence" (*Urtranszendenz*), and this is the compound Heidegger uses in 1928 for being-in-the-world. Heidegger, for his part, says in 1927 that intentionality is that in which transcendence consists, and as late as 1929 he still defines transcendence as the essence of the subject.[^1]

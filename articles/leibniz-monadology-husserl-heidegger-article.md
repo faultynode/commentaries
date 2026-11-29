@@ -5,6 +5,20 @@ title: 'Why the Monad Needs No Window: Leibniz''s Anticipation of Phenomenology 
 
 # Why the Monad Needs No Window
 
+<!-- toc:start -->
+**Contents**
+
+- [Leibniz's Anticipation of Phenomenology in Husserl and Heidegger](#leibnizs-anticipation-of-phenomenology-in-husserl-and-heidegger)
+- [1. Three theses of the Monadology](#1-three-theses-of-the-monadology)
+- [2. Intentionality and the windows of empathy: Husserl, 1920–1931](#2-intentionality-and-the-windows-of-empathy-husserl-19201931)
+- [3. Drive, point of view and transcendence: Heidegger, 1927–1929](#3-drive-point-of-view-and-transcendence-heidegger-19271929)
+- [4. The window and the city](#4-the-window-and-the-city)
+- [1. Passages used, by text](#1-passages-used-by-text)
+- [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+- [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+- [4. Style-guide notes](#4-style-guide-notes)
+<!-- toc:end -->
+
 ## Leibniz's Anticipation of Phenomenology in Husserl and Heidegger
 
 It is commonly held that the phenomenologists take a word from Leibniz and little else. On this view Husserl's "monad" is a name for the concrete ego, chosen for its associations, and Heidegger's pages on the *Monadology* belong to his history of the concept of substance. Husserl himself gives the view its strongest form. At the end of the Fifth Cartesian Meditation he reports the objection that his step to other subjects is possible only through "a secret adoption of Leibnizian traditions", and he answers that his monadology, "for all its deliberate echoes of Leibniz's metaphysics", draws its content purely from phenomenological explication (Hua I, 174, 176–77). Yet both authors say more than the view allows. In the lectures on First Philosophy Husserl calls the doctrine of monads "one of the most magnificent anticipations in history" and says that Leibniz "grasped the fundamental properties of intentionality" (Hua VII, 197). Heidegger says in 1927 that Leibniz "undoubtedly had a genuine phenomenon in view" with the windowlessness of the monads (GA 24, 428), and in the winter of 1928/29 that the monad is "one of the boldest ideas ever to emerge in philosophy since Plato" (GA 27, § 19). An anticipation is more than a word, and a genuine phenomenon is more than a chapter in the history of substance.[^1]

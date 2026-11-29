@@ -5,6 +5,16 @@ redirect_from:
 
 # Commentary on Henri Bergson, *Essai sur les données immédiates de la conscience*
 
+<!-- toc:start -->
+**Contents**
+
+- [Foreword](#foreword)
+- [Chapter One: On the Intensity of Psychological States](#chapter-one-on-the-intensity-of-psychological-states)
+- [Chapter Two: On the Multiplicity of Conscious States. The Idea of Duration](#chapter-two-on-the-multiplicity-of-conscious-states-the-idea-of-duration)
+- [Chapter Three: On the Organization of Conscious States. Freedom](#chapter-three-on-the-organization-of-conscious-states-freedom)
+- [Conclusion](#conclusion)
+<!-- toc:end -->
+
 Source: the PUF Quadrige critical edition (2007), whose text keeps the pagination of the earlier PUF reference editions, reproduced in the margin of the Centenary *Œuvres* (1959). References in parentheses are to that pagination: roman numerals for the Foreword, arabic numerals for the main text. The editorial dossier is drawn on only where it fixes a target or a reference.
 
 Several misreadings recur in the reception of this book, and the commentary guards against them throughout. Bergson does not deny that physical things can be measured or that science may legitimately count; he denies that the measure of causes transfers to conscious states, and he treats the transfer as useful before he treats it as illegitimate. Qualitative multiplicity is not the absence of multiplicity, nor an undifferentiated unity; it is a different mode of being many. Duration in the *Essai* belongs to consciousness alone: external things are said to have simultaneity without succession, a restriction that *Matière et mémoire* and *L'Évolution créatrice* will lift, and which should not be read back as already lifted. The "immediate data" are not empiricist sense-atoms; they are what consciousness gives before spatial symbolism reworks it, and they are reached only by an effort of reflection against habit. "Space" here means the homogeneous medium the intellect conceives, not felt extension, which Bergson keeps distinct from it. The superficial self is not a mere illusion; it is the socially and practically necessary refraction of the deep self. Freedom is neither indeterminism nor the liberty of indifference; Bergson dissolves the classical problem rather than taking the libertarian side of it. Finally, "intuition" is not yet a methodological term of art in this book, and the later method should not be projected onto it.

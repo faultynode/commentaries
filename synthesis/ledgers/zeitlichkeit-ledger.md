@@ -1369,13 +1369,13 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserliana-10-inneres-zeitbewusstsein-commentary` - 654 term hits, no record
+- `husserliana-10-inneres-zeitbewusstsein-commentary` - 660 term hits, no record
 - `husserl-hua15-commentary` - 294 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 223 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 221 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 79 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 68 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 57 term hits, no record
+- `husserl-transzendentaler-idealismus-commentary` - 59 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 50 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 38 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 35 term hits, no record
@@ -1391,6 +1391,7 @@
 - `mohanty-philosophy-of-edmund-husserl-commentary` - 14 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 13 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 12 term hits, no record
+- `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 12 term hits, no record
 - `husserl-natur-und-geist-commentary` - 11 term hits, no record
 - `husserliana-5-ideas-iii-commentary` - 11 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 8 term hits, no record
@@ -1398,7 +1399,6 @@
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 7 term hits, no record
 - `kern-husserl-and-kant-commentary` - 7 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 6 term hits, no record
-- `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 6 term hits, no record
 - `husserl-krisis-commentary` - 5 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 5 term hits, no record
 - `descartes-passions-de-lame-commentary` - 4 term hits, no record

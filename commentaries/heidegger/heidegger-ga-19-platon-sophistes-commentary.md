@@ -6,6 +6,24 @@ wordpress_id: 205
 
 # Commentary on Heidegger, *Plato: Sophist* (GA 19)
 
+<!-- toc:start -->
+**Contents**
+
+- [Orientation: the traps this course sets](#orientation-the-traps-this-course-sets)
+- [Obituary for Paul Natorp](#obituary-for-paul-natorp)
+- [PRELIMINARY CONSIDERATIONS](#preliminary-considerations)
+  - [§1. The necessity of a twofold preparation for interpreting Plato's dialogues](#1-the-necessity-of-a-twofold-preparation-for-interpreting-platos-dialogues)
+  - [§2. Orientation toward Plato's Sophist by way of Aristotle](#2-orientation-toward-platos-sophist-by-way-of-aristotle)
+  - [§3. First characterization of ἀλήθεια](#3-first-characterization-of-ἀλήθεια)
+- [INTRODUCTORY PART: Winning ἀλήθεια as the ground of Platonic ontology. Interpretations of Aristotle (Nicomachean Ethics VI and X, chs. 6–8; Metaphysics I, chs. 1–2)](#introductory-part-winning-ἀλήθεια-as-the-ground-of-platonic-ontology-interpretations-of-aristotle-nicomachean-ethics-vi-and-x-chs-68-metaphysics-i-chs-12)
+  - [First Chapter: The preparatory survey of the modes of ἀληθεύειν (ἐπιστήμη, τέχνη, φρόνησις, σοφία, νοῦς) (Nic. Eth. VI, 2–6)](#first-chapter-the-preparatory-survey-of-the-modes-of-ἀληθεύειν-ἐπιστήμη-τέχνη-φρόνησις-σοφία-νοῦς-nic-eth-vi-26)
+  - [Second Chapter: The genesis of σοφία within the natural Dasein of the Greeks (αἴσθησις, ἐμπειρία, τέχνη, ἐπιστήμη, σοφία) (Met. I, 1–2)](#second-chapter-the-genesis-of-σοφία-within-the-natural-dasein-of-the-greeks-αἴσθησις-ἐμπειρία-τέχνη-ἐπιστήμη-σοφία-met-i-12)
+  - [Third Chapter: The question of the priority of φρόνησις or σοφία as the highest modes of ἀληθεύειν (Met. I, 2, Part 2; Nic. Eth. VI, 7–10; X, 6–7)](#third-chapter-the-question-of-the-priority-of-φρόνησις-or-σοφία-as-the-highest-modes-of-ἀληθεύειν-met-i-2-part-2-nic-eth-vi-710-x-67)
+- [TRANSITION: Fixing the thematic field, setting out from ἀληθεύειν](#transition-fixing-the-thematic-field-setting-out-from-ἀληθεύειν)
+- [MAIN PART: PLATONIC BEING-RESEARCH — INTERPRETATION OF THE SOPHIST](#main-part-platonic-being-research--interpretation-of-the-sophist)
+  - [Preliminary remarks](#preliminary-remarks)
+<!-- toc:end -->
+
 *Marburg lecture course, Winter Semester 1924/25. Edited by Ingeborg Schüßler. Citations follow the marginal pagination of the Klostermann Gesamtausgabe (GA 19), which the edition prints throughout; passages of the dialogue are additionally keyed to Stephanus numbers as Heidegger gives them.*
 
 ## Orientation: the traps this course sets
