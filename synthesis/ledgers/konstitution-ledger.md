@@ -1850,6 +1850,7 @@
 - `henry-phenomenologie-de-la-vie-1-commentary` - 96 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 82 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 76 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 61 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 59 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 54 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 53 term hits, no record
@@ -1868,7 +1869,6 @@
 - `heidegger-ga-19-platon-sophistes-commentary` - 34 term hits, no record
 - `picht-de-anima-commentary` - 32 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 24 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 23 term hits, no record
 - `husserl-prolegomena-commentary` - 22 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
 - `husserliana-13-editors-introduction-commentary` - 13 term hits, no record

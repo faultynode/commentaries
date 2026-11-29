@@ -1317,6 +1317,7 @@
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 141 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 120 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 113 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 103 term hits, no record
 - `husserl-natur-und-geist-commentary` - 102 term hits, no record
 - `marion-reduction-et-donation-commentary` - 100 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 97 term hits, no record
@@ -1338,7 +1339,6 @@
 - `husserl-krisis-commentary` - 31 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 24 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 19 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 18 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 14 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 11 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 11 term hits, no record

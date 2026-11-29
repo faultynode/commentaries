@@ -1379,6 +1379,7 @@
 - `husserliana-4-ideas-ii-commentary` - 50 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 38 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 35 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 25 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 24 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 20 term hits, no record
 - `henry-philosophie-et-phenomenologie-du-corps-commentary` - 19 term hits, no record

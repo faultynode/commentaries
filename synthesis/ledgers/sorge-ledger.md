@@ -318,6 +318,7 @@
 - `marion-reduction-et-donation-commentary` - 60 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 59 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 59 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 58 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 51 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 50 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 47 term hits, no record
@@ -350,7 +351,6 @@
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 16 term hits, no record
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 15 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 14 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 14 term hits, no record
 - `picht-de-anima-commentary` - 14 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 13 term hits, no record
 - `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary` - 13 term hits, no record

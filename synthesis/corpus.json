@@ -59157,9 +59157,9 @@
       "author": "lacan",
       "title": "Lacan, Seminar II — The Ego in Freud's Theory and in the Technique of Psychoanalysis",
       "wordpress_id": "419",
-      "sha256": "8af48b7f507cf3ee9dbbb31acc487192203227bde1fbcab48776b0b28740cfae",
-      "lines": 459,
-      "words": 26784,
+      "sha256": "7a0f5f9626fff65b6acea053bdedb232ce27d157db0978fed0b10a33f1435233",
+      "lines": 1991,
+      "words": 126948,
       "url": "https://faultynode.github.io/commentaries/commentaries/lacan/lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary.html",
       "sections": [
         {
@@ -59525,7 +59525,7 @@
           "anchor": "section-3-4",
           "line_start": 419,
           "line_end": 436,
-          "words": 1171
+          "words": 1225
         },
         {
           "id": "h2-vii-the-circuit",
@@ -59537,21 +59537,1119 @@
           ],
           "anchor": "vii-the-circuit",
           "line_start": 437,
-          "line_end": 452,
-          "words": 819
+          "line_end": 444,
+          "words": 166
         },
         {
-          "id": "h2-note-on-the-scope-of-this-commentary",
-          "level": 2,
-          "title": "Note on the scope of this commentary",
+          "id": "h3-section-1-7",
+          "level": 3,
+          "title": "Section 1",
           "path": [
             "Beyond the Pleasure Principle, Repetition",
-            "Note on the scope of this commentary"
+            "VII. The Circuit",
+            "Section 1"
           ],
-          "anchor": "note-on-the-scope-of-this-commentary",
-          "line_start": 453,
-          "line_end": 459,
-          "words": 333
+          "anchor": "section-1-6",
+          "line_start": 445,
+          "line_end": 464,
+          "words": 830
+        },
+        {
+          "id": "h3-section-2-7",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Pleasure Principle, Repetition",
+            "VII. The Circuit",
+            "Section 2"
+          ],
+          "anchor": "section-2-6",
+          "line_start": 465,
+          "line_end": 490,
+          "words": 1382
+        },
+        {
+          "id": "h3-section-3-6",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Pleasure Principle, Repetition",
+            "VII. The Circuit",
+            "Section 3"
+          ],
+          "anchor": "section-3-5",
+          "line_start": 491,
+          "line_end": 508,
+          "words": 1146
+        },
+        {
+          "id": "h3-section-4",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "Beyond the Pleasure Principle, Repetition",
+            "VII. The Circuit",
+            "Section 4"
+          ],
+          "anchor": "section-4",
+          "line_start": 509,
+          "line_end": 532,
+          "words": 1351
+        },
+        {
+          "id": "h1-the-freudian-schemas-of-the-psychic-apparatus",
+          "level": 1,
+          "title": "The Freudian Schemas of the Psychic Apparatus",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus"
+          ],
+          "anchor": "the-freudian-schemas-of-the-psychic-apparatus",
+          "line_start": 533,
+          "line_end": 534,
+          "words": 0
+        },
+        {
+          "id": "h2-viii-introduction-to-the-entwurf",
+          "level": 2,
+          "title": "VIII. Introduction to the Entwurf",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "VIII. Introduction to the Entwurf"
+          ],
+          "anchor": "viii-introduction-to-the-entwurf",
+          "line_start": 535,
+          "line_end": 546,
+          "words": 377
+        },
+        {
+          "id": "h3-section-1-8",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "VIII. Introduction to the Entwurf",
+            "Section 1"
+          ],
+          "anchor": "section-1-7",
+          "line_start": 547,
+          "line_end": 570,
+          "words": 1342
+        },
+        {
+          "id": "h3-section-2-8",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "VIII. Introduction to the Entwurf",
+            "Section 2"
+          ],
+          "anchor": "section-2-7",
+          "line_start": 571,
+          "line_end": 592,
+          "words": 1235
+        },
+        {
+          "id": "h2-ix-a-play-of-writings",
+          "level": 2,
+          "title": "IX. A Play of Writings",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "IX. A Play of Writings"
+          ],
+          "anchor": "ix-a-play-of-writings",
+          "line_start": 593,
+          "line_end": 600,
+          "words": 190
+        },
+        {
+          "id": "h3-section-1-9",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "IX. A Play of Writings",
+            "Section 1"
+          ],
+          "anchor": "section-1-8",
+          "line_start": 601,
+          "line_end": 614,
+          "words": 609
+        },
+        {
+          "id": "h3-section-2-9",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "IX. A Play of Writings",
+            "Section 2"
+          ],
+          "anchor": "section-2-8",
+          "line_start": 615,
+          "line_end": 628,
+          "words": 690
+        },
+        {
+          "id": "h3-section-3-7",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "IX. A Play of Writings",
+            "Section 3"
+          ],
+          "anchor": "section-3-6",
+          "line_start": 629,
+          "line_end": 654,
+          "words": 1668
+        },
+        {
+          "id": "h3-section-4-2",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "IX. A Play of Writings",
+            "Section 4"
+          ],
+          "anchor": "section-4-1",
+          "line_start": 655,
+          "line_end": 668,
+          "words": 844
+        },
+        {
+          "id": "h2-x-from-the-entwurf-to-the-traumdeutung",
+          "level": 2,
+          "title": "X. From the Entwurf to the Traumdeutung",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "X. From the Entwurf to the Traumdeutung"
+          ],
+          "anchor": "x-from-the-entwurf-to-the-traumdeutung",
+          "line_start": 669,
+          "line_end": 676,
+          "words": 207
+        },
+        {
+          "id": "h3-section-1-10",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "X. From the Entwurf to the Traumdeutung",
+            "Section 1"
+          ],
+          "anchor": "section-1-9",
+          "line_start": 677,
+          "line_end": 688,
+          "words": 563
+        },
+        {
+          "id": "h3-section-2-10",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "X. From the Entwurf to the Traumdeutung",
+            "Section 2"
+          ],
+          "anchor": "section-2-9",
+          "line_start": 689,
+          "line_end": 722,
+          "words": 2026
+        },
+        {
+          "id": "h3-section-3-8",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "X. From the Entwurf to the Traumdeutung",
+            "Section 3"
+          ],
+          "anchor": "section-3-7",
+          "line_start": 723,
+          "line_end": 734,
+          "words": 794
+        },
+        {
+          "id": "h2-xi-censorship-is-not-resistance",
+          "level": 2,
+          "title": "XI. Censorship Is Not Resistance",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XI. Censorship Is Not Resistance"
+          ],
+          "anchor": "xi-censorship-is-not-resistance",
+          "line_start": 735,
+          "line_end": 746,
+          "words": 507
+        },
+        {
+          "id": "h3-section-1-11",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XI. Censorship Is Not Resistance",
+            "Section 1"
+          ],
+          "anchor": "section-1-10",
+          "line_start": 747,
+          "line_end": 766,
+          "words": 1057
+        },
+        {
+          "id": "h3-section-2-11",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XI. Censorship Is Not Resistance",
+            "Section 2"
+          ],
+          "anchor": "section-2-10",
+          "line_start": 767,
+          "line_end": 790,
+          "words": 2065
+        },
+        {
+          "id": "h3-section-3-9",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XI. Censorship Is Not Resistance",
+            "Section 3"
+          ],
+          "anchor": "section-3-8",
+          "line_start": 791,
+          "line_end": 806,
+          "words": 828
+        },
+        {
+          "id": "h2-xii-the-embarrassments-of-regression",
+          "level": 2,
+          "title": "XII. The Embarrassments of Regression",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XII. The Embarrassments of Regression"
+          ],
+          "anchor": "xii-the-embarrassments-of-regression",
+          "line_start": 807,
+          "line_end": 816,
+          "words": 331
+        },
+        {
+          "id": "h3-section-1-12",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XII. The Embarrassments of Regression",
+            "Section 1"
+          ],
+          "anchor": "section-1-11",
+          "line_start": 817,
+          "line_end": 832,
+          "words": 1040
+        },
+        {
+          "id": "h3-section-2-12",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XII. The Embarrassments of Regression",
+            "Section 2"
+          ],
+          "anchor": "section-2-11",
+          "line_start": 833,
+          "line_end": 848,
+          "words": 1461
+        },
+        {
+          "id": "h3-section-3-10",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XII. The Embarrassments of Regression",
+            "Section 3"
+          ],
+          "anchor": "section-3-9",
+          "line_start": 849,
+          "line_end": 872,
+          "words": 1581
+        },
+        {
+          "id": "h2-xiii-the-dream-of-irma-s-injection",
+          "level": 2,
+          "title": "XIII. The Dream of Irma's Injection",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIII. The Dream of Irma's Injection"
+          ],
+          "anchor": "xiii-the-dream-of-irmas-injection",
+          "line_start": 873,
+          "line_end": 884,
+          "words": 474
+        },
+        {
+          "id": "h3-section-1-13",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIII. The Dream of Irma's Injection",
+            "Section 1"
+          ],
+          "anchor": "section-1-12",
+          "line_start": 885,
+          "line_end": 898,
+          "words": 840
+        },
+        {
+          "id": "h3-section-2-13",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIII. The Dream of Irma's Injection",
+            "Section 2"
+          ],
+          "anchor": "section-2-12",
+          "line_start": 899,
+          "line_end": 946,
+          "words": 2888
+        },
+        {
+          "id": "h3-section-3-11",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIII. The Dream of Irma's Injection",
+            "Section 3"
+          ],
+          "anchor": "section-3-10",
+          "line_start": 947,
+          "line_end": 978,
+          "words": 2249
+        },
+        {
+          "id": "h2-xiv-the-dream-of-irma-s-injection-conclusion",
+          "level": 2,
+          "title": "XIV. The Dream of Irma's Injection (Conclusion)",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIV. The Dream of Irma's Injection (Conclusion)"
+          ],
+          "anchor": "xiv-the-dream-of-irmas-injection-conclusion",
+          "line_start": 979,
+          "line_end": 986,
+          "words": 338
+        },
+        {
+          "id": "h3-section-1-14",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIV. The Dream of Irma's Injection (Conclusion)",
+            "Section 1"
+          ],
+          "anchor": "section-1-13",
+          "line_start": 987,
+          "line_end": 1010,
+          "words": 1573
+        },
+        {
+          "id": "h3-section-2-14",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIV. The Dream of Irma's Injection (Conclusion)",
+            "Section 2"
+          ],
+          "anchor": "section-2-13",
+          "line_start": 1011,
+          "line_end": 1032,
+          "words": 1552
+        },
+        {
+          "id": "h3-section-3-12",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "The Freudian Schemas of the Psychic Apparatus",
+            "XIV. The Dream of Irma's Injection (Conclusion)",
+            "Section 3"
+          ],
+          "anchor": "section-3-11",
+          "line_start": 1033,
+          "line_end": 1050,
+          "words": 1444
+        },
+        {
+          "id": "h1-beyond-the-imaginary-the-symbolic-or-from-the-little-to-the-big-other",
+          "level": 1,
+          "title": "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other"
+          ],
+          "anchor": "beyond-the-imaginary-the-symbolic-or-from-the-little-to-the-big-other",
+          "line_start": 1051,
+          "line_end": 1052,
+          "words": 0
+        },
+        {
+          "id": "h2-xv-odd-or-even-beyond-intersubjectivity",
+          "level": 2,
+          "title": "XV. Odd or Even? Beyond Intersubjectivity",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XV. Odd or Even? Beyond Intersubjectivity"
+          ],
+          "anchor": "xv-odd-or-even-beyond-intersubjectivity",
+          "line_start": 1053,
+          "line_end": 1060,
+          "words": 198
+        },
+        {
+          "id": "h3-section-1-15",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XV. Odd or Even? Beyond Intersubjectivity",
+            "Section 1"
+          ],
+          "anchor": "section-1-14",
+          "line_start": 1061,
+          "line_end": 1084,
+          "words": 1446
+        },
+        {
+          "id": "h3-section-2-15",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XV. Odd or Even? Beyond Intersubjectivity",
+            "Section 2"
+          ],
+          "anchor": "section-2-14",
+          "line_start": 1085,
+          "line_end": 1120,
+          "words": 3174
+        },
+        {
+          "id": "h3-section-3-13",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XV. Odd or Even? Beyond Intersubjectivity",
+            "Section 3"
+          ],
+          "anchor": "section-3-12",
+          "line_start": 1121,
+          "line_end": 1130,
+          "words": 902
+        },
+        {
+          "id": "h3-complement-the-seminar-plays",
+          "level": 3,
+          "title": "Complement: The Seminar Plays",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XV. Odd or Even? Beyond Intersubjectivity",
+            "Complement: The Seminar Plays"
+          ],
+          "anchor": "complement-the-seminar-plays",
+          "line_start": 1131,
+          "line_end": 1142,
+          "words": 959
+        },
+        {
+          "id": "h2-xvi-the-purloined-letter",
+          "level": 2,
+          "title": "XVI. The Purloined Letter",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVI. The Purloined Letter"
+          ],
+          "anchor": "xvi-the-purloined-letter",
+          "line_start": 1143,
+          "line_end": 1152,
+          "words": 332
+        },
+        {
+          "id": "h3-section-1-16",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVI. The Purloined Letter",
+            "Section 1"
+          ],
+          "anchor": "section-1-15",
+          "line_start": 1153,
+          "line_end": 1168,
+          "words": 1020
+        },
+        {
+          "id": "h3-section-2-16",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVI. The Purloined Letter",
+            "Section 2"
+          ],
+          "anchor": "section-2-15",
+          "line_start": 1169,
+          "line_end": 1186,
+          "words": 1256
+        },
+        {
+          "id": "h3-section-3-14",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVI. The Purloined Letter",
+            "Section 3"
+          ],
+          "anchor": "section-3-13",
+          "line_start": 1187,
+          "line_end": 1232,
+          "words": 4288
+        },
+        {
+          "id": "h2-xvii-questions-to-the-one-who-teaches",
+          "level": 2,
+          "title": "XVII. Questions to the One Who Teaches",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches"
+          ],
+          "anchor": "xvii-questions-to-the-one-who-teaches",
+          "line_start": 1233,
+          "line_end": 1248,
+          "words": 711
+        },
+        {
+          "id": "h3-section-1-17",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches",
+            "Section 1"
+          ],
+          "anchor": "section-1-16",
+          "line_start": 1249,
+          "line_end": 1278,
+          "words": 2006
+        },
+        {
+          "id": "h3-section-2-17",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches",
+            "Section 2"
+          ],
+          "anchor": "section-2-16",
+          "line_start": 1279,
+          "line_end": 1290,
+          "words": 846
+        },
+        {
+          "id": "h3-section-3-15",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches",
+            "Section 3"
+          ],
+          "anchor": "section-3-14",
+          "line_start": 1291,
+          "line_end": 1294,
+          "words": 237
+        },
+        {
+          "id": "h3-section-4-3",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches",
+            "Section 4"
+          ],
+          "anchor": "section-4-2",
+          "line_start": 1295,
+          "line_end": 1310,
+          "words": 1258
+        },
+        {
+          "id": "h3-section-5",
+          "level": 3,
+          "title": "Section 5",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVII. Questions to the One Who Teaches",
+            "Section 5"
+          ],
+          "anchor": "section-5",
+          "line_start": 1311,
+          "line_end": 1326,
+          "words": 1184
+        },
+        {
+          "id": "h2-xviii-desire-life-and-death",
+          "level": 2,
+          "title": "XVIII. Desire, Life and Death",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVIII. Desire, Life and Death"
+          ],
+          "anchor": "xviii-desire-life-and-death",
+          "line_start": 1327,
+          "line_end": 1336,
+          "words": 248
+        },
+        {
+          "id": "h3-section-1-18",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVIII. Desire, Life and Death",
+            "Section 1"
+          ],
+          "anchor": "section-1-17",
+          "line_start": 1337,
+          "line_end": 1370,
+          "words": 2122
+        },
+        {
+          "id": "h3-section-2-18",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVIII. Desire, Life and Death",
+            "Section 2"
+          ],
+          "anchor": "section-2-17",
+          "line_start": 1371,
+          "line_end": 1396,
+          "words": 1648
+        },
+        {
+          "id": "h3-section-3-16",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVIII. Desire, Life and Death",
+            "Section 3"
+          ],
+          "anchor": "section-3-15",
+          "line_start": 1397,
+          "line_end": 1426,
+          "words": 2288
+        },
+        {
+          "id": "h3-section-4-4",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XVIII. Desire, Life and Death",
+            "Section 4"
+          ],
+          "anchor": "section-4-3",
+          "line_start": 1427,
+          "line_end": 1442,
+          "words": 807
+        },
+        {
+          "id": "h2-xix-introduction-of-the-big-other",
+          "level": 2,
+          "title": "XIX. Introduction of the Big Other",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XIX. Introduction of the Big Other"
+          ],
+          "anchor": "xix-introduction-of-the-big-other",
+          "line_start": 1443,
+          "line_end": 1450,
+          "words": 206
+        },
+        {
+          "id": "h3-section-1-19",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XIX. Introduction of the Big Other",
+            "Section 1"
+          ],
+          "anchor": "section-1-18",
+          "line_start": 1451,
+          "line_end": 1480,
+          "words": 2656
+        },
+        {
+          "id": "h3-section-2-19",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XIX. Introduction of the Big Other",
+            "Section 2"
+          ],
+          "anchor": "section-2-18",
+          "line_start": 1481,
+          "line_end": 1494,
+          "words": 1027
+        },
+        {
+          "id": "h3-section-3-17",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XIX. Introduction of the Big Other",
+            "Section 3"
+          ],
+          "anchor": "section-3-16",
+          "line_start": 1495,
+          "line_end": 1536,
+          "words": 2550
+        },
+        {
+          "id": "h2-xx-analysis-objectified",
+          "level": 2,
+          "title": "XX. Analysis Objectified",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XX. Analysis Objectified"
+          ],
+          "anchor": "xx-analysis-objectified",
+          "line_start": 1537,
+          "line_end": 1554,
+          "words": 750
+        },
+        {
+          "id": "h3-section-1-20",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XX. Analysis Objectified",
+            "Section 1"
+          ],
+          "anchor": "section-1-19",
+          "line_start": 1555,
+          "line_end": 1586,
+          "words": 2275
+        },
+        {
+          "id": "h3-section-2-20",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XX. Analysis Objectified",
+            "Section 2"
+          ],
+          "anchor": "section-2-19",
+          "line_start": 1587,
+          "line_end": 1608,
+          "words": 1643
+        },
+        {
+          "id": "h3-section-3-18",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XX. Analysis Objectified",
+            "Section 3"
+          ],
+          "anchor": "section-3-17",
+          "line_start": 1609,
+          "line_end": 1614,
+          "words": 346
+        },
+        {
+          "id": "h2-xxi-sosia",
+          "level": 2,
+          "title": "XXI. Sosia",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XXI. Sosia"
+          ],
+          "anchor": "xxi-sosia",
+          "line_start": 1615,
+          "line_end": 1622,
+          "words": 266
+        },
+        {
+          "id": "h3-section-1-21",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XXI. Sosia",
+            "Section 1"
+          ],
+          "anchor": "section-1-20",
+          "line_start": 1623,
+          "line_end": 1652,
+          "words": 2034
+        },
+        {
+          "id": "h3-section-2-21",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XXI. Sosia",
+            "Section 2"
+          ],
+          "anchor": "section-2-20",
+          "line_start": 1653,
+          "line_end": 1674,
+          "words": 1587
+        },
+        {
+          "id": "h3-section-3-19",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XXI. Sosia",
+            "Section 3"
+          ],
+          "anchor": "section-3-18",
+          "line_start": 1675,
+          "line_end": 1702,
+          "words": 1631
+        },
+        {
+          "id": "h3-section-4-5",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other",
+            "XXI. Sosia",
+            "Section 4"
+          ],
+          "anchor": "section-4-4",
+          "line_start": 1703,
+          "line_end": 1718,
+          "words": 1198
+        },
+        {
+          "id": "h1-final",
+          "level": 1,
+          "title": "Final",
+          "path": [
+            "Final"
+          ],
+          "anchor": "final",
+          "line_start": 1719,
+          "line_end": 1720,
+          "words": 0
+        },
+        {
+          "id": "h2-xxii-where-is-speech-where-is-language",
+          "level": 2,
+          "title": "XXII. Where Is Speech? Where Is Language?",
+          "path": [
+            "Final",
+            "XXII. Where Is Speech? Where Is Language?"
+          ],
+          "anchor": "xxii-where-is-speech-where-is-language",
+          "line_start": 1721,
+          "line_end": 1730,
+          "words": 285
+        },
+        {
+          "id": "h3-section-1-22",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Final",
+            "XXII. Where Is Speech? Where Is Language?",
+            "Section 1"
+          ],
+          "anchor": "section-1-21",
+          "line_start": 1731,
+          "line_end": 1746,
+          "words": 1168
+        },
+        {
+          "id": "h3-section-2-22",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Final",
+            "XXII. Where Is Speech? Where Is Language?",
+            "Section 2"
+          ],
+          "anchor": "section-2-21",
+          "line_start": 1747,
+          "line_end": 1774,
+          "words": 2519
+        },
+        {
+          "id": "h3-section-3-20",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Final",
+            "XXII. Where Is Speech? Where Is Language?",
+            "Section 3"
+          ],
+          "anchor": "section-3-19",
+          "line_start": 1775,
+          "line_end": 1796,
+          "words": 2379
+        },
+        {
+          "id": "h2-xxiii-psychoanalysis-and-cybernetics-or-on-the-nature-of-language",
+          "level": 2,
+          "title": "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language",
+          "path": [
+            "Final",
+            "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language"
+          ],
+          "anchor": "xxiii-psychoanalysis-and-cybernetics-or-on-the-nature-of-language",
+          "line_start": 1797,
+          "line_end": 1806,
+          "words": 292
+        },
+        {
+          "id": "h3-section-1-23",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Final",
+            "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language",
+            "Section 1"
+          ],
+          "anchor": "section-1-22",
+          "line_start": 1807,
+          "line_end": 1822,
+          "words": 742
+        },
+        {
+          "id": "h3-section-2-23",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Final",
+            "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language",
+            "Section 2"
+          ],
+          "anchor": "section-2-22",
+          "line_start": 1823,
+          "line_end": 1846,
+          "words": 2008
+        },
+        {
+          "id": "h3-section-3-21",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Final",
+            "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language",
+            "Section 3"
+          ],
+          "anchor": "section-3-20",
+          "line_start": 1847,
+          "line_end": 1866,
+          "words": 1256
+        },
+        {
+          "id": "h3-section-4-6",
+          "level": 3,
+          "title": "Section 4",
+          "path": [
+            "Final",
+            "XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language",
+            "Section 4"
+          ],
+          "anchor": "section-4-5",
+          "line_start": 1867,
+          "line_end": 1890,
+          "words": 1908
+        },
+        {
+          "id": "h2-xxiv-a-m-a-s",
+          "level": 2,
+          "title": "XXIV. A, m, a, S",
+          "path": [
+            "Final",
+            "XXIV. A, m, a, S"
+          ],
+          "anchor": "xxiv-a-m-a-s",
+          "line_start": 1891,
+          "line_end": 1898,
+          "words": 219
+        },
+        {
+          "id": "h3-section-1-24",
+          "level": 3,
+          "title": "Section 1",
+          "path": [
+            "Final",
+            "XXIV. A, m, a, S",
+            "Section 1"
+          ],
+          "anchor": "section-1-23",
+          "line_start": 1899,
+          "line_end": 1920,
+          "words": 1776
+        },
+        {
+          "id": "h3-section-2-24",
+          "level": 3,
+          "title": "Section 2",
+          "path": [
+            "Final",
+            "XXIV. A, m, a, S",
+            "Section 2"
+          ],
+          "anchor": "section-2-23",
+          "line_start": 1921,
+          "line_end": 1942,
+          "words": 1995
+        },
+        {
+          "id": "h3-section-3-22",
+          "level": 3,
+          "title": "Section 3",
+          "path": [
+            "Final",
+            "XXIV. A, m, a, S",
+            "Section 3"
+          ],
+          "anchor": "section-3-21",
+          "line_start": 1943,
+          "line_end": 1991,
+          "words": 3655
         }
       ]
     },

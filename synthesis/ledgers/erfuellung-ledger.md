@@ -631,6 +631,7 @@
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 55 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 49 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 47 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 42 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 39 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 37 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 35 term hits, no record
@@ -659,7 +660,6 @@
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 6 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 6 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 6 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 6 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 5 term hits, no record
 - `descartes-passions-de-lame-commentary` - 4 term hits, no record
 - `freud-das-unbewusste-commentary` - 3 term hits, no record
