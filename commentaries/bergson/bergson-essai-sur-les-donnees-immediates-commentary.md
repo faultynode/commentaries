@@ -8,12 +8,11 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [Commentary on Henri Bergson, Essai sur les données immédiates de la conscience](#commentary-on-henri-bergson-essai-sur-les-données-immédiates-de-la-conscience)
-  - [Foreword](#foreword)
-  - [Chapter One: On the Intensity of Psychological States](#chapter-one-on-the-intensity-of-psychological-states)
-  - [Chapter Two: On the Multiplicity of Conscious States. The Idea of Duration](#chapter-two-on-the-multiplicity-of-conscious-states-the-idea-of-duration)
-  - [Chapter Three: On the Organization of Conscious States. Freedom](#chapter-three-on-the-organization-of-conscious-states-freedom)
-  - [Conclusion](#conclusion)
+- [Foreword](#foreword)
+- [Chapter One: On the Intensity of Psychological States](#chapter-one-on-the-intensity-of-psychological-states)
+- [Chapter Two: On the Multiplicity of Conscious States. The Idea of Duration](#chapter-two-on-the-multiplicity-of-conscious-states-the-idea-of-duration)
+- [Chapter Three: On the Organization of Conscious States. Freedom](#chapter-three-on-the-organization-of-conscious-states-freedom)
+- [Conclusion](#conclusion)
 <!-- toc:end -->
 
 Source: the PUF Quadrige critical edition (2007), whose text keeps the pagination of the earlier PUF reference editions, reproduced in the margin of the Centenary *Œuvres* (1959). References in parentheses are to that pagination: roman numerals for the Foreword, arabic numerals for the main text. The editorial dossier is drawn on only where it fixes a target or a reference.

@@ -9,15 +9,14 @@ wordpress_id: 265
 <!-- toc:start -->
 **Contents**
 
-- [Sein und Zeit — Commentary](#sein-und-zeit--commentary)
-  - [Preliminary Remark (1953)](#preliminary-remark-1953)
-  - [Opening Page (SZ 1)](#opening-page-sz-1)
-  - [Introduction: The Exposition of the Question of the Meaning of Being](#introduction-the-exposition-of-the-question-of-the-meaning-of-being)
-    - [Chapter One: The Necessity, Structure, and Priority of the Question of Being](#chapter-one-the-necessity-structure-and-priority-of-the-question-of-being)
-    - [Chapter Two: The Double Task in Working Out the Question of Being. The Method of the Investigation and Its Outline](#chapter-two-the-double-task-in-working-out-the-question-of-being-the-method-of-the-investigation-and-its-outline)
-  - [Part One: The Interpretation of Dasein with Respect to Temporality and the Explication of Time as the Transcendental Horizon of the Question of Being](#part-one-the-interpretation-of-dasein-with-respect-to-temporality-and-the-explication-of-time-as-the-transcendental-horizon-of-the-question-of-being)
-    - [Division One: The Preparatory Fundamental Analysis of Dasein](#division-one-the-preparatory-fundamental-analysis-of-dasein)
-    - [Division Two: Dasein and Temporality](#division-two-dasein-and-temporality)
+- [Preliminary Remark (1953)](#preliminary-remark-1953)
+- [Opening Page (SZ 1)](#opening-page-sz-1)
+- [Introduction: The Exposition of the Question of the Meaning of Being](#introduction-the-exposition-of-the-question-of-the-meaning-of-being)
+  - [Chapter One: The Necessity, Structure, and Priority of the Question of Being](#chapter-one-the-necessity-structure-and-priority-of-the-question-of-being)
+  - [Chapter Two: The Double Task in Working Out the Question of Being. The Method of the Investigation and Its Outline](#chapter-two-the-double-task-in-working-out-the-question-of-being-the-method-of-the-investigation-and-its-outline)
+- [Part One: The Interpretation of Dasein with Respect to Temporality and the Explication of Time as the Transcendental Horizon of the Question of Being](#part-one-the-interpretation-of-dasein-with-respect-to-temporality-and-the-explication-of-time-as-the-transcendental-horizon-of-the-question-of-being)
+  - [Division One: The Preparatory Fundamental Analysis of Dasein](#division-one-the-preparatory-fundamental-analysis-of-dasein)
+  - [Division Two: Dasein and Temporality](#division-two-dasein-and-temporality)
 <!-- toc:end -->
 
 Niemeyer pagination (SZ 1–437) is cited throughout. A few interpretive guards hold across the whole run, derived from the text and its reception: Dasein is not a synonym for "human consciousness" or "the subject" but names a way of being; being (Sein) is never a being (Seiendes), so no unit may be read as if Heidegger were describing a supreme entity or a property; existenzial (ontological structure) must not collapse into existenziell (ontic self-understanding); Verfallen and Uneigentlichkeit are structural, not moral, determinations; "world" is not the sum of things but a structure of Dasein; Angst is not a psychological state among others; and fundamental ontology is not philosophical anthropology, however much Division One reads like one. Terms retained in German: Dasein, and, once introduced, coinages whose analysis is the text's own business (In-der-Welt-sein, das Man, Sorge — each glossed at first use). Everything else is rendered in consistent English with the German in parentheses where the term is technical.

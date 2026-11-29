@@ -9,22 +9,21 @@ wordpress_id: 402
 <!-- toc:start -->
 **Contents**
 
-- [Commentary on Heidegger, Einführung in die phänomenologische Forschung (GA 17\)](#commentary-on-heidegger-einführung-in-die-phänomenologische-forschung-ga-17)
-  - [Vorbemerkung: The task of the lecture and the passion of genuine and rightful questioning](#vorbemerkung-the-task-of-the-lecture-and-the-passion-of-genuine-and-rightful-questioning)
-  - [First Part: φαινόμενον and λόγος in Aristotle, and Husserl's self-interpretation of phenomenology](#first-part-φαινόμενον-and-λόγος-in-aristotle-and-husserls-self-interpretation-of-phenomenology)
-    - [Chapter One: Clarification of the expression "phenomenology" by way of a regress to Aristotle](#chapter-one-clarification-of-the-expression-phenomenology-by-way-of-a-regress-to-aristotle)
-    - [Chapter Two: Present-day phenomenology in Husserl's self-interpretation](#chapter-two-present-day-phenomenology-in-husserls-self-interpretation)
-  - [Second Part: Regress to Descartes and the scholastic ontology that determines him](#second-part-regress-to-descartes-and-the-scholastic-ontology-that-determines-him)
-    - [Chapter One: Coming to terms with the regress to Descartes by way of a recollection of what has been carried out so far](#chapter-one-coming-to-terms-with-the-regress-to-descartes-by-way-of-a-recollection-of-what-has-been-carried-out-so-far)
-    - [Chapter Two: Descartes. The how and the what of the disclosing-being of the care for known knowledge](#chapter-two-descartes-the-how-and-the-what-of-the-disclosing-being-of-the-care-for-known-knowledge)
-    - [Chapter Three: Descartes' determination of the falsum and verum](#chapter-three-descartes-determination-of-the-falsum-and-verum)
-    - [Chapter Four: Regress to the scholastic ontology. The verum esse in Thomas Aquinas](#chapter-four-regress-to-the-scholastic-ontology-the-verum-esse-in-thomas-aquinas)
-    - [Chapter Five: The care of knowledge in Descartes](#chapter-five-the-care-of-knowledge-in-descartes)
-    - [Chapter Six: The being-character of the res cogitans, of consciousness](#chapter-six-the-being-character-of-the-res-cogitans-of-consciousness)
-  - [Third Part: Demonstration of the omission of the question of being as exhibition of Dasein](#third-part-demonstration-of-the-omission-of-the-question-of-being-as-exhibition-of-dasein)
-    - [Chapter One: The covering-over of the question of the specific being of the res cogitans by the care of certainty](#chapter-one-the-covering-over-of-the-question-of-the-specific-being-of-the-res-cogitans-by-the-care-of-certainty)
-    - [Chapter Two: Descartes' question of the certainty-being of the res cogitans and the indeterminacy of the being-character of consciousness as the thematic field of Husserl's phenomenology](#chapter-two-descartes-question-of-the-certainty-being-of-the-res-cogitans-and-the-indeterminacy-of-the-being-character-of-consciousness-as-the-thematic-field-of-husserls-phenomenology)
-    - [Chapter Three: Husserl's more originary omission of the question of being with respect to the thematic field of phenomenology, and the task of seeing and explicating Dasein in its being](#chapter-three-husserls-more-originary-omission-of-the-question-of-being-with-respect-to-the-thematic-field-of-phenomenology-and-the-task-of-seeing-and-explicating-dasein-in-its-being)
+- [Vorbemerkung: The task of the lecture and the passion of genuine and rightful questioning](#vorbemerkung-the-task-of-the-lecture-and-the-passion-of-genuine-and-rightful-questioning)
+- [First Part: φαινόμενον and λόγος in Aristotle, and Husserl's self-interpretation of phenomenology](#first-part-φαινόμενον-and-λόγος-in-aristotle-and-husserls-self-interpretation-of-phenomenology)
+  - [Chapter One: Clarification of the expression "phenomenology" by way of a regress to Aristotle](#chapter-one-clarification-of-the-expression-phenomenology-by-way-of-a-regress-to-aristotle)
+  - [Chapter Two: Present-day phenomenology in Husserl's self-interpretation](#chapter-two-present-day-phenomenology-in-husserls-self-interpretation)
+- [Second Part: Regress to Descartes and the scholastic ontology that determines him](#second-part-regress-to-descartes-and-the-scholastic-ontology-that-determines-him)
+  - [Chapter One: Coming to terms with the regress to Descartes by way of a recollection of what has been carried out so far](#chapter-one-coming-to-terms-with-the-regress-to-descartes-by-way-of-a-recollection-of-what-has-been-carried-out-so-far)
+  - [Chapter Two: Descartes. The how and the what of the disclosing-being of the care for known knowledge](#chapter-two-descartes-the-how-and-the-what-of-the-disclosing-being-of-the-care-for-known-knowledge)
+  - [Chapter Three: Descartes' determination of the falsum and verum](#chapter-three-descartes-determination-of-the-falsum-and-verum)
+  - [Chapter Four: Regress to the scholastic ontology. The verum esse in Thomas Aquinas](#chapter-four-regress-to-the-scholastic-ontology-the-verum-esse-in-thomas-aquinas)
+  - [Chapter Five: The care of knowledge in Descartes](#chapter-five-the-care-of-knowledge-in-descartes)
+  - [Chapter Six: The being-character of the res cogitans, of consciousness](#chapter-six-the-being-character-of-the-res-cogitans-of-consciousness)
+- [Third Part: Demonstration of the omission of the question of being as exhibition of Dasein](#third-part-demonstration-of-the-omission-of-the-question-of-being-as-exhibition-of-dasein)
+  - [Chapter One: The covering-over of the question of the specific being of the res cogitans by the care of certainty](#chapter-one-the-covering-over-of-the-question-of-the-specific-being-of-the-res-cogitans-by-the-care-of-certainty)
+  - [Chapter Two: Descartes' question of the certainty-being of the res cogitans and the indeterminacy of the being-character of consciousness as the thematic field of Husserl's phenomenology](#chapter-two-descartes-question-of-the-certainty-being-of-the-res-cogitans-and-the-indeterminacy-of-the-being-character-of-consciousness-as-the-thematic-field-of-husserls-phenomenology)
+  - [Chapter Three: Husserl's more originary omission of the question of being with respect to the thematic field of phenomenology, and the task of seeing and explicating Dasein in its being](#chapter-three-husserls-more-originary-omission-of-the-question-of-being-with-respect-to-the-thematic-field-of-phenomenology-and-the-task-of-seeing-and-explicating-dasein-in-its-being)
 <!-- toc:end -->
 
 A paragraph-by-paragraph commentary on the Marburg lecture course of Winter Semester 1923/24, covering the main lecture text (GA 17, pp. 2–290) — the Vorbemerkung and all three Parts, through §50. The Beilagen/Ergänzungen (pp. 293 ff.) are not included here.

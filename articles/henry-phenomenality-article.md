@@ -8,15 +8,14 @@ title: 'The Appearing of Appearing: Phenomenality in Michel Henry''s Phénoméno
 <!-- toc:start -->
 **Contents**
 
-- [The Appearing of Appearing](#the-appearing-of-appearing)
-  - [Phenomenality in Michel Henry's Phénoménologie de la vie](#phenomenality-in-michel-henrys-phénoménologie-de-la-vie)
-  - [I. The object of phenomenology and its indeterminacy](#i-the-object-of-phenomenology-and-its-indeterminacy)
-  - [II. Husserl: making-seen and the appearing of intentionality](#ii-husserl-making-seen-and-the-appearing-of-intentionality)
-  - [III. Heidegger: the appearing of the world at its highest elaboration](#iii-heidegger-the-appearing-of-the-world-at-its-highest-elaboration)
-  - [IV. The matter of phenomenality: self-appearing as pathos](#iv-the-matter-of-phenomenality-self-appearing-as-pathos)
-  - [V. Duality or foundation: two accounts of one relation](#v-duality-or-foundation-two-accounts-of-one-relation)
-    - [Essays cited](#essays-cited)
-    - [Limits](#limits)
+- [Phenomenality in Michel Henry's Phénoménologie de la vie](#phenomenality-in-michel-henrys-phénoménologie-de-la-vie)
+- [I. The object of phenomenology and its indeterminacy](#i-the-object-of-phenomenology-and-its-indeterminacy)
+- [II. Husserl: making-seen and the appearing of intentionality](#ii-husserl-making-seen-and-the-appearing-of-intentionality)
+- [III. Heidegger: the appearing of the world at its highest elaboration](#iii-heidegger-the-appearing-of-the-world-at-its-highest-elaboration)
+- [IV. The matter of phenomenality: self-appearing as pathos](#iv-the-matter-of-phenomenality-self-appearing-as-pathos)
+- [V. Duality or foundation: two accounts of one relation](#v-duality-or-foundation-two-accounts-of-one-relation)
+  - [Essays cited](#essays-cited)
+  - [Limits](#limits)
 <!-- toc:end -->
 
 ## Phenomenality in Michel Henry's *Phénoménologie de la vie*

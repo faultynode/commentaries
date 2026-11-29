@@ -9,7 +9,6 @@ wordpress_id: 419
 <!-- toc:start -->
 **Contents**
 
-- [Lacan, Seminar II: The Ego in Freud's Theory and in the Technique of Psychoanalysis (1954–1955)](#lacan-seminar-ii-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-19541955)
   - [Chapter-by-Chapter Analytical Commentary](#chapter-by-chapter-analytical-commentary)
 - [Introduction](#introduction)
   - [I. Psychology and Metapsychology](#i-psychology-and-metapsychology)

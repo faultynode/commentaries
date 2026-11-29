@@ -3,14 +3,13 @@
 <!-- toc:start -->
 **Contents**
 
-- [Freud, Das Unbewußte (1915): Commentary](#freud-das-unbewußte-1915-commentary)
-  - [I. The Justification of the Unconscious](#i-the-justification-of-the-unconscious)
-  - [II. The Ambiguity of the Unconscious and the Topographical Point of View](#ii-the-ambiguity-of-the-unconscious-and-the-topographical-point-of-view)
-  - [III. Unconscious Feelings](#iii-unconscious-feelings)
-  - [IV. Topography and Dynamics of Repression](#iv-topography-and-dynamics-of-repression)
-  - [V. The Special Characteristics of the System Ucs.](#v-the-special-characteristics-of-the-system-ucs)
-  - [VI. Communication between the Two Systems](#vi-communication-between-the-two-systems)
-  - [VII. Identifying the Unconscious](#vii-identifying-the-unconscious)
+- [I. The Justification of the Unconscious](#i-the-justification-of-the-unconscious)
+- [II. The Ambiguity of the Unconscious and the Topographical Point of View](#ii-the-ambiguity-of-the-unconscious-and-the-topographical-point-of-view)
+- [III. Unconscious Feelings](#iii-unconscious-feelings)
+- [IV. Topography and Dynamics of Repression](#iv-topography-and-dynamics-of-repression)
+- [V. The Special Characteristics of the System Ucs.](#v-the-special-characteristics-of-the-system-ucs)
+- [VI. Communication between the Two Systems](#vi-communication-between-the-two-systems)
+- [VII. Identifying the Unconscious](#vii-identifying-the-unconscious)
 <!-- toc:end -->
 
 Page references are to *Gesammelte Werke* X (1946), 264–303. Ucs., Pcs. and Cs. render Freud's system abbreviations Ubw, Vbw and Bw; "cathexis" renders *Besetzung* (with "hypercathexis" for *Überbesetzung* and "anticathexis" for *Gegenbesetzung*); "drive" renders *Trieb*; "idea" renders *Vorstellung* in general, and "thing-presentation" and "word-presentation" render *Sachvorstellung* and *Wortvorstellung*. Quotations are given in the original, followed by an English rendering.

@@ -7,7 +7,6 @@ wordpress_id: 362
 <!-- toc:start -->
 **Contents**
 
-- [Husserl's Thing and Space (1907)](#husserls-thing-and-space-1907)
 - [INTRODUCTION](#introduction)
     - [§1. The world of natural experience and the world of scientific theory](#1-the-world-of-natural-experience-and-the-world-of-scientific-theory)
 - [SECTION I: THE FOUNDATIONS OF A PHENOMENOLOGICAL THEORY OF PERCEPTION](#section-i-the-foundations-of-a-phenomenological-theory-of-perception)

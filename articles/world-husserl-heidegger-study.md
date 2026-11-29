@@ -8,7 +8,6 @@ title: 'Is the World Something Subjective? The Concept of World in Husserl and H
 <!-- toc:start -->
 **Contents**
 
-- [Is the World Something Subjective?](#is-the-world-something-subjective)
   - [The Concept of World in Husserl and Heidegger](#the-concept-of-world-in-husserl-and-heidegger)
   - [1. The world as thesis: Husserl, 1913](#1-the-world-as-thesis-husserl-1913)
     - [1.1 The world of the natural attitude](#11-the-world-of-the-natural-attitude)

@@ -8,20 +8,19 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [Michel Henry, Phénoménologie de la vie I: De la phénoménologie — Commentary](#michel-henry-phénoménologie-de-la-vie-i-de-la-phénoménologie--commentary)
-  - [I. Does the Concept of the Soul Have a Meaning?](#i-does-the-concept-of-the-soul-have-a-meaning)
-    - [1](#1)
-    - [2](#2)
-  - [II. What Is This That We Call Life?](#ii-what-is-this-that-we-call-life)
-  - [III. Phenomenology of Life](#iii-phenomenology-of-life)
-  - [IV. Four Principles of Phenomenology](#iv-four-principles-of-phenomenology)
-  - [V. Non-Intentional Phenomenology: A Task for the Phenomenology of the Future](#v-non-intentional-phenomenology-a-task-for-the-phenomenology-of-the-future)
-  - [VI. Phenomenology of Birth](#vi-phenomenology-of-birth)
-  - [VII. Suffering and Life](#vii-suffering-and-life)
-  - [VIII. The Problem of Touch](#viii-the-problem-of-touch)
-  - [IX. Incarnation](#ix-incarnation)
-  - [X. Philosophy and Phenomenology](#x-philosophy-and-phenomenology)
-  - [XI. Them in Me: A Phenomenology](#xi-them-in-me-a-phenomenology)
+- [I. Does the Concept of the Soul Have a Meaning?](#i-does-the-concept-of-the-soul-have-a-meaning)
+  - [1](#1)
+  - [2](#2)
+- [II. What Is This That We Call Life?](#ii-what-is-this-that-we-call-life)
+- [III. Phenomenology of Life](#iii-phenomenology-of-life)
+- [IV. Four Principles of Phenomenology](#iv-four-principles-of-phenomenology)
+- [V. Non-Intentional Phenomenology: A Task for the Phenomenology of the Future](#v-non-intentional-phenomenology-a-task-for-the-phenomenology-of-the-future)
+- [VI. Phenomenology of Birth](#vi-phenomenology-of-birth)
+- [VII. Suffering and Life](#vii-suffering-and-life)
+- [VIII. The Problem of Touch](#viii-the-problem-of-touch)
+- [IX. Incarnation](#ix-incarnation)
+- [X. Philosophy and Phenomenology](#x-philosophy-and-phenomenology)
+- [XI. Them in Me: A Phenomenology](#xi-them-in-me-a-phenomenology)
 <!-- toc:end -->
 
 Citations give the page of the PUF "Épiméthée" edition (2003). Quotations are in Henry's French. The volume gathers eleven essays spanning 1965 to the late 1990s; the editor's foreword is not treated. Several confusions recur in the reception of these texts and are guarded against throughout. Auto-affection is not reflexive self-relation, not a turning-back of consciousness upon itself, and not a closed-off "autism": it is the condition of any relation to the world. Immanence is not the psychologist's interior space or Kant's inner sense, both of which Henry places on the side of exteriority. The invisible is not the unconscious in the representational sense, nor a lack of appearing, but a mode of appearing in its own right. Life is not the object of biology. Affectivity is not one psychic region among others (emotion as opposed to cognition) but the phenomenological substance of self-givenness. Finally, Henry's critique of intentionality does not deny that consciousness is directed at objects; it denies that this directedness can be the first or only mode of manifestation.

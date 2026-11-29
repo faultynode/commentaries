@@ -8,7 +8,6 @@ title: 'The Look and the Rule: Schema and Image in Husserl and in Heidegger''s R
 <!-- toc:start -->
 **Contents**
 
-- [The Look and the Rule](#the-look-and-the-rule)
   - [Schema and Image in Husserl and in Heidegger's Reading of Kant](#schema-and-image-in-husserl-and-in-heideggers-reading-of-kant)
   - [1. Sensibilization and the three senses of "image": Heidegger, 1929](#1-sensibilization-and-the-three-senses-of-image-heidegger-1929)
   - [2. The pure image and the formation of concepts: Heidegger, 1929](#2-the-pure-image-and-the-formation-of-concepts-heidegger-1929)

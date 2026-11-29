@@ -8,7 +8,6 @@ title: 'An I Only by Equivocation: The Transcendental Ego in Husserl and What Be
 <!-- toc:start -->
 **Contents**
 
-- [An I Only by Equivocation](#an-i-only-by-equivocation)
   - [The Transcendental Ego in Husserl and What Becomes of It in Heidegger](#the-transcendental-ego-in-husserl-and-what-becomes-of-it-in-heidegger)
   - [1. The pole denied, found and emptied: Husserl, 1901–1913](#1-the-pole-denied-found-and-emptied-husserl-19011913)
   - [2. The pole filled and the name withdrawn: Husserl, 1913–1936](#2-the-pole-filled-and-the-name-withdrawn-husserl-19131936)

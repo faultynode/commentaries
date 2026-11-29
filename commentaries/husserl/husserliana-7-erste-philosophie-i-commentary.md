@@ -9,7 +9,6 @@ wordpress_id: 413
 <!-- toc:start -->
 **Contents**
 
-- [Commentary: Erste Philosophie I (1923/24): Kritische Ideengeschichte](#commentary-erste-philosophie-i-192324-kritische-ideengeschichte)
 - [First Part: Critical History of Ideas](#first-part-critical-history-of-ideas)
   - [First Section: From Plato's Idea of Philosophy to the Beginnings of Its Modern Realization in Descartes](#first-section-from-platos-idea-of-philosophy-to-the-beginnings-of-its-modern-realization-in-descartes)
   - [First Chapter: The Idea of Philosophy and Its Historical Provenance](#first-chapter-the-idea-of-philosophy-and-its-historical-provenance)

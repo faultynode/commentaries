@@ -8,7 +8,6 @@ title: 'What Is It to Be Constituted? Reality and Its Circumstances in Husserl''
 <!-- toc:start -->
 **Contents**
 
-- [What Is It to Be Constituted?](#what-is-it-to-be-constituted)
   - [Reality and Its Circumstances in Husserl's Ideas II](#reality-and-its-circumstances-in-husserls-ideas-ii)
   - [1. The senses of the word](#1-the-senses-of-the-word)
     - [1.1 A guiding clue and a lowest level](#11-a-guiding-clue-and-a-lowest-level)

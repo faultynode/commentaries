@@ -3,22 +3,21 @@
 <!-- toc:start -->
 **Contents**
 
-- [Husserl, Erste Philosophie (1923/24), Second Part: Theory of the Phenomenological Reduction](#husserl-erste-philosophie-192324-second-part-theory-of-the-phenomenological-reduction)
-  - [Section One: Preliminary Meditations on the Apodictic Beginning of Philosophy](#section-one-preliminary-meditations-on-the-apodictic-beginning-of-philosophy)
-    - [Chapter One: Introduction. The Motivation of the Beginning Philosopher in the Absolute Situation](#chapter-one-introduction-the-motivation-of-the-beginning-philosopher-in-the-absolute-situation)
-    - [Chapter Two: The Idea of Apodictic Evidence and the Problem of the Beginning](#chapter-two-the-idea-of-apodictic-evidence-and-the-problem-of-the-beginning)
-  - [Section Two: Critique of Mundane Experience. First Way to the Transcendental Reduction](#section-two-critique-of-mundane-experience-first-way-to-the-transcendental-reduction)
-    - [Chapter One: World-Perception and World-Belief](#chapter-one-world-perception-and-world-belief)
-    - [Chapter Two: Supplements and Clarifications following the "Objection from Madness"](#chapter-two-supplements-and-clarifications-following-the-objection-from-madness)
-    - [Chapter Three: Opening a Field of Transcendental Experience. Transcendental, Phenomenological, and Apodictic Reduction](#chapter-three-opening-a-field-of-transcendental-experience-transcendental-phenomenological-and-apodictic-reduction)
-  - [Section Three: On the Phenomenology of the Phenomenological Reduction. Opening a Second Way to the Transcendental Reduction](#section-three-on-the-phenomenology-of-the-phenomenological-reduction-opening-a-second-way-to-the-transcendental-reduction)
-    - [Chapter One: The Transcendental Time-Form of the Transcendental Life-Stream of Subjectivity](#chapter-one-the-transcendental-time-form-of-the-transcendental-life-stream-of-subjectivity)
-    - [Chapter Two: On the Theory of the Phenomenologist's Theoretical Attitude: Sense and Achievement of the Epoché](#chapter-two-on-the-theory-of-the-phenomenologists-theoretical-attitude-sense-and-achievement-of-the-epoché)
-    - [Chapter Three: The Conscious Activity of Natural Ego-Life and the Reduction to Pure Subjectivity](#chapter-three-the-conscious-activity-of-natural-ego-life-and-the-reduction-to-pure-subjectivity)
-  - [Section Four: Phenomenological Psychology, Transcendental Phenomenology, and Phenomenological Philosophy](#section-four-phenomenological-psychology-transcendental-phenomenology-and-phenomenological-philosophy)
-    - [Chapter One: Achievement and Problems of a Phenomenological-Psychological Reduction](#chapter-one-achievement-and-problems-of-a-phenomenological-psychological-reduction)
-    - [Chapter Two: Opening the Realm of Transcendental Experience on the Second Way](#chapter-two-opening-the-realm-of-transcendental-experience-on-the-second-way)
-    - [Chapter Three: The Philosophical Sense of the Transcendental Phenomenological Reduction](#chapter-three-the-philosophical-sense-of-the-transcendental-phenomenological-reduction)
+- [Section One: Preliminary Meditations on the Apodictic Beginning of Philosophy](#section-one-preliminary-meditations-on-the-apodictic-beginning-of-philosophy)
+  - [Chapter One: Introduction. The Motivation of the Beginning Philosopher in the Absolute Situation](#chapter-one-introduction-the-motivation-of-the-beginning-philosopher-in-the-absolute-situation)
+  - [Chapter Two: The Idea of Apodictic Evidence and the Problem of the Beginning](#chapter-two-the-idea-of-apodictic-evidence-and-the-problem-of-the-beginning)
+- [Section Two: Critique of Mundane Experience. First Way to the Transcendental Reduction](#section-two-critique-of-mundane-experience-first-way-to-the-transcendental-reduction)
+  - [Chapter One: World-Perception and World-Belief](#chapter-one-world-perception-and-world-belief)
+  - [Chapter Two: Supplements and Clarifications following the "Objection from Madness"](#chapter-two-supplements-and-clarifications-following-the-objection-from-madness)
+  - [Chapter Three: Opening a Field of Transcendental Experience. Transcendental, Phenomenological, and Apodictic Reduction](#chapter-three-opening-a-field-of-transcendental-experience-transcendental-phenomenological-and-apodictic-reduction)
+- [Section Three: On the Phenomenology of the Phenomenological Reduction. Opening a Second Way to the Transcendental Reduction](#section-three-on-the-phenomenology-of-the-phenomenological-reduction-opening-a-second-way-to-the-transcendental-reduction)
+  - [Chapter One: The Transcendental Time-Form of the Transcendental Life-Stream of Subjectivity](#chapter-one-the-transcendental-time-form-of-the-transcendental-life-stream-of-subjectivity)
+  - [Chapter Two: On the Theory of the Phenomenologist's Theoretical Attitude: Sense and Achievement of the Epoché](#chapter-two-on-the-theory-of-the-phenomenologists-theoretical-attitude-sense-and-achievement-of-the-epoché)
+  - [Chapter Three: The Conscious Activity of Natural Ego-Life and the Reduction to Pure Subjectivity](#chapter-three-the-conscious-activity-of-natural-ego-life-and-the-reduction-to-pure-subjectivity)
+- [Section Four: Phenomenological Psychology, Transcendental Phenomenology, and Phenomenological Philosophy](#section-four-phenomenological-psychology-transcendental-phenomenology-and-phenomenological-philosophy)
+  - [Chapter One: Achievement and Problems of a Phenomenological-Psychological Reduction](#chapter-one-achievement-and-problems-of-a-phenomenological-psychological-reduction)
+  - [Chapter Two: Opening the Realm of Transcendental Experience on the Second Way](#chapter-two-opening-the-realm-of-transcendental-experience-on-the-second-way)
+  - [Chapter Three: The Philosophical Sense of the Transcendental Phenomenological Reduction](#chapter-three-the-philosophical-sense-of-the-transcendental-phenomenological-reduction)
 <!-- toc:end -->
 
 The source is Hua VIII, ed. Rudolf Boehm, 1959. The division into Sections and Chapters and the lecture titles are the editor's; they are reproduced here in translation. Retained terms: epoché, ego cogito, ego, and Descartes' Latin. Evidenz is rendered "evidence" in Husserl's sense of self-giving insight, never "proof"; Stellungnahme is "position-taking"; Einfühlung is "empathy"; Vergegenwärtigung is "presentification".

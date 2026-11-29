@@ -9,7 +9,6 @@ wordpress_id: 408
 <!-- toc:start -->
 **Contents**
 
-- [Logical Investigations, Investigation VI: Elements of a Phenomenological Elucidation of Knowledge](#logical-investigations-investigation-vi-elements-of-a-phenomenological-elucidation-of-knowledge)
   - [Introduction](#introduction)
 - [First Section: The Objectifying Intentions and Their Fulfilments. Knowledge as a Synthesis of Fulfilment, and Its Degrees](#first-section-the-objectifying-intentions-and-their-fulfilments-knowledge-as-a-synthesis-of-fulfilment-and-its-degrees)
   - [Chapter One: Meaning-Intention and Meaning-Fulfilment](#chapter-one-meaning-intention-and-meaning-fulfilment)

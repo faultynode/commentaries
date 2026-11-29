@@ -9,7 +9,6 @@ wordpress_id: 409
 <!-- toc:start -->
 **Contents**
 
-- [Commentary on Vorlesungen über Ethik und Wertlehre 1908–1914 (Husserliana XXVIII), pp. 3–162](#commentary-on-vorlesungen-über-ethik-und-wertlehre-19081914-husserliana-xxviii-pp-3162)
   - [I. Section. The Parallelism between Logic and Ethics](#i-section-the-parallelism-between-logic-and-ethics)
     - [§ 1\. Logic as Art-of-Method and Pure Logic](#-1-logic-as-art-of-method-and-pure-logic)
     - [§ 2\. The Opposition between Ethical Empiricism and Absolutism](#-2-the-opposition-between-ethical-empiricism-and-absolutism)

@@ -9,20 +9,19 @@ wordpress_id: 207
 <!-- toc:start -->
 **Contents**
 
-- [Fichte's The Science of Knowing (1804 Lectures on the Wissenschaftslehre)](#fichtes-the-science-of-knowing-1804-lectures-on-the-wissenschaftslehre)
-  - [First Lecture](#first-lecture)
-  - [Second Lecture](#second-lecture)
-  - [Third Lecture](#third-lecture)
-  - [Fourth Lecture](#fourth-lecture)
-  - [Fifth Lecture](#fifth-lecture)
-  - [Sixth Lecture](#sixth-lecture)
-  - [Seventh Lecture](#seventh-lecture)
-  - [Eighth Lecture](#eighth-lecture)
-  - [Ninth Lecture](#ninth-lecture)
-  - [Tenth Lecture](#tenth-lecture)
-  - [Eleventh Lecture](#eleventh-lecture)
-  - [Twelfth Lecture](#twelfth-lecture)
-  - [Thirteenth Lecture](#thirteenth-lecture)
+- [First Lecture](#first-lecture)
+- [Second Lecture](#second-lecture)
+- [Third Lecture](#third-lecture)
+- [Fourth Lecture](#fourth-lecture)
+- [Fifth Lecture](#fifth-lecture)
+- [Sixth Lecture](#sixth-lecture)
+- [Seventh Lecture](#seventh-lecture)
+- [Eighth Lecture](#eighth-lecture)
+- [Ninth Lecture](#ninth-lecture)
+- [Tenth Lecture](#tenth-lecture)
+- [Eleventh Lecture](#eleventh-lecture)
+- [Twelfth Lecture](#twelfth-lecture)
+- [Thirteenth Lecture](#thirteenth-lecture)
 <!-- toc:end -->
 
 ## First Lecture

@@ -66,12 +66,15 @@ def headings(lines, start):
 
 
 def build_toc(entries):
+    if entries and entries[0][0] == 1:
+        entries = entries[1:]  # the document title is not listed
     items = [e for e in entries if MIN_LEVEL <= e[0] <= MAX_LEVEL]
     if not items:
         return None
+    base = min(e[0] for e in items)
     lines = [START, f"**{TITLE}**", ""]
     for level, text, anchor in items:
-        lines.append(f"{'  ' * (level - MIN_LEVEL)}- [{text}](#{anchor})")
+        lines.append(f"{'  ' * (level - base)}- [{text}](#{anchor})")
     lines.append(END)
     return "\n".join(lines)
 

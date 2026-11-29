@@ -8,7 +8,6 @@ title: 'What Transcendence Surpasses: Husserl and Heidegger, 1907–1936'
 <!-- toc:start -->
 **Contents**
 
-- [What Transcendence Surpasses](#what-transcendence-surpasses)
   - [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
   - [1. The transcendent as what is not really contained: Husserl, 1907–1913](#1-the-transcendent-as-what-is-not-really-contained-husserl-19071913)
   - [2. The first transcendent displaced: Husserl, 1920–1936](#2-the-first-transcendent-displaced-husserl-19201936)

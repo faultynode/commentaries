@@ -3,13 +3,12 @@
 <!-- toc:start -->
 **Contents**
 
-- [Freud, Massenpsychologie und Ich-Analyse (1921): A Commentary](#freud-massenpsychologie-und-ich-analyse-1921-a-commentary)
-  - [I. Introduction](#i-introduction)
-  - [II. Le Bon's Description of the Mass Mind](#ii-le-bons-description-of-the-mass-mind)
-  - [III. Other Assessments of Collective Mental Life](#iii-other-assessments-of-collective-mental-life)
-  - [IV. Suggestion and Libido](#iv-suggestion-and-libido)
-  - [V. Two Artificial Masses: Church and Army](#v-two-artificial-masses-church-and-army)
-  - [VI. Further Problems and Lines of Work](#vi-further-problems-and-lines-of-work)
+- [I. Introduction](#i-introduction)
+- [II. Le Bon's Description of the Mass Mind](#ii-le-bons-description-of-the-mass-mind)
+- [III. Other Assessments of Collective Mental Life](#iii-other-assessments-of-collective-mental-life)
+- [IV. Suggestion and Libido](#iv-suggestion-and-libido)
+- [V. Two Artificial Masses: Church and Army](#v-two-artificial-masses-church-and-army)
+- [VI. Further Problems and Lines of Work](#vi-further-problems-and-lines-of-work)
 <!-- toc:end -->
 
 Citations give the page of *Gesammelte Werke* XIII (London: Imago, 1940), in parentheses. Freud quotes Le Bon from Rudolf Eisler's German translation (2nd ed., 1912); those quotations are cited by their GW page, not by Eisler's. Quotations from Freud are given in German and followed by an English rendering. *Masse* is rendered "mass" throughout: Strachey's "group" follows McDougall and hides the continuity with Le Bon's *foule*, and Freud uses one word for a street crowd, a church, an army, and a nation. *Massenseele* is "mass mind," *Gefühlsbindung* "emotional tie," *Führer* "leader," *Ich* "ego," *Ichideal* "ego ideal," *zielgehemmt* "aim-inhibited"; Libido is kept.

@@ -3,8 +3,7 @@
 <!-- toc:start -->
 **Contents**
 
-- [Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)](#commentary-on-husserl-zur-phänomenologie-der-intersubjektivität-erster-teil-19051920-husserliana-xiii)
-  - [Editor's Introduction (Iso Kern)](#editors-introduction-iso-kern)
+- [Editor's Introduction (Iso Kern)](#editors-introduction-iso-kern)
 <!-- toc:end -->
 
 ## Editor's Introduction (Iso Kern)

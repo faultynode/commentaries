@@ -3,12 +3,11 @@
 <!-- toc:start -->
 **Contents**
 
-- [Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz (GA 26): A Commentary](#heidegger-metaphysische-anfangsgründe-der-logik-im-ausgang-von-leibniz-ga-26-a-commentary)
-  - [Metaphysical Foundations of Logic](#metaphysical-foundations-of-logic)
-    - [Preliminary Remark](#preliminary-remark)
-    - [First Main Part: Destruction of Leibniz's Doctrine of Judgment with Respect to the Metaphysical Basic Problems](#first-main-part-destruction-of-leibnizs-doctrine-of-judgment-with-respect-to-the-metaphysical-basic-problems)
-    - [Second Main Part: The Metaphysics of the Principle of Reason as the Basic Problem of Logic](#second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem-of-logic)
-    - [Appendix: Distance and Nearness](#appendix-distance-and-nearness)
+- [Metaphysical Foundations of Logic](#metaphysical-foundations-of-logic)
+  - [Preliminary Remark](#preliminary-remark)
+  - [First Main Part: Destruction of Leibniz's Doctrine of Judgment with Respect to the Metaphysical Basic Problems](#first-main-part-destruction-of-leibnizs-doctrine-of-judgment-with-respect-to-the-metaphysical-basic-problems)
+  - [Second Main Part: The Metaphysics of the Principle of Reason as the Basic Problem of Logic](#second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem-of-logic)
+  - [Appendix: Distance and Nearness](#appendix-distance-and-nearness)
 <!-- toc:end -->
 
 Source: Martin Heidegger, *Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz*, Marburg lecture course, summer semester 1928, ed. Klaus Held, Gesamtausgabe vol. 26 (Frankfurt am Main: Klostermann, 1978). The commentary covers the main part of the course, from the Preliminary Remark (p. 33) through the appendix "Distance and Nearness" (p. 286); the Introduction (pp. 1–32) and the editor's afterword are outside its range. References are to the printed GA 26 pagination. English renderings of Heidegger's German and of the Latin he quotes are the commentator's own.

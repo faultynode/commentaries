@@ -8,7 +8,6 @@ title: 'Who Performs the Reduction? Husserl and Heidegger, 1907–1936'
 <!-- toc:start -->
 **Contents**
 
-- [Who Performs the Reduction?](#who-performs-the-reduction)
   - [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
   - [1. The exclusion of the transcendent and what remains: Husserl, 1907–1913](#1-the-exclusion-of-the-transcendent-and-what-remains-husserl-19071913)
   - [2. The one who brackets: Husserl, 1923–1936](#2-the-one-who-brackets-husserl-19231936)

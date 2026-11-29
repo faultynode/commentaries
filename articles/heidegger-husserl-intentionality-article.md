@@ -8,7 +8,6 @@ title: 'Intentionality Objectivated: Heidegger''s Terminological Inheritance, 19
 <!-- toc:start -->
 **Contents**
 
-- [Intentionality Objectivated](#intentionality-objectivated)
   - [Heidegger's Terminological Inheritance, 1921–1927](#heideggers-terminological-inheritance-19211927)
   - ["Intentionality objectivated"](#intentionality-objectivated-1)
   - [The paratextual ledger](#the-paratextual-ledger)

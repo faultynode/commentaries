@@ -9,7 +9,6 @@ wordpress_id: 411
 <!-- toc:start -->
 **Contents**
 
-- [Hua 33 \- Die Bernauer Manuskripte über das Zeitbewußtsein (1917/18)](#hua-33---die-bernauer-manuskripte-über-das-zeitbewußtsein-191718)
 - [Editors' Introduction](#editors-introduction)
   - [I](#i)
   - [II](#ii)

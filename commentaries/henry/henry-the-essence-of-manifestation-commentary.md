@@ -7,7 +7,6 @@ wordpress_id: 442
 <!-- toc:start -->
 **Contents**
 
-- [Michel Henry, L'essence de la manifestation](#michel-henry-lessence-de-la-manifestation)
 - [Introduction. The problem of the being of the ego and the fundamental presuppositions of ontology](#introduction-the-problem-of-the-being-of-the-ego-and-the-fundamental-presuppositions-of-ontology)
   - [§ 1\. The idea of an apodictic evidence as privileged pathway of access to the being of the ego](#-1-the-idea-of-an-apodictic-evidence-as-privileged-pathway-of-access-to-the-being-of-the-ego)
   - [§ 2\. The necessity of the prior edification of a universal phenomenological ontology](#-2-the-necessity-of-the-prior-edification-of-a-universal-phenomenological-ontology)

@@ -9,7 +9,6 @@ wordpress_id: 403
 <!-- toc:start -->
 **Contents**
 
-- [Die Grundprobleme der Phänomenologie (GA 24\)](#die-grundprobleme-der-phänomenologie-ga-24)
 - [Introduction](#introduction)
   - [§ 1\. Exposition and General Articulation of the Theme](#-1-exposition-and-general-articulation-of-the-theme)
   - [§ 2\. The Concept of Philosophy. Philosophy and Worldview](#-2-the-concept-of-philosophy-philosophy-and-worldview)

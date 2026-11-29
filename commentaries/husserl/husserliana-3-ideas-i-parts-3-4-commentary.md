@@ -9,7 +9,6 @@ wordpress_id: 410
 <!-- toc:start -->
 **Contents**
 
-- [Third Part: Concerning the Methodology and Problematic of Pure Phenomenology](#third-part-concerning-the-methodology-and-problematic-of-pure-phenomenology)
   - [First Chapter: Methodological Preliminary Considerations](#first-chapter-methodological-preliminary-considerations)
     - [§ 63\. The Particular Significance of Methodological Considerations for Phenomenology](#-63-the-particular-significance-of-methodological-considerations-for-phenomenology)
     - [§ 64\. The Self-Switching-Off of the Phenomenologist](#-64-the-self-switching-off-of-the-phenomenologist)
