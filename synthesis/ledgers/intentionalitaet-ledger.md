@@ -3462,6 +3462,7 @@
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 9 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 7 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 5 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 4 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 1 term hit, no record

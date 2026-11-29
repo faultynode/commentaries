@@ -3361,7 +3361,7 @@
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 20 term hits, no record
 - `heidegger-being-and-time-commentary` - 13 term hits, no record
 - `kern-husserl-and-kant-commentary` - 11 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 9 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 10 term hits, no record
 - `picht-de-anima-commentary` - 9 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 6 term hits, no record
 - `fichte-science-of-knowing-commentary` - 5 term hits, no record

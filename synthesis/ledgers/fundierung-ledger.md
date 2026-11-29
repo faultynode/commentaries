@@ -1736,6 +1736,7 @@
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 558 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 418 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 351 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 312 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 263 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 226 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 226 term hits, no record
@@ -1757,7 +1758,6 @@
 - `franck-chair-et-corps-commentary` - 101 term hits, no record
 - `husserl-natur-und-geist-commentary` - 101 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 99 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 94 term hits, no record
 - `husserl-krisis-commentary` - 90 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 81 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 77 term hits, no record
