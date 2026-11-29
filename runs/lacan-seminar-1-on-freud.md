@@ -42,10 +42,13 @@ Range of R: whole seminar, session by session. Output: outputs/lacan-seminar-1-o
 
 ## Progress
 
-Completed: sessions of 18 November 1953 to 27 January 1954 (Commentary R ll. 9-657).
+Completed: sessions of 18 November 1953 to 10 February 1954 (Commentary R ll. 9-1041).
 Rechecked 2026-11-29 against sources/freud/ (all 33 page citations confirmed); 20 January revised
 from Freud's *Studien* chapter (SA Erg. 49-97, fetched to scratchpad, not yet in sources).
-Next: session of 3 February 1954 (Commentary R l. 659).
+Next: session of 17 February 1954 (Commentary R l. 1043).
+To verify when retrieved: Zur Dynamik der Übertragung (3 Feb: the pathogenic-complex passage, the church/farm footnote,
+"Bezwingung der Übertragungsphänomene", "in absentia oder in effigie"); Die Verneinung (10 Feb: Hyppolite's German
+quotations, esp. Ersatz/Nachfolge); Psychopathologie des Alltagslebens I (3 Feb: Signorelli).
 
 ## Pair-specific notes
 
@@ -108,4 +111,8 @@ Next: session of 3 February 1954 (Commentary R l. 659).
 - SA I 427 (Lecture XXVIII): transference overcome by showing feelings do not stem from the present situation but repeat; repetition turned into remembering.
 - SA I 516 (Lecture XXXI): strengthen the ego "so daß es sich neue Stücke des Es aneignen kann. Wo Es war, soll Ich werden ... Trockenlegung der Zuydersee".
 - SA VIII 156-158, 162-163 (Wolf Man IV): primal scene at "n + 1½ Jahren", summer, five o'clock; "Aktivierung dieser Szene (ich vermeide absichtlich das Wort: Erinnerung)"; "wirkt nachträglich" [acts deferredly].
+- SA VIII 194, 199-200 (Wolf Man VII): "Eine Verdrängung ist etwas anderes als eine Verwerfung" (194), in context of contradictory currents left side by side, separated "durch eine Verdrängungsstufe" [by a stage of repression]; "Er verwarf sie ... die nächste Bedeutung dieses Ausdrucks, daß er von ihr nichts wissen wollte im Sinne der Verdrängung. Damit war eigentlich kein Urteil über ihre Existenz gefällt, aber es war so gut, als ob sie nicht existierte" (199), not definitive, later "die Kastration als Tatsache anerkannt" [acknowledged castration as a fact]; the severed-finger hallucination, and Freud's reading that it marks the step to acknowledging castration (199-200).
+- SA II 491-492, 496 n., 559, 315 (Traumdeutung): uncertain elements call for interpretation "nicht minder" [no less]; the "Kanal" dream (note 132; scepticism behind admiration; resistance common ground); succession/simultaneity sentence opens VII E (headed "D" online), not VII; dream cannot express "Entweder–Oder".
+- SA III 289, 315 (Ich und Es): word-presentations; "Verschlungenheit des Stoffes" [entanglement of the material].
+- Massenpsychologie IV on Bernheim (GW XIII 96-97 per Commentary P; SA IX ch. IV starts p. 83 in the online text): checked against Commentary P only.
 - Correction recorded: "Ampère's little man" is Freud's own phrase (SA I 294), not Mannoni's.
