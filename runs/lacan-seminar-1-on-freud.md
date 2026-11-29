@@ -42,10 +42,10 @@ Range of R: whole seminar, session by session. Output: outputs/lacan-seminar-1-o
 
 ## Progress
 
-Completed: sessions of 18 November 1953, 13 January 1954, 20 January 1954 (Commentary R ll. 9-413).
-Next: session of 27 January 1954 (Commentary R l. 415). Its P-loci include Traumdeutung VII A,
-SA II 494-495 (doubt as a derivative of the censorship; "whatever interrupts the progress of the work
-is a resistance" and its 1925 footnote), already retrieved.
+Completed: sessions of 18 November 1953 to 27 January 1954 (Commentary R ll. 9-657).
+Rechecked 2026-11-29 against sources/freud/ (all 33 page citations confirmed); 20 January revised
+from Freud's *Studien* chapter (SA Erg. 49-97, fetched to scratchpad, not yet in sources).
+Next: session of 3 February 1954 (Commentary R l. 659).
 
 ## Pair-specific notes
 
@@ -104,4 +104,8 @@ is a resistance" and its 1925 footnote), already retrieved.
 - SA III 284, 286-287, 292, 294, 319, 322 (Das Ich und das Es: resistance = force of repression; ego as "zusammenhängende Organisation" [coherent organization]; resistance "von seinem Ich ausgeht" [proceeds from his ego], unconscious part of the ego behaves like the repressed; "wie die Keimscheibe dem Ei aufsitzt" [as the germinal disc sits on the egg]; "körperliches" ego, projection of a surface, rider; super-ego "Herkunft aus Gehörtem" [origin from things heard]; "Eroberung des Es" [conquest of the id] and the ego's three servitudes).
 - SA VIII 169, 177 (Wolf Man V: scenes "erraten – konstruiert" [guessed, constructed]; "Träumen ist ja auch ein Erinnern" [dreaming is also a kind of remembering]; memories distorted like screen memories; non liquet on the reality value of the primal scene).
 - SA Erg. 375-376, 379, 388, 392 (Endliche und unendliche Analyse: Ichveränderung [alteration of the ego]; Anna Freud's book welcomed; resistance against uncovering resistances, ego leaves the contract; recognition of reality, the "impossible" professions; resistance whether as transference or not).
+- SA Erg. 58, 62-65, 72, 75, 81-85 ("Zur Psychotherapie der Hysterie", 1895): ego "mit der Abwehr beschäftigt" [occupied with defence] (58); "psychische Kraft" [psychical force] overcome by the physician's work, same force as at symptom formation (62); defence "wie von selbst" [as of itself], ideas "bereits im Ich vereinigt" [already united in the ego], Abstoßung/Ausstoßung/Verdrängung (63); pressure technique, "versichere", "verpflichte" [assure, oblige] (64); "Kniff, das abwehrlustige Ich ... zu überrumpeln" [trick to surprise the defence-eager ego] (72); "welche Dinge man dem Kranken aufzudrängen hat", "das Geheimnis errate und es dem Kranken ins Gesicht zusage" [which things to press on the patient; guess the secret and tell it to his face] (75); archive, fascicles, "Deckblatt", "Aktenbündel" (81); concentric layers of resistance growing toward the nucleus (82); infiltrate, outer layers pass into the normal ego, similes incompatible (83-84); "radialer Richtung", "logischen Fadens" (85).
+- SA I 427 (Lecture XXVIII): transference overcome by showing feelings do not stem from the present situation but repeat; repetition turned into remembering.
+- SA I 516 (Lecture XXXI): strengthen the ego "so daß es sich neue Stücke des Es aneignen kann. Wo Es war, soll Ich werden ... Trockenlegung der Zuydersee".
+- SA VIII 156-158, 162-163 (Wolf Man IV): primal scene at "n + 1½ Jahren", summer, five o'clock; "Aktivierung dieser Szene (ich vermeide absichtlich das Wort: Erinnerung)"; "wirkt nachträglich" [acts deferredly].
 - Correction recorded: "Ampère's little man" is Freud's own phrase (SA I 294), not Mannoni's.
