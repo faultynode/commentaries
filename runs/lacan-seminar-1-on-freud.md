@@ -42,10 +42,10 @@ Range of R: whole seminar, session by session. Output: outputs/lacan-seminar-1-o
 
 ## Progress
 
-Completed: sessions of 18 November 1953 to 7 April 1954 (Commentary R ll. 9-2079).
+Completed: sessions of 18 November 1953 to 5 May 1954 (Commentary R ll. 9-2175).
 Rechecked 2026-11-29 against sources/freud/ (all 33 page citations confirmed); 20 January revised
 from Freud's *Studien* chapter (SA Erg. 49-97, fetched to scratchpad, not yet in sources).
-Next: session of 5 May 1954 (Commentary R l. 2081).
+Next: session of 12 May 1954 (Commentary R l. 2177).
 To verify when retrieved: Zur Dynamik der Übertragung (3 Feb: the pathogenic-complex passage, the church/farm footnote,
 "Bezwingung der Übertragungsphänomene", "in absentia oder in effigie"); Die Verneinung (10 Feb: Hyppolite's German
 quotations, esp. Ersatz/Nachfolge); Psychopathologie des Alltagslebens I (3 Feb: Signorelli).
