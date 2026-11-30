@@ -1,0 +1,18 @@
+# Key passages: Lacan, *Le Séminaire, Livre III: Les psychoses* (1955–1956)
+
+Commentary: commentaries/lacan/lacan-seminar-3-the-psychoses-commentary.md
+Source: no file in faultynode/sources. The drafting run (2026-11-30) worked from a user-supplied scan of the Seuil edition (texte établi par Jacques-Alain Miller, 1981; D.L. 3e trim. 1981), 363 PDF pages, no text layer; OCR by Tesseract (fra) in the session. Pages cited are the printed page numbers of that edition (PDF page = printed page − 4).
+Close readings: none yet.
+
+## Conventions
+
+- **Unit.** Chapter, then Miller's numbered section (0 = the chapter's opening before section 1), then the paragraph's ordinal under that heading. "I 3.6" is the sixth paragraph under Section 3 of chapter I.
+- **Scope.** Rows are nominated during the drafting run, chapter by chapter.
+
+| # | citation | unit | opening (English) | criterion | reason | status |
+|---|---|---|---|---|---|---|
+| 1 | ch. I, p. 14 | I 1.15 | "what is false is to imagine that the meaning at issue is what is understood" | b, c | meaning separated from understanding against the psychiatric common sense and Jaspers; the session's thesis | nominated |
+| 2 | ch. I, p. 17 | I 1.28 | "in the symbolic order every element counts as opposed to another" | a | differential definition of the symbolic against the continuity of the imaginary and real; the year's criterion | nominated |
+| 3 | ch. I, p. 20 | I 3.2 | "the unconscious is a language… the psychotic subject does not know the language he speaks" | a, b | the formula in near-final form, with recognition displacing consciousness | nominated |
+| 4 | ch. I, p. 21 | I 3.5–3.6 | "a primordial *Bejahung*… *Verwerfung*" | a, d | *Bejahung* and *Verwerfung* enter as concepts from Hyppolite's *Verneinung* and the Wolf Man's *verwarf*; the rendering is fixed only in ch. XXV | nominated |
+| 5 | ch. I, p. 21 | I 3.8 | "everything refused in the symbolic order… reappears in the real" | b | the year's first axiom; every later account of the psychotic phenomenon depends on it | nominated |
