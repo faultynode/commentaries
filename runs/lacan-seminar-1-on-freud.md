@@ -7,12 +7,18 @@ Commentary P (read text): none for most loci. The two Freud commentaries in this
   commentaries/freud/freud-das-unbewusste-commentary.md (1915) and
   commentaries/freud/freud-gw-13-massenpsychologie-und-ich-analyse-commentary.md (1921),
   cover texts Seminar I touches only in passing. Use them where Lacan's reading reaches them.
-Source R: NOT in the corpus. No French text of *Le Séminaire, livre I* (Seuil 1975, ed. J.-A. Miller)
-  and no English (Forrester, 1988) is in faultynode/sources. Commentary R is a close paraphrase of a
-  session-by-session text (its own note: the November and December 1953 sessions are reconstructed
-  from notes, not stenotypy). R is therefore cited by session date and by Commentary R line
-  ("R 20.1.54, l. 289"). Every claim about what Lacan said rests on Commentary R alone, and is marked
-  so where it matters.
+Source R: since 2026-11-30, the Staferla French transcript of the seminar (*Les écrits techniques de Freud*,
+  1953-1954), uploaded by the user as a PDF; cited "S1 p. n" by PDF page. Held in the session scratchpad only,
+  NOT committed to faultynode/sources. Square brackets in it are editors' additions; it appends German texts
+  of Freud to several sessions (Dynamik, S1 pp. 50-53, 55; Narzissmus, S1 pp. 132-141; the Traumdeutung
+  sentence, p. 45; Hyppolite's Verneinung German, p. 61) and Augustine's *De Magistro* (pp. 260ff.). Nov-Dec 1953
+  are from auditors' notes; 17 March's stenotypy is "lacunaire" (p. 112). Commentary R is still cited by its own
+  session date and line for paraphrase; attributions to Lacan are checked against S1.
+  Session mapping (transcript date <- Commentary R date): 17 Mar <- R 17 Mar + R 24 Mar ll. 3-33;
+  24 Mar <- R 24 Mar rest; 19 May <- R 19 May + R 26 May (Wo Es war, censorship, Quranic patient);
+  26 May <- R 26 May summary + R 2 Jun (Granoff on Balint); 2 Jun <- R 9 Jun; 9 Jun <- R 16 Jun;
+  16 Jun <- R 23 Jun; 23 Jun <- R 30 Jun (Beirnaert, Augustine); 30 Jun <- R 30 Jun rest + R 7 Jul ll. 81-105
+  (polyhedron, three passions, next year); 7 Jul <- R 7 Jul rest. 7 July is the last session (S1 p. 281).
 Source P: Freud's German, read on Projekt Gutenberg-DE (projekt-gutenberg.org/authors/sigmund-freud/),
   which reproduces S. Fischer editions with inline page markers. Publisher and year (Traumdeutung 1972,
   Das Ich und das Es 1975) match the Studienausgabe (SA), so pages are cited as SA volume and page:
@@ -39,13 +45,12 @@ Range of R: whole seminar, session by session. Output: outputs/lacan-seminar-1-o
 Completed: all sessions in Commentary R, 18 November 1953 to 7 July 1954 (Commentary R ll. 9-2987).
 Rechecked 2026-11-29 against sources/freud/ (all 33 page citations confirmed); 20 January revised
 from Freud's *Studien* chapter (SA Erg. 49-97, fetched to scratchpad, not yet in sources).
-Run complete for the sessions Commentary R contains. Commentary R's paraphrase of 7 July has Lacan announce
-one more session; that session is not in Commentary R. Several sessions in Commentary R are partly the companion's
-own bracketed summaries (marked in the output where they occur: 24 Mar, 7 Apr, 5 May, 12 May, 19 May, 26 May,
-2 Jun, 9 Jun, 23 Jun, 30 Jun, 7 Jul).
-To verify when retrieved: Zur Dynamik der Übertragung (3 Feb: the pathogenic-complex passage, the church/farm footnote,
-"Bezwingung der Übertragungsphänomene", "in absentia oder in effigie"); Die Verneinung (10 Feb: Hyppolite's German
-quotations, esp. Ersatz/Nachfolge); Psychopathologie des Alltagslebens I (3 Feb: Signorelli).
+Rechecked 2026-11-30 against the S1 transcript: attributions to Lacan verified verbatim where quoted;
+32 corrections made; sessions re-dated to the transcript (mapping under Source R); all 154 units kept.
+Companion summaries not found in the transcript are marked (7 Apr, 5 May, 12 May, 19 May, 23 Jun).
+Dynamik passages now verified from the German appended to S1 (pp. 50-55). Still unverified: Die Verneinung
+beyond Hyppolite's quoted German (p. 61); Psychopathologie I (Signorelli); Freud citing the Rosetta Stone
+(Lacan's claim, S1 p. 245).
 
 ## Pair-specific notes
 
@@ -80,6 +85,15 @@ quotations, esp. Ersatz/Nachfolge); Psychopathologie des Alltagslebens I (3 Feb:
    The Standard Edition had only begun (1953); Lacan reads the PUF French and the Collected Papers.
    The Fliess letters and the *Entwurf* appeared in 1950 (*Aus den Anfängen*). Later Freud scholarship is
    retrospective.
+8. **Check the companion against S1 (corrections of 2026-11-30).** Commentary R misattributes or
+   mis-dates in places: (a) on screen memories (13 Jan) Lacan follows Erinnern ("alles Wesentliche"),
+   he does not invert it; (b) Freud uses *Ichideal* and *Idealich* interchangeably in one paragraph of
+   Narzissmus (19x / 2x, S1 p. 135), so no Lacanian distinction can be read back into Freud's wording;
+   (c) the Ergänzung says topical and temporal regression "müssen nicht immer zusammenfallen" (S1 p. 173);
+   (d) the schema Lacan mocks on 5 May is the 1933 Lecture XXXI drawing (SA I 516), not the 1923 one;
+   (e) "structured like a language" occurs nowhere in the transcript; (f) Lacan's "neue psychische Gestalt"
+   (p. 119) misquotes Freud's "neue psychische Aktion"; (g) the interior master as Ich-Ideal or Other
+   (23 Jun) is the companion's gloss.
 
 ### Glossary (fixed for this run)
 
