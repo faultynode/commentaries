@@ -1,5 +1,20 @@
 # Michel Henry, *Phénoménologie de la vie II: De la subjectivité* — A Commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [Foreword (Jean-Luc Marion)](#foreword-jean-luc-marion)
+- [I. The Critique of the Subject](#i-the-critique-of-the-subject)
+- [II. Philosophy and Subjectivity](#ii-philosophy-and-subjectivity)
+- [III. The Cogito and the Idea of Phenomenology](#iii-the-cogito-and-the-idea-of-phenomenology)
+- [IV. On the Ego of the Cogito](#iv-on-the-ego-of-the-cogito)
+- [V. Descartes' Cogito and the Idea of an Ideal Phenomenology](#v-descartes-cogito-and-the-idea-of-an-ideal-phenomenology)
+- [VI. Schopenhauer: A First Philosophy](#vi-schopenhauer-a-first-philosophy)
+- [VII. The Question of Repression in Schopenhauer](#vii-the-question-of-repression-in-schopenhauer)
+- [VIII. On Nietzsche's Saying: "We the Good… the Happy"](#viii-on-nietzsches-saying-we-the-good-the-happy)
+- [IX. Ricoeur and Freud: Between Psychoanalysis and Phenomenology](#ix-ricoeur-and-freud-between-psychoanalysis-and-phenomenology)
+<!-- toc:end -->
+
 Citations are to the pages of the PUF "Épiméthée" edition (2003). Quotations are given in Henry's French.
 
 Three misreadings beset these essays and are guarded against throughout. First, self-affection is not reflexive self-consciousness: it is not a consciousness *of* oneself, not introspection, not a doubling of the subject before itself, but the immediate undergoing of oneself that every reflection presupposes and cannot reach. Second, immanence is not solipsistic interiority or a private "inner space" set against an outer one; it names a mode of appearing (appearing without distance) and not a region of being. Third, Henry's "affect" is not an empirical emotion that psychology could catalogue; it is the phenomenological matter of appearing itself, the way life is given to itself. A fourth trap is specific to the polemical chapters: Henry's critique of Kant, Husserl, Heidegger and Freud is not a reproach that they missed some particular fact, but a single thesis applied to each — that they identify phenomenality with the distance of representation, ek-stasis or intentionality, and so cannot think the self-givenness on which that distance rests.

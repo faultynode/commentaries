@@ -11,6 +11,8 @@ A comparative pair (the reading text R takes up the read text P) needs an inheri
 - `runs/henry-on-hga3.md` - `henry-the-essence-of-manifestation-commentary` reads `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary`. Last completed unit: Appendix, §77, with closing paragraph (Section II complete with its closing paragraph; Appendix read by section; range complete; edition has no page numbers)
 - `runs/henry-on-hga5.md` - `henry-the-essence-of-manifestation-commentary` reads `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary`. Last completed unit: run complete (2026-10-08). Section I §§8-16 (113 units, closing paragraph); Section II §§17-21 (41 units: §17 13, §18 9, §19 6, §20 6, §21 7) and §28 ¶8, with the Section II clos…
 - `runs/henry-on-sz.md` - `henry-the-essence-of-manifestation-commentary` reads `heidegger-sein-und-zeit-commentary`. Last completed unit: Appendix, §77 ¶16 (last unit of the book) with the Appendix closing verdict and the closing paragraph for the whole run. The run is complete.
+- `runs/lacan-s2-on-freud.md` - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` reads `None`. Last completed unit: S2 XXIV.3, with the closing paragraph of "Final" and the closing paragraph for the whole seminar. Range complete (sessions I–XXIV).
+- `runs/lacan-seminar-1-on-freud.md` - `lacan-seminar-1-freuds-papers-on-technique-commentary` reads `None`. no Progress line
 - `runs/marion-rd-on-hua3.md` - `marion-reduction-et-donation-commentary` reads `husserliana-3-ideas-i-commentary`. Last completed unit: Les figures de la donation ¶6, with the closing verdict on the whole book (2026-10-20). Run complete: the range (Foreword through Les figures de la donation; index excluded) is d…
 - `runs/marion-rd-on-sz.md` - `marion-reduction-et-donation-commentary` reads `heidegger-sein-und-zeit-commentary`. Last completed unit: Les figures de la donation ¶6, with the closing verdict on the whole book (2026-11-24). Run complete: the range (Foreword through Les figures de la donation; index excluded) is d…
 
@@ -29,6 +31,7 @@ With no entry, a commentary's role (primary or reception) is unrecorded, so it c
 - [ ] `husserl-hua15-commentary`
 - [ ] `husserl-transzendentaler-idealismus-commentary`
 - [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary`
+- [ ] `lacan-seminar-3-the-psychoses-commentary`
 
 ## What the records name
 

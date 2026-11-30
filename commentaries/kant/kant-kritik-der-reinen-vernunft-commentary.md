@@ -6,6 +6,34 @@ wordpress_id: 415
 
 # ***Kritik der reinen Vernunft (pp. 1-190)***
 
+<!-- toc:start -->
+**Contents**
+
+- [Dedication](#dedication)
+- [Preface \[A\]](#preface-a)
+- [Preface to the Second Edition](#preface-to-the-second-edition)
+- [Introduction \[Edition A\]](#introduction-edition-a)
+  - [I. Idea of Transcendental Philosophy](#i-idea-of-transcendental-philosophy)
+- [Introduction \[Edition B\]](#introduction-edition-b)
+  - [I. On the Distinction between Pure and Empirical Cognition](#i-on-the-distinction-between-pure-and-empirical-cognition)
+  - [II. We Are in Possession of Certain a priori Cognitions, and Even the Common Understanding Is Never without Such](#ii-we-are-in-possession-of-certain-a-priori-cognitions-and-even-the-common-understanding-is-never-without-such)
+  - [III. Philosophy Needs a Science Which Determines the Possibility, the Principles, and the Extent of All Cognitions a priori](#iii-philosophy-needs-a-science-which-determines-the-possibility-the-principles-and-the-extent-of-all-cognitions-a-priori)
+  - [IV. On the Distinction between Analytic and Synthetic Judgments](#iv-on-the-distinction-between-analytic-and-synthetic-judgments)
+  - [V. In All Theoretical Sciences of Reason Synthetic a priori Judgments Are Contained as Principles](#v-in-all-theoretical-sciences-of-reason-synthetic-a-priori-judgments-are-contained-as-principles)
+  - [VI. The General Problem of Pure Reason](#vi-the-general-problem-of-pure-reason)
+  - [VII. Idea and Division of a Particular Science under the Name of a Critique of Pure Reason](#vii-idea-and-division-of-a-particular-science-under-the-name-of-a-critique-of-pure-reason)
+- [Introduction \[Edition A\]](#introduction-edition-a-1)
+  - [II. Division of Transcendental Philosophy](#ii-division-of-transcendental-philosophy)
+- [Transcendental Doctrine of Elements](#transcendental-doctrine-of-elements)
+- [First Part: The Transcendental Aesthetic](#first-part-the-transcendental-aesthetic)
+  - [§ 1](#-1)
+  - [First Section: On Space](#first-section-on-space)
+  - [Second Section: On Time](#second-section-on-time)
+- [Second Part: The Transcendental Logic](#second-part-the-transcendental-logic)
+  - [Introduction: Idea of a Transcendental Logic](#introduction-idea-of-a-transcendental-logic)
+  - [First Division: The Transcendental Analytic](#first-division-the-transcendental-analytic)
+<!-- toc:end -->
+
 *Based on the Meiner edition (Philosophische Bibliothek 505), edited by Jens Timmermann, which prints the A and B editions in parallel.* 
 
 ## **Dedication**

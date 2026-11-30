@@ -8,6 +8,14 @@ redirect_from:
 
 # **Didier Franck, *Heidegger and the Problem of Space* (1986)**
 
+<!-- toc:start -->
+**Contents**
+
+  - [Introduction](#introduction)
+- [Chapter I — The Question of Being](#chapter-i--the-question-of-being)
+- [Chapter II — Neutrality and Incarnation](#chapter-ii--neutrality-and-incarnation)
+<!-- toc:end -->
+
 ## **Introduction**
 
 Franck opens not with his own voice but with a citation from Heidegger's *Nietzsche* lectures, a passage about what "catastrophe" means in the work of great thinkers. The claim Heidegger makes there is counterintuitive and Franck wants its full force: the catastrophe of a great thinker does not lie in failure, in ceasing to advance, but precisely in *continuing* — in letting oneself be carried forward by the nearest, most immediate effect of one's own thought, which is never anything but a bad effect. What is ruinous is to press ever further ahead instead of holding back, remaining behind at the source, at the proper beginning. The history of Western philosophy, Heidegger suggests, will one day have to be appropriated from exactly this vantage point, and remarkable insights would follow from doing so.

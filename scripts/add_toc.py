@@ -2,7 +2,7 @@
 """Insert or refresh a table of contents in the close-reading files.
 
 Usage:
-    python scripts/add_toc.py                 # all outputs/*close-readings.md
+    python scripts/add_toc.py                 # every .md under articles/, commentaries/, outputs/
     python scripts/add_toc.py FILE [FILE...]  # specific files
     python scripts/add_toc.py --check         # exit 1 if any TOC is stale
 
@@ -17,8 +17,11 @@ from pathlib import Path
 
 START, END = "<!-- toc:start -->", "<!-- toc:end -->"
 TITLE = "Contents"
-MAX_LEVEL = 3  # include ## and ###
-DEFAULT_GLOB = "outputs/*close-readings.md"
+MIN_LEVEL = 1  # include #, ## and ###
+MAX_LEVEL = 3
+DEFAULT_DIRS = ("articles", "commentaries", "outputs")
+# Folder guides, not published texts.
+EXCLUDE_NAMES = {"CLAUDE.md", "README.md"}
 HEADING = re.compile(r"^(#{1,6})\s+(.+?)\s*#*\s*$")
 
 
@@ -63,12 +66,15 @@ def headings(lines, start):
 
 
 def build_toc(entries):
-    items = [e for e in entries if 2 <= e[0] <= MAX_LEVEL]
+    if entries and entries[0][0] == 1:
+        entries = entries[1:]  # the document title is not listed
+    items = [e for e in entries if MIN_LEVEL <= e[0] <= MAX_LEVEL]
     if not items:
         return None
+    base = min(e[0] for e in items)
     lines = [START, f"**{TITLE}**", ""]
     for level, text, anchor in items:
-        lines.append(f"{'  ' * (level - 2)}- [{text}](#{anchor})")
+        lines.append(f"{'  ' * (level - base)}- [{text}](#{anchor})")
     lines.append(END)
     return "\n".join(lines)
 
@@ -99,7 +105,10 @@ def main(argv):
     check = "--check" in argv
     files = [Path(a) for a in argv if not a.startswith("--")]
     if not files:
-        files = sorted(Path(".").glob(DEFAULT_GLOB))
+        files = sorted(
+            f for d in DEFAULT_DIRS for f in Path(d).rglob("*.md")
+            if f.name not in EXCLUDE_NAMES
+        )
     stale = 0
     for f in files:
         old = f.read_text(encoding="utf-8")

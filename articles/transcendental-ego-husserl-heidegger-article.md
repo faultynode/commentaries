@@ -5,6 +5,22 @@ title: 'An I Only by Equivocation: The Transcendental Ego in Husserl and What Be
 
 # An I Only by Equivocation
 
+<!-- toc:start -->
+**Contents**
+
+  - [The Transcendental Ego in Husserl and What Becomes of It in Heidegger](#the-transcendental-ego-in-husserl-and-what-becomes-of-it-in-heidegger)
+  - [1. The pole denied, found and emptied: Husserl, 1901–1913](#1-the-pole-denied-found-and-emptied-husserl-19011913)
+  - [2. The pole filled and the name withdrawn: Husserl, 1913–1936](#2-the-pole-filled-and-the-name-withdrawn-husserl-19131936)
+  - [3. The I as formal indication: Heidegger, 1925–1927](#3-the-i-as-formal-indication-heidegger-19251927)
+  - [4. Self-constancy and egoity: Heidegger, 1927–1929](#4-self-constancy-and-egoity-heidegger-19271929)
+  - [5. Office and form](#5-office-and-form)
+- [Sources and passages used](#sources-and-passages-used)
+  - [1. Passages used, by text](#1-passages-used-by-text)
+  - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+  - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+  - [4. Style-guide notes](#4-style-guide-notes)
+<!-- toc:end -->
+
 ## The Transcendental Ego in Husserl and What Becomes of It in Heidegger
 
 It is generally accepted that Heidegger replaces Husserl's transcendental ego with Dasein. On this view the ego is a subject without a world, reached by reflection and purified of everything human, and the analytic of Dasein begins by setting it aside in favour of a being whose basic constitution is being-in-the-world. The view has texts on its side. *Being and Time* says that the ideas of a "pure I" and of a "consciousness in general" pass over the facticity of Dasein (SZ 229), and that a bare subject without a world never "is" and is never given (SZ 116). In 1973 Heidegger still says that the *ego cogito* is an enclosed space without windows. Yet the view leaves three facts unexplained. In October 1927 Heidegger writes to Husserl that the two of them agree about transcendental constitution, and he asks only in what sense the "absolute ego" is the same as the factical I and in what sense it is not. In 1928 and 1929 he calls transcendence "the basic structure of subjectivity" and speaks, in his own name, of the "egoity" of Dasein and of its "metaphysical isolation". Husserl, for his part, writes in 1917 or 1918 that the I for which time is constituted "should properly not be called the I", and in 1936 that the ego of the *epoché* is called "I" only by equivocation.[^1]

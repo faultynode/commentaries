@@ -1469,17 +1469,19 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserliana-8-erste-philosophie-ii-commentary` - 393 term hits, no record
-- `husserl-hua15-commentary` - 289 term hits, no record
+- `husserliana-8-erste-philosophie-ii-commentary` - 409 term hits, no record
+- `husserl-hua15-commentary` - 306 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 153 term hits, no record
-- `marion-reduction-et-donation-commentary` - 124 term hits, no record
+- `marion-reduction-et-donation-commentary` - 132 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 115 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 102 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 88 term hits, no record
+- `husserl-transzendentaler-idealismus-commentary` - 90 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 40 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 36 term hits, no record
-- `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 36 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 38 term hits, no record
+- `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 37 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 21 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 21 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 17 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 12 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 9 term hits, no record
@@ -1497,7 +1499,6 @@
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 3 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 3 term hits, no record
 - `husserl-erfahrung-und-urteil-commentary` - 3 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 3 term hits, no record
 - `aristotle-de-anima-commentary` - 2 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 2 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 2 term hits, no record

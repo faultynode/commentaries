@@ -3445,7 +3445,7 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `henry-phenomenologie-de-la-vie-1-commentary` - 227 term hits, no record
+- `henry-phenomenologie-de-la-vie-1-commentary` - 229 term hits, no record
 - `husserl-hua15-commentary` - 186 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 121 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 116 term hits, no record
@@ -3461,7 +3461,9 @@
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 10 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 9 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 7 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 6 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 5 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 4 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 1 term hit, no record

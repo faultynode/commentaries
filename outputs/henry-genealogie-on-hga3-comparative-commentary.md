@@ -5,6 +5,13 @@ title: "Henry's Génealogie on Heidegger's Kantbuch: a comparative commentary"
 
 # Michel Henry, *Généalogie de la psychanalyse*, Chapters III and IV, read against Heidegger's *Kant und das Problem der Metaphysik* (GA 3)
 
+<!-- toc:start -->
+**Contents**
+
+- [Chapter III. The Insertion of the "Ego Cogito" into the "History of Western Metaphysics"](#chapter-iii-the-insertion-of-the-ego-cogito-into-the-history-of-western-metaphysics)
+- [Chapter IV. Empty Subjectivity and Lost Life: The Kantian Critique of the "Soul"](#chapter-iv-empty-subjectivity-and-lost-life-the-kantian-critique-of-the-soul)
+<!-- toc:end -->
+
 Written for: readers of the two existing commentaries who want to know what the *Généalogie* owes to, and does with, the Kantbuch.
 
 Henry is cited by paragraph of the chapter in Commentary R (R ¶7, 129) and by his printed page. Chapter IV is read from the converted text in the sources repo, whose running heads give the page (the last page marker before a passage). Chapter III is not converted; it is read from the page images of the scan in the sources repo's pdf-input (printed page = PDF index (0-based) plus 2). Commentary R's page numbers for Chapter IV are off by one at four places, and this commentary gives the corrected page: ¶1 (126, not 125), ¶8 (130, not 129), ¶24 (139, not 138) and the auto-affection sentence in ¶53 (157, not 156). The Kantbuch is cited by GA 3 section and page, read from the German running heads. Henry quotes Kant in the Tremesaygues and Pacaud translation (PUF 1963), by page and without A/B numbers. The Critique is now in the sources repo (the Cambridge translation of Guyer and Wood, whose text carries the A and B pagination, and the German of 1781 and 1787), and Henry's quotations are checked there; Kant is cited by A/B pages, as the Kantbuch does. Where a verification changed an earlier verdict, the unit says so.

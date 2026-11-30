@@ -6,6 +6,70 @@ wordpress_id: 201
 
 # Husserl, *Formal and Transcendental Logic* — Introduction and Part I: Paragraph-by-Paragraph Analysis
 
+<!-- toc:start -->
+**Contents**
+
+- [INTRODUCTION](#introduction)
+- [PREPARATORY CONSIDERATIONS](#preparatory-considerations)
+  - [§1. Point of Departure from the Meanings of the Word Logos: Speech, Thinking, What Is Thought](#1-point-of-departure-from-the-meanings-of-the-word-logos-speech-thinking-what-is-thought)
+  - [§2. The Ideality of the Linguistic. Exclusion of the Pertinent Problems](#2-the-ideality-of-the-linguistic-exclusion-of-the-pertinent-problems)
+  - [§3. Language as Expression of "Thinking." Thinking in the Broadest Sense as Sense-Constituting Experience](#3-language-as-expression-of-thinking-thinking-in-the-broadest-sense-as-sense-constituting-experience)
+  - [§4. The Problem of the Essential Delimitation of the "Thinking" Qualified for the Meaning-Function](#4-the-problem-of-the-essential-delimitation-of-the-thinking-qualified-for-the-meaning-function)
+  - [§5. Preliminary Delimitation of Logic as an A Priori Science-Theory](#5-preliminary-delimitation-of-logic-as-an-a-priori-science-theory)
+  - [§6. The Formal Character of Logic. Formal and Contingent A Priori](#6-the-formal-character-of-logic-formal-and-contingent-a-priori)
+  - [§7. The Normative and Practical Function of Logic](#7-the-normative-and-practical-function-of-logic)
+  - [§8. The Two-Sidedness of Logic; The Subjective and the Objective Direction of Its Thematic](#8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its-thematic)
+  - [§9. The Straightforward Thematic of the "Objective" or "Positive" Sciences. The Idea of Two-Sided Sciences](#9-the-straightforward-thematic-of-the-objective-or-positive-sciences-the-idea-of-two-sided-sciences)
+  - [§10. Historical Psychology and the Subjectively Directed Thematic of the Sciences](#10-historical-psychology-and-the-subjectively-directed-thematic-of-the-sciences)
+  - [§11. The Thematic Tendencies of the Traditional Logic](#11-the-thematic-tendencies-of-the-traditional-logic)
+- [Part I. The Structures and Scope of Objective Formal Logic](#part-i-the-structures-and-scope-of-objective-formal-logic)
+  - [A. The Path from Tradition to the Full Idea of Logic](#a-the-path-from-tradition-to-the-full-idea-of-logic)
+  - [Chapter 1. Formal Logic as Apophantic Analytics](#chapter-1-formal-logic-as-apophantic-analytics)
+  - [Chapter 2. Formal Apophantics and Formal Mathematics](#chapter-2-formal-apophantics-and-formal-mathematics)
+  - [Chapter 3. Theory of Deductive Systems and Manifold-Theory](#chapter-3-theory-of-deductive-systems-and-manifold-theory)
+  - [B. Phenomenological Clarification of the Two-Sidedness of Formal Logic as Formal Apophantics and Formal Ontology](#b-phenomenological-clarification-of-the-two-sidedness-of-formal-logic-as-formal-apophantics-and-formal-ontology)
+  - [Chapter 4. Orientation Toward Objects and Orientation Toward Judgments](#chapter-4-orientation-toward-objects-and-orientation-toward-judgments)
+  - [Chapter 5. Apophantics as Sense-Theory and Truth-Logic](#chapter-5-apophantics-as-sense-theory-and-truth-logic)
+- [Part II. From Formal to Transcendental Logic](#part-ii-from-formal-to-transcendental-logic)
+  - [Chapter 1. Psychologism and the Transcendental Grounding of Logic](#chapter-1-psychologism-and-the-transcendental-grounding-of-logic)
+  - [Chapter 2. Initial Questions of the Transcendental-Logical Problematic: The Problems of Basic Concepts](#chapter-2-initial-questions-of-the-transcendental-logical-problematic-the-problems-of-basic-concepts)
+  - [Chapter 3. The Idealizing Presuppositions of Logic and Their Constitutive Critique](#chapter-3-the-idealizing-presuppositions-of-logic-and-their-constitutive-critique)
+  - [Chapter 4. Reduction of the Evidence-Critique of the Logical Principles to the Evidence-Critique of Experience](#chapter-4-reduction-of-the-evidence-critique-of-the-logical-principles-to-the-evidence-critique-of-experience)
+  - [Chapter 5. The Subjective Grounding of Logic as a Transcendental-Philosophical Problem](#chapter-5-the-subjective-grounding-of-logic-as-a-transcendental-philosophical-problem)
+  - [Chapter 6. Transcendental Phenomenology and Intentional Psychology. The Problem of Transcendental Psychologism](#chapter-6-transcendental-phenomenology-and-intentional-psychology-the-problem-of-transcendental-psychologism)
+  - [Chapter 7. Objective Logic and Phenomenology of Reason](#chapter-7-objective-logic-and-phenomenology-of-reason)
+- [Concluding Word](#concluding-word)
+- [Appendix I: Syntactic Forms and Syntactic Stuffs, Core-Forms and Core-Stuffs](#appendix-i-syntactic-forms-and-syntactic-stuffs-core-forms-and-core-stuffs)
+  - [§1. Articulation of Predicative Judgments](#1-articulation-of-predicative-judgments)
+  - [§2. The Thing-Relatedness in Judgments](#2-the-thing-relatedness-in-judgments)
+  - [§3. Pure Forms and Stuffs](#3-pure-forms-and-stuffs)
+  - [§4. Lower and Higher Forms. Their Sense-Relation to One Another](#4-lower-and-higher-forms-their-sense-relation-to-one-another)
+  - [§5. The Self-Enclosed Functional Unity of the Self-Standing Apophansis. Separation of the Whole-Forms into Copulation and Conjunction](#5-the-self-enclosed-functional-unity-of-the-self-standing-apophansis-separation-of-the-whole-forms-into-copulation-and-conjunction)
+  - [§6. Transition into the Broadest Categorial Sphere](#6-transition-into-the-broadest-categorial-sphere)
+  - [§7. Syntactic Forms, Syntactic Stuffs, Syntaxe](#7-syntactic-forms-syntactic-stuffs-syntaxe)
+  - [§8. Syntagma and Member. Self-Standing Judgments as Syntagma, Likewise Judgments in the Extended Sense](#8-syntagma-and-member-self-standing-judgments-as-syntagma-likewise-judgments-in-the-extended-sense)
+  - [§9. "Judgment-Content" as Syntactic Stuff of the Judgment as Syntagma](#9-judgment-content-as-syntactic-stuff-of-the-judgment-as-syntagma)
+  - [§10. Levels of Syntactic Forming](#10-levels-of-syntactic-forming)
+  - [§11. Non-Syntactic Forms and Stuffs — Demonstrated Within the Pure Syntactic Stuffs](#11-non-syntactic-forms-and-stuffs--demonstrated-within-the-pure-syntactic-stuffs)
+  - [§12. The Core-Formation with Core-Stuff and Core-Form](#12-the-core-formation-with-core-stuff-and-core-form)
+  - [§13. The Preference of the Substantival Category. Substantivization](#13-the-preference-of-the-substantival-category-substantivization)
+  - [§14. Transition to the Complications](#14-transition-to-the-complications)
+  - [§15. The Concept of "Terminus" in the Traditional Formal Logic](#15-the-concept-of-terminus-in-the-traditional-formal-logic)
+- [Appendix II: On the Phenomenological Constitution of the Judgment. The Originally Active Judging and Its Secondary Modifications](#appendix-ii-on-the-phenomenological-constitution-of-the-judgment-the-originally-active-judging-and-its-secondary-modifications)
+  - [§1. Active as Self-Producing Judging as Opposed to Its Secondary Modifications](#1-active-as-self-producing-judging-as-opposed-to-its-secondary-modifications)
+  - [§2. From the General Theory of Intentionality](#2-from-the-general-theory-of-intentionality)
+  - [§3. The Non-Original Givenness-Modes of the Judgment](#3-the-non-original-givenness-modes-of-the-judgment)
+  - [§4. The Essential Possibilities of Activating the Passive Givenness-Modes](#4-the-essential-possibilities-of-activating-the-passive-givenness-modes)
+  - [§5. The Fundamental Forms of Originally Producing Judging and of Judging in General](#5-the-fundamental-forms-of-originally-producing-judging-and-of-judging-in-general)
+  - [§6. On Indistinct Linguistic Judging and Its Function](#6-on-indistinct-linguistic-judging-and-its-function)
+  - [§7. Advantage of Retentional and Recollective Confusion over the Apperceptive: Secondary Evidence in Confusion](#7-advantage-of-retentional-and-recollective-confusion-over-the-apperceptive-secondary-evidence-in-confusion)
+- [Appendix III: On the Idea of a "Logic of Mere Freedom from Contradiction" or "Logic of Mere Consequence"](#appendix-iii-on-the-idea-of-a-logic-of-mere-freedom-from-contradiction-or-logic-of-mere-consequence)
+  - [§1. The Goal of Formal Freedom from Contradiction and Formal Consequence. Broader and Narrower Versions of These Concepts](#1-the-goal-of-formal-freedom-from-contradiction-and-formal-consequence-broader-and-narrower-versions-of-these-concepts)
+  - [§2. Reference-Back of the Systematic and Radical Construction of a Pure Analytics to the Theory of Syntaxes](#2-reference-back-of-the-systematic-and-radical-construction-of-a-pure-analytics-to-the-theory-of-syntaxes)
+  - [§3. The Characterization of Analytic Judgments as Merely "Cognition-Elucidating" and as "Tautologies"](#3-the-characterization-of-analytic-judgments-as-merely-cognition-elucidating-and-as-tautologies)
+  - [§4. Remarks on Tautology in the Sense of Logistic. By O. Becker. (On §§14–18 of the Main Text.)](#4-remarks-on-tautology-in-the-sense-of-logistic-by-o-becker-on-1418-of-the-main-text)
+<!-- toc:end -->
+
 *The text is the original, unaltered version of the work as it appeared in 1929 in the* Jahrbuch für Philosophie und phänomenologische Forschung *(Yearbook for Philosophy and Phenomenological Research) and in an offprint from Niemeyer (Halle/Saale). The pencil annotations Husserl entered in his own copy in 1937, on returning to the work, are printed in an apparatus below the text rather than within it. Edited by Paul Janssen (Husserliana XVII).*
 
 ---
@@ -412,7 +476,7 @@ Nothing essentially changes when we also take into account the communalization o
 
 One must not recur to the nature given before all thinking through mere experience. Nature as a judgment-formation, especially as a natural-scientific cognition-formation, will of course have beneath it nature as an experience-formation, as a unity of actual and possible experience. But the beneath-it is at the same time an in-it. Only the experience taken up into the judging itself determines the judgment-sense, and for the judger as such, only the nature that is categorially formed in judging is valid. We do call the unity of universal experience "nature" and say it is and has its properties "before" our judging. But only from our judging and for possible judgers does it a priori have the "being" and the "it is how it is." Only when we synthetically pass from simple judging on the basis of experience to making the experiencing itself and its achievements a judgment-theme can we originally know that experiencing already carries "implicitly" the being-sense of nature — the same sense that thinking explicates.
 
-All this is nothing less than a piece of argumentative idealism, and not drawn from any speculating "epistemology" or standpoint-philosophy, but simple reflection and demonstration.
+All this is anything but a piece of argumentative idealism, and not drawn from any speculating "epistemology" or standpoint-philosophy, but simple reflection and demonstration.
 
 #### §43. The Analytics as Formal Science-Theory is Formal Ontology and as Such Objectually Directed
 
@@ -624,7 +688,7 @@ The matter to be clarified is complicated because logic itself is a science and 
 
 #### §69. The Logical Formations Given in Straightforward Evidence. The Task of the Reflective Thematization of This Evidence
 
-Despite the distortions of the analytic sphere, analytic logic has long been available, even in highly developed form regarding the formal-mathematical disciplines. There cannot have been a lack of evidence in the formation of the logical categories. Yet this evidence is nothing less than exemplary. It — evidence in general — is to be reflectively considered, analyzed, reshaped, purified, and improved.
+Despite the distortions of the analytic sphere, analytic logic has long been available, even in highly developed form regarding the formal-mathematical disciplines. There cannot have been a lack of evidence in the formation of the logical categories. Yet this evidence is anything but exemplary. It — evidence in general — is to be reflectively considered, analyzed, reshaped, purified, and improved.
 
 In a straightforward evidence, the logical formations and their general forms are initially given — that is the necessary first. But now demanded is the thematic reflection on this evidence, on the previously unthematically and naively straightforwardly performed formative activity. We interrogate the thereby awakened evidence as to what it aimed at and what it acquired, and in higher-level evidence we identify and fix the possible variations of otherwise imperceptible thematic fluctuations and distinguish the associated aimings and realizations — the shifting logical concept-formations.
 
@@ -974,7 +1038,7 @@ Every original givenness-mode has a double genetic aftereffect: first, in the fo
 
 #### c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)
 
-The universal essential form of intentional genesis is the constitution of immanent temporality: every consciousness-experience, in the streaming change of typically modified givenness-modes within a living present, receives its identical time-position and then enduringly retains it. At every experience occurring in the primal mode of immanent presentness, a "retentional" consciousness attaches in unalterable necessity as an original modification, through which the primal mode "presently given" passes in continuous synthesis into the modified form of the same "just-having-been." Each modification functions according to the same lawfulness as a relative primal mode for a new modification, and so continuously onward. Each modification points back to its absolute primal mode. The continuous retentional self-modification goes to an essential limit: a graduality of prominence goes hand in hand with the modification, and this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is nothing less than a phenomenological nothing but itself a limit-mode of consciousness.
+The universal essential form of intentional genesis is the constitution of immanent temporality: every consciousness-experience, in the streaming change of typically modified givenness-modes within a living present, receives its identical time-position and then enduringly retains it. At every experience occurring in the primal mode of immanent presentness, a "retentional" consciousness attaches in unalterable necessity as an original modification, through which the primal mode "presently given" passes in continuous synthesis into the modified form of the same "just-having-been." Each modification functions according to the same lawfulness as a relative primal mode for a new modification, and so continuously onward. Each modification points back to its absolute primal mode. The continuous retentional self-modification goes to an essential limit: a graduality of prominence goes hand in hand with the modification, and this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is anything but a phenomenological nothing; it is itself a limit-mode of consciousness.
 
 ### §3. The Non-Original Givenness-Modes of the Judgment
 

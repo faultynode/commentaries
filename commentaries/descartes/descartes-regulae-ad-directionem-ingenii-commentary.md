@@ -1,5 +1,36 @@
 # Descartes, *Regulae ad directionem ingenii*: A Commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [Book One: On Simple Propositions and Inferences](#book-one-on-simple-propositions-and-inferences)
+  - [Rule One: On Wisdom and Science](#rule-one-on-wisdom-and-science)
+  - [Rule Two: On Science and Knowledge](#rule-two-on-science-and-knowledge)
+  - [Rule Three: On Intuition and Deduction](#rule-three-on-intuition-and-deduction)
+  - [Rule Four: On Method, Mathematics, and Mathesis Universalis](#rule-four-on-method-mathematics-and-mathesis-universalis)
+  - [Rule Five: On the Order and Arrangement of Things](#rule-five-on-the-order-and-arrangement-of-things)
+  - [Rule Six: On Simple Natures and Complex Relations](#rule-six-on-simple-natures-and-complex-relations)
+  - [Rule Seven: On Enumeration or Induction](#rule-seven-on-enumeration-or-induction)
+  - [Rule Eight: On the Limits of Human Reason](#rule-eight-on-the-limits-of-human-reason)
+  - [Rule Nine: On Perspicacity of Intuition](#rule-nine-on-perspicacity-of-intuition)
+  - [Rule Ten: On Sagacity of Deduction](#rule-ten-on-sagacity-of-deduction)
+  - [Rule Eleven: On Capacity of Inference](#rule-eleven-on-capacity-of-inference)
+  - [Rule Twelve: On the Power and Operations of the Natural Intelligence](#rule-twelve-on-the-power-and-operations-of-the-natural-intelligence)
+- [Book Two: On Perfectly Understood Questions](#book-two-on-perfectly-understood-questions)
+  - [Rule Thirteen: On the Direct Resolution of Questions](#rule-thirteen-on-the-direct-resolution-of-questions)
+  - [Rule Fourteen: On Representation and the Imagination](#rule-fourteen-on-representation-and-the-imagination)
+  - [Rule Fifteen: On Representation and the Senses](#rule-fifteen-on-representation-and-the-senses)
+  - [Rule Sixteen: On Representation and the Memory](#rule-sixteen-on-representation-and-the-memory)
+  - [Rule Seventeen: On the Indirect Resolution of Questions](#rule-seventeen-on-the-indirect-resolution-of-questions)
+  - [Rule Eighteen: On the Operations of Geometrical Algebra](#rule-eighteen-on-the-operations-of-geometrical-algebra)
+  - [Rule Nineteen](#rule-nineteen)
+  - [Rule Twenty](#rule-twenty)
+  - [Rule Twenty-One](#rule-twenty-one)
+  - [Rules Twenty-Two through Twenty-Four](#rules-twenty-two-through-twenty-four)
+- [Book Three: On Imperfectly Understood Questions](#book-three-on-imperfectly-understood-questions)
+  - [Rules Twenty-Five through Thirty-Six](#rules-twenty-five-through-thirty-six)
+<!-- toc:end -->
+
 The commentary follows the Latin text as printed in George Heffernan's bilingual edition (Amsterdam/Atlanta: Rodopi, 1998), whose book divisions, rule titles and paragraph numbers it adopts. Units are cited by rule and Heffernan's paragraph number; the Adam–Tannery span (AT X) is given with each rule statement. Heffernan renders *ingenium* as "natural intelligence"; the commentary uses that rendering. Latin is cited only where Heffernan's English shifts the sense in a way that bears on the argument. The date of composition is taken from Cottingham's translator's preface (*The Philosophical Writings of Descartes*, vol. I, p. 7): the work was written in Latin "probably in 1628 or a few years earlier" and was not published in Descartes' lifetime; a Dutch translation appeared in 1684, and the first Latin edition in Amsterdam in 1701.
 
 Four misreadings are guarded against throughout. The *Regulae* are not the *Meditations* in embryo: there is no methodical doubt, no cogito as foundation, no general rule that what is clearly and distinctly perceived is true, and no divine guarantee of evidence; certainty rests on the self-warranting character of intuition and on method alone. Intuition (*intuitus*) is neither sensory perception nor a mystical vision; it is the mind's own act of grasping something so simply that no doubt about it is possible. The order the method follows is an order of knowing, not of being: "absolute" and "simple" name positions in a series of cognition, not ontological primacy. *Mathesis universalis* is not ordinary mathematics generalised, nor a formal calculus; it is the science of order and measure as such, of which arithmetic and geometry are only the most transparent instances.

@@ -8,6 +8,24 @@ redirect_from:
 
 # ***Chair et corps: Sur la phénoménologie de Husserl*** **(1981)**
 
+<!-- toc:start -->
+**Contents**
+
+- [Preface](#preface)
+- [Chapter One: Self-Givenness and Incarnate Givenness](#chapter-one-self-givenness-and-incarnate-givenness)
+- [Chapter Two: Science as Egology](#chapter-two-science-as-egology)
+- [Chapter Three: Flesh and Body in Perception](#chapter-three-flesh-and-body-in-perception)
+- [Chapter Four: Constitutive Analysis](#chapter-four-constitutive-analysis)
+- [Chapter Five: Eidetic Reduction and Archi-Facticity](#chapter-five-eidetic-reduction-and-archi-facticity)
+- [Chapter Six: Phenomenological Idealism](#chapter-six-phenomenological-idealism)
+- [Chapter Seven: The Objection of Solipsism](#chapter-seven-the-objection-of-solipsism)
+- [Chapter Eight: Flesh and the Sphere of Ownness](#chapter-eight-flesh-and-the-sphere-of-ownness)
+- [Chapter Nine: Flesh, Ego, Psyche](#chapter-nine-flesh-ego-psyche)
+- [Chapter Ten: The Alteration of Ownness](#chapter-ten-the-alteration-of-ownness)
+- [Chapter Eleven: The Incarnation of Another Body](#chapter-eleven-the-incarnation-of-another-body)
+- [Chapter Twelve: Pairing and Resemblance](#chapter-twelve-pairing-and-resemblance)
+<!-- toc:end -->
+
 ## **Preface**
 
 Franck opens not with Husserl but with the question of *thinking* (*la pensée*) as such, and he does so in a register that is unmistakably Heideggerian. Whatever way one determines what thinking is — and he immediately concedes that determining this may today be the very highest difficulty rather than something achievable — and whatever tasks thinking sets itself, its exercise presupposes a deepened, renewed, and as it were ceaseless determination of the *essence of philosophy*. The list of possible tasks he runs through ("to think that we do not yet think," "to think that what most gives us to think is that we do not yet think," "to think that thinking means nothing") quietly cites Heidegger's *Was heißt Denken?* The point is structural: thinking has and will have its place only "in memory of philosophy." Even if we were to renounce *overcoming* metaphysics — and Franck notes that the very effort to overcome metaphysics is still a way of relating to it — and were to leave metaphysics to itself, this renunciation and abandonment, if it is not to degenerate into pure and simple abandonment, into foolishness (*niaiserie*), will always imply at least a knowledge of what it sets at a distance. Hence the lapidary closing line: forgetting (*l'oubli*) is here the highest memory. The paragraph establishes the wager of the whole book: a return to Husserl is not antiquarianism but a condition of thinking at the end of philosophy.

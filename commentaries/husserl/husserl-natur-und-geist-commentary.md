@@ -6,6 +6,28 @@ wordpress_id: 198
 
 # Nature and Spirit: Lectures, Summer Semester 1919
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction](#introduction)
+- [Part I. General Introduction to Phenomenology](#part-i-general-introduction-to-phenomenology)
+  - [The Return from Science to Prescientific Consciousness](#the-return-from-science-to-prescientific-consciousness)
+  - [Ego-Life as Constant Perceiving: Impression and Reproduction](#ego-life-as-constant-perceiving-impression-and-reproduction)
+  - [Inner and Outer Perception. Object and Appearance](#inner-and-outer-perception-object-and-appearance)
+  - [The Pure Ego-Attitude and the Idea of a Transcendental Phenomenology](#the-pure-ego-attitude-and-the-idea-of-a-transcendental-phenomenology)
+  - [The Method of Phenomenological Reduction. Transcendental Phenomenology as A Priori Science of Pure Consciousness](#the-method-of-phenomenological-reduction-transcendental-phenomenology-as-a-priori-science-of-pure-consciousness)
+- [Part II. Reflections toward a Transcendental Theory of Nature and Spirit](#part-ii-reflections-toward-a-transcendental-theory-of-nature-and-spirit)
+  - [The Articulation into Things and Subjects according to the Distinction of Nature and Spirit](#the-articulation-into-things-and-subjects-according-to-the-distinction-of-nature-and-spirit)
+  - [The Basic Types of Possible Sciences according to the Articulation of Nature and Spirit](#the-basic-types-of-possible-sciences-according-to-the-articulation-of-nature-and-spirit)
+  - [Outlines of an Ontology and Phenomenology of Physical Nature](#outlines-of-an-ontology-and-phenomenology-of-physical-nature)
+  - [Physical Nature as a Domain of Sciences and Truths](#physical-nature-as-a-domain-of-sciences-and-truths)
+  - [The Problems concerning the Psychophysical and the Psychic Sphere and the Corresponding Sciences](#the-problems-concerning-the-psychophysical-and-the-psychic-sphere-and-the-corresponding-sciences)
+- [Supplement I](#supplement-i)
+- [Supplement II](#supplement-ii)
+- [Supplement III](#supplement-iii)
+- [Supplement IV](#supplement-iv)
+<!-- toc:end -->
+
 ## Introduction
 
 In the typical forms that human culture has assumed among various peoples and in various epochs, scientific culture plays a very different role. An independently developed science — a science in our strict and proper sense — is not a necessary component of a highly developed culture, as the Mongolian culture plainly demonstrates.
@@ -116,7 +138,7 @@ This paragraph presents the "tragedy" at the heart of the modern scientific idea
 
 ---
 
-With this example the problem has already been carried over into the practical sphere of reason. How shall the acting human being attain the dignity of a practical rational being in the sense of the Enlightenment ideals, even if all possible sciences were set to work and all domains of natural and spiritual happening theoretically scientificized, when the mechanized scientific enterprise with its technicized methods indeed provides a secure confidence in its achievements, in the truth of the worked-out propositions and theories, but provides nothing less than insight into the sense of being itself with all its scientifically worked-out predicates, to which the truths pertain?
+With this example the problem has already been carried over into the practical sphere of reason. How shall the acting human being attain the dignity of a practical rational being in the sense of the Enlightenment ideals, even if all possible sciences were set to work and all domains of natural and spiritual happening theoretically scientificized, when the mechanized scientific enterprise with its technicized methods indeed provides a secure confidence in its achievements, in the truth of the worked-out propositions and theories, but provides anything but insight into the sense of being itself with all its scientifically worked-out predicates, to which the truths pertain?
 
 Husserl extends the diagnosis to the practical domain. Even a complete system of sciences, if mechanically operated, would fail to yield the kind of understanding needed for genuine practical rationality. Confidence in scientific results is not the same as insight into the meaning of being. Without the latter, the Enlightenment ideal of a rational practical life cannot be realized, because rational action in the deepest sense requires not merely correct information but understanding of the sense of the reality to which action is directed.
 

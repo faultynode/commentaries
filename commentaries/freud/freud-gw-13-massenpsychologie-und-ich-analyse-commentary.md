@@ -1,5 +1,16 @@
 # Freud, *Massenpsychologie und Ich-Analyse* (1921): A Commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [I. Introduction](#i-introduction)
+- [II. Le Bon's Description of the Mass Mind](#ii-le-bons-description-of-the-mass-mind)
+- [III. Other Assessments of Collective Mental Life](#iii-other-assessments-of-collective-mental-life)
+- [IV. Suggestion and Libido](#iv-suggestion-and-libido)
+- [V. Two Artificial Masses: Church and Army](#v-two-artificial-masses-church-and-army)
+- [VI. Further Problems and Lines of Work](#vi-further-problems-and-lines-of-work)
+<!-- toc:end -->
+
 Citations give the page of *Gesammelte Werke* XIII (London: Imago, 1940), in parentheses. Freud quotes Le Bon from Rudolf Eisler's German translation (2nd ed., 1912); those quotations are cited by their GW page, not by Eisler's. Quotations from Freud are given in German and followed by an English rendering. *Masse* is rendered "mass" throughout: Strachey's "group" follows McDougall and hides the continuity with Le Bon's *foule*, and Freud uses one word for a street crowd, a church, an army, and a nation. *Massenseele* is "mass mind," *Gefühlsbindung* "emotional tie," *Führer* "leader," *Ich* "ego," *Ichideal* "ego ideal," *zielgehemmt* "aim-inhibited"; Libido is kept.
 
 The text invites five recurrent misreadings. First, Freud does not endorse Le Bon: he takes Le Bon's description as clinical material and replaces Le Bon's explanation, so that the "collective soul" becomes a set of ties within individuals, never a super-individual entity. Second, libido here does not mean genital sexuality acting directly; the ties that hold a mass are aim-inhibited, and Freud's insistence on the sexual name is a claim about their origin, not their present aim. Third, identification is not imitation or empathy; empathy is derived from identification, not the reverse. Fourth, the leader is not an external hypnotic cause working on passive subjects; the leader works because members put one and the same object in the place of their ego ideal, and the book finally explains hypnosis by the mass rather than the mass by hypnosis. Fifth, the "ego ideal" of 1921 is the precursor of the superego of 1923, not the same concept: here it still carries reality testing, a function Freud later returns to the ego.

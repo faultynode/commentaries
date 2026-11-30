@@ -5,6 +5,16 @@ title: Heidegger, GA 9 — Vom Wesen des Grundes
 
 # Commentary on Heidegger, "On the Essence of Ground" (GA 9: 123–175)
 
+<!-- toc:start -->
+**Contents**
+
+- [Preface to the Third Edition (1949)](#preface-to-the-third-edition-1949)
+- [On the Essence of Ground](#on-the-essence-of-ground)
+  - [I. The Problem of Ground](#i-the-problem-of-ground)
+  - [II. Transcendence as the Domain of the Question concerning the Essence of Ground](#ii-transcendence-as-the-domain-of-the-question-concerning-the-essence-of-ground)
+  - [III. On the Essence of Ground](#iii-on-the-essence-of-ground)
+<!-- toc:end -->
+
 Page references are to GA 9 (*Wegmarken*). The treatise appeared in 1929 in the Festschrift for Husserl's seventieth birthday; it grows out of the second main part of the Marburg Leibniz course of summer 1928 (GA 26, §§ 10–14), which should be kept in view throughout. Dasein is retained untranslated; everything else is rendered in English, with the German in parentheses where the term carries weight. Ground (*Grund*) covers what English splits into reason, cause, basis and foundation; the principle of reason (*Satz vom Grund*) is Leibniz's *principium rationis sufficientis*. The marginal notes from Heidegger's own copies (1929, 1931, 1949, 1967) are folded in only where they bear on the 1929 sense, and are marked as later self-readings, never read back into the text.
 
 Several misreadings recur in the reception and are guarded against throughout. Transcendence here is not the transcendence of an object beyond consciousness or of God beyond the world; it is Dasein's surpassing of beings toward world. World is neither the totality of beings nor the community of persons, and it is not the equipmental context of *Being and Time* §§ 15–18. Freedom is not a faculty of the will, nor spontaneity as a kind of causality; the "will" of Part III is no act of willing. Grounding is not causal explanation, and the three ways of grounding are neither species of a genus nor a revision of Aristotle's four causes. "Dasein exists for the sake of itself" asserts no egoism. The abyss (*Ab-grund*) of freedom does not make particular choices arbitrary. Ontological truth is not correspondence, and the ontological difference is not a distinction the understanding draws. Finally, the treatise is not an anthropocentrism or a subjectivism of world-constitution, a charge Heidegger anticipates in note 59.

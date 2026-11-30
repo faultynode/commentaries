@@ -1842,33 +1842,34 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserl-hua15-commentary` - 932 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 460 term hits, no record
-- `husserliana-10-inneres-zeitbewusstsein-commentary` - 265 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 163 term hits, no record
+- `husserl-hua15-commentary` - 970 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 468 term hits, no record
+- `husserliana-10-inneres-zeitbewusstsein-commentary` - 267 term hits, no record
+- `husserl-transzendentaler-idealismus-commentary` - 167 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 135 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 96 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 82 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 76 term hits, no record
-- `husserliana-19-2-sixth-logical-investigation-commentary` - 59 term hits, no record
+- `husserliana-19-2-sixth-logical-investigation-commentary` - 61 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 61 term hits, no record
+- `husserliana-3-ideas-i-commentary` - 59 term hits, no record
+- `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 55 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 54 term hits, no record
-- `husserliana-3-ideas-i-commentary` - 53 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 51 term hits, no record
 - `kern-husserl-and-kant-commentary` - 51 term hits, no record
+- `husserliana-26-theory-of-meaning-commentary` - 49 term hits, no record
+- `husserl-krisis-commentary` - 48 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 48 term hits, no record
-- `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 47 term hits, no record
-- `husserl-krisis-commentary` - 46 term hits, no record
-- `husserliana-26-theory-of-meaning-commentary` - 45 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 46 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 42 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 40 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 40 term hits, no record
-- `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 37 term hits, no record
+- `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 39 term hits, no record
 - `husserl-natur-und-geist-commentary` - 37 term hits, no record
 - `marion-reduction-et-donation-commentary` - 35 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 34 term hits, no record
 - `picht-de-anima-commentary` - 32 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 24 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 23 term hits, no record
 - `husserl-prolegomena-commentary` - 22 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
 - `husserliana-13-editors-introduction-commentary` - 13 term hits, no record

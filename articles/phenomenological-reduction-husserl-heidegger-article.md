@@ -5,6 +5,22 @@ title: 'Who Performs the Reduction? Husserl and Heidegger, 1907–1936'
 
 # Who Performs the Reduction?
 
+<!-- toc:start -->
+**Contents**
+
+  - [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
+  - [1. The exclusion of the transcendent and what remains: Husserl, 1907–1913](#1-the-exclusion-of-the-transcendent-and-what-remains-husserl-19071913)
+  - [2. The one who brackets: Husserl, 1923–1936](#2-the-one-who-brackets-husserl-19231936)
+  - [3. The reduction reported and measured: Heidegger, 1923–1925](#3-the-reduction-reported-and-measured-heidegger-19231925)
+  - [4. The word kept and the word withheld: Heidegger, 1927–1928](#4-the-word-kept-and-the-word-withheld-heidegger-19271928)
+  - [5. Two answers to one question](#5-two-answers-to-one-question)
+- [Sources and passages used](#sources-and-passages-used)
+  - [1. Passages used, by text](#1-passages-used-by-text)
+  - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+  - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+  - [4. Style-guide notes](#4-style-guide-notes)
+<!-- toc:end -->
+
 ## Husserl and Heidegger, 1907–1936
 
 It is generally accepted that the phenomenological reduction is the point at which Heidegger parts from Husserl. On this view Husserl's phenomenology stands or falls with a method that suspends belief in the world in order to reach pure consciousness, and Heidegger's analytic of Dasein begins by declining that method, since a being whose basic constitution is being-in-the-world cannot bracket the world. The view has a fact on its side. In the file of *Being and Time* on which this article rests, the word "reduction" (*Reduktion*) does not occur once. Yet the view leaves three other facts unexplained. In the lecture course of the summer of 1927 Heidegger names "phenomenological reduction" as a basic component of his own method. In October of the same year he edits, for Husserl's article in the *Encyclopaedia Britannica*, a description of the reduction, and he writes to Husserl that the two of them agree on what it must not do. Husserl, for his part, warns in 1924 against the words "residuum" and "exclusion", and in 1936 he names "the great disadvantage" of the way to the reduction that he had taken in *Ideas I*, in terms that come close to what Heidegger had objected in 1925.[^1]
