@@ -5,6 +5,41 @@ title: "Lacan's Seminar II on Freud: a comparative commentary"
 
 # Jacques Lacan, *Le Séminaire, livre II: Le moi dans la théorie de Freud et dans la technique de la psychanalyse*, read against Freud: a comparative commentary
 
+<!-- toc:start -->
+**Contents**
+
+- [Foreword](#foreword)
+- [Introduction](#introduction)
+  - [I. Psychology and Metapsychology](#i-psychology-and-metapsychology)
+  - [II. Knowledge, Truth, Opinion](#ii-knowledge-truth-opinion)
+- [Beyond the Pleasure Principle, Repetition](#beyond-the-pleasure-principle-repetition)
+  - [III. The Symbolic Universe](#iii-the-symbolic-universe)
+  - [IV. A Materialist Definition of the Phenomenon of Consciousness](#iv-a-materialist-definition-of-the-phenomenon-of-consciousness)
+  - [V. Homeostasis and Insistence](#v-homeostasis-and-insistence)
+  - [VI. Freud, Hegel, and the Machine](#vi-freud-hegel-and-the-machine)
+  - [VII. The Circuit](#vii-the-circuit)
+- [The Freudian Schemas of the Psychic Apparatus](#the-freudian-schemas-of-the-psychic-apparatus)
+  - [VIII. Introduction to the Entwurf](#viii-introduction-to-the-entwurf)
+  - [IX. A Play of Writings](#ix-a-play-of-writings)
+  - [X. From the Entwurf to the Traumdeutung](#x-from-the-entwurf-to-the-traumdeutung)
+  - [XI. Censorship Is Not Resistance](#xi-censorship-is-not-resistance)
+  - [XII. The Embarrassments of Regression](#xii-the-embarrassments-of-regression)
+  - [XIII. The Dream of Irma's Injection](#xiii-the-dream-of-irmas-injection)
+  - [XIV. The Dream of Irma's Injection (Conclusion)](#xiv-the-dream-of-irmas-injection-conclusion)
+- [Beyond the Imaginary, the Symbolic, or From the Little to the Big Other](#beyond-the-imaginary-the-symbolic-or-from-the-little-to-the-big-other)
+  - [XV. Odd or Even? Beyond Intersubjectivity](#xv-odd-or-even-beyond-intersubjectivity)
+  - [XVI. The Purloined Letter](#xvi-the-purloined-letter)
+  - [XVII. Questions to the One Who Teaches](#xvii-questions-to-the-one-who-teaches)
+  - [XVIII. Desire, Life and Death](#xviii-desire-life-and-death)
+  - [XIX. Introduction of the Big Other](#xix-introduction-of-the-big-other)
+  - [XX. Analysis Objectified](#xx-analysis-objectified)
+  - [XXI. Sosia](#xxi-sosia)
+- [Final](#final)
+  - [XXII. Where Is Speech? Where Is Language?](#xxii-where-is-speech-where-is-language)
+  - [XXIII. Psychoanalysis and Cybernetics, or On the Nature of Language](#xxiii-psychoanalysis-and-cybernetics-or-on-the-nature-of-language)
+  - [XXIV. A, m, a, S](#xxiv-a-m-a-s)
+<!-- toc:end -->
+
 ## Foreword
 
 The reading text (R) is Lacan's second seminar, 1954–1955, in Jacques-Alain Miller's edition (Seuil, 1978). This commentary works through the seminar in the order of its parts: the Introduction (sessions I–II), "Beyond the Pleasure Principle, Repetition" (III–VII), "The Freudian Schemas of the Psychic Apparatus" (VIII–XIV), "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other" (XV–XXI) and "Final" (XXII–XXIV). **Neither repository holds the text of R.** Everything said here about Lacan's moves rests on that companion commentary (cited as CR: `commentaries/lacan/lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary.md`). CR paraphrases the Seuil text. From session VII on it gives each session's date and its page range in the Points edition, which this commentary records at the start of each session. R is cited by session and by CR's numbered section ("S2 IV.2"; "S2 IV, opening" for the unnumbered part of a session). No sentence of Lacan's French is quoted. The few French terms kept (*moi*, *je*, *insistance*) are the ones CR records, and they have not been checked against Lacan's text. CR's first account of session VII was replaced in a later revision, and the units on VII here follow the revised text. In places CR garbles a name (an analyst it calls "Eldorado", S2 V.3). Where a verdict depends on CR's wording rather than on Lacan's, this commentary says so.
