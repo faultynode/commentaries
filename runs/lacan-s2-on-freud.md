@@ -101,7 +101,7 @@ Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 36. IE 322: "Die Psychoanalyse ist ein Werkzeug, welches dem Ich die fortschreitende Eroberung des Es ermöglichen soll" (against Lacan's reading of "Wo Es war", XIX.3; the 1933 maxim itself unavailable).
 37. IE 322: the ego "als armes Ding, welches unter dreierlei Dienstbarkeiten steht" (Sosia, XXI.2).
 38. IE 292: the egg schema; ego "aus dem W-System als Kern entwickelt ... wie die Keimscheibe dem Ei aufsitzt"; "fließt nach unten hin mit ihm zusammen".
-Unchecked pointer: IE ch. V on the superego in melancholia as "Reinkultur des Todestriebes" (wording not verified; XX.1).
+IE 319–320 (verified): superego in melancholia "wie eine Reinkultur des Todestriebes" (XX.1).
 
 Also used: TD 125–139 (Irma text, Mathilde 131, shoulder 132, wish 137, kettle 138–139), 495 (doubt), 496 (Kanal), 513–518 (schema, Er-systems 515–516, Vbw 517), 542 and n. (Jackson; symptom); JLP 217–218, 219–220, 229–230 (Spiegelung; Sexualforschung), 245, 260–261, 270; IE 308 (musculature). JLP 230 n. (suggestion aids repetition), 232–233 (fate compulsion; rarely pure; "ursprünglicher, elementarer"), 241–242 (accident dreams, binding prior to the pleasure principle), 245–246 (pleasurable repetition vs transference; unbound traces), 259 (Schopenhauer), 264–266 (sexual drive, Aristophanes myth), 268–269 (biology); TD 539, 571 (perceptual/thought identity), 580, 587 (psychical reality); IE 296 n., 308; GW X 270 (via commentary).
 
