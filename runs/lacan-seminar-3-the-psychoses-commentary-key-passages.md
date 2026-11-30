@@ -25,3 +25,7 @@ Close readings: none yet.
 | 12 | ch. III, pp. 47–48 | III 3.3–3.6 | "the subject receives his message from the other in inverted form"; *fides* and feint | a | the inverted message formalized; Cracow joke as criterion of subjectivity | nominated |
 | 13 | ch. III, p. 48 | III 3.11 | "the Other… recognized, but not known" | a, b | capital-A Other defined; the year's notation | nominated |
 | 14 | ch. III, p. 51 | III 3.25 | "all the dialectic of delusion must be placed in the open angle between these two relations" | a, b | A/a distinction as the frame for delusion | nominated |
+| 15 | ch. IV, pp. 57–58 | IV 1.9–1.10 | "what was abolished internally returns from outside"; "projection… had better be dropped" | c, d | Freud's Schreber sentence as second proof-text for foreclosure; projection renamed as return of the foreclosed | nominated |
+| 16 | ch. IV, pp. 63–64 | IV 2.20–2.24 | "her own speech is in the other who is herself… the cycle involves an exclusion of the big Other" | b | definition of paranoia as circuit closed on *a–a′* without A; structure of allusion | nominated |
+| 17 | ch. IV, p. 64 | IV 2.26–2.27 | "'I've just been to the pork butcher's' presupposes the reply 'Sow'… in true speech the allocution is the response" | b, d | the temporal inversion of delusional speech against founding speech | nominated |
+| 18 | ch. IV, pp. 65–66 | IV 3.4, 3.6 | "meaning is of the nature of the imaginary"; discourse as "a stave" | a, c | signified as imaginary; correction of Saussure's linearity, prefiguring the *Instance* | nominated |
