@@ -5,6 +5,34 @@ title: "Lacan's Seminar I on Freud: a comparative commentary"
 
 # Jacques Lacan, *The Seminar, Book I: Freud's Papers on Technique* (1953–1954), read against Freud
 
+<!-- toc:start -->
+**Contents**
+
+- [Session of 18 November 1953](#session-of-18-november-1953)
+- [Session of 13 January 1954](#session-of-13-january-1954)
+- [Session of 20 January 1954](#session-of-20-january-1954)
+- [Session of 27 January 1954](#session-of-27-january-1954)
+- [Session of 3 February 1954](#session-of-3-february-1954)
+- [Session of 10 February 1954](#session-of-10-february-1954)
+- [Session of 17 February 1954](#session-of-17-february-1954)
+- [Session of 24 February 1954](#session-of-24-february-1954)
+- [Session of 10 March 1954](#session-of-10-march-1954)
+- [Session of 17 March 1954](#session-of-17-march-1954)
+- [Session of 24 March 1954](#session-of-24-march-1954)
+- [Session of 31 March 1954](#session-of-31-march-1954)
+- [Session of 7 April 1954](#session-of-7-april-1954)
+- [Session of 5 May 1954](#session-of-5-may-1954)
+- [Session of 12 May 1954](#session-of-12-may-1954)
+- [Session of 19 May 1954](#session-of-19-may-1954)
+- [Session of 26 May 1954](#session-of-26-may-1954)
+- [Session of 2 June 1954](#session-of-2-june-1954)
+- [Session of 9 June 1954](#session-of-9-june-1954)
+- [Session of 16 June 1954](#session-of-16-june-1954)
+- [Session of 23 June 1954](#session-of-23-june-1954)
+- [Session of 30 June 1954](#session-of-30-june-1954)
+- [Session of 7 July 1954](#session-of-7-july-1954)
+<!-- toc:end -->
+
 Lacan is cited by session date and by line of the companion commentary (R 20.1.54, l. 289), and was checked on 30 November 2026 against the French transcript of the seminar (the Staferla edition, *Les écrits techniques de Freud*, 1953–1954), cited as S1 by PDF page (S1 p. 44). Quotations given to Lacan were verified there; where a formulation the companion gives him is not in the transcript, the commentary says so. Square brackets in the transcript are its editors' additions, and the German texts of Freud it appends to sessions are the editors', not Lacan's. The November and December sessions are reconstructed from auditors' notes, not from a stenotypy, and the stenotypy of 17 March is incomplete (S1 p. 112). The companion dates several sessions wrongly: its 24 March opens with the end of 17 March, and from 19 May to 7 July its dates run one session late. This commentary uses the transcript's dates and gives the companion's line references under the companion's own dates. Freud is cited from the German by Studienausgabe volume and page (SA II 495), read in the S. Fischer text reproduced by Projekt Gutenberg and held in the sources repository (`sources/freud/`, where `[S. n]` gives the page); the volume identification is inferred from publisher, year and pagination. Every page cited for the first three sessions was rechecked there on 29 November 2026. Where a Freud text could not be retrieved, it is cited by title and section and the claim is marked unverified. Translations of Freud are working renderings made for this commentary.
 
 The pair has its own traps. Seminar I speaks in many voices: Mannoni, Anzieu and later speakers present Freud, and Lacan answers them, so a reading of Freud in the seminar is not necessarily Lacan's. Lacan's ego (moi) is the imaginary ego of the mirror stage, set against the subject who speaks; Freud's ego (Ich) is both a person's coherent organization of mental processes and, after 1923, a partly unconscious agency from which resistance issues. Freud's resistance changes sense three times, between the *Studies on Hysteria*, *The Ego and the Id* and *Analysis Terminable and Interminable*, and Lacan's division of Freud's work into a germinal experience, the technical papers and the post-1920 theory of the agencies is his own, built for his thesis that ego theory derailed technique. Speech, the symbolic, recognition and the rewriting of history are Lacan's terms; Freud speaks of remembering, construction, wish, censorship and the reality of the primal scene. And Lacan reads Freud through intermediaries: Kojève's Hegel for recognition, the French translations of 1953, and the post-Freudians he is fighting.
