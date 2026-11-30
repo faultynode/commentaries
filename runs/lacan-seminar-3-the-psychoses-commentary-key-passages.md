@@ -19,3 +19,9 @@ Close readings: none yet.
 | 6 | ch. II, p. 28 | II 1.13 | "The delusion is not deduced; it reproduces the same constituent force" | a, c | "element" redefined as structure, against Clérambault's parasitic nucleus | nominated |
 | 7 | ch. II, p. 31 | II 2.7 | "inaccessible, inert, stagnant with respect to any dialectic" | a, b | "dialectical inertia" as the criterion of psychosis in place of incomprehensibility | nominated |
 | 8 | ch. II, p. 33 | II 2.15 | "the emitter is always also a receiver" | b, c | against Séglas and communication theory; germ of the inverted message | nominated |
+| 9 | ch. III, p. 41 | III 1.6 | "it is in the empty place of conflict that a reaction, a construction… appears" | b | triggering located in a gap rather than a conflict; first outline of the hole of Part IV | nominated |
+| 10 | ch. III, pp. 42–43 | III 2.4 | "meaning always refers to meaning, that is, to another meaning" | a | signifier/signified enter the seminar via Augustine; reference denied | nominated |
+| 11 | ch. III, pp. 43–44 | III 2.7–2.10 | "a meaning that refers first of all to meaning as such"; the word and the refrain | a, d | criteria of delusion at the level of the signifier and of meaning; *ritournelle* | nominated |
+| 12 | ch. III, pp. 47–48 | III 3.3–3.6 | "the subject receives his message from the other in inverted form"; *fides* and feint | a | the inverted message formalized; Cracow joke as criterion of subjectivity | nominated |
+| 13 | ch. III, p. 48 | III 3.11 | "the Other… recognized, but not known" | a, b | capital-A Other defined; the year's notation | nominated |
+| 14 | ch. III, p. 51 | III 3.25 | "all the dialectic of delusion must be placed in the open angle between these two relations" | a, b | A/a distinction as the frame for delusion | nominated |
