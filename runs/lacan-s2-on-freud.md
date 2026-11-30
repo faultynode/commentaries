@@ -98,11 +98,15 @@ Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 33. JLP 229–230 against S2 XVII.1 / XVIII.2: resistance from the patient's ego, not from the analyst's force.
 34. TD 543: "der Wunsch zu schlafen" of the dominant system.
 35. IE 316: negative therapeutic reaction from a "moralischen" factor, a sense of guilt (against "life does not want to be healed", XVIII.3).
+36. IE 322: "Die Psychoanalyse ist ein Werkzeug, welches dem Ich die fortschreitende Eroberung des Es ermöglichen soll" (against Lacan's reading of "Wo Es war", XIX.3; the 1933 maxim itself unavailable).
+37. IE 322: the ego "als armes Ding, welches unter dreierlei Dienstbarkeiten steht" (Sosia, XXI.2).
+38. IE 292: the egg schema; ego "aus dem W-System als Kern entwickelt ... wie die Keimscheibe dem Ei aufsitzt"; "fließt nach unten hin mit ihm zusammen".
+Unchecked pointer: IE ch. V on the superego in melancholia as "Reinkultur des Todestriebes" (wording not verified; XX.1).
 
 Also used: TD 125–139 (Irma text, Mathilde 131, shoulder 132, wish 137, kettle 138–139), 495 (doubt), 496 (Kanal), 513–518 (schema, Er-systems 515–516, Vbw 517), 542 and n. (Jackson; symptom); JLP 217–218, 219–220, 229–230 (Spiegelung; Sexualforschung), 245, 260–261, 270; IE 308 (musculature). JLP 230 n. (suggestion aids repetition), 232–233 (fate compulsion; rarely pure; "ursprünglicher, elementarer"), 241–242 (accident dreams, binding prior to the pleasure principle), 245–246 (pleasurable repetition vs transference; unbound traces), 259 (Schopenhauer), 264–266 (sexual drive, Aristophanes myth), 268–269 (biology); TD 539, 571 (perceptual/thought identity), 580, 587 (psychical reality); IE 296 n., 308; GW X 270 (via commentary).
 
 ## Progress
-Last completed unit: S2 XVIII.4 (part "Beyond the Imaginary, the Symbolic" in progress; no closing paragraph yet).
-Next: S2 XIX ("Introduction of the Big Other", CR line ~1551), XX, XXI, then the part's closing paragraph; then "Final" (XXII–XXIV, CR from ~1827).
+Last completed unit: S2 XXI.4, with the closing paragraph of "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other" (XV–XXI).
+Next: "Final" (XXII–XXIV, CR from line ~1827), then a closing paragraph for "Final" and for the whole run.
 Note: Lacan's two readings of the navel (IX.2 relation to the symbolic; XV.1 real beyond mediation) are not reconciled; Freud's TD 503 fits the first.
 Revision 2026-11-29: S2 VII rewritten from CR's revised account; KP 18–20 renumbered (Kierkegaard 18, superego 19, fort-da 20).
