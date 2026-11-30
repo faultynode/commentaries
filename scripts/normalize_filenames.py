@@ -30,7 +30,7 @@ an uninformative name. Those stay with the source-filename-normalizer skill.
 What it refuses and reports for a human (exit 2 under --check, a warning
 under --apply): a name whose author prefix looks like a misspelling of its
 folder (franck-... in fanck/ - which one is wrong is not mechanical; settle
-it with --rename-folder), a target that already exists, and characters with
+it with --rename-folder), and characters with
 no transliteration (Greek, Cyrillic).
 
 Every rename carries its references, because a slug is an address
@@ -153,7 +153,7 @@ def fingerprint(path):
 def plan(folder_overrides):
     renames, problems = [], []
     base = os.path.join(ROOT, CDIR)
-    targets = {}
+    targets, taken_names = {}, set()
     prints = {"%s/%s/%s" % (CDIR, d, n): fingerprint(os.path.join(base, d, n))
               for d in os.listdir(base) if os.path.isdir(os.path.join(base, d))
               for n in os.listdir(os.path.join(base, d)) if n.lower().endswith(".md")}
@@ -183,19 +183,21 @@ def plan(folder_overrides):
                     problems.append((old, "same title as %s - a revised upload? replace that file "
                                           "by hand, or retitle" % twin))
                     continue
-            if new in targets:
-                problems.append((old, "would collide with %s" % targets[new]))
-                continue
+            if nfc(old) != new:
+                # A name already taken (by another planned target, or by a file on disk
+                # other than this one; case-insensitive, so a case-only rename is not a
+                # collision) gets an incremented suffix: -1, -2, -3...
+                def taken(p):
+                    return p.lower() in taken_names or (
+                        os.path.exists(os.path.join(ROOT, p)) and p.lower() != nfc(old).lower())
+                n, root = 0, new[:-len(".md")]
+                while taken(new):
+                    n += 1
+                    new = "%s-%d.md" % (root, n)
             targets[new] = old
+            taken_names.add(new.lower())
             if nfc(old) != new:
                 renames.append((old, new))
-    # A target that exists on disk and is not the file being renamed (case-insensitively,
-    # so a case-only rename on Windows or macOS is not mistaken for a collision).
-    sources = {nfc(o).lower() for o, _ in renames}
-    for old, new in list(renames):
-        if os.path.exists(os.path.join(ROOT, new)) and new.lower() not in sources | {nfc(old).lower()}:
-            renames.remove((old, new))
-            problems.append((old, "target %s already exists" % new))
     return renames, problems
 
 
