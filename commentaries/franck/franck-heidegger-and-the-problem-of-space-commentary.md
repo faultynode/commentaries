@@ -11,7 +11,9 @@ redirect_from:
 <!-- toc:start -->
 **Contents**
 
-- [Introduction](#introduction)
+  - [Introduction](#introduction)
+- [Chapter I — The Question of Being](#chapter-i--the-question-of-being)
+- [Chapter II — Neutrality and Incarnation](#chapter-ii--neutrality-and-incarnation)
 <!-- toc:end -->
 
 ## **Introduction**
