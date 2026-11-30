@@ -46,3 +46,7 @@ Close readings: none yet.
 | 33 | ch. VIII, p. 120 | VIII 1.13–1.14 | "legible, but without issue"; the repressed returns *in loco* in neurosis, *in altero* in psychosis | a, b | provisional placement of the psychotic return in the imaginary, withdrawn at VIII 1.18 | nominated |
 | 34 | ch. VIII, pp. 127–128 | VIII 3.10–3.12 | "thought is what is articulated in language" (*sit venia verbo*); "they have ears that they may not hear" | a, b | the continuous unconscious sentence; the ego as a filter against hearing it | nominated |
 | 35 | ch. VIII, p. 129 | VIII 4.2 | "Now we lack…": meaning "expected… and repeated" | a | interrupted sentence as anticipation and retroaction; prepares the *point de capiton* | nominated |
+| 36 | ch. IX, pp. 135–136 | IX 1.7–1.11 | "the signifier… plays the fundamental role"; sliding of meaning; overdetermination as "duplicity of signifier and signified" | a, b, c | primacy of the signifier; Saussure's schema contested; the neurotic symptom as old signifier in present signified | nominated |
+| 37 | ch. IX, pp. 138–139 | IX 2.7–2.8 | *Aller Unsinn hebt sich auf*; Kant's negative magnitudes | d | the voices' aphorism; nonsense as positive, articulated negativity | nominated |
+| 38 | ch. IX, p. 142 | IX 3.11 | "the notion of providence… has no trace in Schreber" | b | reading an absence; divine erotomania not of the superego | nominated |
+| 39 | ch. IX, p. 143 | IX 3.14–3.15 | "that he will be dropped" (*liegen lassen*) | a, d | the constant of the delusion from Flechsig to God; rendering discussed | nominated |
