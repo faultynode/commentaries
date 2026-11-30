@@ -2258,3 +2258,141 @@ If, using verbal association technique as practised in the laboratory, you give 
 The opposition of metaphor and metonymy is fundamental, for what Freud originally put first in the mechanisms of neurosis, as in the marginal phenomena of normal life or dreams, is neither the metaphorical dimension nor identification. It is the contrary. Generally, what Freud calls condensation is what rhetoric calls metaphor; what he calls displacement is metonymy. The structuring, the lexical existence of the whole signifying apparatus, is determining for the phenomena present in neurosis, for the signifier is the instrument with which the vanished signified is expressed. That is why, by bringing attention back to the signifier, they do nothing but return to the starting point of Freud's discovery. Here is the equation, condensation = metaphor and displacement = metonymy, the foundation of the "Instance of the Letter" (1957). It is stated here for the first time.
 
 Next week they will take up the question by studying why these plays of the signifier end in psychosis by occupying the subject entirely. It is not the mechanism of aphasia that is at stake there, but a certain relation to the other as missing, deficient. It is from the subject's relation to the signifier and to the other, with the various storeys of otherness, imaginary other and symbolic Other, that they will be able to articulate this intrusion, this psychological invasion of the signifier, called psychosis.
+
+### XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified
+
+*Sensory aphasia and motor aphasia. The positional link. All language is metalanguage. Detail and desire.*
+
+In introducing the opposition of similarity and contiguity, Lacan does not mean that psychosis is in any way comparable to aphasia.
+
+More: what he retains from the two orders of disorder distinguished in aphasia is that they show the same opposition that appears, positively rather than negatively, in metaphor and metonymy. Aphasia is the negative image of the two axes; rhetoric their positive use.
+
+He has heard that this opposition greatly embarrassed some, who said to one another that metaphor had shown the importance of opposition, contestation and confusion.
+
+The opposition of signifier and signified is not a mere substitute for the famous and no less inextricable opposition of idea, or thought, and word. A sensational grammarian has produced a remarkable work with only one fault, its unfortunate subtitle, *From Words to Thought*. Lacan hopes that formulation can no longer be held by any of them. Damourette and Pichon's *Des mots à la pensée* (1911–40), the grammar Lacan admired. The subtitle presupposes the word–thought pairing that signifier–signified replaces.
+
+#### Section 1
+
+They touch the constant life of metaphor in the transferences of signified exemplified last time with "His sheaf was neither miserly nor spiteful".
+
+That is indeed metaphor. In a sense one can say meaning dominates everything, that it suddenly gives the subject, the sheaf, the value that shows it scattering generously as if of its own accord. Only signifier and signified are always in a relation that can be called dialectical. Last time's "meaning commands the signifier" is qualified: the relation is two-way.
+
+It is not a new version of the relation underlying the notion of expression, where the thing referred to is expressed by the word taken as a label. Lacan's discourse is made precisely to dissolve that idea.
+
+They will have heard of aphasics and know their extraordinarily lively, rapid, apparently easy speech, at least up to a point. They express themselves admirably on the theme without being able to say the word, using a whole, very nuanced syntactic articulation to aim at something whose name or precise indication they have on the tip of the tongue, but they can do nothing but go round it.
+
+What is captivating is the persistence of the subject's intentionality despite this localized verbal impotence.
+
+People claimed to bring out a kind of intellectual, pre-demential deficit correlative to it. That is progress, nuancing the first massive notion of an inability to grasp verbal images passively, and showing the disorder is far more complex than first appeared. But whatever deficits the subject shows when set a defined task in test conditions, nothing will be solved until they know its mechanism and origin. Pierre Marie's "intellectual deficit" in aphasia (1906) is the reference.
+
+One can see the subject protest at the reading of his case notes when they include a precise historical detail, a date, an hour, a behaviour. That is when he brings out his discourse, however disturbed and jargonaphasic. Even if mistaken, it is about a definite historical detail he had just five minutes before that he begins to enter dialogue. One grasps here the presence and intensity of intentionality at the heart of the unfolding discourse, which fails to rejoin it.
+
+Phenomenologically, the sensory aphasic's language is one of paraphrase. His jargonaphasia (the word is a bit strong) is marked by the abundance and ease of articulation and the unrolling of sentences, however fragmentary they finally become.
+
+Paraphrase is directly opposed to metaphrase, if one so calls everything of the order of literal translation. If you ask him to translate, give a synonym, or repeat the same sentence, the very one he just said, he cannot. He can follow on, from your discourse or his, but has the greatest difficulty commenting on a discourse. His replies are so lively, so pathetic in their wish to be understood, that it borders on the comic; one must be interested in the phenomenon itself not to laugh. Metaphrase (translation, synonymy, commentary) is the similarity axis, metalanguage; paraphrase (continuation) is contiguity.
+
+So there is a disorder of similarity: the subject cannot metaphrase, and what he has to say lies wholly in paraphrase.
+
+Besides sensory aphasia there is the one crudely called motor. It begins with the now well-known disorders of agrammatism and goes as far as an extreme reduction of the verbal stock (in the immortal image, the famous "pencil" he can no longer get out). This other dimension of aphasic deficit can well be ordered among disorders of contiguity.
+
+Here it is essentially articulation, the syntax of language, that progressively degrades, across the range of cases and in the evolution of some subjects, to the point of making them unable to articulate in a compound sentence what they can nevertheless name correctly. They keep the nominative capacity but lose the propositional capacity; they cannot build the proposition. Broca's aphasia is the contiguity disorder: names without syntax.
+
+Because of the very properties of signifier and signified, the eternal temptation to which even the linguist succumbs, all the more the non-linguist, is to think that what is most apparent in the phenomenon gives the whole.
+
+To some extent linguists have been victims of this illusion. Their stress on metaphor, always far more studied than metonymy, shows it. In full, living language metaphor is the most striking and also the most problematic: how can language be most effective when it manages to say something by saying something else? It is captivating, and one even thinks one is going to the heart of language thereby, against a naive notion.
+
+The naive notion would have the order of things superimposed and traced onto the order of words. One thinks one has taken a great step in saying the signified reaches its goal only through another signified, by referring to another meaning, but that is only the first step, and one does not see that a second is needed. One must see that without the structuring of the signifier no transfer of sense would be possible. The "second step" is the session's thesis: meaning's transfers depend on the signifier's structure.
+
+Some of them rightly perceived last time that this is what Lacan meant in stressing the role of the signifier in metaphor.
+
+#### Section 2
+
+Approached this way, the deficit has two sides. The first is the dissolution of the link between intentional meaning and the apparatus of the signifier. The subject keeps it as a whole but can no longer master it according to his intention. The second is the dissolution of the link internal to the signifier. Stress is put on a kind of regressive decomposition, explained fairly well by Jackson's theory that functions decompose in the inverse order of their acquisition, not in development (language is not reduced to the child's ideally first language) but by a real turning. Hughlings Jackson's dissolution (the inverse of evolution) was the framework of aphasiology.
+
+Is that what Lacan wanted to stress?
+
+No. By a kind of general law of illusion concerning what happens in language, what appears first is not what matters. What matters is the opposition between two kinds of links, themselves internal to the signifier.
+
+First, the positional link, the foundation of what he called the propositional link. It is what, in a given language, sets up the essential dimension of word order. Recall that in French "Pierre beats Paul" is not equivalent to "Paul beats Pierre".
+
+Note, regarding the second form of aphasic disorders, the rigorous coherence between keeping the positional function of language and keeping a sufficient stock of terms. It is a quite indisputable clinical phenomenon, showing the fundamental linkage of the signifier. The vocabulary survives only as long as syntax does: the stock of words is held by position.
+
+What appears at the grammatical level as characteristic of the positional link recurs at every level to establish the synchronic coexistence of terms.
+
+The verbal locution is its highest form. Lower down there is the word, which seems stable, a stability rightly contested. If the word's independence appears from some angles, it cannot be considered radical. The word can in no way be considered the unit of language, though it is a privileged elementary form. Lower still are the phonemic oppositions or pairings, the last radical element of distinction between one language and another.
+
+In French, for instance, *boue* (mud) and *pou* (louse) are opposed, whatever your accent. Even if, being a bit of a borderer, you tend to pronounce *boue* like *pou*, you will pronounce the other *pou* differently, because French is a language in which this opposition counts. Other languages have oppositions unknown in French. This link of opposition is essential to the function of language. It must be distinguished from the link of similarity involved in the functioning of language, tied to the indefinite possibility of substitution, which is conceivable only on the basis of the positional relation. The phonological opposition (Trubetzkoy, Jakobson) is the base of the positional link. Substitution (similarity) is possible only within positions.
+
+What is at the principle of metaphor is not the meaning transposed from Booz to the sheaf. Lacan readily admits that someone may object that Booz's sheaf is metonymic, not metaphoric, and that underlying this magnificent poetry, never directly named, is Booz's royal penis. But that is not what gives the sheaf its metaphorical virtue: it is that it is put in the position of subject in the proposition, in Booz's place. It is a phenomenon of signifiers. The phallic reading is granted and declared irrelevant: metaphor is positional substitution. This is the step toward the "Instance" formula (one word for another).
+
+Go to the limit of poetic metaphor, which they would not hesitate to call surrealist, though one did not wait for the surrealists to make metaphors. One cannot say whether it is sensible or senseless. Lacan does not say it is the best way to express things, but in any case it carries.
+
+Take a formula they will not deny is a metaphor, and see whether it is sense that sustains it.
+
+"Love is a pebble laughing in the sun."
+
+What does it mean? It is undeniably a metaphor. Very probably, if it was born, it has a sense. As for finding one, Lacan could give the seminar on it. It seems to him an undeniable definition of love, and he would say it is the last he has settled on, since it seems indispensable if one is to avoid falling back endlessly into irremediable confusions. The pebble is Lacan's example (it recurs in the "Instance"). Its sense is open; it carries by position, not by a meaning one could state.
+
+In short, a metaphor is sustained above all by a positional articulation. This can be shown even in its most paradoxical forms.
+
+All of them will have heard of the exercise a poet of our time did under the title *Un mot pour un autre* (One Word for Another), a one-act comedy by Jean Tardieu. It is a dialogue between two women. One is announced; the other goes to meet her and says:
+
+"Dear, very dear, how many pebbles has it been since I had the baker's boy of sugaring you!"
+
+"Alas, dear," the other answers, "I was myself very de-glassed, my three youngest crabs..." Tardieu's sketch (1951) replaces content words while keeping syntax. The sense survives.
+
+That confirms that even in paradoxical form the sense not only holds but tends to appear especially happily and metaphorically. It is somehow renewed. However hard the poet pushes the exercise toward demonstration, one is at every moment within a hair of poetic metaphor. It is not of a different register from what springs up as natural poetry whenever a powerful meaning is involved.
+
+What matters is not that similarity is sustained by the signified (they make this mistake all the time) but that the transfer of signified is possible only because of the very structure of language. All language implies a metalanguage; it is already metalanguage of its own register. It is because all language is virtually to be translated that it implies metaphrase and metalanguage, language speaking of language. The transfer of signified, so essential to human life, is possible only because of the structure of the signifier. "All language is metalanguage" (headnote). Lacan will later say the opposite ("there is no metalanguage", 1960), in a different sense: there is no Other of the Other. Here the point is that substitution (translation) is internal to language.
+
+Get it into their heads that language is a system of positional coherence. Second, that this system reproduces itself within itself with extraordinary, frightening fertility.
+
+It is no accident that "prolixity" is the same word as "proliferation". Prolixity is the frightening word. Every use of language arouses a fright that stops people and shows itself as fear of intellectuality: "he intellectualizes too much", they say. That serves as an alibi for fear of language. In fact there is verbalism where one wrongly gives too much weight to the signified, whereas it is by going further toward the independence of signifier and signified that every operation of logical construction takes on its full scope. The charge of "intellectualization" (ch. IX) is reversed: verbalism comes from attachment to meaning, not to the signifier.
+
+At least for the phenomena that interest them, it is always insofar as one adheres more to what Lacan calls the mythology of meaning that one falls into verbalism. Mathematics on the contrary uses a language of pure signifier, a metalanguage par excellence. It reduces language to its systematic function, on which another system of language is built, grasping the first in its articulation. The effectiveness of this procedure in its own register is beyond doubt.
+
+#### Section 3
+
+Reading the rhetoricians, one sees they never reach a fully satisfactory definition of metaphor and metonymy.
+
+Hence the formula that metonymy is a poor metaphor. One could say it is to be taken in exactly the opposite sense: metonymy is first, and it makes metaphor possible. But metaphor is of another degree than metonymy. Metonymy first: contiguity is the ground on which substitution can occur.
+
+Study the most primitive phenomena, with an example especially vivid for analysts. What is more primitive as the direct expression of a meaning, that is, a desire, than what Freud reports of his youngest daughter, who has since taken so interesting a place in analysis, Anna?
+
+Anna Freud asleep (things are in their pure state) talks in her sleep: "Anna Feud, stawbewwies, wild stawbewwies, omelette, pudden!" That seems signified in its pure state. And it is the most schematic, basic form of metonymy. No doubt she desires these strawberries and raspberries. But it does not go without saying that these objects are there all together. That they are there, juxtaposed, coordinated in articulated naming, depends on the positional function that sets them in equivalence. That is the essential phenomenon. The dream is in the *Traumdeutung* (III), Anna at nineteen months. The list is a chain of contiguity: metonymy as the form of desire.
+
+If anything shows indisputably that this is not a mere phenomenon of expression, which a Jungian psychology, say, would grasp as an imaginary substitute for the object called for, it is that the sentence begins with what? The person's name, Anna Freud. She is a child of nineteen months, and they are at the level of naming, equivalence, nominal coordination, signifying articulation as such. Only within this frame is transfer of meaning possible. The child names herself first: the subject is placed in the chain before the objects. Desire is articulated, not merely expressed.
+
+That is the heart of Freud's thought. His work begins with the dream and its mechanisms of condensation, displacement and figuration, all of the order of metonymic articulation, on which basis metaphor can intervene.
+
+It is still more graspable at the level of the eroticization of language. If there is an order of acquisition, it is certainly not one in which children begin with one element of the verbal stock rather than another; there is the greatest diversity. One does not catch language by one end, as some painters begin their canvases from the left. Language, to be born, must always already be taken as a whole. But for it to be taken as a whole, it must begin by being caught by the end of the signifier.
+
+The concrete character of children's language is spoken of. Contrary to appearances it concerns contiguity. Someone recently told Lacan what his son, aged two and a half, said, catching his mother as she bent to say goodnight: "My big girl full of buttocks and muscles."
+
+That language is plainly not that of "His sheaf was neither miserly nor spiteful". The child does not do that yet. Nor does he say "Love is a pebble laughing in the sun". It is said that the child understands surrealist and abstract poetry, which would be a return to childhood. That is idiotic: children detest surrealist poetry and dislike certain stages of Picasso's painting. Why? Because they are not yet at metaphor but at metonymy. When they appreciate some things in Picasso's painting, it is because it is metonymy. Children are metonymic: they name by parts and qualities (buttocks, muscles) before they substitute.
+
+Metonymy is also palpable in certain passages of Tolstoy, where each time a woman approaches, there appears in her place, by a metonymic procedure of high style, the shadow of a beauty spot, a mark on the upper lip, and so on. Generally, metonymy animates the style of creation called, in contrast to the symbolic style and poetic language, the realist style. The promotion of the detail that marks it is no more realistic than anything else. Only very precise paths can make a detail the guide of the desiring function: not any detail can be promoted as the equivalent of the whole. The Tolstoy example is Jakobson's (Anna Karenina's handbag). Realism is metonymy: the detail stands for the whole and guides desire. "Detail and desire" (headnote).
+
+The proof is the trouble they take to give value to certain details, by a series of significant transfers, in the maze experiments meant to show what they call animal intelligence. One may call that intelligence; it is a matter of definition. It is the extension of the field of the real into which they can bring the animal with its present capacities of discrimination, provided they interest it instinctually, libidinally. The rat in the maze must be conditioned to treat a detail as a sign: what the child does spontaneously by language, the animal does only by training.
+
+The supposed realism of describing the real by detail is conceivable only in the register of an organized signifier, thanks to which, because the mother is "my big girl full of buttocks and muscles", the child will develop in a certain way. It is certainly by virtue of his early metonymic capacities that at some moment the buttocks can become for him a maternal equivalent. Whatever sense one may conceive as sensitized on the vital plane changes nothing in the problem.
+
+It is on the basis of metonymic articulation that this phenomenon can occur. Signifying coordination must first be possible for transfers of the signified to occur. The formal articulation of the signifier dominates the transfer of the signified. This is the session's conclusion: the signifier's formal articulation dominates the transfer of meaning.
+
+How now to pose the question of the repercussion on the function of language of any disturbance in the relation to the other? Just as metaphor and metonymy are opposed, so are the fundamental functions of speech: founding speech and passwords. Founding speech ("You are my wife") is metaphor-like, a substitution that institutes; passwords are conventional signs exchanged, metonymic.
+
+Why are both fundamentally necessary? What distinguishes them? That arises relative to a third term. If man needs speech so much to find or find himself again, it is because of his natural tendency to decompose in the presence of the other. How does he compose and recompose himself? They will return to it, but they can already see, in Schreber's phenomena, the use they can make of these categories. "Decompose in the presence of the other": the imaginary relation fragments; speech recomposes.
+
+Lacan spoke last time of interrupted sentences, but there is also question and answer. This must be understood in its value of opposition to the dimension of founding speech, where the other's opinion is not asked. The function of question and answer, insofar as it is valued by verbal initiation, being its complement and root, lays bare, relative to the deeply significant character of founding speech, the signifying basis of that speech. The delusional phenomenon lays bare the signifying function as such at every level. Schreber's voices question and demand answers (the "not-thinking" test): the catechism-like exchange of signs without founding speech.
+
+Another example: the famous equivalences Schreber attributes to the birds of heaven, filing past at dusk. There are the assonances: *Santiago* or *Karthago*, *Chinesentum* or *Jesum Christum*.
+
+Is it only absurdity that is to be retained? What strikes Schreber is that the birds of heaven are brainless. On that,
+
+Freud has no doubt: they are girls. Freud's reading (girls, "birds" in student slang) is the decipherment of ch. I.
+
+But what matters is not the assonance but the term-by-term correspondence of very close elements of discrimination, which have bearing, for a polyglot like Schreber, only within the German linguistic system.
+
+Schreber, with all his perspicacity, shows once again that what is sought is of the order of the signifier, phonemic coordination. The Latin *Jesum Christum* is here an equivalent of *Chinesentum* only insofar as in German the ending *-tum* has a particular sound. The birds' mishearings are signifier-to-signifier mappings: phonemic similarity without semantic relation, a parody of metaphor.
+
+The promotion of the signifier as such, the bringing to light of this always hidden substructure that is metonymy, is the condition of any possible investigation of the functional disorders of language in neurosis and psychosis.
