@@ -1736,7 +1736,7 @@
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 563 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 419 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 358 term hits, no record
-- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 313 term hits, no record
+- `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 314 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 264 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 234 term hits, no record
 - `husserliana-39-die-lebenswelt-commentary` - 234 term hits, no record
