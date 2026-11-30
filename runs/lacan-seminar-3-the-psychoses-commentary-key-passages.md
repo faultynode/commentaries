@@ -65,3 +65,8 @@ Close readings: none yet.
 | 52 | ch. XII, p. 187 | XII 2.20 | "not a language in the sense of a discourse… but structured like a language" | a, d | the formula, distinguished from "is a discourse" | nominated |
 | 53 | ch. XII, pp. 187–188 | XII 2.22–2.24 | natural sign, trace, signifier: "a sign that refers to another sign… structured to signify the absence of another sign" | a | the ladder of signs; definition of the signifier | nominated |
 | 54 | ch. XII, pp. 191–193 | XII 3.15–3.16, 3.23 | "Am I a man or a woman?… Am I capable of engendering?"; "what is it to be a woman?" | a, b | the hysterical question; neurosis as a question to the Other; Eisler's tram conductor | nominated |
+| 55 | ch. XIII, p. 196 | XIII 1.4–1.5 | "the neurotic poses his question… with his ego"; "the structure of a neurosis is essentially a question" | a, b | neurosis as a question posed so as not to be posed | nominated |
+| 56 | ch. XIII, pp. 198–199 | XIII 1.16–1.20 | "there is no symbolization of the woman's sex as such"; the phallus "a symbol with no equivalent" | a, b | the asymmetry of the signifier; phallus as image taken as symbol | nominated |
+| 57 | ch. XIII, pp. 200–201 | XIII 2.7 | "asking is the opposite of becoming one" | b, d | the hysterical question vs feminine position | nominated |
+| 58 | ch. XIII, p. 202 | XIII 2.14, 2.17 | "nothing in the symbolic explains creation"; "the signifier already treats him as dead" | a, b | procreation and singular existence as what escapes the signifier; prepares "being a father" | nominated |
+| 59 | ch. XIII, pp. 203–204 | XIII 3.7, 3.11 | Letter 52's registrations, with *Bewusstsein* where Freud has *Wz*/*Ub* | e | the scan's sequence diverges from Freud's; check against another copy of the edition | nominated |
