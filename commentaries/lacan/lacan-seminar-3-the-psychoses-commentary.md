@@ -7,7 +7,7 @@ title: Lacan, Seminar III — The Psychoses
 
 ## Note on the text
 
-This commentary works through the twenty-five sessions of Lacan's third seminar, given at the Sainte-Anne hospital from 16 November 1955 to 4 July 1956, in the text established by Jacques-Alain Miller (*Le Séminaire, Livre III: Les psychoses*, Paris: Seuil, 1981). Page numbers are those of that edition. The commentary was written from an OCR of a scan of it; quotations are my own working renderings, not those of Russell Grigg's published translation. Headings follow Miller's division into four parts, twenty-five chapters and numbered sections; Miller's topical headnote to each chapter is rendered in italics beneath its title. The unit of commentary is Lacan's paragraph. Miller's stage directions ("Reading of the letter, pp. 11–14") are not units; their content is folded into the paragraph they belong to.
+This commentary works through the twenty-five sessions of Lacan's third seminar, given at the Sainte-Anne hospital from 16 November 1955 to 4 July 1956, in the text established by Jacques-Alain Miller (*Le Séminaire, Livre III: Les psychoses*, Paris: Seuil, 1981). Page numbers are those of that edition. The commentary was written from an OCR of a scan of it; quotations are my own working renderings, not those of Russell Grigg's published translation. Headings follow Miller's division into four parts, twenty-five chapters and numbered sections; Miller's topical headnote to each chapter is rendered in italics beneath its title. The unit of commentary is Lacan's paragraph. Miller's stage directions ("Reading of the letter, pp. 11–14") are not units; their content is folded into the paragraph they belong to. Verse quotations set off in the text (Racine in ch. XXI) are likewise folded into the paragraph that comments on them.
 
 A few terms keep their original form: *Verwerfung* (foreclosure, Lacan's rendering of Freud's word for a rejection more radical than repression), *Bejahung* (primordial affirmation), *Verneinung* (negation, in the sense of Freud's 1925 paper), *Grundsprache* (Schreber's "basic language") and *point de capiton* (quilting point). Schreber's *Memoirs of My Nervous Illness* are cited by Lacan from the French edition of 1975.
 
@@ -2690,3 +2690,165 @@ There are personal pronouns that decline, *je, me, tu, te, il, le*, and so on. I
 Do they see the difference? *Je le veux* (I want it/him) and *je veux lui* or *elle* (I want *him* or *her*) are not the same. French has clitic pronouns (*le*, *me*), elidable and bound to the verb, and stressed pronouns (*lui*, *moi*), free. The distinction prepares ch. XXII's "Tu es celui qui me suivras".
 
 They will stop there for today.
+
+### XXI. The Quilting Point
+
+*Sense and scansion. Loop and segmentation. "Yes, I come into his temple..." The fear of God. The Father, a quilting point.*
+
+Does the subject hear with his ear something that exists or does not? Plainly it does not, so it is of the order of hallucination, false perception. Must they be content with that?
+
+This massive conception of reality ends in the very mysterious explanation put forward by analysts, that a so-called refusal to perceive causes a hole, and that a drive rejected by the subject then arises in reality. But why would something as complex and architectured as speech appear in that hole? That is not said. The question sharpens the theory of ch. XV: if the hole were filled by a drive, why would it be filled by sentences?
+
+Such an explanation is certainly progress on the classical conception, but they can go further. In short, they can expect the phenomenon of psychosis to let them restore the right relation, more and more misrecognized in analytic work, between signifier and signified.
+
+#### Section 1
+
+At the end of the period when the external world dissolves for him, and rooted in it, there appears in Schreber a structuring of the relations of signifier and signified: there are always two planes.
+
+No doubt each is indefinitely subdivided within itself. But Schreber's effort always to place a plane in front and a plane beyond is plainly imposed by his experience, and guides them toward something truly basic in the psychotic structure. Lacan has sometimes let them touch it directly at his presentations.
+
+On one of the two planes occur above all phenomena the subject regards as neutralized, signifying less and less a true other: words, he says, learned by heart, drilled into those who repeat them to him, birds of heaven that do not know what they say. "Birds" leads to the parrot: the transmission of something empty, which tires and exhausts the subject. At their birth these phenomena lie at the limit of meaning, but soon become the opposite: residues, waste, empty bodies.
+
+Lacan has already mentioned the interrupted sentences that suggest a continuation.
+
+They teach much about the unity that prevails at the level of the signifier, notably that it cannot be isolated.
+
+These arrested sentences are generally suspended just where the full word that would give them their sense is still missing but implied. He has already noted more than one example. The subject hears, for instance, "Do you still speak..." and the sentence stops. It means: "Do you still speak foreign languages?"
+
+The so-called conception of souls is this dialogue, much fuller than the drilled phrases the souls exchange with him about himself while teaching him a whole psychology of thoughts. What first appeared at the start of the delusion as an ineffable, flavourful mode of expression recedes, becomes enigmatic, passes into the posterior realms of God, where importunate and absurd voices multiply. Behind these voices still other voices speak in striking formulas.
+
+One of the most striking: "Now we lack... the principal thought." They also speak to him of *Gesinnung*, which may mean conviction or faith. *Gesinnung*, they explain, is something we owe every good man and even the blackest sinner, subject to the requirements of purification inherent in the order of the universe, which we owe him in exchange as what must govern our relations with human beings. It is indeed faith, the minimum good faith implied by recognition of the other. *Gesinnung* (disposition, conviction) is read as *fides*, the good faith of ch. III. The voices speak of the pact they cannot make.
+
+One moment of his hallucinations goes much further.
+
+There is the very singular expression [the edition prints an ellipsis]. It is a rare word, very hard to translate. After consulting people who know, Lacan concluded that it is nothing other than what he calls the base word, the key, the last pin, rather than the solution. Its connotation is technical, from the art of hunting: what hunters call the fumets, the droppings of big game. The edition omits the word, but the description (watchword and solution, and in hunters' language the droppings of game) fits *Losung*. If so, the key word is also a trace left by the quarry: a signifier of something gone.
+
+The essential relief, it seems to Lacan, is the recession or migration of sense, its slipping away onto a plane the subject comes to place as a background. Two styles are opposed, two staves. On one side scansion, playing on the properties of the signifier, with the implicit questioning it carries, going as far as compulsion. On the other, sense, whose nature is to slip away, to declare itself as something slipping away, yet posing itself at the same time as an extremely full sense whose flight draws the subject toward what would be the heart of the delusional phenomenon, its navel. Freud uses "navel" for the point where the sense of the dream seems to end in a hole, a knot, beyond which the dream seems truly attached to the heart of being. Scansion (signifier) vs receding sense (signified) are the two staves. The dream's navel (*Traumdeutung* VII.A) is the point where meaning ends in the unknown.
+
+This description is only phenomenological. Let them draw the most from it for what is at stake: an explanation, a mechanism. They are doing scientific analysis of phenomena whose modes of appearance are familiar to them as doctors and practitioners (familiarity is essential so as not to lose the sense of analytic experience). The phenomenal relation Lacan speaks of lies wholly in the distinction, a hundred times stressed, of signifier and signified.
+
+No doubt they will end by saying: after all, do we not know that in the meanings that orient analytic experience this signifier is given by one's own body? And conversely, when he speaks of this signifier of which some element is absent, does he not, by one of his sleights of hand, put meaning at the top of the signifier? It is always a conjuring trick from one register to the other, for the needs of the demonstration.
+
+Lacan readily grants that there is something of this order, and that is just what he wants to explain today.
+
+The problem is to make them feel vividly what they must have a global intuition of, and what he showed last year about a phenomenon of neurosis through a play of letters some remember, and this year about psychosis: elementary meanings called desire, feeling or affectivity, these fluctuations, shadows, even resonances, have a dynamic explicable only on the plane of the signifier as structuring. The "play of letters" is the Purloined Letter (Seminar II).
+
+The signifier does not merely give the envelope, the container of meaning; it polarizes it, structures it, installs it in existence. Without exact knowledge of the order proper to the signifier and its properties, it is impossible to understand anything, not of psychology (one need only limit it a certain way) but certainly of analytic experience. That is what he wants to show today. "Polarizes, structures, installs in existence": the signifier's three effects on meaning. This is the thesis the *point de capiton* will illustrate.
+
+The opposition of signifier and signified is, they know, at the base of Saussure's linguistic theory. It was expressed in the famous schema of two curves (the figure on p. 296 shows two wavy bands, A above and B below, crossed by vertical dotted lines).
+
+At the upper level Saussure places the sequence of what he calls thoughts (without the least conviction, since his theory consists precisely in reducing that term to signified, as distinct from signifier and thing) and stresses its aspect of an amorphous mass. That is what they will provisionally call the sentimental mass of the current of discourse, a confused mass in which units appear, islands, an image, an object, a feeling, a cry, a call. It is a continuum, while below the signifier is there as the pure chain of discourse, a succession of words where nothing can be isolated. The two flows: amorphous meaning above, chain of signifiers below.
+
+How to show it by an experience?
+
+Lacan spent a week looking, on the side of the personal pronoun, for a way to picture in French the difference between *je* (I) and *moi* (me), to explain how the subject can lose mastery of it, if not contact, in psychosis. But regarding the person of the subject and its functioning, one cannot stop at this pronominal embodiment: it is the structure of the term as such, at least in their languages. He says this only to secure the steps he wants them to take today.
+
+By last night he had a mountain of documents. But linguists' approaches are so varied and contradictory, and would need so many planes to show what it means, that he found himself reproducing this double flow of discourse on a sheet of paper.
+
+They have a sense of it. The relation of signified and signifier always seems fluid, always ready to come undone. The analyst knows better than anyone how elusive this dimension is and how he may hesitate before plunging into it. A step forward must be taken to give it a sense truly usable in their experience.
+
+Saussure tries to define a correspondence between the two flows that would segment them. But the very fact that his solution remains open, leaving the locution and the whole sentence problematic, shows both the sense of the method and its limits.
+
+So Lacan asks himself where to start. He looks for a sentence, a bit like the pseudo-Shakespeare, stuck for inspiration, pacing up and down repeating "To be or not... to be or not..." suspended until he finds the continuation by taking up the beginning again, "To be or not to be". He begins with a *Oui* (yes). And since he is not English-speaking but French, what comes next is: "Oui, je viens dans son temple adorer l'Éternel" (Yes, I come into his temple to adore the Eternal). The opening line of Racine's *Athalie* (I.1), spoken by Abner.
+
+That means the signifier cannot be isolated.
+
+It is easy to see at once. Stop at "Oui, je" (Yes, I): why not? If they had an ear truly like a machine, at each moment of the sentence's unfolding a sense would follow. "Yes, I" has a sense, which probably even gives the text its import.
+
+Everyone wonders why the curtain rises on this "Yes, I come...", and it is said: it is the conversation continuing. It is first because it makes sense. The opening "yes" has a sense, linked to an ambiguity that remains in the French word *oui*. One need not deal with a society woman to see that *oui* sometimes means no, and no sometimes perhaps. *Oui* is late in French, coming after *si* and *da*, which they find again nowadays in *dac*. Since it comes from something meaning "how good that is", *oui* is generally a confirmation, at least a concession. Most often a "Yes, but" is very much in style. *Oui* derives from Latin *hoc illud*. Lacan's point is that the first word of the play already carries a reticence: Abner's "yes" is a concession.
+
+"Yes, I come into his temple..." Do not forget who the character is, pushing himself forward a little: one Abner, an officer of the queen, Athalie, who gives the story its title and dominates it enough to be its main character. When one of her soldiers begins "Yes, I come into his temple...", one does not know at all where it will go. It might end anything: "I come into his temple to arrest the High Priest", for instance. It must be finished for one to know what it is about. The sentence exists only when completed, and its sense comes to it after the fact. One must reach the very end, the side of this famous "Eternal". Here is retroactivity (*après coup*): the sentence's sense is fixed by its last term. This is the principle of the *point de capiton*.
+
+They are in the order of signifiers, and Lacan hopes he has made them feel what the continuity of the signifier is. A signifying unit supposes a certain closed loop that situates its various elements. "Loop and segmentation" (headnote): the signifying unit is a loop closed by its end.
+
+#### Section 3
+
+There he had stopped for a moment. But this small beginning has much greater interest. It made him see that the whole scene is a fine occasion to show them what psychologists stop at, since their function is to understand something they understand nothing of, and how far linguists do not go, despite the marvellous method in their hands. They will go a little further. (The edition numbers this chapter's sections 1, 3 and 4; no section 2 is printed, and none is marked on the pages.)
+
+Take up the scene. Who is listening to Abner? Joad, the High Priest, who is preparing the little plot that will put on the throne his son (in fact his ward, Joas), whom he snatched from the massacre in infancy and raised in deep seclusion. Imagine with what feeling he hears the officer's declaration, "Yes, I come into his temple to adore the Eternal". The old man may well say to himself in echo: what is he doing here? The theme continues: "Yes, I come into his temple to adore the Eternal; / I come, by ancient and solemn custom, / to celebrate with you the famous day / when on Mount Sinai the law was given to us." Joas is the son of Ahaziah, saved by Joad's wife Josabet. Lacan's "son" is a slip.
+
+In short, they chat. And once the Eternal has been dropped there, he will not be spoken of again till the end of the play. Memories are evoked (the good old days, the holy people flooding the porticoes), but things have changed: "of zealous worshippers scarcely a small number". There they begin to understand what is going on. "Of zealous worshippers scarcely a small number": here is a fellow who thinks it is time to join the Resistance. They are on the plane of meaning, while the signifier goes its little way: "zealous worshippers" indicates what is at stake, and the High Priest's ear surely catches this zeal in passing. *Zèle* comes from Greek and means something like emulation, rivalry, imitation, since in that game one wins only by doing what is fitting, putting on a semblance like the others. *Zēlos* (rivalry, emulation): zeal is imaginary, a matter of imitation. The Resistance joke places Abner as a time-server.
+
+The point appears at the end of the first speech: "I tremble that Athalie, to hide nothing from you, / having you torn from the altar, / may at last complete on you her deadly vengeance / and strip away the remnants of a forced respect."
+
+There a word of great importance appears: "tremble". Etymologically it is the same as "fear", and fear will appear. It shows the significant point of the discourse, bringing a double-edged indication. They are at the upper register, what Saussure calls the amorphous mass of thoughts; amorphous perhaps in itself, but not only that, since the other must guess it. The upper register (meaning) is shaped by being addressed: it must be guessed by the listener.
+
+Abner is there, zealous no doubt, but when the High Priest presently takes him by the throat and asks, "No more stories, what is going on? How does one recognize those who are more than zealous?", they will see how awkward things are. God has not long given much proof of his power, while Athalie's and her people's has so far always triumphed. So when he evokes this new threat one does not quite know what he is driving at. It cuts both ways. It is as much a warning, good advice, counsel of prudence, even of so-called wisdom.
+
+The other's answers are much shorter. He has many reasons, mainly that he is the stronger, holding the trump, so to speak: "Whence comes to you today this black foreboding?" he answers simply, and the signifier fits the signified perfectly. But he gives away nothing; he only retorts, sending back to the subject a question about the sense of what he has to say. Joad answers with the inverted message: Abner's own question returned.
+
+Then Abner's new development, which begins to enter a little further into the game of meaning. It is a mixture of flattery ("Do you think to be holy and just with impunity?") and tale-telling, recounting that a certain Mathan is in any case untameable. He does not go very far in denouncing the proud Athalie, who is still his queen. The scapegoat is there conveniently to keep up the baiting.
+
+One still does not know what he is driving at, except: "Believe me, the more I think, the less I can doubt / that her wrath is ready to break upon you."
+
+That shows the shifting character of the figures. "The less he can doubt": doubt is not so unpleasant a pillow, but it is no longer quite the time to rest.
+
+"I watched her yesterday." There they are on the plane of the intelligence officer: "...and I saw her eyes / cast furious looks upon the holy place."
+
+After all the good turns Abner offers as pledges in the exchange, nothing will have happened in the end if they stay on the plane of meaning. On that plane everything comes down to a few baits. Each knows a little more than he is ready to affirm. The one who knows most is Joad, but to meet what the other claims to know, he only alludes to something hidden, that is, an Eliakim in the sanctuary.
+
+But they have striking evidence of how hastily Abner jumps at it: "She was mistaken", he says later, meaning: did she miss part of the massacre? Is someone left of that famous family of David? This offer shows that if Abner comes there, it is drawn by fresh meat. But he knows neither more nor less at the end of the dialogue than at the start, and this first scene in its full meaning could be summed up thus: "I'm coming to Corpus Christi." "Very well," says the other, "join the procession, and don't talk in the ranks." On the plane of meaning the scene is empty: an officer fishes for information, a priest gives none.
+
+It is not that at all, on one condition: that they notice the role of the signifier. If they do, they see a number of key words underlying the two characters' discourse and partly overlapping: "tremble", "fear", "extermination". "Tremble" and "fear" are used first by Abner, who leads to the point just indicated, when Joad truly takes the floor: "He who curbs the fury of the waves / knows also how to stop the plots of the wicked. / Submitting with respect to his holy will, / I fear God, dear Abner, and have no other fear." "I fear God, you say", he sends back to him (Abner never said it): "his truth touches me. / Here is how this God answers you through my mouth." Joad's "I fear God, and have no other fear" is the turning point. "You say" attributes to Abner a word he did not say: the inverted message again.
+
+And here appears the word noted at the start, "zeal": "What use is it to adorn yourself with zeal for my law? / Do you think to honour me with sterile vows? / What fruit comes to me from all your sacrifices? / ... / The blood of your kings cries out, and is not heard. / Break, break every pact with impiety. / From the midst of my people exterminate the crimes, / and then you will come to sacrifice victims to me."
+
+It must not be thought these are innocent victims in more or less fixed forms in appropriate places. When Abner remarks that the holy Ark is mute and no longer gives oracles, he is sharply answered: "Ungrateful people! What! will the greatest wonders / always strike your ears without moving your heart? / Must I, Abner, must I remind you of the course / of famous prodigies accomplished in our days? / Of Israel's tyrants the celebrated disgraces, / and God found faithful in all his threats; / the impious Ahab destroyed, and soaked in his blood / the field he had usurped by murder; / near that fatal field Jezebel slain, / that queen trampled under the horses' feet, / the dogs quenching their thirst in her inhuman blood, / and the hideous limbs of her body torn."
+
+So they know what sort of victim is at stake.
+
+In short, what is the role of the signifier here? Fear is something especially ambivalent, as analysts know: it pushes you forward as much as it pulls you back; it makes you a double being and, when you express it before someone with whom you want to play at being afraid together, puts you at every moment in the posture of reflection. But there is something else, apparently a homonym: the fear of God. Ordinary fear is imaginary: mirrored, shared, ambivalent.
+
+It is not at all the same. It is the signifier, rather rigid, that Joad pulls out of his pocket at the very moment he is warned of a danger.
+
+The fear of God is an essential term in a certain line of religious thought, which it would be wrong to think is simply the general line. The fear of the gods from which Lucretius wants to free his comrades is something else, a multiform, confused, panic feeling. The fear of God, on the contrary, on which a tradition going back to Solomon is founded, is the beginning of wisdom and the foundation of the love of God. And this tradition is precisely theirs. "The fear of the Lord is the beginning of wisdom" (Proverbs 9:10). Lucretius's *timor deorum* is the imaginary fear of the many gods.
+
+The fear of God is a signifier not found everywhere. Someone had to invent it and propose to men, as a remedy for a world of multiple terrors, to fear a being who can, after all, inflict his cruelties only through the evils already multiply present in human life. To replace countless fears with the fear of a single being who has no means of showing his power except through what is feared behind these countless fears: that is strong. This is the session's model of a master signifier: one term that reorganizes a whole field of meanings (the many fears) by replacing them.
+
+They will say: a priest's idea! They would be wrong. Priests invented nothing of the kind. To invent such a thing one must be a poet or a prophet, and it is precisely because Joad is a bit of one, at least by Racine's grace, that he can use this major and primordial signifier as he does. Lacan could only evoke the cultural history of this signifier, but has shown enough that it is inseparable from a certain structuring. It is the signifier that dominates the thing, since as for meanings, they have changed completely.
+
+This famous fear of God performs the sleight of hand of transforming, from one minute to the next, all fears into perfect courage. All fears ("I have no other fear") are exchanged for what is called the fear of God, which, however constraining, is the opposite of a fear.
+
+What happened by the end of the scene is precisely this: Joad passed the fear of God to the other, properly, by the right end, and painlessly. Abner leaves quite solid, with this word echoing the God faithful in all his threats. There is no more question of zeal; he will join the faithful band. In short he has become himself the support of the bait on which the Queen will be hooked. The play is already played; it is over. It is because Abner will not tell her a word of the real dangers she runs that the Queen will take the hook he now represents.
+
+The virtue of the signifier, the efficacy of this word "fear", has been to transform the zeal of the beginning, with all its ambiguity and doubt, ever ready for every reversal, into the fidelity of the end. This transmutation is of the order of the signifier as such. No accumulation, superposition or sum of meanings can justify it. All the progress of the scene, which would otherwise be worthy of the Deuxième Bureau, lies in the transmutation of the situation by the invention of the signifier. Zeal (imaginary rivalry) becomes fidelity (symbolic pact) through one signifier. The Deuxième Bureau (French military intelligence) is the scene read on the plane of meaning alone.
+
+Whether a sacred text, a novel, a drama, a monologue or any conversation, they will allow Lacan to represent the function of the signifier by a spatializing artifice, which there is no reason to deny themselves. The point around which every concrete analysis of discourse must work he will call a quilting point (*point de capiton*). The *point de capiton* (an upholsterer's button stitch through a mattress) is named. It is the key term of Part IV.
+
+When the upholsterer's needle, which went in at the moment of "God faithful in all his threats", comes out, it is done; the fellow says: "I am going to join the faithful band."
+
+If they analysed this scene as a musical score, they would see that this is the point where signified and signifier are knotted, between the always floating mass of meanings actually circulating between the two characters, and the text. It is to this admirable text, not to meaning, that *Athalie* owes its not being a boulevard play.
+
+The quilting point is the word "fear", with all its trans-significative connotations. Around this signifier everything radiates and is organized, like the small lines of force formed on the surface of a weave by the quilting stitch. It is the point of convergence that allows everything that happens in this discourse to be placed retroactively and prospectively. Retroactive and prospective: the quilting point fixes the meaning of what came before and orients what follows. The 1960 graph of desire will draw it as the backward curve crossing the chain.
+
+#### Section 4
+
+The schema of the quilting point is essential in human experience.
+
+Why does this minimal schema of human experience that Freud gave in the Oedipus complex keep for them its irreducible yet enigmatic value? Why this privilege of the Oedipus complex? Why does Freud always want so insistently to find it everywhere? Why is it a knot so essential that he cannot abandon it in the least particular observation? If not because the notion of the father, very close to that of the fear of God, gives him the most palpable element in experience of what Lacan has called the quilting point between signifier and signified. This is the chapter's last headnote item ("the Father, a quilting point"). The father is the quilting point of the subject's world as the fear of God is of Abner's speech. The 1958 "Name-of-the-Father" is here in all but name.
+
+Lacan may have taken long to explain this, but he thinks it makes an image and lets them grasp how, in psychotic experience, signifier and signified can present themselves completely divided.
+
+One might think that in a psychosis everything is there in the signifier. Everything seems to be there. Schreber seems to understand perfectly what it is to be screwed by Professor Flechsig and some others who come to replace him. The trouble is precisely that he says it, and most clearly: why then would it cause, as they are told, such deep disturbances in his libidinal economy?
+
+No, what happens in psychosis must be approached in another register. Lacan does not know the count, but it is not impossible that one could determine the minimum number of fundamental attachment points between signifier and signified needed for a human being to be called normal, which, when not established or when they give way, make the psychotic. Here is the definition of psychosis by quilting points: a minimum number of anchorings is needed; their absence lets signifier and signified drift apart. The three-legged stool of ch. XV is restated.
+
+What he proposes is still very crude, but it is the point from which they can next time examine the role of the subject's personification, the way *je* and *moi* are differentiated in French.
+
+Of course no particular language has a privilege in the order of signifiers; the resources of each are very different and always limited. But any one of them covers the whole field of meanings.
+
+Where, in the signifier, is the person? How does a discourse stand up? How far can a discourse that seems personal bear, at the level of the signifier alone, enough traces of depersonalization for the subject not to recognize it as his?
+
+Lacan does not say this is the spring of the mechanism of psychosis; he says the mechanism of psychosis shows itself there. Before circumscribing the mechanism, they must practise recognizing, at the different levels of the phenomenon, at what points the quilting has come undone. A complete catalogue of these points would let them find surprising correlations and see that the subject does not depersonalize his discourse just any way.
+
+There is an experience within reach.
+
+Clérambault noticed it. He alludes somewhere to what happens when they are suddenly seized by the affective evocation of a hard-to-bear event of their past. When it is not commemoration but resurgence of affect (remembering an anger and being very close to anger, remembering a humiliation and reliving it, remembering a disillusion and feeling the need to reorganize one's balance and one's field of meaning, as one speaks of a social field), that is the most favourable moment, Clérambault notes, for the emergence of what he calls purely automatic scraps of sentences, sometimes taken from the most recent experience and with no significant relation to what is at stake. The normal analogue of mental automatism: when the field of meaning must be reorganized, signifier fragments come loose. A local unquilting.
+
+These automatic phenomena are admirably observed (and there are many others), and it is enough to have the right schema to place them in the phenomenon in a way that is not merely descriptive but truly explanatory. That is the order of things to which an observation like Schreber's, no doubt unique in the annals of psychopathology, must lead them.
+
+Next time Lacan will take things up from *je* and *tu* (I and you).
+
+They need not be expressed in the sentence to be there. "Come!" is a sentence, and implies an I and a you.
+
+In the schema he gave them, where are this I and this you? They may imagine the you is there, at the level of the big Other. Not at all. That is where they will begin: the you in its verbalized form does not at all coincide with the pole they called big A. The "you" of grammar is not the Other. Ch. XXII ("You are the one who will follow me") develops it.
