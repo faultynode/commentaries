@@ -102,11 +102,13 @@ Output: outputs/lacan-s2-on-freud-comparative-commentary.md
 37. IE 322: the ego "als armes Ding, welches unter dreierlei Dienstbarkeiten steht" (Sosia, XXI.2).
 38. IE 292: the egg schema; ego "aus dem W-System als Kern entwickelt ... wie die Keimscheibe dem Ei aufsitzt"; "fließt nach unten hin mit ihm zusammen".
 IE 319–320 (verified): superego in melancholia "wie eine Reinkultur des Todestriebes" (XX.1).
+39. TD 504: free association, "ganz ohne unser Dazutun", "zuversichtliche Erwartung" (XXIII.1).
+40. IE 313 / 325: the death drives "im wesentlichen stumm", "der Lärm des Lebens meist vom Eros"; "stummen, aber mächtigen Todestriebe ... nach den Winken des Lustprinzips" (against XXIV.3's "mask of the symbolic order"). Also IE 316: the guilt feeling "für den Kranken stumm".
 
 Also used: TD 125–139 (Irma text, Mathilde 131, shoulder 132, wish 137, kettle 138–139), 495 (doubt), 496 (Kanal), 513–518 (schema, Er-systems 515–516, Vbw 517), 542 and n. (Jackson; symptom); JLP 217–218, 219–220, 229–230 (Spiegelung; Sexualforschung), 245, 260–261, 270; IE 308 (musculature). JLP 230 n. (suggestion aids repetition), 232–233 (fate compulsion; rarely pure; "ursprünglicher, elementarer"), 241–242 (accident dreams, binding prior to the pleasure principle), 245–246 (pleasurable repetition vs transference; unbound traces), 259 (Schopenhauer), 264–266 (sexual drive, Aristophanes myth), 268–269 (biology); TD 539, 571 (perceptual/thought identity), 580, 587 (psychical reality); IE 296 n., 308; GW X 270 (via commentary).
 
 ## Progress
-Last completed unit: S2 XXI.4, with the closing paragraph of "Beyond the Imaginary, the Symbolic, or From the Little to the Big Other" (XV–XXI).
-Next: "Final" (XXII–XXIV, CR from line ~1827), then a closing paragraph for "Final" and for the whole run.
-Note: Lacan's two readings of the navel (IX.2 relation to the symbolic; XV.1 real beyond mediation) are not reconciled; Freud's TD 503 fits the first.
+Last completed unit: S2 XXIV.3, with the closing paragraph of "Final" and the closing paragraph for the whole seminar. Range complete (sessions I–XXIV).
+Open threads: the navel's two readings (IX.2, XV.1); texts not available (Entwurf, Wolf Man, Psychopathologie, Witz, Zur Einführung des Narzißmus,
+Triebe und Triebschicksale, Neue Folge, Wunderblock, TD chs. III and VI); Lacan's French not checked anywhere; SA pagination not confirmed against print.
 Revision 2026-11-29: S2 VII rewritten from CR's revised account; KP 18–20 renumbered (Kierkegaard 18, superego 19, fort-da 20).
