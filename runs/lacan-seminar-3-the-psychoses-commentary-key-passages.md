@@ -99,3 +99,7 @@ Close readings: none yet.
 | 86 | ch. XIX, pp. 272–273 | XIX 3.1, 3.6–3.7 | "recourse to the letter"; the ego as a "determinative" | a, d | announces the *Instance*; ego as classifying mark | nominated |
 | 87 | ch. XIX, pp. 274–275 | XIX 3.16, 3.18 | "Repetition is fundamentally the insistence of a speech"; "how can this literal logos take hold of an animal that has no use for it?" | a, b | Freud's one question; insistence | nominated |
 | 88 | ch. XIX, pp. 276–277 | XIX 3.27–3.28 | *mē phunai*: "not to have been born so"; the *Fliegende Blätter* joke | d | contested rendering of *Oedipus at Colonus* 1224 | nominated |
+| 89 | ch. XX, p. 283 | XX 1.8, 1.10 | hysteria's "either… or", obsession's "neither… nor"; "If the neurotic inhabits language, the psychotic is inhabited, possessed, by language" | a, b | the three structures in one series | nominated |
+| 90 | ch. XX, p. 285 | XX 1.16–1.17 | prepsychotics in analysis "give psychotics"; "what is called taking the floor… the opposite of saying yes, yes, yes" | b | the trigger located in the demand to speak in one's own name | nominated |
+| 91 | ch. XX, pp. 286–289 | XX 2.2, 2.10–2.11, 2.18 | "the absence of the primordial male signifier"; physical vs ecstatic love; "Where speech is absent, there lies the psychotic's Eros" | a, b, c | Rousselot's distinction applied; the psychotic's love of the shell of speech | nominated |
+| 92 | ch. XX, p. 291 | XX 4.1–4.3 | elidable vs stressed pronouns (*je le veux* / *je veux lui*) | a, d | the grammar of address, prepares ch. XXII | nominated |
