@@ -9,20 +9,23 @@ wordpress_id: 403
 <!-- toc:start -->
 **Contents**
 
-- [§ 1\. Exposition and General Articulation of the Theme](#-1-exposition-and-general-articulation-of-the-theme)
-- [§ 2\. The Concept of Philosophy. Philosophy and Worldview](#-2-the-concept-of-philosophy-philosophy-and-worldview)
-- [§ 3\. Philosophy as Science of Being](#-3-philosophy-as-science-of-being)
-- [§ 4\. The Four Theses about Being and the Basic Problems of Phenomenology](#-4-the-four-theses-about-being-and-the-basic-problems-of-phenomenology)
-- [§ 5\. The Methodical Character of Ontology. The Three Basic Pieces of the Phenomenological Method](#-5-the-methodical-character-of-ontology-the-three-basic-pieces-of-the-phenomenological-method)
-- [§ 6\. The Articulation of the Lecture Course](#-6-the-articulation-of-the-lecture-course)
-- [§ 7\. The Content of the Kantian Thesis](#-7-the-content-of-the-kantian-thesis)
-- [§ 8\. Phenomenological Analysis of Kant's Elucidation of the Concept of Being and Dasein](#-8-phenomenological-analysis-of-kants-elucidation-of-the-concept-of-being-and-dasein)
-  - [a) Being (Dasein, Existenz, Vorhandensein), Absolute Position, and Perception](#a-being-dasein-existenz-vorhandensein-absolute-position-and-perception)
-  - [b) Perceiving, Perceived, Perceivedness. The Distinction between Perceivedness and the Being-On-Hand of the On-Hand](#b-perceiving-perceived-perceivedness-the-distinction-between-perceivedness-and-the-being-on-hand-of-the-on-hand)
-- [§ 9\. Demonstration of the Necessity of a More Fundamental Formulation of the Problem-Content of the Thesis and of its More Radical Grounding](#-9-demonstration-of-the-necessity-of-a-more-fundamental-formulation-of-the-problem-content-of-the-thesis-and-of-its-more-radical-grounding)
-  - [a) The Insufficiency of Psychology as a Positive Science for the Ontological Clarification of Perception](#a-the-insufficiency-of-psychology-as-a-positive-science-for-the-ontological-clarification-of-perception)
-  - [b) The Being-Constitution of Perception. Intentionality and Transcendence](#b-the-being-constitution-of-perception-intentionality-and-transcendence)
-  - [c) Intentionality and Understanding of Being. Discoveredness (Perceivedness) of Beings and Disclosedness of Being](#c-intentionality-and-understanding-of-being-discoveredness-perceivedness-of-beings-and-disclosedness-of-being)
+- [Introduction](#introduction)
+  - [§ 1\. Exposition and General Articulation of the Theme](#-1-exposition-and-general-articulation-of-the-theme)
+  - [§ 2\. The Concept of Philosophy. Philosophy and Worldview](#-2-the-concept-of-philosophy-philosophy-and-worldview)
+  - [§ 3\. Philosophy as Science of Being](#-3-philosophy-as-science-of-being)
+  - [§ 4\. The Four Theses about Being and the Basic Problems of Phenomenology](#-4-the-four-theses-about-being-and-the-basic-problems-of-phenomenology)
+  - [§ 5\. The Methodical Character of Ontology. The Three Basic Pieces of the Phenomenological Method](#-5-the-methodical-character-of-ontology-the-three-basic-pieces-of-the-phenomenological-method)
+  - [§ 6\. The Articulation of the Lecture Course](#-6-the-articulation-of-the-lecture-course)
+- [Part One: Phenomenological-Critical Discussion of Certain Traditional Theses about Being](#part-one-phenomenological-critical-discussion-of-certain-traditional-theses-about-being)
+- [Chapter One: Kant's Thesis: Being Is Not a Real Predicate](#chapter-one-kants-thesis-being-is-not-a-real-predicate)
+  - [§ 7\. The Content of the Kantian Thesis](#-7-the-content-of-the-kantian-thesis)
+  - [§ 8\. Phenomenological Analysis of Kant's Elucidation of the Concept of Being and Dasein](#-8-phenomenological-analysis-of-kants-elucidation-of-the-concept-of-being-and-dasein)
+    - [a) Being (Dasein, Existenz, Vorhandensein), Absolute Position, and Perception](#a-being-dasein-existenz-vorhandensein-absolute-position-and-perception)
+    - [b) Perceiving, Perceived, Perceivedness. The Distinction between Perceivedness and the Being-On-Hand of the On-Hand](#b-perceiving-perceived-perceivedness-the-distinction-between-perceivedness-and-the-being-on-hand-of-the-on-hand)
+  - [§ 9\. Demonstration of the Necessity of a More Fundamental Formulation of the Problem-Content of the Thesis and of its More Radical Grounding](#-9-demonstration-of-the-necessity-of-a-more-fundamental-formulation-of-the-problem-content-of-the-thesis-and-of-its-more-radical-grounding)
+    - [a) The Insufficiency of Psychology as a Positive Science for the Ontological Clarification of Perception](#a-the-insufficiency-of-psychology-as-a-positive-science-for-the-ontological-clarification-of-perception)
+    - [b) The Being-Constitution of Perception. Intentionality and Transcendence](#b-the-being-constitution-of-perception-intentionality-and-transcendence)
+    - [c) Intentionality and Understanding of Being. Discoveredness (Perceivedness) of Beings and Disclosedness of Being](#c-intentionality-and-understanding-of-being-discoveredness-perceivedness-of-beings-and-disclosedness-of-being)
 <!-- toc:end -->
 
 *Marburg lecture course, Summer Semester 1927, delivered four hours weekly. Edited by Friedrich-Wilhelm von Herrmann. The printed text combines Heidegger's own lecture manuscript with Simon Moser's transcript of the delivered course, assembled on Heidegger's own instructions.*

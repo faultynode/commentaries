@@ -8,16 +8,17 @@ title: 'Who Performs the Reduction? Husserl and Heidegger, 1907–1936'
 <!-- toc:start -->
 **Contents**
 
-- [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
-- [1. The exclusion of the transcendent and what remains: Husserl, 1907–1913](#1-the-exclusion-of-the-transcendent-and-what-remains-husserl-19071913)
-- [2. The one who brackets: Husserl, 1923–1936](#2-the-one-who-brackets-husserl-19231936)
-- [3. The reduction reported and measured: Heidegger, 1923–1925](#3-the-reduction-reported-and-measured-heidegger-19231925)
-- [4. The word kept and the word withheld: Heidegger, 1927–1928](#4-the-word-kept-and-the-word-withheld-heidegger-19271928)
-- [5. Two answers to one question](#5-two-answers-to-one-question)
-- [1. Passages used, by text](#1-passages-used-by-text)
-- [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
-- [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
-- [4. Style-guide notes](#4-style-guide-notes)
+  - [Husserl and Heidegger, 1907–1936](#husserl-and-heidegger-19071936)
+  - [1. The exclusion of the transcendent and what remains: Husserl, 1907–1913](#1-the-exclusion-of-the-transcendent-and-what-remains-husserl-19071913)
+  - [2. The one who brackets: Husserl, 1923–1936](#2-the-one-who-brackets-husserl-19231936)
+  - [3. The reduction reported and measured: Heidegger, 1923–1925](#3-the-reduction-reported-and-measured-heidegger-19231925)
+  - [4. The word kept and the word withheld: Heidegger, 1927–1928](#4-the-word-kept-and-the-word-withheld-heidegger-19271928)
+  - [5. Two answers to one question](#5-two-answers-to-one-question)
+- [Sources and passages used](#sources-and-passages-used)
+  - [1. Passages used, by text](#1-passages-used-by-text)
+  - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+  - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+  - [4. Style-guide notes](#4-style-guide-notes)
 <!-- toc:end -->
 
 ## Husserl and Heidegger, 1907–1936

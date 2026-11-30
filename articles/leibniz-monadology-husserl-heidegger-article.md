@@ -8,15 +8,16 @@ title: 'Why the Monad Needs No Window: Leibniz''s Anticipation of Phenomenology 
 <!-- toc:start -->
 **Contents**
 
-- [Leibniz's Anticipation of Phenomenology in Husserl and Heidegger](#leibnizs-anticipation-of-phenomenology-in-husserl-and-heidegger)
-- [1. Three theses of the Monadology](#1-three-theses-of-the-monadology)
-- [2. Intentionality and the windows of empathy: Husserl, 1920–1931](#2-intentionality-and-the-windows-of-empathy-husserl-19201931)
-- [3. Drive, point of view and transcendence: Heidegger, 1927–1929](#3-drive-point-of-view-and-transcendence-heidegger-19271929)
-- [4. The window and the city](#4-the-window-and-the-city)
-- [1. Passages used, by text](#1-passages-used-by-text)
-- [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
-- [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
-- [4. Style-guide notes](#4-style-guide-notes)
+  - [Leibniz's Anticipation of Phenomenology in Husserl and Heidegger](#leibnizs-anticipation-of-phenomenology-in-husserl-and-heidegger)
+  - [1. Three theses of the Monadology](#1-three-theses-of-the-monadology)
+  - [2. Intentionality and the windows of empathy: Husserl, 1920–1931](#2-intentionality-and-the-windows-of-empathy-husserl-19201931)
+  - [3. Drive, point of view and transcendence: Heidegger, 1927–1929](#3-drive-point-of-view-and-transcendence-heidegger-19271929)
+  - [4. The window and the city](#4-the-window-and-the-city)
+- [Sources and passages used](#sources-and-passages-used)
+  - [1. Passages used, by text](#1-passages-used-by-text)
+  - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+  - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+  - [4. Style-guide notes](#4-style-guide-notes)
 <!-- toc:end -->
 
 ## Leibniz's Anticipation of Phenomenology in Husserl and Heidegger

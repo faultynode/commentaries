@@ -8,16 +8,17 @@ title: 'An I Only by Equivocation: The Transcendental Ego in Husserl and What Be
 <!-- toc:start -->
 **Contents**
 
-- [The Transcendental Ego in Husserl and What Becomes of It in Heidegger](#the-transcendental-ego-in-husserl-and-what-becomes-of-it-in-heidegger)
-- [1. The pole denied, found and emptied: Husserl, 1901–1913](#1-the-pole-denied-found-and-emptied-husserl-19011913)
-- [2. The pole filled and the name withdrawn: Husserl, 1913–1936](#2-the-pole-filled-and-the-name-withdrawn-husserl-19131936)
-- [3. The I as formal indication: Heidegger, 1925–1927](#3-the-i-as-formal-indication-heidegger-19251927)
-- [4. Self-constancy and egoity: Heidegger, 1927–1929](#4-self-constancy-and-egoity-heidegger-19271929)
-- [5. Office and form](#5-office-and-form)
-- [1. Passages used, by text](#1-passages-used-by-text)
-- [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
-- [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
-- [4. Style-guide notes](#4-style-guide-notes)
+  - [The Transcendental Ego in Husserl and What Becomes of It in Heidegger](#the-transcendental-ego-in-husserl-and-what-becomes-of-it-in-heidegger)
+  - [1. The pole denied, found and emptied: Husserl, 1901–1913](#1-the-pole-denied-found-and-emptied-husserl-19011913)
+  - [2. The pole filled and the name withdrawn: Husserl, 1913–1936](#2-the-pole-filled-and-the-name-withdrawn-husserl-19131936)
+  - [3. The I as formal indication: Heidegger, 1925–1927](#3-the-i-as-formal-indication-heidegger-19251927)
+  - [4. Self-constancy and egoity: Heidegger, 1927–1929](#4-self-constancy-and-egoity-heidegger-19271929)
+  - [5. Office and form](#5-office-and-form)
+- [Sources and passages used](#sources-and-passages-used)
+  - [1. Passages used, by text](#1-passages-used-by-text)
+  - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
+  - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
+  - [4. Style-guide notes](#4-style-guide-notes)
 <!-- toc:end -->
 
 ## The Transcendental Ego in Husserl and What Becomes of It in Heidegger
