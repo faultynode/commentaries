@@ -8,8 +8,9 @@ Commentary P (read text): none for most loci. The two Freud commentaries in this
   commentaries/freud/freud-gw-13-massenpsychologie-und-ich-analyse-commentary.md (1921),
   cover texts Seminar I touches only in passing. Use them where Lacan's reading reaches them.
 Source R: since 2026-11-30, the Staferla French transcript of the seminar (*Les écrits techniques de Freud*,
-  1953-1954), uploaded by the user as a PDF; cited "S1 p. n" by PDF page. Held in the session scratchpad only,
-  NOT committed to faultynode/sources. Square brackets in it are editors' additions; it appends German texts
+  1953-1954), uploaded by the user as a PDF; cited "S1 p. n" by PDF page. In faultynode/sources since
+  2026-11-30 as sources/lacan/lacan-seminaire-1-les-ecrits-techniques-de-freud.md, where `<!-- p. n -->`
+  marks PDF page n (text-layer conversion; Die Verneinung facsimile, pp. 66-70, not transcribed). Square brackets in it are editors' additions; it appends German texts
   of Freud to several sessions (Dynamik, S1 pp. 50-53, 55; Narzissmus, S1 pp. 132-141; the Traumdeutung
   sentence, p. 45; Hyppolite's Verneinung German, p. 61) and Augustine's *De Magistro* (pp. 260ff.). Nov-Dec 1953
   are from auditors' notes; 17 March's stenotypy is "lacunaire" (p. 112). Commentary R is still cited by its own
