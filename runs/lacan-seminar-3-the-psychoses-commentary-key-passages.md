@@ -50,3 +50,8 @@ Close readings: none yet.
 | 37 | ch. IX, pp. 138–139 | IX 2.7–2.8 | *Aller Unsinn hebt sich auf*; Kant's negative magnitudes | d | the voices' aphorism; nonsense as positive, articulated negativity | nominated |
 | 38 | ch. IX, p. 142 | IX 3.11 | "the notion of providence… has no trace in Schreber" | b | reading an absence; divine erotomania not of the superego | nominated |
 | 39 | ch. IX, p. 143 | IX 3.14–3.15 | "that he will be dropped" (*liegen lassen*) | a, d | the constant of the delusion from Flechsig to God; rendering discussed | nominated |
+| 40 | ch. X, pp. 148–149 | X 2.3–2.5 | "the first psychiatric fact"; "the psychotic is a martyr of the unconscious" | a, c | against "the healthy part of the ego"; open vs covered testimony | nominated |
+| 41 | ch. X, pp. 150–152 | X 2.9–2.10, 2.18 | the discourse of freedom "deserves to be compared to a delusional discourse. It is one"; the ego as "dead hand" | b, c | the normal subject's discourse of autonomy as delusional; against ego synthesis | nominated |
+| 42 | ch. X, pp. 154–155 | X 3.7–3.8 | "the anticipation of meaning"; "to listen… is already to be obedient" | a, d | hearing as anticipation; *ob-audire* | nominated |
+| 43 | ch. X, pp. 156–157 | X 3.12–3.17 | "the peace of evening… the less we speak, the more it speaks to us… the signifier in the real" | a, b | the title's formula reached through a normal experience | nominated |
+| 44 | ch. X, p. 160 | X 4.11 | "Hallucination as invention of reality" | a | hallucination restricted to reality made to signify, distinct from the "inner words" | nominated |
