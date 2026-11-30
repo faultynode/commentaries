@@ -1479,6 +1479,7 @@
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 40 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 38 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 37 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 21 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 21 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 17 term hits, no record

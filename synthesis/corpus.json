@@ -60654,6 +60654,1705 @@
       ]
     },
     {
+      "slug": "lacan-seminar-3-the-psychoses-commentary",
+      "path": "commentaries/lacan/lacan-seminar-3-the-psychoses-commentary.md",
+      "author": "lacan",
+      "title": "Lacan, Seminar III — The Psychoses",
+      "wordpress_id": null,
+      "sha256": "f3684596a4d45c970f4bf29e2bc0d9a5db34ac4fe66fd3775f72160fa08a2ca6",
+      "lines": 3467,
+      "words": 135617,
+      "url": "https://faultynode.github.io/commentaries/commentaries/lacan/lacan-seminar-3-the-psychoses-commentary.html",
+      "sections": [
+        {
+          "id": "h1-lacan-seminar-iii-the-psychoses-1955-1956",
+          "level": 1,
+          "title": "Lacan, Seminar III: The Psychoses (1955–1956)",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)"
+          ],
+          "anchor": "lacan-seminar-iii-the-psychoses-19551956",
+          "line_start": 6,
+          "line_end": 43,
+          "words": 261
+        },
+        {
+          "id": "h2-note-on-the-text",
+          "level": 2,
+          "title": "Note on the text",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Note on the text"
+          ],
+          "anchor": "note-on-the-text",
+          "line_start": 44,
+          "line_end": 53,
+          "words": 409
+        },
+        {
+          "id": "h2-introduction-to-the-question-of-the-psychoses",
+          "level": 2,
+          "title": "Introduction to the Question of the Psychoses",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses"
+          ],
+          "anchor": "introduction-to-the-question-of-the-psychoses",
+          "line_start": 54,
+          "line_end": 55,
+          "words": 0
+        },
+        {
+          "id": "h3-i-introduction-to-the-question-of-the-psychoses",
+          "level": 3,
+          "title": "I. Introduction to the Question of the Psychoses",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "I. Introduction to the Question of the Psychoses"
+          ],
+          "anchor": "i-introduction-to-the-question-of-the-psychoses",
+          "line_start": 56,
+          "line_end": 67,
+          "words": 278
+        },
+        {
+          "id": "h4-section-1",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "I. Introduction to the Question of the Psychoses",
+            "Section 1"
+          ],
+          "anchor": "section-1",
+          "line_start": 68,
+          "line_end": 139,
+          "words": 2796
+        },
+        {
+          "id": "h4-section-2",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "I. Introduction to the Question of the Psychoses",
+            "Section 2"
+          ],
+          "anchor": "section-2",
+          "line_start": 140,
+          "line_end": 157,
+          "words": 622
+        },
+        {
+          "id": "h4-section-3",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "I. Introduction to the Question of the Psychoses",
+            "Section 3"
+          ],
+          "anchor": "section-3",
+          "line_start": 158,
+          "line_end": 201,
+          "words": 2028
+        },
+        {
+          "id": "h3-ii-the-meaning-of-delusion",
+          "level": 3,
+          "title": "II. The Meaning of Delusion",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "II. The Meaning of Delusion"
+          ],
+          "anchor": "ii-the-meaning-of-delusion",
+          "line_start": 202,
+          "line_end": 207,
+          "words": 71
+        },
+        {
+          "id": "h4-section-1-2",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "II. The Meaning of Delusion",
+            "Section 1"
+          ],
+          "anchor": "section-1-1",
+          "line_start": 208,
+          "line_end": 249,
+          "words": 1752
+        },
+        {
+          "id": "h4-section-2-2",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "II. The Meaning of Delusion",
+            "Section 2"
+          ],
+          "anchor": "section-2-1",
+          "line_start": 250,
+          "line_end": 287,
+          "words": 1697
+        },
+        {
+          "id": "h4-section-3-2",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "II. The Meaning of Delusion",
+            "Section 3"
+          ],
+          "anchor": "section-3-1",
+          "line_start": 288,
+          "line_end": 317,
+          "words": 1499
+        },
+        {
+          "id": "h3-iii-the-other-and-psychosis",
+          "level": 3,
+          "title": "III. The Other and Psychosis",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "III. The Other and Psychosis"
+          ],
+          "anchor": "iii-the-other-and-psychosis",
+          "line_start": 318,
+          "line_end": 327,
+          "words": 212
+        },
+        {
+          "id": "h4-section-1-3",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "III. The Other and Psychosis",
+            "Section 1"
+          ],
+          "anchor": "section-1-2",
+          "line_start": 328,
+          "line_end": 347,
+          "words": 806
+        },
+        {
+          "id": "h4-section-2-3",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "III. The Other and Psychosis",
+            "Section 2"
+          ],
+          "anchor": "section-2-2",
+          "line_start": 348,
+          "line_end": 393,
+          "words": 2168
+        },
+        {
+          "id": "h4-section-3-3",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "III. The Other and Psychosis",
+            "Section 3"
+          ],
+          "anchor": "section-3-2",
+          "line_start": 394,
+          "line_end": 445,
+          "words": 2083
+        },
+        {
+          "id": "h4-section-4",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "III. The Other and Psychosis",
+            "Section 4"
+          ],
+          "anchor": "section-4",
+          "line_start": 446,
+          "line_end": 473,
+          "words": 1334
+        },
+        {
+          "id": "h3-iv-i-ve-just-been-to-the-pork-butcher-s",
+          "level": 3,
+          "title": "IV. \"I've Just Been to the Pork Butcher's\"",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "IV. \"I've Just Been to the Pork Butcher's\""
+          ],
+          "anchor": "iv-ive-just-been-to-the-pork-butchers",
+          "line_start": 474,
+          "line_end": 481,
+          "words": 106
+        },
+        {
+          "id": "h4-section-1-4",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "IV. \"I've Just Been to the Pork Butcher's\"",
+            "Section 1"
+          ],
+          "anchor": "section-1-3",
+          "line_start": 482,
+          "line_end": 509,
+          "words": 1227
+        },
+        {
+          "id": "h4-section-2-4",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "IV. \"I've Just Been to the Pork Butcher's\"",
+            "Section 2"
+          ],
+          "anchor": "section-2-3",
+          "line_start": 510,
+          "line_end": 569,
+          "words": 2979
+        },
+        {
+          "id": "h4-section-3-4",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Introduction to the Question of the Psychoses",
+            "IV. \"I've Just Been to the Pork Butcher's\"",
+            "Section 3"
+          ],
+          "anchor": "section-3-3",
+          "line_start": 570,
+          "line_end": 611,
+          "words": 1749
+        },
+        {
+          "id": "h2-theme-and-structure-of-the-psychotic-phenomenon",
+          "level": 2,
+          "title": "Theme and Structure of the Psychotic Phenomenon",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon"
+          ],
+          "anchor": "theme-and-structure-of-the-psychotic-phenomenon",
+          "line_start": 612,
+          "line_end": 613,
+          "words": 0
+        },
+        {
+          "id": "h3-v-of-a-god-who-does-not-deceive-and-of-one-who-does",
+          "level": 3,
+          "title": "V. Of a God Who Does Not Deceive, and of One Who Does",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "V. Of a God Who Does Not Deceive, and of One Who Does"
+          ],
+          "anchor": "v-of-a-god-who-does-not-deceive-and-of-one-who-does",
+          "line_start": 614,
+          "line_end": 631,
+          "words": 677
+        },
+        {
+          "id": "h4-section-1-5",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "V. Of a God Who Does Not Deceive, and of One Who Does",
+            "Section 1"
+          ],
+          "anchor": "section-1-4",
+          "line_start": 632,
+          "line_end": 663,
+          "words": 1107
+        },
+        {
+          "id": "h4-section-2-5",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "V. Of a God Who Does Not Deceive, and of One Who Does",
+            "Section 2"
+          ],
+          "anchor": "section-2-4",
+          "line_start": 664,
+          "line_end": 693,
+          "words": 1308
+        },
+        {
+          "id": "h4-section-3-5",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "V. Of a God Who Does Not Deceive, and of One Who Does",
+            "Section 3"
+          ],
+          "anchor": "section-3-4",
+          "line_start": 694,
+          "line_end": 727,
+          "words": 1515
+        },
+        {
+          "id": "h3-appendix-the-discourse-of-the-lectern",
+          "level": 3,
+          "title": "Appendix: The Discourse of the Lectern",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "Appendix: The Discourse of the Lectern"
+          ],
+          "anchor": "appendix-the-discourse-of-the-lectern",
+          "line_start": 728,
+          "line_end": 737,
+          "words": 438
+        },
+        {
+          "id": "h3-vi-the-psychotic-phenomenon-and-its-mechanism",
+          "level": 3,
+          "title": "VI. The Psychotic Phenomenon and Its Mechanism",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VI. The Psychotic Phenomenon and Its Mechanism"
+          ],
+          "anchor": "vi-the-psychotic-phenomenon-and-its-mechanism",
+          "line_start": 738,
+          "line_end": 759,
+          "words": 799
+        },
+        {
+          "id": "h4-section-1-6",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VI. The Psychotic Phenomenon and Its Mechanism",
+            "Section 1"
+          ],
+          "anchor": "section-1-5",
+          "line_start": 760,
+          "line_end": 799,
+          "words": 1784
+        },
+        {
+          "id": "h4-section-2-6",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VI. The Psychotic Phenomenon and Its Mechanism",
+            "Section 2"
+          ],
+          "anchor": "section-2-5",
+          "line_start": 800,
+          "line_end": 819,
+          "words": 784
+        },
+        {
+          "id": "h4-section-3-6",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VI. The Psychotic Phenomenon and Its Mechanism",
+            "Section 3"
+          ],
+          "anchor": "section-3-5",
+          "line_start": 820,
+          "line_end": 865,
+          "words": 2067
+        },
+        {
+          "id": "h4-section-4-2",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VI. The Psychotic Phenomenon and Its Mechanism",
+            "Section 4"
+          ],
+          "anchor": "section-4-1",
+          "line_start": 866,
+          "line_end": 901,
+          "words": 1307
+        },
+        {
+          "id": "h3-vii-the-imaginary-dissolution",
+          "level": 3,
+          "title": "VII. The Imaginary Dissolution",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VII. The Imaginary Dissolution"
+          ],
+          "anchor": "vii-the-imaginary-dissolution",
+          "line_start": 902,
+          "line_end": 905,
+          "words": 20
+        },
+        {
+          "id": "h4-section-1-7",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VII. The Imaginary Dissolution",
+            "Section 1"
+          ],
+          "anchor": "section-1-6",
+          "line_start": 906,
+          "line_end": 923,
+          "words": 526
+        },
+        {
+          "id": "h4-section-2-7",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VII. The Imaginary Dissolution",
+            "Section 2"
+          ],
+          "anchor": "section-2-6",
+          "line_start": 924,
+          "line_end": 949,
+          "words": 887
+        },
+        {
+          "id": "h4-section-3-7",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VII. The Imaginary Dissolution",
+            "Section 3"
+          ],
+          "anchor": "section-3-6",
+          "line_start": 950,
+          "line_end": 995,
+          "words": 1867
+        },
+        {
+          "id": "h4-section-4-3",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VII. The Imaginary Dissolution",
+            "Section 4"
+          ],
+          "anchor": "section-4-2",
+          "line_start": 996,
+          "line_end": 1039,
+          "words": 2050
+        },
+        {
+          "id": "h3-viii-the-symbolic-sentence",
+          "level": 3,
+          "title": "VIII. The Symbolic Sentence",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VIII. The Symbolic Sentence"
+          ],
+          "anchor": "viii-the-symbolic-sentence",
+          "line_start": 1040,
+          "line_end": 1051,
+          "words": 178
+        },
+        {
+          "id": "h4-section-1-8",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VIII. The Symbolic Sentence",
+            "Section 1"
+          ],
+          "anchor": "section-1-7",
+          "line_start": 1052,
+          "line_end": 1093,
+          "words": 1799
+        },
+        {
+          "id": "h4-section-2-8",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VIII. The Symbolic Sentence",
+            "Section 2"
+          ],
+          "anchor": "section-2-7",
+          "line_start": 1094,
+          "line_end": 1115,
+          "words": 1145
+        },
+        {
+          "id": "h4-section-3-8",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VIII. The Symbolic Sentence",
+            "Section 3"
+          ],
+          "anchor": "section-3-7",
+          "line_start": 1116,
+          "line_end": 1147,
+          "words": 1539
+        },
+        {
+          "id": "h4-section-4-4",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "VIII. The Symbolic Sentence",
+            "Section 4"
+          ],
+          "anchor": "section-4-3",
+          "line_start": 1148,
+          "line_end": 1167,
+          "words": 1103
+        },
+        {
+          "id": "h3-ix-of-nonsense-and-of-the-structure-of-god",
+          "level": 3,
+          "title": "IX. Of Nonsense, and of the Structure of God",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "IX. Of Nonsense, and of the Structure of God"
+          ],
+          "anchor": "ix-of-nonsense-and-of-the-structure-of-god",
+          "line_start": 1168,
+          "line_end": 1175,
+          "words": 328
+        },
+        {
+          "id": "h4-section-1-9",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "IX. Of Nonsense, and of the Structure of God",
+            "Section 1"
+          ],
+          "anchor": "section-1-8",
+          "line_start": 1176,
+          "line_end": 1211,
+          "words": 1559
+        },
+        {
+          "id": "h4-section-2-9",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "IX. Of Nonsense, and of the Structure of God",
+            "Section 2"
+          ],
+          "anchor": "section-2-8",
+          "line_start": 1212,
+          "line_end": 1243,
+          "words": 1211
+        },
+        {
+          "id": "h4-section-3-9",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "IX. Of Nonsense, and of the Structure of God",
+            "Section 3"
+          ],
+          "anchor": "section-3-8",
+          "line_start": 1244,
+          "line_end": 1291,
+          "words": 2302
+        },
+        {
+          "id": "h3-x-of-the-signifier-in-the-real-and-of-the-miracle-of-howling",
+          "level": 3,
+          "title": "X. Of the Signifier in the Real, and of the Miracle of Howling",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "X. Of the Signifier in the Real, and of the Miracle of Howling"
+          ],
+          "anchor": "x-of-the-signifier-in-the-real-and-of-the-miracle-of-howling",
+          "line_start": 1292,
+          "line_end": 1295,
+          "words": 14
+        },
+        {
+          "id": "h4-section-1-10",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "X. Of the Signifier in the Real, and of the Miracle of Howling",
+            "Section 1"
+          ],
+          "anchor": "section-1-9",
+          "line_start": 1296,
+          "line_end": 1313,
+          "words": 590
+        },
+        {
+          "id": "h4-section-2-10",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "X. Of the Signifier in the Real, and of the Miracle of Howling",
+            "Section 2"
+          ],
+          "anchor": "section-2-9",
+          "line_start": 1314,
+          "line_end": 1351,
+          "words": 1813
+        },
+        {
+          "id": "h4-section-3-10",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "X. Of the Signifier in the Real, and of the Miracle of Howling",
+            "Section 3"
+          ],
+          "anchor": "section-3-9",
+          "line_start": 1352,
+          "line_end": 1389,
+          "words": 2163
+        },
+        {
+          "id": "h4-section-4-5",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "X. Of the Signifier in the Real, and of the Miracle of Howling",
+            "Section 4"
+          ],
+          "anchor": "section-4-4",
+          "line_start": 1390,
+          "line_end": 1423,
+          "words": 1491
+        },
+        {
+          "id": "h3-xi-of-the-rejection-of-a-primordial-signifier",
+          "level": 3,
+          "title": "XI. Of the Rejection of a Primordial Signifier",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "XI. Of the Rejection of a Primordial Signifier"
+          ],
+          "anchor": "xi-of-the-rejection-of-a-primordial-signifier",
+          "line_start": 1424,
+          "line_end": 1439,
+          "words": 506
+        },
+        {
+          "id": "h4-section-1-11",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "XI. Of the Rejection of a Primordial Signifier",
+            "Section 1"
+          ],
+          "anchor": "section-1-10",
+          "line_start": 1440,
+          "line_end": 1471,
+          "words": 1094
+        },
+        {
+          "id": "h4-section-2-11",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "XI. Of the Rejection of a Primordial Signifier",
+            "Section 2"
+          ],
+          "anchor": "section-2-10",
+          "line_start": 1472,
+          "line_end": 1529,
+          "words": 2215
+        },
+        {
+          "id": "h4-section-3-11",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Theme and Structure of the Psychotic Phenomenon",
+            "XI. Of the Rejection of a Primordial Signifier",
+            "Section 3"
+          ],
+          "anchor": "section-3-10",
+          "line_start": 1530,
+          "line_end": 1595,
+          "words": 2720
+        },
+        {
+          "id": "h2-of-the-signifier-and-the-signified",
+          "level": 2,
+          "title": "Of the Signifier and the Signified",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified"
+          ],
+          "anchor": "of-the-signifier-and-the-signified",
+          "line_start": 1596,
+          "line_end": 1597,
+          "words": 0
+        },
+        {
+          "id": "h3-xii-the-hysterical-question",
+          "level": 3,
+          "title": "XII. The Hysterical Question",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XII. The Hysterical Question"
+          ],
+          "anchor": "xii-the-hysterical-question",
+          "line_start": 1598,
+          "line_end": 1603,
+          "words": 75
+        },
+        {
+          "id": "h4-section-1-12",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XII. The Hysterical Question",
+            "Section 1"
+          ],
+          "anchor": "section-1-11",
+          "line_start": 1604,
+          "line_end": 1631,
+          "words": 983
+        },
+        {
+          "id": "h4-section-2-12",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XII. The Hysterical Question",
+            "Section 2"
+          ],
+          "anchor": "section-2-11",
+          "line_start": 1632,
+          "line_end": 1687,
+          "words": 2188
+        },
+        {
+          "id": "h4-section-3-12",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XII. The Hysterical Question",
+            "Section 3"
+          ],
+          "anchor": "section-3-11",
+          "line_start": 1688,
+          "line_end": 1741,
+          "words": 1963
+        },
+        {
+          "id": "h3-xiii-the-hysterical-question-ii-what-is-a-woman",
+          "level": 3,
+          "title": "XIII. The Hysterical Question (II): \"What Is a Woman?\"",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIII. The Hysterical Question (II): \"What Is a Woman?\""
+          ],
+          "anchor": "xiii-the-hysterical-question-ii-what-is-a-woman",
+          "line_start": 1742,
+          "line_end": 1753,
+          "words": 327
+        },
+        {
+          "id": "h4-section-1-13",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIII. The Hysterical Question (II): \"What Is a Woman?\"",
+            "Section 1"
+          ],
+          "anchor": "section-1-12",
+          "line_start": 1754,
+          "line_end": 1799,
+          "words": 1624
+        },
+        {
+          "id": "h4-section-2-13",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIII. The Hysterical Question (II): \"What Is a Woman?\"",
+            "Section 2"
+          ],
+          "anchor": "section-2-12",
+          "line_start": 1800,
+          "line_end": 1837,
+          "words": 1483
+        },
+        {
+          "id": "h4-section-3-13",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIII. The Hysterical Question (II): \"What Is a Woman?\"",
+            "Section 3"
+          ],
+          "anchor": "section-3-12",
+          "line_start": 1838,
+          "line_end": 1867,
+          "words": 956
+        },
+        {
+          "id": "h3-xiv-the-signifier-as-such-signifies-nothing",
+          "level": 3,
+          "title": "XIV. The Signifier, as Such, Signifies Nothing",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIV. The Signifier, as Such, Signifies Nothing"
+          ],
+          "anchor": "xiv-the-signifier-as-such-signifies-nothing",
+          "line_start": 1868,
+          "line_end": 1875,
+          "words": 129
+        },
+        {
+          "id": "h4-section-1-14",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIV. The Signifier, as Such, Signifies Nothing",
+            "Section 1"
+          ],
+          "anchor": "section-1-13",
+          "line_start": 1876,
+          "line_end": 1901,
+          "words": 1082
+        },
+        {
+          "id": "h4-section-2-14",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIV. The Signifier, as Such, Signifies Nothing",
+            "Section 2"
+          ],
+          "anchor": "section-2-13",
+          "line_start": 1902,
+          "line_end": 1955,
+          "words": 2308
+        },
+        {
+          "id": "h4-section-3-14",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIV. The Signifier, as Such, Signifies Nothing",
+            "Section 3"
+          ],
+          "anchor": "section-3-13",
+          "line_start": 1956,
+          "line_end": 1999,
+          "words": 2190
+        },
+        {
+          "id": "h3-xv-of-primordial-signifiers-and-of-the-lack-of-one",
+          "level": 3,
+          "title": "XV. Of Primordial Signifiers, and of the Lack of One",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XV. Of Primordial Signifiers, and of the Lack of One"
+          ],
+          "anchor": "xv-of-primordial-signifiers-and-of-the-lack-of-one",
+          "line_start": 2000,
+          "line_end": 2005,
+          "words": 42
+        },
+        {
+          "id": "h4-section-1-15",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XV. Of Primordial Signifiers, and of the Lack of One",
+            "Section 1"
+          ],
+          "anchor": "section-1-14",
+          "line_start": 2006,
+          "line_end": 2023,
+          "words": 769
+        },
+        {
+          "id": "h4-section-2-15",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XV. Of Primordial Signifiers, and of the Lack of One",
+            "Section 2"
+          ],
+          "anchor": "section-2-14",
+          "line_start": 2024,
+          "line_end": 2063,
+          "words": 1680
+        },
+        {
+          "id": "h4-section-3-15",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XV. Of Primordial Signifiers, and of the Lack of One",
+            "Section 3"
+          ],
+          "anchor": "section-3-14",
+          "line_start": 2064,
+          "line_end": 2107,
+          "words": 2087
+        },
+        {
+          "id": "h3-xvi-secretaries-to-the-insane",
+          "level": 3,
+          "title": "XVI. Secretaries to the Insane",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVI. Secretaries to the Insane"
+          ],
+          "anchor": "xvi-secretaries-to-the-insane",
+          "line_start": 2108,
+          "line_end": 2111,
+          "words": 17
+        },
+        {
+          "id": "h4-section-1-16",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVI. Secretaries to the Insane",
+            "Section 1"
+          ],
+          "anchor": "section-1-15",
+          "line_start": 2112,
+          "line_end": 2141,
+          "words": 1070
+        },
+        {
+          "id": "h4-section-2-16",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVI. Secretaries to the Insane",
+            "Section 2"
+          ],
+          "anchor": "section-2-15",
+          "line_start": 2142,
+          "line_end": 2173,
+          "words": 1055
+        },
+        {
+          "id": "h4-section-3-16",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVI. Secretaries to the Insane",
+            "Section 3"
+          ],
+          "anchor": "section-3-15",
+          "line_start": 2174,
+          "line_end": 2199,
+          "words": 990
+        },
+        {
+          "id": "h3-xvii-metaphor-and-metonymy-i-his-sheaf-was-neither-miserly-nor-spiteful",
+          "level": 3,
+          "title": "XVII. Metaphor and Metonymy (I): \"His Sheaf Was Neither Miserly nor Spiteful\"",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVII. Metaphor and Metonymy (I): \"His Sheaf Was Neither Miserly nor Spiteful\""
+          ],
+          "anchor": "xvii-metaphor-and-metonymy-i-his-sheaf-was-neither-miserly-nor-spiteful",
+          "line_start": 2200,
+          "line_end": 2219,
+          "words": 593
+        },
+        {
+          "id": "h4-section-1-17",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVII. Metaphor and Metonymy (I): \"His Sheaf Was Neither Miserly nor Spiteful\"",
+            "Section 1"
+          ],
+          "anchor": "section-1-16",
+          "line_start": 2220,
+          "line_end": 2257,
+          "words": 1138
+        },
+        {
+          "id": "h4-section-2-17",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVII. Metaphor and Metonymy (I): \"His Sheaf Was Neither Miserly nor Spiteful\"",
+            "Section 2"
+          ],
+          "anchor": "section-2-16",
+          "line_start": 2258,
+          "line_end": 2273,
+          "words": 583
+        },
+        {
+          "id": "h4-section-3-17",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVII. Metaphor and Metonymy (I): \"His Sheaf Was Neither Miserly nor Spiteful\"",
+            "Section 3"
+          ],
+          "anchor": "section-3-16",
+          "line_start": 2274,
+          "line_end": 2297,
+          "words": 1038
+        },
+        {
+          "id": "h3-xviii-metaphor-and-metonymy-ii-signifying-articulation-and-transference-of-the-s",
+          "level": 3,
+          "title": "XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified"
+          ],
+          "anchor": "xviii-metaphor-and-metonymy-ii-signifying-articulation-and-transference-of-the-signified",
+          "line_start": 2298,
+          "line_end": 2309,
+          "words": 183
+        },
+        {
+          "id": "h4-section-1-18",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified",
+            "Section 1"
+          ],
+          "anchor": "section-1-17",
+          "line_start": 2310,
+          "line_end": 2343,
+          "words": 862
+        },
+        {
+          "id": "h4-section-2-18",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified",
+            "Section 2"
+          ],
+          "anchor": "section-2-17",
+          "line_start": 2344,
+          "line_end": 2389,
+          "words": 1245
+        },
+        {
+          "id": "h4-section-3-18",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XVIII. Metaphor and Metonymy (II): Signifying Articulation and Transference of the Signified",
+            "Section 3"
+          ],
+          "anchor": "section-3-17",
+          "line_start": 2390,
+          "line_end": 2435,
+          "words": 1386
+        },
+        {
+          "id": "h3-xix-lecture-freud-in-the-century",
+          "level": 3,
+          "title": "XIX. Lecture: Freud in the Century",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIX. Lecture: Freud in the Century"
+          ],
+          "anchor": "xix-lecture-freud-in-the-century",
+          "line_start": 2436,
+          "line_end": 2437,
+          "words": 0
+        },
+        {
+          "id": "h4-opening-of-the-session-by-professor-jean-delay",
+          "level": 4,
+          "title": "Opening of the Session, by Professor Jean Delay",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIX. Lecture: Freud in the Century",
+            "Opening of the Session, by Professor Jean Delay"
+          ],
+          "anchor": "opening-of-the-session-by-professor-jean-delay",
+          "line_start": 2438,
+          "line_end": 2453,
+          "words": 372
+        },
+        {
+          "id": "h4-section-1-19",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIX. Lecture: Freud in the Century",
+            "Section 1"
+          ],
+          "anchor": "section-1-18",
+          "line_start": 2454,
+          "line_end": 2487,
+          "words": 1190
+        },
+        {
+          "id": "h4-section-2-19",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIX. Lecture: Freud in the Century",
+            "Section 2"
+          ],
+          "anchor": "section-2-18",
+          "line_start": 2488,
+          "line_end": 2539,
+          "words": 2099
+        },
+        {
+          "id": "h4-section-3-19",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "Of the Signifier and the Signified",
+            "XIX. Lecture: Freud in the Century",
+            "Section 3"
+          ],
+          "anchor": "section-3-18",
+          "line_start": 2540,
+          "line_end": 2601,
+          "words": 2227
+        },
+        {
+          "id": "h2-the-surroundings-of-the-hole",
+          "level": 2,
+          "title": "The Surroundings of the Hole",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole"
+          ],
+          "anchor": "the-surroundings-of-the-hole",
+          "line_start": 2602,
+          "line_end": 2603,
+          "words": 0
+        },
+        {
+          "id": "h3-xx-the-call-the-allusion",
+          "level": 3,
+          "title": "XX. The Call, the Allusion",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XX. The Call, the Allusion"
+          ],
+          "anchor": "xx-the-call-the-allusion",
+          "line_start": 2604,
+          "line_end": 2621,
+          "words": 481
+        },
+        {
+          "id": "h4-section-1-20",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XX. The Call, the Allusion",
+            "Section 1"
+          ],
+          "anchor": "section-1-19",
+          "line_start": 2622,
+          "line_end": 2661,
+          "words": 1540
+        },
+        {
+          "id": "h4-section-2-20",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XX. The Call, the Allusion",
+            "Section 2"
+          ],
+          "anchor": "section-2-19",
+          "line_start": 2662,
+          "line_end": 2703,
+          "words": 1548
+        },
+        {
+          "id": "h4-section-3-20",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XX. The Call, the Allusion",
+            "Section 3"
+          ],
+          "anchor": "section-3-19",
+          "line_start": 2704,
+          "line_end": 2719,
+          "words": 711
+        },
+        {
+          "id": "h4-section-4-6",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XX. The Call, the Allusion",
+            "Section 4"
+          ],
+          "anchor": "section-4-5",
+          "line_start": 2720,
+          "line_end": 2729,
+          "words": 164
+        },
+        {
+          "id": "h3-xxi-the-quilting-point",
+          "level": 3,
+          "title": "XXI. The Quilting Point",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXI. The Quilting Point"
+          ],
+          "anchor": "xxi-the-quilting-point",
+          "line_start": 2730,
+          "line_end": 2739,
+          "words": 173
+        },
+        {
+          "id": "h4-section-1-21",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXI. The Quilting Point",
+            "Section 1"
+          ],
+          "anchor": "section-1-20",
+          "line_start": 2740,
+          "line_end": 2799,
+          "words": 1890
+        },
+        {
+          "id": "h4-section-3-21",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXI. The Quilting Point",
+            "Section 3"
+          ],
+          "anchor": "section-3-20",
+          "line_start": 2800,
+          "line_end": 2859,
+          "words": 2354
+        },
+        {
+          "id": "h4-section-4-7",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXI. The Quilting Point",
+            "Section 4"
+          ],
+          "anchor": "section-4-6",
+          "line_start": 2860,
+          "line_end": 2891,
+          "words": 820
+        },
+        {
+          "id": "h3-xxii-you-are-the-one-who-will-follow-me",
+          "level": 3,
+          "title": "XXII. \"You Are the One Who Will Follow Me\"",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXII. \"You Are the One Who Will Follow Me\""
+          ],
+          "anchor": "xxii-you-are-the-one-who-will-follow-me",
+          "line_start": 2892,
+          "line_end": 2913,
+          "words": 647
+        },
+        {
+          "id": "h4-section-1-22",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXII. \"You Are the One Who Will Follow Me\"",
+            "Section 1"
+          ],
+          "anchor": "section-1-21",
+          "line_start": 2914,
+          "line_end": 2941,
+          "words": 1113
+        },
+        {
+          "id": "h4-section-2-21",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXII. \"You Are the One Who Will Follow Me\"",
+            "Section 2"
+          ],
+          "anchor": "section-2-20",
+          "line_start": 2942,
+          "line_end": 3003,
+          "words": 2116
+        },
+        {
+          "id": "h4-section-3-22",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXII. \"You Are the One Who Will Follow Me\"",
+            "Section 3"
+          ],
+          "anchor": "section-3-21",
+          "line_start": 3004,
+          "line_end": 3041,
+          "words": 1679
+        },
+        {
+          "id": "h4-section-4-8",
+          "level": 4,
+          "title": "Section 4",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXII. \"You Are the One Who Will Follow Me\"",
+            "Section 4"
+          ],
+          "anchor": "section-4-7",
+          "line_start": 3042,
+          "line_end": 3061,
+          "words": 841
+        },
+        {
+          "id": "h3-xxiii-the-high-road-and-the-signifier-being-a-father",
+          "level": 3,
+          "title": "XXIII. The High Road and the Signifier \"Being a Father\"",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIII. The High Road and the Signifier \"Being a Father\""
+          ],
+          "anchor": "xxiii-the-high-road-and-the-signifier-being-a-father",
+          "line_start": 3062,
+          "line_end": 3065,
+          "words": 178
+        },
+        {
+          "id": "h4-section-1-23",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIII. The High Road and the Signifier \"Being a Father\"",
+            "Section 1"
+          ],
+          "anchor": "section-1-22",
+          "line_start": 3066,
+          "line_end": 3099,
+          "words": 989
+        },
+        {
+          "id": "h4-section-2-22",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIII. The High Road and the Signifier \"Being a Father\"",
+            "Section 2"
+          ],
+          "anchor": "section-2-21",
+          "line_start": 3100,
+          "line_end": 3127,
+          "words": 1351
+        },
+        {
+          "id": "h4-section-3-23",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIII. The High Road and the Signifier \"Being a Father\"",
+            "Section 3"
+          ],
+          "anchor": "section-3-22",
+          "line_start": 3128,
+          "line_end": 3187,
+          "words": 2068
+        },
+        {
+          "id": "h3-xxiv-you-are-tu-es",
+          "level": 3,
+          "title": "XXIV. \"You Are\" (Tu es)",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIV. \"You Are\" (Tu es)"
+          ],
+          "anchor": "xxiv-you-are-tu-es",
+          "line_start": 3188,
+          "line_end": 3207,
+          "words": 640
+        },
+        {
+          "id": "h4-section-1-24",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIV. \"You Are\" (Tu es)",
+            "Section 1"
+          ],
+          "anchor": "section-1-23",
+          "line_start": 3208,
+          "line_end": 3249,
+          "words": 1849
+        },
+        {
+          "id": "h4-section-2-23",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIV. \"You Are\" (Tu es)",
+            "Section 2"
+          ],
+          "anchor": "section-2-22",
+          "line_start": 3250,
+          "line_end": 3289,
+          "words": 2680
+        },
+        {
+          "id": "h4-section-3-24",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXIV. \"You Are\" (Tu es)",
+            "Section 3"
+          ],
+          "anchor": "section-3-23",
+          "line_start": 3290,
+          "line_end": 3329,
+          "words": 1746
+        },
+        {
+          "id": "h3-xxv-the-phallus-and-the-meteor",
+          "level": 3,
+          "title": "XXV. The Phallus and the Meteor",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXV. The Phallus and the Meteor"
+          ],
+          "anchor": "xxv-the-phallus-and-the-meteor",
+          "line_start": 3330,
+          "line_end": 3337,
+          "words": 123
+        },
+        {
+          "id": "h4-section-1-25",
+          "level": 4,
+          "title": "Section 1",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXV. The Phallus and the Meteor",
+            "Section 1"
+          ],
+          "anchor": "section-1-24",
+          "line_start": 3338,
+          "line_end": 3389,
+          "words": 2432
+        },
+        {
+          "id": "h4-section-2-24",
+          "level": 4,
+          "title": "Section 2",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXV. The Phallus and the Meteor",
+            "Section 2"
+          ],
+          "anchor": "section-2-23",
+          "line_start": 3390,
+          "line_end": 3431,
+          "words": 1914
+        },
+        {
+          "id": "h4-section-3-25",
+          "level": 4,
+          "title": "Section 3",
+          "path": [
+            "Lacan, Seminar III: The Psychoses (1955–1956)",
+            "The Surroundings of the Hole",
+            "XXV. The Phallus and the Meteor",
+            "Section 3"
+          ],
+          "anchor": "section-3-24",
+          "line_start": 3432,
+          "line_end": 3467,
+          "words": 2126
+        }
+      ]
+    },
+    {
       "slug": "leibniz-monadology-commentary",
       "path": "commentaries/leibniz/leibniz-monadology-commentary.md",
       "author": "leibniz",

@@ -637,6 +637,7 @@
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 35 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 35 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 32 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 32 term hits, no record
 - `husserl-natur-und-geist-commentary` - 31 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 29 term hits, no record
 - `husserliana-9-phenomenological-psychology-commentary` - 29 term hits, no record

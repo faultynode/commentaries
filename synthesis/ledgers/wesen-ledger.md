@@ -1314,6 +1314,7 @@
 - `husserl-hua15-commentary` - 228 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 196 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 172 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 165 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 141 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 122 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 119 term hits, no record

@@ -1860,6 +1860,7 @@
 - `husserliana-26-theory-of-meaning-commentary` - 49 term hits, no record
 - `husserl-krisis-commentary` - 48 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 48 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 46 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 42 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 40 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 40 term hits, no record

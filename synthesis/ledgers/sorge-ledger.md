@@ -311,6 +311,7 @@
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 83 term hits, no record
 - `husserl-hua15-commentary` - 79 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 75 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 74 term hits, no record
 - `husserl-thing-and-space-commentary` - 65 term hits, no record
 - `husserliana-3-ideas-i-parts-3-4-commentary` - 65 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 65 term hits, no record

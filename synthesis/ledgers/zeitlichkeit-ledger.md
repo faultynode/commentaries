@@ -1386,6 +1386,7 @@
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 17 term hits, no record
 - `marion-reduction-et-donation-commentary` - 16 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 15 term hits, no record
+- `lacan-seminar-3-the-psychoses-commentary` - 15 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 14 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 14 term hits, no record
 - `mohanty-philosophy-of-edmund-husserl-commentary` - 14 term hits, no record
