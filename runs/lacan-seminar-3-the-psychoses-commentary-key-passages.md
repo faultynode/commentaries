@@ -16,3 +16,6 @@ Close readings: none yet.
 | 3 | ch. I, p. 20 | I 3.2 | "the unconscious is a language… the psychotic subject does not know the language he speaks" | a, b | the formula in near-final form, with recognition displacing consciousness | nominated |
 | 4 | ch. I, p. 21 | I 3.5–3.6 | "a primordial *Bejahung*… *Verwerfung*" | a, d | *Bejahung* and *Verwerfung* enter as concepts from Hyppolite's *Verneinung* and the Wolf Man's *verwarf*; the rendering is fixed only in ch. XXV | nominated |
 | 5 | ch. I, p. 21 | I 3.8 | "everything refused in the symbolic order… reappears in the real" | b | the year's first axiom; every later account of the psychotic phenomenon depends on it | nominated |
+| 6 | ch. II, p. 28 | II 1.13 | "The delusion is not deduced; it reproduces the same constituent force" | a, c | "element" redefined as structure, against Clérambault's parasitic nucleus | nominated |
+| 7 | ch. II, p. 31 | II 2.7 | "inaccessible, inert, stagnant with respect to any dialectic" | a, b | "dialectical inertia" as the criterion of psychosis in place of incomprehensibility | nominated |
+| 8 | ch. II, p. 33 | II 2.15 | "the emitter is always also a receiver" | b, c | against Séglas and communication theory; germ of the inverted message | nominated |
