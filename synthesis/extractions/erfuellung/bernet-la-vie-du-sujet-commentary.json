@@ -2,15 +2,15 @@
   "schema_version": 1,
   "theme": "erfuellung",
   "commentary": "bernet-la-vie-du-sujet-commentary",
-  "source_sha256": "4269d26270bb4f610dfccc053738781719d3fd12980aa525092b4633187232af",
-  "extracted_at": "2026-11-02",
+  "source_sha256": "a50edc9355ece359a8e95d94286931e2b3c8cb0022d7bc30a4bf3d6e942a5f51",
+  "extracted_at": "2026-12-01",
   "extractor": {
     "agent": "claude-code",
     "model": "claude-opus-5-5",
     "prompt": "synthesis/prompts/extraction-prompt.md"
   },
   "coverage": "partial",
-  "coverage_note": "'The Intentionality of Sensible and Categorial Acts' (pp. 46-48) and II.1 sections I and II (pp. 125-136): the paragraphs carrying fulfilment vocabulary. Not read: the noema sections, 'A Hermeneutic Conception of Perception', 'Genesis of Objectivism…', 'Intentionality and Transcendence', II.1 section III, and the rest of the book.",
+  "coverage_note": "'The Intentionality of Sensible and Categorial Acts' (pp. 46-48; lines 169-194), 'The Noema as Ideal Signification of a Judgment' (pp. 81-92; lines 287-320), and II.1 sections I and II (pp. 125-136; lines 423-466): the paragraphs carrying fulfilment vocabulary. Not read: 'The Noema as Phenomenologically Reduced \"Object\"', 'A Hermeneutic Conception of Perception', 'Genesis of Objectivism…', 'Intentionality and Transcendence', II.1 section III, and the rest of the book.",
   "units": [
     {
       "id": "erfuellung/bernet-vs/001",
@@ -92,6 +92,33 @@
       "status": "criticized",
       "claim": "Gurwitsch's identification of the thing-in-itself with the totality of its appearances is said to risk falling back into the Investigations' contradictory ideal of adequacy, against Ideen I's Idea in the Kantian sense.",
       "quote": "Gurwitsch would thereby lose the benefit of *Ideen I*'s analysis, on which the adequate givenness of the thing-in-itself is an Idea in the Kantian sense"
+    },
+    {
+      "id": "erfuellung/bernet-vs/010",
+      "locator": "bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment",
+      "primary_locator": "La Vie du sujet pp. 83–84",
+      "term": "self-givenness",
+      "status": "presupposed",
+      "claim": "Noematic signification, unlike the perceived as such, is said not to be a self-givenness of the actual object, since the sense of a statement can be understood without holding it true.",
+      "quote": "Unlike the perceived as such, however, noematic signification is not a self-givenness of the actual object: one can understand the sense of a statement without holding it true."
+    },
+    {
+      "id": "erfuellung/bernet-vs/011",
+      "locator": "bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment",
+      "primary_locator": "La Vie du sujet pp. 85–86",
+      "term": "synthesis of identification",
+      "status": "presupposed",
+      "claim": "The ideal identity of noematic signification is said to be given explicitly only through repetition or comparison of its modes of givenness, consciousness of an identity presupposing a synthesis of identification.",
+      "quote": "The 1908 course already contains what Bernet takes to be the decisive idea: consciousness of an identity presupposes a synthesis of identification."
+    },
+    {
+      "id": "erfuellung/bernet-vs/012",
+      "locator": "bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment",
+      "primary_locator": "La Vie du sujet pp. 89–90",
+      "term": "intuitive signification",
+      "status": "presupposed",
+      "claim": "Demonstrating the actuality of a state of affairs is assigned to the theory of knowledge, not the theory of signification: it grasps the actual state of affairs as the unity of intuitive significations of a statement that mutually confirm one another.",
+      "quote": "a phenomenological theory of knowledge, which attends to the intuitiveness of the saying and the said and grasps the actual state of affairs as the unity of various intuitive significations of the statement that mutually confirm one another in positing and determining the object"
     }
   ],
   "absences": []
