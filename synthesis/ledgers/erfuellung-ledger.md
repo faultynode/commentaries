@@ -4,7 +4,7 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-123 units and 1 recorded absences from 12 commentaries.
+126 units and 1 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -560,7 +560,22 @@
   `bernet-la-vie-du-sujet-commentary#h4-ii-2` · La Vie du sujet p. 136 · [II](https://faultynode.github.io/commentaries/commentaries/bernet/bernet-la-vie-du-sujet-commentary.html#ii-1)
   > Gurwitsch would thereby lose the benefit of *Ideen I*'s analysis, on which the adequate givenness of the thing-in-itself is an Idea in the Kantian sense
 
-*Partial pass: 'The Intentionality of Sensible and Categorial Acts' (pp. 46-48) and II.1 sections I and II (pp. 125-136): the paragraphs carrying fulfilment vocabulary. Not read: the noema sections, 'A Hermeneutic Conception of Perception', 'Genesis of Objectivism…', 'Intentionality and Transcendence', II.1 section III, and the rest of the book.*
+- **presupposed** · `erfuellung/bernet-vs/010` · *self-givenness*
+  Noematic signification, unlike the perceived as such, is said not to be a self-givenness of the actual object, since the sense of a statement can be understood without holding it true.
+  `bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment` · La Vie du sujet pp. 83–84 · [The Noema as Ideal Signification of a Judgment](https://faultynode.github.io/commentaries/commentaries/bernet/bernet-la-vie-du-sujet-commentary.html#the-noema-as-ideal-signification-of-a-judgment)
+  > Unlike the perceived as such, however, noematic signification is not a self-givenness of the actual object: one can understand the sense of a statement without holding it true.
+
+- **presupposed** · `erfuellung/bernet-vs/011` · *synthesis of identification*
+  The ideal identity of noematic signification is said to be given explicitly only through repetition or comparison of its modes of givenness, consciousness of an identity presupposing a synthesis of identification.
+  `bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment` · La Vie du sujet pp. 85–86 · [The Noema as Ideal Signification of a Judgment](https://faultynode.github.io/commentaries/commentaries/bernet/bernet-la-vie-du-sujet-commentary.html#the-noema-as-ideal-signification-of-a-judgment)
+  > The 1908 course already contains what Bernet takes to be the decisive idea: consciousness of an identity presupposes a synthesis of identification.
+
+- **presupposed** · `erfuellung/bernet-vs/012` · *intuitive signification*
+  Demonstrating the actuality of a state of affairs is assigned to the theory of knowledge, not the theory of signification: it grasps the actual state of affairs as the unity of intuitive significations of a statement that mutually confirm one another.
+  `bernet-la-vie-du-sujet-commentary#h4-the-noema-as-ideal-signification-of-a-judgment` · La Vie du sujet pp. 89–90 · [The Noema as Ideal Signification of a Judgment](https://faultynode.github.io/commentaries/commentaries/bernet/bernet-la-vie-du-sujet-commentary.html#the-noema-as-ideal-signification-of-a-judgment)
+  > a phenomenological theory of knowledge, which attends to the intuitiveness of the saying and the said and grasps the actual state of affairs as the unity of various intuitive significations of the statement that mutually confirm one another in positing and determining the object
+
+*Partial pass: 'The Intentionality of Sensible and Categorial Acts' (pp. 46-48; lines 169-194), 'The Noema as Ideal Signification of a Judgment' (pp. 81-92; lines 287-320), and II.1 sections I and II (pp. 125-136; lines 423-466): the paragraphs carrying fulfilment vocabulary. Not read: 'The Noema as Phenomenologically Reduced "Object"', 'A Hermeneutic Conception of Perception', 'Genesis of Objectivism…', 'Intentionality and Transcendence', II.1 section III, and the rest of the book.*
 
 ## Undated - chronology unresolved
 
