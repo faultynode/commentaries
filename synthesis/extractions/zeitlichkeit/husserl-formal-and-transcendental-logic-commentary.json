@@ -2,10 +2,11 @@
   "schema_version": 1,
   "theme": "zeitlichkeit",
   "commentary": "husserl-formal-and-transcendental-logic-commentary",
-  "source_sha256": "04e5753e083caeb49e03ab9548070ef879b6571320ae58ffdca2c89992f8f95b",
-  "extracted_at": "2026-09-14",
+  "source_sha256": "88248537466009c3622b18a734bb7f532cea47d42935216a28a02a8a97d81c1c",
+  "extracted_at": "2026-12-04",
   "extractor": {
     "agent": "claude-code",
+    "model": "claude-sonnet-5-5",
     "prompt": "synthesis/prompts/extraction-prompt.md"
   },
   "coverage": "partial",
@@ -54,7 +55,7 @@
       "term": "sedimentation",
       "status": "introduced",
       "claim": "The retentional self-modification runs to an essential limit where the prominent flows into the background, the so-called unconscious, called a limit-mode of consciousness and not a phenomenological nothing.",
-      "quote": "this has its limit where the previously prominent flows into the general background — the so-called \"unconscious,\" which is nothing less than a phenomenological nothing but itself a limit-mode of consciousness"
+      "quote": "this has its limit where the previously prominent flows into the general background — the so-called \"unconscious,\" which is anything but a phenomenological nothing; it is itself a limit-mode of consciousness"
     },
     {
       "id": "zeitlichkeit/ftl/006",
