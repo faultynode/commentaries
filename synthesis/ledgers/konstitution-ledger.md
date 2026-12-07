@@ -714,9 +714,9 @@
   > This is the correlation of constituted unity and constituting life, the core of transcendental phenomenology, here derived by reflection on scientific work. The guard against the fabrication-reading: "makes itself" does not mean the mind invents the object, but that the object is constituted as the identical pole of a having.
 
 - **introduced** · `konstitution/hua7/004` · *constitutes itself*
-  It is no simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.
+  It is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.
   `husserliana-7-erste-philosophie-i-commentary#h3-seventeenth-lecture-on-the-question-of-the-constitution-of-externality-the-carte` · Hua VII, Seventeenth Lecture · [Seventeenth Lecture: On the question of the constitution of "externality": the Cartesian evidence of the self-givenness of things in perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-7-erste-philosophie-i-commentary.html#seventeenth-lecture-on-the-question-of-the-constitution-of-externality-the-cartesian-evidence-of-the-self-givenness-of-things-in-perception)
-  > it is nothing less than a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections
+  > it is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections
 
 - **introduced** · `konstitution/hua7/005` · *sense-giving consciousness*
   Objects of every conceivable sense have their sense, constituting them as so-determined objects, out of the sense-giving consciousness.

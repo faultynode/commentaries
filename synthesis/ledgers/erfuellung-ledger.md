@@ -4,7 +4,7 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-126 units and 1 recorded absences from 12 commentaries.
+132 units and 1 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -625,7 +625,37 @@
   `husserl-erfahrung-und-urteil-commentary#h3-s48-cognitive-action-paralleled-with-practical-action` · EU § 48 · [§48. Cognitive Action Paralleled with Practical Action](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#cognitive-action-paralleled-with-practical-action)
   > Every step of cognition is determined by the fact that it means not merely fulfillment with clarity and intuitiveness but at the same time fulfillment of the cognitive striving and thereby its rising satisfaction.
 
-*Partial pass: Term-led reading of the paragraphs carrying fulfilment vocabulary in § 5 a) (mere judging), § 16, § 21 with § 21 a) (origin of negation), and § 48. Not read: § 8, § 17, the two-memberedness of the predicative process, and the remaining sections with hits.*
+- **introduced** · `erfuellung/eu/009` · *horizon*
+  Every experience has a horizon of possibilities that only actual experience decides, actualizing one over against the others.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > only actual experience decides for the determinate possibility, actualizing it over against other possibilities.
+
+- **introduced** · `erfuellung/eu/010` · *fore-intuitioning*
+  Fore-intuitioning of unseen sides yields an intuitive presentation of indeterminate generality, not an individually binding determinacy.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > Every such fore-intuitioning (Vorveranschaulichung) of what belongs to this real "a priori" has the essential character of indeterminate generality.
+
+- **introduced** · `erfuellung/eu/011` · *fulfilling determination*
+  Whatever becomes actually known is incorporated into the total type as a more or less completely fulfilling determination.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > into which everything that becomes actually known is incorporated as a particularizing, more or less completely fulfilling determination.
+
+- **introduced** · `erfuellung/eu/012` · *empty horizon*
+  What affects from the background is known in advance only as an empty form of determinability with an empty horizon of determinations.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > it is conscious in the empty form of determinability, hence equipped with an empty horizon of determinations
+
+- **presupposed** · `erfuellung/eu/013` · *original bodily presence*
+  Perceiving includes mere consciousness in original appearances, which present objects in original bodily presence, already in pure passivity.
+  `husserl-erfahrung-und-urteil-commentary#h3-s17-affection-and-ego-turning-receptivity-as-the-lowest-level-of-egoic-activity` · EU § 17 · [§17. Affection and Ego-Turning. Receptivity as the Lowest Level of Egoic Activity](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#affection-and-ego-turning-receptivity-as-the-lowest-level-of-egoic-activity)
+  > the mere being-conscious in original appearances (which present objects in original bodily presence)
+
+- **introduced** · `erfuellung/eu/014` · *fulfillment of the determining intention*
+  The active ego brings the determining intention upon S in its sense-enrichment to fulfillment by carrying out the transition to p.
+  `husserl-erfahrung-und-urteil-commentary#h4-a-the-two-memberedness-of-the-predicative-process` · EU § 50 a) · [a) The Two-Memberedness of the Predicative Process](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#a-the-two-memberedness-of-the-predicative-process)
+  > thereby bring to fulfillment the determining intention
+
+*Partial pass: Term-led reading of the paragraphs carrying fulfilment vocabulary in § 5 a) (mere judging), § 8 (horizon structure), § 16, § 17 (affection and ego-turning), § 21 with § 21 a) (origin of negation), § 48 and § 50 a) (two-memberedness of the predicative process). Not read: the remaining sections with hits, including § 21 b)-d), §§ 24, 40, 67-70, 81 and 87.*
 
 ## Not covered by this ledger
 

@@ -8,7 +8,7 @@ Corpus: **72 commentaries**, 4,520,120 words, 4595 sections indexed in `synthesi
 
 ### erfuellung - intuitive fulfillment
 
-12 commentaries extracted · 126 units · 1 absences · 11 stale · 12 partial
+12 commentaries extracted · 132 units · 1 absences · 10 stale · 12 partial
 
 Next candidates, by term density:
 
@@ -50,7 +50,7 @@ Next candidates, by term density:
 
 ### konstitution - constitution
 
-25 commentaries extracted · 289 units · 40 absences · 25 stale · 25 partial
+25 commentaries extracted · 289 units · 40 absences · 24 stale · 25 partial
 
 Next candidates, by term density:
 
@@ -208,7 +208,6 @@ Next candidates, by term density:
 The commentary changed after the pass ran. Quotes are no longer guaranteed; re-extract and update `source_sha256`.
 
 - [ ] `synthesis/extractions/erfuellung/henry-the-essence-of-manifestation-commentary.json`
-- [ ] `synthesis/extractions/erfuellung/husserl-erfahrung-und-urteil-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserl-hua15-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.json`
@@ -290,7 +289,6 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/konstitution/husserliana-4-ideas-ii-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserliana-5-ideas-iii-commentary.json`
-- [ ] `synthesis/extractions/konstitution/husserliana-7-erste-philosophie-i-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserliana-9-phenomenological-psychology-commentary.json`
 - [ ] `synthesis/extractions/konstitution/lacan-seminar-1-freuds-papers-on-technique-commentary.json`
 - [ ] `synthesis/extractions/konstitution/lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary.json`
