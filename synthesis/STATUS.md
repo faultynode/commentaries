@@ -8,7 +8,7 @@ Corpus: **72 commentaries**, 4,520,120 words, 4595 sections indexed in `synthesi
 
 ### erfuellung - intuitive fulfillment
 
-12 commentaries extracted · 132 units · 1 absences · 10 stale · 12 partial
+12 commentaries extracted · 133 units · 1 absences · 9 stale · 12 partial
 
 Next candidates, by term density:
 
@@ -207,7 +207,6 @@ Next candidates, by term density:
 
 The commentary changed after the pass ran. Quotes are no longer guaranteed; re-extract and update `source_sha256`.
 
-- [ ] `synthesis/extractions/erfuellung/henry-the-essence-of-manifestation-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserl-hua15-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.json`

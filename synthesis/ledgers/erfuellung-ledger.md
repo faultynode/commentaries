@@ -4,7 +4,7 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-132 units and 1 recorded absences from 12 commentaries.
+133 units and 1 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -463,7 +463,12 @@
   `henry-the-essence-of-manifestation-commentary#h2-s-3-the-overcoming-of-intuitionism-and-the-liberation-of-the-universal-phenomeno` · EM § 3 · [§ 3\. The overcoming of intuitionism and the liberation of the universal phenomenological horizon](https://faultynode.github.io/commentaries/commentaries/henry/henry-the-essence-of-manifestation-commentary.html#the-overcoming-of-intuitionism-and-the-liberation-of-the-universal-phenomenological-horizon)
   > Henry proposes beginning from the confused, non-intuitive consciousness — the consciousness before fulfillment, still immersed in the horizon as such.
 
-*Partial pass: § 1 and § 3 (lines 27-58 and 97-148): the paragraphs carrying fulfilment vocabulary. Not read: §§ 10, 37, 41, 49, 50 and 51 (4-10 hits each, mostly in very long sections) and the rest of the commentary.*
+- **criticized** · `erfuellung/henry-em/010` · *kategoriale Anschauung*
+  Intuition, named as the central concept of monist phenomenology and said to run from Plato's theoria through Husserl's kategoriale Anschauung, is declared structurally inadequate to immanence because it presupposes an opposition of intuiting subject and intuited content.
+  `henry-the-essence-of-manifestation-commentary#h2-s-37-the-internal-structure-of-immanence` · [§ 37\. The internal structure of immanence](https://faultynode.github.io/commentaries/commentaries/henry/henry-the-essence-of-manifestation-commentary.html#the-internal-structure-of-immanence)
+  > The structural critique of *intuition* (the central concept of monist phenomenology, from Plato's *theoria* through Husserl's *kategoriale Anschauung*) is now made explicit. Even the supposedly "immediate" grasping of intuition operates within an opposition (intuiting subject ↔ intuited content) that the immanent essence does not contain. Intuition is structurally inadequate to immanence.
+
+*Partial pass: § 1, § 3 and § 37 (lines 27-58, 97-148 and the paragraph at line 1843): the paragraphs carrying fulfilment vocabulary. Searched but yielding no unit: §§ 10, 41, 49, 50 and 51 (their hits are "coincidence" in the sense of non-coincidence of being with itself, "verification", "in person", "disappointed"; none is intuitive fulfilment). Not read in full: § 37 beyond the one paragraph, §§ 7, 32, 57 and the rest of the commentary.*
 
 ### 1989 - Commentary on Jean-Luc Marion, Réduction et donation: Recherches sur Husserl, Heidegger et la phénoménologie
 
