@@ -36,7 +36,7 @@ Next candidates, by term density:
 
 ### intentionalitaet - intentionality
 
-33 commentaries extracted · 627 units · 16 absences · 33 stale · 33 partial
+33 commentaries extracted · 632 units · 16 absences · 32 stale · 33 partial
 
 Next candidates, by term density:
 
@@ -262,7 +262,6 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-3-ideas-i-parts-3-4-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-39-die-lebenswelt-commentary.json`
-- [ ] `synthesis/extractions/intentionalitaet/husserliana-4-ideas-ii-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-5-ideas-iii-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserliana-7-erste-philosophie-i-commentary.json`
