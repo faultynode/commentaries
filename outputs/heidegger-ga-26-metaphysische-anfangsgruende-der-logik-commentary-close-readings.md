@@ -5,6 +5,31 @@ title: "Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz
 
 # Heidegger, *Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Preliminary Remark, GA 26 33: metaphysics as an order of "above"](#preliminary-remark-ga-26-33-metaphysics-as-an-order-of-above)
+- [Part I, GA 26 35–36: the postulate of thoroughgoing intelligibility](#part-i-ga-26-3536-the-postulate-of-thoroughgoing-intelligibility)
+- [§2, GA 26 48–49: being-in as being-the-same](#2-ga-26-4849-being-in-as-being-the-same)
+- [§2, GA 26 56: God's knowledge as having everything "vor-handen"](#2-ga-26-56-gods-knowledge-as-having-everything-vor-handen)
+- [§3, GA 26 66–67: the principle of reason as the disclosure of identity still to be demanded](#3-ga-26-6667-the-principle-of-reason-as-the-disclosure-of-identity-still-to-be-demanded)
+- [§4, GA 26 81: the reality of the categories as transcendental, "finite horizonal-ecstatic"](#4-ga-26-81-the-reality-of-the-categories-as-transcendental-finite-horizonal-ecstatic)
+- [§4, GA 26 84–85: identity as the accord of the different](#4-ga-26-8485-identity-as-the-accord-of-the-different)
+- [§5a, GA 26 102: drive as being intent on oneself](#5a-ga-26-102-drive-as-being-intent-on-oneself)
+- [§5b, GA 26 110: primal transcendence as the source of the idea of being](#5b-ga-26-110-primal-transcendence-as-the-source-of-the-idea-of-being)
+- [§5c, GA 26 113: the monad's drive as ecstatic re-presenting](#5c-ga-26-113-the-monads-drive-as-ecstatic-re-presenting)
+- [§5c, GA 26 121: the mirror as a letting-see](#5c-ga-26-121-the-mirror-as-a-letting-see)
+- [Part II, GA 26 141: the "rather than" that Schopenhauer dropped](#part-ii-ga-26-141-the-rather-than-that-schopenhauer-dropped)
+- [Part II, GA 26 143: ground and pre-ferring, the first derivation of "ground and freedom"](#part-ii-ga-26-143-ground-and-pre-ferring-the-first-derivation-of-ground-and-freedom)
+- [Part II, GA 26 144: the good "still beyond being" as the clasp of being, ground and preference](#part-ii-ga-26-144-the-good-still-beyond-being-as-the-clasp-of-being-ground-and-preference)
+- [§9a, GA 26 155: accord grounded in agreement](#9a-ga-26-155-accord-grounded-in-agreement)
+- [§9a, GA 26 159–60: being-true as being-disclosive](#9a-ga-26-15960-being-true-as-being-disclosive)
+- [§9b, GA 26 167: intentionality as a structure of Dasein, and the concept of man it "must revolutionize"](#9b-ga-26-167-intentionality-as-a-structure-of-dasein-and-the-concept-of-man-it-must-revolutionize)
+- [§9b, GA 26 170: original transcendence and understanding of being as "one and the same"](#9b-ga-26-170-original-transcendence-and-understanding-of-being-as-one-and-the-same)
+- [§10, GA 26 171–72: neutrality as the potency of the origin](#10-ga-26-17172-neutrality-as-the-potency-of-the-origin)
+- [§10, GA 26 173: dispersion as multiplication](#10-ga-26-173-dispersion-as-multiplication)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md) reconstructs the argument of the whole course at equal depth. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between its neighbours, and where the understanding leads in the rest of the course and in his other works.
 
 The text is the German of GA 26, the Marburg lecture course of summer 1928, edited by Klaus Held (Klostermann). Passages are cited by § (or by the commentary's heading for the unnumbered parts) and by the printed page, "GA 26 n". Unit references such as "§11c.23" name the twenty-third paragraph of the main commentary under that heading; "Prelim.", "Part I", "Part II" and "§10 App." abbreviate the Preliminary Remark, the openings of the two Main Parts and the appendix on fundamental ontology. All English renderings are my working translations, close enough to show the structure under discussion. No published English translation is held in the corpus. Other works are cited by Gesamtausgabe volume and page, *Sein und Zeit* by the Niemeyer page ("SZ n"), each from the corpus file named in the reading.

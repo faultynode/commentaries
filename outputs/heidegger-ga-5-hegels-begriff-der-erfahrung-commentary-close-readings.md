@@ -5,6 +5,31 @@ title: "Heidegger, Hegels Begriff der Erfahrung: close readings of key passages"
 
 # Heidegger, *Hegels Begriff der Erfahrung*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Opening, GA 5 115: one word put in question](#opening-ga-5-115-one-word-put-in-question)
+- [Hegel, Abs. 1, GA 5 116: the subordinate clause](#hegel-abs-1-ga-5-116-the-subordinate-clause)
+- [Abs. 1, GA 5 128: the matter of philosophy in Aristotle's words](#abs-1-ga-5-128-the-matter-of-philosophy-in-aristotles-words)
+- [Abs. 1, GA 5 130–31: parousia](#abs-1-ga-5-13031-parousia)
+- [Abs. 2, GA 5 132–33: subjectity](#abs-2-ga-5-13233-subjectity)
+- [Abs. 3, GA 5 136: absolvence](#abs-3-ga-5-136-absolvence)
+- [Abs. 4, GA 5 141: appearing as the parousia, and will](#abs-4-ga-5-141-appearing-as-the-parousia-and-will)
+- [Abs. 5, GA 5 143–44: the scope of "only"](#abs-5-ga-5-14344-the-scope-of-only)
+- [Abs. 6, GA 5 144–45: Bewußt-sein](#abs-6-ga-5-14445-bewußt-sein)
+- [Abs. 6, GA 5 148: natural consciousness](#abs-6-ga-5-148-natural-consciousness)
+- [Abs. 6, GA 5 149: opining and the mine](#abs-6-ga-5-149-opining-and-the-mine)
+- [Abs. 6, GA 5 149–50: technology as natural consciousness made unconditioned](#abs-6-ga-5-14950-technology-as-natural-consciousness-made-unconditioned)
+- [Abs. 6, GA 5 152–53: skepsis](#abs-6-ga-5-15253-skepsis)
+- [Abs. 6, GA 5 154–55: Heidegger's "being" against Hegel's](#abs-6-ga-5-15455-heideggers-being-against-hegels)
+- [Abs. 8, GA 5 159–60: the course begins with the goal](#abs-8-ga-5-15960-the-course-begins-with-the-goal)
+- [Abs. 8, GA 5 160–61: the first proposition, and the stress on "is"](#abs-8-ga-5-16061-the-first-proposition-and-the-stress-on-is)
+- [Abs. 10, GA 5 167: the ambiguity of consciousness](#abs-10-ga-5-167-the-ambiguity-of-consciousness)
+- [Abs. 12, GA 5 169–70: an ihm selbst, giving and not giving](#abs-12-ga-5-16970-an-ihm-selbst-giving-and-not-giving)
+- [Abs. 12, GA 5 172: the true "for it", truth "for us"](#abs-12-ga-5-172-the-true-for-it-truth-for-us)
+- [Abs. 13, GA 5 175: the levelling of the differences](#abs-13-ga-5-175-the-levelling-of-the-differences)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-5-hegels-begriff-der-erfahrung-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-5-hegels-begriff-der-erfahrung-commentary.md) maps the argument of the whole essay at equal depth. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds it, what work the passage does between its neighbours, and where the understanding leads in the rest of the essay and in his other works.
 
 The text is the German of "Hegels Begriff der Erfahrung" ("Hegel's Concept of Experience"), written 1942–43 and published in *Holzwege* (1950), cited by its pages in Gesamtausgabe volume 5 (Klostermann), "GA 5 n". The essay has no divisions of its own. It reprints Hegel's Introduction to the *Phenomenology of Spirit*, sixteen sections plus one sentence set apart, and then works through the sixteen sections in order. Passages are therefore cited by the Hegel section (*Abschnitt*, "Abs.") that Heidegger is treating and by the GA 5 page; passages from Hegel's own text read "Hegel, Abs. n". Unit references such as "1.6" name the sixth paragraph of the main commentary under its first H3 heading; "0.n" names a paragraph before the first H3, where the commentary treats the opening and Hegel's reprinted text. All English renderings, of Heidegger and of Hegel, are my working translations, close enough to show the structure under discussion. Other works are cited by their own pagination where the corpus file gives it: *Sein und Zeit* by the Niemeyer page ("SZ n"), *Wegmarken* (GA 9) by its page. Two works are held in the corpus only in English without the German pages, and are cited by part and section: the 1942 "Elucidation of the 'Introduction' to Hegel's *Phenomenology of Spirit*" (GA 68, Arel–Feuerhahn translation) and the 1930–31 lecture course *Hegel's Phenomenology of Spirit* (GA 32, Emad–Maly translation). The 1942 Elucidation is the essay's nearest neighbour: Heidegger read the same sixteen sections a year earlier, and where the two differ the difference usually shows what the 1942–43 wording adds.

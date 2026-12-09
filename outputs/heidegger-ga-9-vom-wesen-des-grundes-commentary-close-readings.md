@@ -5,6 +5,32 @@ title: "Heidegger, Vom Wesen des Grundes: close readings of key passages"
 
 # Heidegger, *Vom Wesen des Grundes*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Preface, GA 9 123: "not identical, but the same"](#preface-ga-9-123-not-identical-but-the-same)
+- [I, GA 9 126–127: the principle of reason presupposes ground twice](#i-ga-9-126127-the-principle-of-reason-presupposes-ground-twice)
+- [I, GA 9 128–129: the "birth" of the principle in Primae veritates](#i-ga-9-128129-the-birth-of-the-principle-in-primae-veritates)
+- [I, GA 9 129–130: truth as ac-cord, and the "nearness" of truth to ground](#i-ga-9-129130-truth-as-ac-cord-and-the-nearness-of-truth-to-ground)
+- [I, GA 9 130–133: ontic and ontological truth](#i-ga-9-130133-ontic-and-ontological-truth)
+- [I, GA 9 133–135: transcendence as the ground of the ontological difference](#i-ga-9-133135-transcendence-as-the-ground-of-the-ontological-difference)
+- [I, GA 9 135: intentionality "on the ground of transcendence"](#i-ga-9-135-intentionality-on-the-ground-of-transcendence)
+- [I, GA 9 135–136: Leibniz's idea of being and Kant's highest principle](#i-ga-9-135136-leibnizs-idea-of-being-and-kants-highest-principle)
+- [II, GA 9 137: transcendence means surpassing](#ii-ga-9-137-transcendence-means-surpassing)
+- [II, GA 9 138–139: transcendence constitutes selfhood](#ii-ga-9-138139-transcendence-constitutes-selfhood)
+- [II, GA 9 139–140: "transcendental" rebound to transcendence](#ii-ga-9-139140-transcendental-rebound-to-transcendence)
+- [II, GA 9 141: tautology, falsehood and the problem of transcendence](#ii-ga-9-141-tautology-falsehood-and-the-problem-of-transcendence)
+- [II, GA 9 142–143: kosmos as a how of beings as a whole](#ii-ga-9-142143-kosmos-as-a-how-of-beings-as-a-whole)
+- [II, GA 9 144–145: Augustine's mundus, dwelling with the heart](#ii-ga-9-144145-augustines-mundus-dwelling-with-the-heart)
+- [II, GA 9 152: world between the possibility of experience and the transcendental ideal](#ii-ga-9-152-world-between-the-possibility-of-experience-and-the-transcendental-ideal)
+- [II, GA 9 155–156: the analysis of the surrounding world as a way in](#ii-ga-9-155156-the-analysis-of-the-surrounding-world-as-a-way-in)
+- [II, GA 9 157: world as the for-the-sake-of](#ii-ga-9-157-world-as-the-for-the-sake-of)
+- [II, GA 9 158: "world-forming" in several senses](#ii-ga-9-158-world-forming-in-several-senses)
+- [II, GA 9 159: the world-entry of beings](#ii-ga-9-159-the-world-entry-of-beings)
+- [II, GA 9 160: Plato's ἐπέκεινα as transcendence](#ii-ga-9-160-platos-ἐπέκεινα-as-transcendence)
+- [II, GA 9 161–162: the "ex-centric" centre](#ii-ga-9-161162-the-ex-centric-centre)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-9-vom-wesen-des-grundes-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-9-vom-wesen-des-grundes-commentary.md) reconstructs the argument of the whole treatise block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how the wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the treatise and in his other works.
 
 The text is the German of "Vom Wesen des Grundes" as printed in *Wegmarken* (GA 9, Klostermann), pp. 123–175, in a converted file that holds this one essay and nothing else from the volume. Passages are cited by the treatise's division (the 1949 Preface, the untitled Introduction, Parts I, II and III) and by the *Wegmarken* page, "GA 9 n". Unit references such as "II.48" name the forty-eighth block of the main commentary under its heading for Part II; "Preface.n" and "Intro.n" count the blocks under the Preface and before Part I. All English renderings are my working translations, kept close enough to show the structure under discussion; no published English translation of the treatise is in the corpus, so none is compared. Other works are cited by Gesamtausgabe volume and page ("GA 26 n"), *Sein und Zeit* by the Niemeyer page ("SZ n"), and only from corpus files read for the purpose.

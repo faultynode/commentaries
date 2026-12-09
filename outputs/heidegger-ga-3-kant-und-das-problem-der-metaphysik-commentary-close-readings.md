@@ -5,6 +5,30 @@ title: "Heidegger, Kant und das Problem der Metaphysik: close readings of key pa
 
 # Heidegger, *Kant und das Problem der Metaphysik*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Introduction, GA 3 2: an essence is determined only from its ground](#introduction-ga-3-2-an-essence-is-determined-only-from-its-ground)
+- [§1, GA 3 7: "metaphysics" as the title for an embarrassment](#1-ga-3-7-metaphysics-as-the-title-for-an-embarrassment)
+- [§2, GA 3 13: the Copernican turn as a thesis about truth](#2-ga-3-13-the-copernican-turn-as-a-thesis-about-truth)
+- [§3, GA 3 16: transcendence as the crossing-over of reason to beings](#3-ga-3-16-transcendence-as-the-crossing-over-of-reason-to-beings)
+- [§4, GA 3 23–24: knowing is primarily intuiting](#4-ga-3-2324-knowing-is-primarily-intuiting)
+- [§5, GA 3 28–29: the veritative synthesis](#5-ga-3-2829-the-veritative-synthesis)
+- [§5, GA 3 31–32: Ent-stand, the being as it arises](#5-ga-3-3132-ent-stand-the-being-as-it-arises)
+- [§6, GA 3 37: the common root, "perhaps" and "unknown to us"](#6-ga-3-37-the-common-root-perhaps-and-unknown-to-us)
+- [§8, GA 3 41–42: analytic as a loosening that lets the germs be seen](#8-ga-3-4142-analytic-as-a-loosening-that-lets-the-germs-be-seen)
+- [§11, GA 3 54–55: pure concepts as reflecting, not reflected](#11-ga-3-5455-pure-concepts-as-reflecting-not-reflected)
+- [§14, GA 3 62–63: the imagination as "a blind though indispensable function of the soul"](#14-ga-3-6263-the-imagination-as-a-blind-though-indispensable-function-of-the-soul)
+- [§16, GA 3 72: letting-stand-over-against as holding oneself into the nothing](#16-ga-3-72-letting-stand-over-against-as-holding-oneself-into-the-nothing)
+- [§16, GA 3 73: the "turn to the object" and the prior having-been-turned](#16-ga-3-73-the-turn-to-the-object-and-the-prior-having-been-turned)
+- [§16, GA 3 75–76: the highest faculty as the most finite](#16-ga-3-7576-the-highest-faculty-as-the-most-finite)
+- [§17, GA 3 80–81: "before apperception" read as coram](#17-ga-3-8081-before-apperception-read-as-coram)
+- [§18, GA 3 85: "deduction" as the jurists understand it](#18-ga-3-85-deduction-as-the-jurists-understand-it)
+- [§19, GA 3 90–91: image as look](#19-ga-3-9091-image-as-look)
+- [§20, GA 3 96–97: the schema-image](#20-ga-3-9697-the-schema-image)
+- [§22, GA 3 103–104: time as pure image](#22-ga-3-103104-time-as-pure-image)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary.md) maps the argument of the whole book at equal depth. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between what precedes and what follows it, and where the understanding leads in the rest of the book and in his other works.
 
 The text is the German of GA 3, the *Kantbuch* of 1929 in the Gesamtausgabe edition by Friedrich-Wilhelm von Herrmann (Klostermann), which prints Heidegger's marginal notes from his own copies as lettered footnotes. Passages are cited by § and by the printed page, "GA 3 n". Kant is cited as Heidegger cites him, by the A and B pagination of the *Critique of Pure Reason*. Unit references such as "§16.7" name the seventh paragraph of the main commentary under § 16; "III B.5" is the fifth paragraph under "B. The Transcendental Imagination as the Root of the Two Stems", before § 28. All English renderings are my working translations, close enough to show the structure under discussion. They are not Richard Taft's published translation (*Kant and the Problem of Metaphysics*, fifth edition), which is cited by name where it departs in a way that matters. Other works are cited by Gesamtausgabe volume and page, and *Sein und Zeit* by the Niemeyer page ("SZ n").

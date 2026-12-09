@@ -5,6 +5,31 @@ title: "Heidegger, Grundbegriffe der aristotelischen Philosophie: close readings
 
 # Heidegger, *Grundbegriffe der aristotelischen Philosophie*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§1, GA 18 4: philology as the passion for knowing what is spoken out](#1-ga-18-4-philology-as-the-passion-for-knowing-what-is-spoken-out)
+- [§2, GA 18 6–7: treating philosophy in the manner of dialectic](#2-ga-18-67-treating-philosophy-in-the-manner-of-dialectic)
+- [§3, GA 18 12: Kant's definitio as the destiny of Aristotelian research](#3-ga-18-12-kants-definitio-as-the-destiny-of-aristotelian-research)
+- [§4, GA 18 13: definition as a falling-phenomenon](#4-ga-18-13-definition-as-a-falling-phenomenon)
+- [§4, GA 18 14–15: the three moments of conceptuality and their rootedness](#4-ga-18-1415-the-three-moments-of-conceptuality-and-their-rootedness)
+- [§5b, GA 18 17–18: logos as speaking-oneself-out, the human's being](#5b-ga-18-1718-logos-as-speaking-oneself-out-the-humans-being)
+- [§6, GA 18 21: life as a how, and death as the end of speaking](#6-ga-18-21-life-as-a-how-and-death-as-the-end-of-speaking)
+- [§7a, GA 18 22–23: many-meaningness demanded by the matter](#7a-ga-18-2223-many-meaningness-demanded-by-the-matter)
+- [§7b, GA 18 24–25: ousia as household possessions, and being as being-there](#7b-ga-18-2425-ousia-as-household-possessions-and-being-as-being-there)
+- [§7c, GA 18 33–35: the two characters of the Da, presentness and being-finished](#7c-ga-18-3335-the-two-characters-of-the-da-presentness-and-being-finished)
+- [§8, GA 18 40: ousia rendered as "essence", and intuition of essence hanging in the air](#8-ga-18-40-ousia-rendered-as-essence-and-intuition-of-essence-hanging-in-the-air)
+- [§9b, GA 18 52, 58: disclosedness, and how far life has come](#9b-ga-18-52-58-disclosedness-and-how-far-life-has-come)
+- [§11, GA 18 83: telos as being-at-an-end, not goal or purpose](#11-ga-18-83-telos-as-being-at-an-end-not-goal-or-purpose)
+- [§11, GA 18 89: the garden fence, and limit as a determination of being](#11-ga-18-89-the-garden-fence-and-limit-as-a-determination-of-being)
+- [§11, GA 18 88–89: death as telos by transference, and being-away as a mode of the Da](#11-ga-18-8889-death-as-telos-by-transference-and-being-away-as-a-mode-of-the-da)
+- [§12, GA 18 96: Kant's end in itself as an echo of the haplōs teleion](#12-ga-18-96-kants-end-in-itself-as-an-echo-of-the-haplōs-teleion)
+- [§12, GA 18 101: the human good as life itself](#12-ga-18-101-the-human-good-as-life-itself)
+- [§13, GA 18 107–108: the definition of the human as a reputable opinion](#13-ga-18-107108-the-definition-of-the-human-as-a-reputable-opinion)
+- [§13, GA 18 109: falling to language as the ground-danger of Greek Dasein](#13-ga-18-109-falling-to-language-as-the-ground-danger-of-greek-dasein)
+- [§14a, GA 18 115–119: rhetoric as a possibility of seeing what speaks for a matter](#14a-ga-18-115119-rhetoric-as-a-possibility-of-seeing-what-speaks-for-a-matter)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary.md) reconstructs the argument of the course's Einleitung and Erster Teil block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the course and in his other work.
 
 The text is the German of GA 18, the Marburg lecture course of summer 1924, edited by Mark Michalski (Klostermann). It is cited by § and printed page, "GA 18 n". Unit references such as "§7c.6" name the sixth paragraph of the main commentary under the heading "c)" of § 7. All English renderings are my working translations, close enough to show the structure under discussion. The published translation by Robert D. Metcalf and Mark B. Tanzer (*Basic Concepts of Aristotelian Philosophy*), which is in the corpus, is named where it departs from the German in a way that matters. Other works are cited by Gesamtausgabe volume and page, and *Sein und Zeit* by the Niemeyer page ("SZ n").

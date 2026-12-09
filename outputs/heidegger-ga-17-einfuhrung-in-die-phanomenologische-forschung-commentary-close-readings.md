@@ -5,6 +5,30 @@ title: "Heidegger, Einführung in die phänomenologische Forschung: close readin
 
 # Heidegger, *Einführung in die phänomenologische Forschung*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Vorbemerkung, GA 17 2: words that speak Dasein](#vorbemerkung-ga-17-2-words-that-speak-dasein)
+- [Vorbemerkung, GA 17 3: "You must not suppose you are obliged to mean what is meant here"](#vorbemerkung-ga-17-3-you-must-not-suppose-you-are-obliged-to-mean-what-is-meant-here)
+- [§1a, GA 17 9: the φαινόμενον as a distinguished mode of presence](#1a-ga-17-9-the-φαινόμενον-as-a-distinguished-mode-of-presence)
+- [§1b, GA 17 10–11: basic concepts as word-possession and doom](#1b-ga-17-1011-basic-concepts-as-word-possession-and-doom)
+- [§2a, GA 17 14: the φαινόμενον as a how of encountering, against the "object"](#2a-ga-17-14-the-φαινόμενον-as-a-how-of-encountering-against-the-object)
+- [§2b, GA 17 20–21: πρόσθεσις as positing the meant as a being](#2b-ga-17-2021-πρόσθεσις-as-positing-the-meant-as-a-being)
+- [§2d, GA 17 35: the factical Dasein of speaking as the source of deception](#2d-ga-17-35-the-factical-dasein-of-speaking-as-the-source-of-deception)
+- [§2d, GA 17 35–36: talking along, and silence as the opposite of talk](#2d-ga-17-3536-talking-along-and-silence-as-the-opposite-of-talk)
+- [§2d, GA 17 37: elusiveness](#2d-ga-17-37-elusiveness)
+- [§2e, GA 17 39–40: the reversal of φαινόμενον into semblance](#2e-ga-17-3940-the-reversal-of-φαινόμενον-into-semblance)
+- [§3, GA 17 43: the predominance of an empty and fantastical idea of certainty](#3-ga-17-43-the-predominance-of-an-empty-and-fantastical-idea-of-certainty)
+- [§3, GA 17 45–46: the how of Dasein against the Greek what-determinations](#3-ga-17-4546-the-how-of-dasein-against-the-greek-what-determinations)
+- [§4a, GA 17 48–49: the Greeks without consciousness](#4a-ga-17-4849-the-greeks-without-consciousness)
+- [§6b, GA 17 59–60: the care for known knowledge](#6b-ga-17-5960-the-care-for-known-knowledge)
+- [§10a, GA 17 74–76: the structure of the question and questionableness](#10a-ga-17-7476-the-structure-of-the-question-and-questionableness)
+- [§12, GA 17 83–86: back-shine, ensnarement and omission](#12-ga-17-8386-back-shine-ensnarement-and-omission)
+- [§14d, GA 17 97: the care for known knowledge as fear before Dasein](#14d-ga-17-97-the-care-for-known-knowledge-as-fear-before-dasein)
+- [§15b–c, GA 17 102–103: "to the matters themselves" as the summons of all-bindingness](#15bc-ga-17-102103-to-the-matters-themselves-as-the-summons-of-all-bindingness)
+- [§16a, GA 17 105–106: every care is seeing](#16a-ga-17-105106-every-care-is-seeing)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary.md) maps the argument of the whole course at equal depth. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.
 
 The text is the German of GA 17, Heidegger's first Marburg lecture course, Winter Semester 1923/24, edited by Friedrich-Wilhelm von Herrmann (Klostermann). Passages are cited by § and by the printed page, "GA 17 n". The main commentary cites no pages, so its units are named by position: "§2d.5" is the fifth paragraph under the heading of §2d, "V.3" the third paragraph under the Vorbemerkung, and where the commentary merges sections under one heading ("§§13–14") the paragraphs are counted under that heading. All English renderings are my working translations, close enough to show the structure under discussion. They are not Daniel O. Dahlstrom's published translation (*Introduction to Phenomenological Research*), which is cited by name where it differs in a way that matters. Other works are cited by their Gesamtausgabe volume and page, *Sein und Zeit* by the Niemeyer page ("SZ n").
