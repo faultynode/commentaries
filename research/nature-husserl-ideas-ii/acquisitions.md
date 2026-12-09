@@ -1,5 +1,7 @@
 # Acquisitions: nature in *Ideas II*
 
+**Gate, 2026-12-09.** The three significant entries were requested; the user added all three on 2026-12-09 (sources `main`, commits `80e420f`, `68b98c2`): `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md`, `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md`, `merleau-ponty/Signes.md`. All three: **received and used**. The useful entries stay wanted (agenda).
+
 Searched: filenames under `../sources/sources/` (all folders), `docs/corpus-map.md`, and the text of the Bernet, Moran and New Yearbook files for each title. None of the works below is held.
 
 | Rank | Work | Edition wanted | Part | Bears on | Could settle | Without it |

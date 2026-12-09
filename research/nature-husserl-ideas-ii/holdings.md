@@ -1,6 +1,6 @@
 # Holdings: nature in *Ideas II*
 
-Study: `articles/nature-husserl-ideas-ii-study.md` (not yet drafted). Prepared 2026-12-09 under `prompts/study-prompt.md`. Paths are relative to `../sources/sources/`. Line numbers count the TOC block now in each file (see sources `CLAUDE.md`); pointers in `notes/constitution-ideen-ii-layers.md` predate it and run about 115 lines early in Hua IV.
+Study: `articles/nature-husserl-ideas-ii-study.md`. Prepared 2026-12-09 under `prompts/study-prompt.md`. Paths are relative to `../sources/sources/`. Line numbers count the TOC block now in each file (see sources `CLAUDE.md`); pointers in `notes/constitution-ideen-ii-layers.md` predate it and run about 115 lines early in Hua IV.
 
 | Work | File chosen | Why | Lang | Page markers | Paired translation | Dates (source) | Known damage |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -17,3 +17,13 @@ Study: `articles/nature-husserl-ideas-ii-study.md` (not yet drafted). Prepared 2
 | Moran & Cohen, *Husserl Dictionary* | `moran/moran-cohen-the-husserl-dictionary.md` `:1490` | statement of the received view | en | none | — | 2012 | — |
 
 Not held: *Natur und Geist* SS 1919 (Hua Mat IV), SS 1927 (Hua XXXII); Ricœur, "Analyses et problèmes dans *Ideen II*"; Merleau-Ponty, "Le philosophe et son ombre"; Sokolowski 1964. See `acquisitions.md`.
+
+## Received at the gate (2026-12-09)
+
+| Work | File | Lang | Page markers | Translation held | Dates (source) | Damage seen |
+| --- | --- | --- | --- | --- | --- | --- |
+| *Natur und Geist*, SS 1927 (Hua XXXII, ed. Weiler 2001) | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` (4,114 lines; not normalized) | de | yes, `<!-- n … -->` with running heads; print line numbers inside the text (e.g. "Erfahrung 30") | none (no English exists) | lectures SS 1927; Beilage XV on Bl. 30–32 of F I 32, 1927 (apparatus `:3509`, `:3851`) | Hua line numbers inside sentences; first body page marker reads `<!-- 53 -->` before p. 3; § headings in mixed forms (`<§`, `〈§`, `⟨§`) |
+| *Natur und Geist*, SS 1919 (Hua Mat IV, ed. Weiler 2002) | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` (1,998 lines; not normalized) | de | yes (`<!-- p. n -->`, running heads); p. 171 and p. 221 not seen as markers; one marker reads 138 for 118 | none | lectures SS 1919 | apparently complete against its contents page; not reviewed |
+| Merleau-Ponty, "Le philosophe et son ombre" (1959), in *Signes* (1960) | `merleau-ponty/Signes.md` `:7048`–`:8087` | fr | **none** (cite by section and line; pages not located) | *Signs* (1964) not held | 1959 (Husserl centenary volume) | footnotes gathered at the end of the essay (`:7968`ff.) |
+
+Neither new file is in `docs/corpus-map.md` yet, and neither name follows the `<author>-…` convention: flagged for the write-back, not renamed here (sources `CLAUDE.md`).
