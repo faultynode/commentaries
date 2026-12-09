@@ -5,6 +5,54 @@ title: 'Is Nature a Layer? The Concept of Nature in Husserl''s Ideas II'
 
 # Is Nature a Layer?
 
+<!-- toc:start -->
+**Contents**
+
+  - [The Concept of Nature in Husserl's Ideas II](#the-concept-of-nature-in-husserls-ideas-ii)
+  - [1. Nature as what interest leaves aside](#1-nature-as-what-interest-leaves-aside)
+    - [1.1 A universe that does not suffice](#11-a-universe-that-does-not-suffice)
+    - [1.2 An epoché of value](#12-an-epoché-of-value)
+    - [1.3 "In ordinary life"](#13-in-ordinary-life)
+    - [1.4 The universe again](#14-the-universe-again)
+    - [1.5 What Husserl later thought of these pages](#15-what-husserl-later-thought-of-these-pages)
+  - [2. Nature in the first and original sense](#2-nature-in-the-first-and-original-sense)
+    - [2.1 What can be given to everyone](#21-what-can-be-given-to-everyone)
+    - [2.2 The x of physics](#22-the-x-of-physics)
+    - [2.3 Two attitudes, and which one is natural](#23-two-attitudes-and-which-one-is-natural)
+    - [2.4 The two natures and the circle](#24-the-two-natures-and-the-circle)
+    - [2.5 Merleau-Ponty's reading, and where it errs](#25-merleau-pontys-reading-and-where-it-errs)
+  - [3. Nature in the subject](#3-nature-in-the-subject)
+    - [3.1 "The ego and nature are contrasts"](#31-the-ego-and-nature-are-contrasts)
+    - [3.2 "My nature"](#32-my-nature)
+    - [3.3 Real being as passive being](#33-real-being-as-passive-being)
+    - [3.4 The 1919 course: a control, and a tension](#34-the-1919-course-a-control-and-a-tension)
+  - [4. Two concepts of nature and the world of positivity](#4-two-concepts-of-nature-and-the-world-of-positivity)
+    - [4.1 Nature in two senses](#41-nature-in-two-senses)
+    - [4.2 What the revisions rename](#42-what-the-revisions-rename)
+    - [4.3 The 1927 course](#43-the-1927-course)
+    - [4.4 A prediction, and a partial failure](#44-a-prediction-and-a-partial-failure)
+  - [5. Relativity, and the layered reading](#5-relativity-and-the-layered-reading)
+    - [5.1 Why nature is relative](#51-why-nature-is-relative)
+    - [5.2 The unused manuscript](#52-the-unused-manuscript)
+    - [5.3 The layered reading at full strength](#53-the-layered-reading-at-full-strength)
+    - [5.4 Replies](#54-replies)
+- [Research register](#research-register)
+  - [1. Works and passages used](#1-works-and-passages-used)
+  - [2. Desiderata](#2-desiderata)
+  - [3. Load-bearing points resting on the notes alone](#3-load-bearing-points-resting-on-the-notes-alone)
+  - [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
+  - [5. Places where the notes appear wrong or in tension](#5-places-where-the-notes-appear-wrong-or-in-tension)
+  - [6. What the primary texts changed](#6-what-the-primary-texts-changed)
+  - [7. Pointers that failed, and pages corrected](#7-pointers-that-failed-and-pages-corrected)
+  - [8. Citation gaps](#8-citation-gaps)
+  - [9. Acquisition queue](#9-acquisition-queue)
+  - [10. Style-guide and prompt deviations](#10-style-guide-and-prompt-deviations)
+  - [11. Word counts](#11-word-counts)
+  - [12. The prediction](#12-the-prediction)
+  - [13. The review](#13-the-review)
+  - [14. Write-back](#14-write-back)
+<!-- toc:end -->
+
 ## The Concept of Nature in Husserl's *Ideas II*
 
 Readers of the second book of Husserl's *Ideas* agree on what nature is in it, though they disagree about what to make of it. On one account nature is a correlate: it is "the objective correlate of a very specific theoretical attitude, which Husserl calls the naturalistic attitude", "an artificial product of method", as Dermot Moran and Joseph Cohen put it in their *Husserl Dictionary*, citing §§ 1–2 and 11 of the book.[^1] On another it is a foundation. Heidegger, who read the manuscript in 1925, found that in it "the fundamental layer remains the actuality of nature; built on it is the psychic, and on this the spiritual" (GA 20, 172), and he took this to show that Husserl had never asked about the being of the person. Merleau-Ponty, in "The Philosopher and His Shadow" (1959), accepted neither picture as the whole truth. Beneath the pure theoretical subject and its correlate, the "mere things" of physics, Husserl had uncovered "nature in the first and original sense" (Hua IV, 163/171), and in it the sensible as "the universal form of brute being"; there is "unquestionably something between transcendent Nature, the in-itself of naturalism, and the immanence of mind", and it is in this in-between, according to Merleau-Ponty, that Husserl left "an unthought to be thought".[^2] On all three accounts nature is something that is there: a correlate set up by method, a stratum on which the rest is built, a brute layer beneath the attitudes. Yet the book itself defines nature, again and again, by what has been left out. Nature in the sense of natural science is what remains when the subject "has contributed nothing" to the sense of its objects by valuing (Hua IV, 27/29). Nature in the first and original sense is what remains of the perceived when everything that "can be given … to only one subject" is set aside (163/171). And in a supplement of 1917 the line is drawn inside the subject itself: "the ego and nature are contrasts", and every act has "its nature-side", the part of it that came about without the ego (338/349). None of these definitions names a layer; each names a lack.
