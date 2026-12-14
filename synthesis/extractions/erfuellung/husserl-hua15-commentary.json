@@ -2,15 +2,15 @@
   "schema_version": 1,
   "theme": "erfuellung",
   "commentary": "husserl-hua15-commentary",
-  "source_sha256": "daa556a156ac145f8c58c4b948da0b3942d2609b351d9d92ce7c4c8c432ff899",
-  "extracted_at": "2026-11-02",
+  "source_sha256": "a06c7989853e84884898bc123673c36cfef81dcac1cd12bf134f6dc8d74e4445",
+  "extracted_at": "2026-12-14",
   "extractor": {
     "agent": "claude-code",
     "model": "claude-opus-5-5",
     "prompt": "synthesis/prompts/extraction-prompt.md"
   },
   "coverage": "partial",
-  "coverage_note": "Read in full: No. 6 (Hua XV 81-90) with its subsections 'Two Forms of Fulfilment of the Perception of Others' and 'Supplementary Remarks'. No. 19: only the paragraphs containing 'fulfil', 'empty' or 'confirm'; none extracted. Not read: Appendices IV, XVI and XX, 'Recollection and Empathy', No. 20, the Theory of Empathy section and the rest of the volume's 212 term hits.",
+  "coverage_note": "Read in full: No. 6 (Hua XV 81-90) with its subsections 'Two Forms of Fulfilment of the Perception of Others' and 'Supplementary Remarks'. No. 19: only the paragraphs containing 'fulfil', 'empty' or 'confirm'; none extracted. Appendix IV (Hua XV 91-98) read in full, 2026-12-14. Not read: Appendices XVI and XX, 'Recollection and Empathy', No. 20, the Theory of Empathy section and the rest of the volume's 212 term hits.",
   "units": [
     {
       "id": "erfuellung/hua-15/001",
@@ -101,6 +101,114 @@
       "status": "revised",
       "claim": "Little becomes properly intuitive in perceptual transitions, yet there is continuous fulfilment of the non-intuitive sense and co-meant horizons.",
       "quote": "Little becomes properly intuitive in these transitions, yet there is continuous fulfilment of the non-intuitive sense, the co-meant horizons."
+    },
+    {
+      "id": "erfuellung/hua-15/011",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 91",
+      "term": "confirming experience",
+      "status": "presupposed",
+      "claim": "Husserl's table of contents for the appendix announces a twofold perception of others: concordance in mere indication, and higher grounding value through making intuitive in genuine presentification.",
+      "quote": "hence clarification of the twofold \"perception\" of others and of confirming experience, concordance in mere indication, but higher grounding value through making intuitive in genuine presentification."
+    },
+    {
+      "id": "erfuellung/hua-15/012",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 93",
+      "term": "merely indicating manifestation",
+      "status": "introduced",
+      "claim": "Non-intuitive, merely indicating manifestation is a distinct stratum of experience that confirms and maintains certainty or cancels it, as in the streaming experience of the physical world.",
+      "quote": "Even in mere non-intuitive, merely indicating manifestation, what manifests itself agrees or not, in the whole course of indicating experience. It is a distinct stratum of experience, which shows agreement or disagreement, confirms and maintains certainty or cancels it, as in the streaming experience of the physical world."
+    },
+    {
+      "id": "erfuellung/hua-15/013",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 94",
+      "term": "fulfilment",
+      "status": "revised",
+      "claim": "Horizons function in experience before they become intuitive, and then only as fulfilment along certain lines.",
+      "quote": "These horizons function in experience before they become intuitive, and then only as fulfilment along certain lines."
+    },
+    {
+      "id": "erfuellung/hua-15/014",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 94",
+      "term": "empty functioning",
+      "status": "criticized",
+      "claim": "The general law of horizon-intentionality, empty functioning with clarification on demand, settles the genetic question against the priority of intuitive empathy.",
+      "quote": "Intuition has a repair function: it is called on when passive concordance breaks down. The general law of horizon-intentionality, empty functioning with clarification on demand, settles the genetic question against the priority of intuitive empathy."
+    },
+    {
+      "id": "erfuellung/hua-15/015",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 94-95",
+      "term": "empty indication",
+      "status": "presupposed",
+      "claim": "Empathy, like thing-perception and recollection, works by empty indication as long as concordance holds.",
+      "quote": "The analogy is completed: empathy, like thing-perception and like recollection, works by empty indication as long as concordance holds."
+    },
+    {
+      "id": "erfuellung/hua-15/016",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 95",
+      "term": "intuitive empathy",
+      "status": "introduced",
+      "claim": "Intuitive empathy enters when the passive course of understanding stalls, as imaginative self-transposition into the other's situation and motivation.",
+      "quote": "Intuitive empathy enters when the passive course of understanding stalls. It is imaginative self-transposition into the other's situation and motivation, guided by what I already know of him."
+    },
+    {
+      "id": "erfuellung/hua-15/017",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 95-96",
+      "term": "fulfilment",
+      "status": "revised",
+      "claim": "More perfect self-giving of others comes only when what is co-meant non-intuitively comes to proper experience and its meaning is brought to fulfilment.",
+      "quote": "But the more perfect self-giving we have only when these empathically experienced contents come to \"proper\" experience, when I also \"see\" what I co-mean non-intuitively, though concretely in experiential function, and so bring its meaning to fulfilment."
+    },
+    {
+      "id": "erfuellung/hua-15/018",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 95-96",
+      "term": "genuinely fulfilling, originally experiencing appresentation",
+      "status": "introduced",
+      "claim": "Making-intuitive is a genuinely fulfilling, originally experiencing appresentation, an analogue of intuitive recollection, self-giving of the other's subjective life.",
+      "quote": "But the making-intuitive is a genuinely fulfilling, originally experiencing appresentation, an analogue of intuitive recollection, whose intentional mediacy does not prevent it from being self-giving of the past as having been perceived."
+    },
+    {
+      "id": "erfuellung/hua-15/019",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 96",
+      "term": "fulfilling appresentation",
+      "status": "presupposed",
+      "claim": "For psychophysical realities there is a two-level perception: one grasping the psychic merely in indicating expression, one more perfectly self-having through fulfilling appresentation; these are the two levels No. 6 called forms of fulfilment.",
+      "quote": "For the simpler case of psychophysical realities we thus have a two-level \"perception\" and experience: one that grasps the psychic merely in indicating expression in the physical, and one more perfectly self-having and self-confirming through fulfilling appresentation. The summary sentence, with Husserl's emphasis, fixes the doctrine of the two levels that No. 6 had called forms of fulfilment."
+    },
+    {
+      "id": "erfuellung/hua-15/020",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 96",
+      "term": "intuitive realization",
+      "status": "presupposed",
+      "claim": "Cultural objects have the same two-level structure of empty understanding and intuitive realization of the spirit embodied in them.",
+      "quote": "Cultural objects, books, tools, institutions, have the same two-level structure: empty understanding and intuitive realization of the spirit embodied in them, which requires reference to the human world in which they function."
+    },
+    {
+      "id": "erfuellung/hua-15/021",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 97",
+      "term": "intuitive fulfilment",
+      "status": "criticized",
+      "claim": "Descriptive science relies on finite confirmation within an infinite horizon, so the demand for intuitive fulfilment is always partial.",
+      "quote": "Descriptive science, of nature or of persons, relies on finite confirmation within an infinite horizon. The demand for intuitive fulfilment is therefore always partial; science settles for \"enough.\""
+    },
+    {
+      "id": "erfuellung/hua-15/022",
+      "locator": "husserl-hua15-commentary#h3-appendix-iv-experience-of-the-spiritual-in-the-world-above-all-of-the-psychic-em",
+      "primary_locator": "Hua XV 98",
+      "term": "symbolically empty expressiveness",
+      "status": "criticized",
+      "claim": "Behaviourism clings to symbolically empty expressiveness and does not systematically produce an intuition of the spiritual.",
+      "quote": "Behaviourism clings to symbolically empty expressiveness and does not even systematically produce an intuition of the spiritual, still less make the modes of experiencing the spiritual a theme"
     }
   ],
   "absences": []
