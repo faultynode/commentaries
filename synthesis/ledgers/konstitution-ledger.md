@@ -1843,6 +1843,7 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `husserl-hua15-commentary` - 970 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 593 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 468 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 267 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 167 term hits, no record
@@ -1872,7 +1873,6 @@
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 24 term hits, no record
 - `husserl-prolegomena-commentary` - 22 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 13 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 12 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 11 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 11 term hits, no record

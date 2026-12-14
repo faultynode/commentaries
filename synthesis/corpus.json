@@ -35541,15 +35541,15 @@
       ]
     },
     {
-      "slug": "husserliana-13-editors-introduction-commentary",
-      "path": "commentaries/husserl/husserliana-13-editors-introduction-commentary.md",
+      "slug": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary",
+      "path": "commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.md",
       "author": "husserl",
-      "title": "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+      "title": "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität. Erster Teil: 1905–1920 (Hua XIII)",
       "wordpress_id": null,
-      "sha256": "000b9a0fdf28ba2860c89e4849bbc7afdfe15dc2571a57be82b820550bc2148a",
-      "lines": 90,
-      "words": 8733,
-      "url": "https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-editors-introduction-commentary.html",
+      "sha256": "f9fceca2bd57786e0ce52d7238c39451899303bb2aff78246f01ea2669ec4234",
+      "lines": 2848,
+      "words": 158843,
+      "url": "https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html",
       "sections": [
         {
           "id": "h1-commentary-on-husserl-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905",
@@ -35559,9 +35559,9 @@
             "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)"
           ],
           "anchor": "commentary-on-husserl-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-husserliana-xiii",
-          "line_start": 1,
-          "line_end": 8,
-          "words": 12
+          "line_start": 8,
+          "line_end": 140,
+          "words": 2311
         },
         {
           "id": "h2-editor-s-introduction-iso-kern",
@@ -35572,9 +35572,1699 @@
             "Editor's Introduction (Iso Kern)"
           ],
           "anchor": "editors-introduction-iso-kern",
-          "line_start": 9,
-          "line_end": 90,
+          "line_start": 141,
+          "line_end": 222,
           "words": 8703
+        },
+        {
+          "id": "h2-text-no-1-individuality-of-the-i-and-of-i-experiences-the-difference-of-individu",
+          "level": 2,
+          "title": "Text No. 1: Individuality of the I and of I-Experiences. ⟨The Difference of Individuals⟩ (Seefeld, ⟨1905⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 1: Individuality of the I and of I-Experiences. ⟨The Difference of Individuals⟩ (Seefeld, ⟨1905⟩)"
+          ],
+          "anchor": "text-no-1-individuality-of-the-i-and-of-i-experiences-the-difference-of-individuals-seefeld-1905",
+          "line_start": 223,
+          "line_end": 240,
+          "words": 1009
+        },
+        {
+          "id": "h2-appendix-i-knowledge-of-the-difference-between-the-i-experiences-of-one-person-a",
+          "level": 2,
+          "title": "Appendix I: ⟨Knowledge of the Difference between the I-Experiences of One Person and Another⟩ (⟨c. 1908⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix I: ⟨Knowledge of the Difference between the I-Experiences of One Person and Another⟩ (⟨c. 1908⟩)"
+          ],
+          "anchor": "appendix-i-knowledge-of-the-difference-between-the-i-experiences-of-one-person-and-another-c-1908",
+          "line_start": 241,
+          "line_end": 252,
+          "words": 477
+        },
+        {
+          "id": "h2-appendix-ii-absolute-consciousness-and-individuality-from-an-old-elaboration",
+          "level": 2,
+          "title": "Appendix II: ⟨Absolute Consciousness and Individuality⟩ (from an Old Elaboration)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix II: ⟨Absolute Consciousness and Individuality⟩ (from an Old Elaboration)"
+          ],
+          "anchor": "appendix-ii-absolute-consciousness-and-individuality-from-an-old-elaboration",
+          "line_start": 253,
+          "line_end": 262,
+          "words": 327
+        },
+        {
+          "id": "h2-appendix-iii-monadology-c-1908",
+          "level": 2,
+          "title": "Appendix III: ⟨Monadology⟩ (⟨c. 1908⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix III: ⟨Monadology⟩ (⟨c. 1908⟩)"
+          ],
+          "anchor": "appendix-iii-monadology-c-1908",
+          "line_start": 263,
+          "line_end": 300,
+          "words": 1870
+        },
+        {
+          "id": "h2-appendix-iv-empathy-of-foreign-consciousness-and-divine-all-consciousness-1908",
+          "level": 2,
+          "title": "Appendix IV: ⟨Empathy of Foreign Consciousness and Divine All-Consciousness⟩ (1908)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix IV: ⟨Empathy of Foreign Consciousness and Divine All-Consciousness⟩ (1908)"
+          ],
+          "anchor": "appendix-iv-empathy-of-foreign-consciousness-and-divine-all-consciousness-1908",
+          "line_start": 301,
+          "line_end": 308,
+          "words": 526
+        },
+        {
+          "id": "h2-appendix-v-the-knowability-of-the-world-and-the-possibility-of-subjects-of-anoth",
+          "level": 2,
+          "title": "Appendix V: ⟨The Knowability of the World and the Possibility of Subjects of Another Kind⟩ (⟨probably 1908⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix V: ⟨The Knowability of the World and the Possibility of Subjects of Another Kind⟩ (⟨probably 1908⟩)"
+          ],
+          "anchor": "appendix-v-the-knowability-of-the-world-and-the-possibility-of-subjects-of-another-kind-probably-1908",
+          "line_start": 309,
+          "line_end": 330,
+          "words": 1670
+        },
+        {
+          "id": "h2-appendix-vi-the-spatio-temporal-infinity-of-the-world-requires-the-endlessness-o",
+          "level": 2,
+          "title": "Appendix VI: ⟨The Spatio-Temporal Infinity of the World Requires the Endlessness of Absolute Consciousnesses Standing in Communication⟩ (1909)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix VI: ⟨The Spatio-Temporal Infinity of the World Requires the Endlessness of Absolute Consciousnesses Standing in Communication⟩ (1909)"
+          ],
+          "anchor": "appendix-vi-the-spatio-temporal-infinity-of-the-world-requires-the-endlessness-of-absolute-consciousnesses-standing-in-communication-1909",
+          "line_start": 331,
+          "line_end": 356,
+          "words": 1555
+        },
+        {
+          "id": "h2-appendix-vii-the-incompatibility-of-different-individual-consciousnesses-the-pre",
+          "level": 2,
+          "title": "Appendix VII: ⟨The Incompatibility of Different Individual Consciousnesses. The Pre-Empirical Unities of Time-Consciousness as Separate Unities⟩ (from 1909)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix VII: ⟨The Incompatibility of Different Individual Consciousnesses. The Pre-Empirical Unities of Time-Consciousness as Separate Unities⟩ (from 1909)"
+          ],
+          "anchor": "appendix-vii-the-incompatibility-of-different-individual-consciousnesses-the-pre-empirical-unities-of-time-consciousness-as-separate-unities-from-1909",
+          "line_start": 357,
+          "line_end": 376,
+          "words": 1362
+        },
+        {
+          "id": "h2-text-no-2-extract-from-my-oldest-sheets-on-empathy-before-1909-extract-made-c-19",
+          "level": 2,
+          "title": "Text No. 2: Extract from My Oldest Sheets on Empathy before 1909 (⟨Extract Made c. 1916⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 2: Extract from My Oldest Sheets on Empathy before 1909 (⟨Extract Made c. 1916⟩)"
+          ],
+          "anchor": "text-no-2-extract-from-my-oldest-sheets-on-empathy-before-1909-extract-made-c-1916",
+          "line_start": 377,
+          "line_end": 378,
+          "words": 0
+        },
+        {
+          "id": "h3-a-critique-of-lipps-s-argument-against-the-analogical-inference-to-the-foreign-i",
+          "level": 3,
+          "title": "⟨a) Critique of Lipps's Argument against the Analogical Inference to the Foreign I. The Mediacy of the Apperception of the Foreign Body. The Perception of the Psychophysical Self. Compresentation as a Function of Perception. The Conditions of the Possibility of Experiencing a Foreign Stream of Consciousness⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 2: Extract from My Oldest Sheets on Empathy before 1909 (⟨Extract Made c. 1916⟩)",
+            "⟨a) Critique of Lipps's Argument against the Analogical Inference to the Foreign I. The Mediacy of the Apperception of the Foreign Body. The Perception of the Psychophysical Self. Compresentation as a Function of Perception. The Conditions of the Possibility of Experiencing a Foreign Stream of Consciousness⟩"
+          ],
+          "anchor": "a-critique-of-lippss-argument-against-the-analogical-inference-to-the-foreign-i-the-mediacy-of-the-apperception-of-the-foreign-body-the-perception-of-the-psychophysical-self-compresentation-as-a-function-of-perception-the-conditions-of-the-possibility-of-experiencing-a-foreign-stream-of-consciousness",
+          "line_start": 379,
+          "line_end": 418,
+          "words": 3076
+        },
+        {
+          "id": "h3-b-the-constitution-of-the-lived-body-as-such-in-its-aesthesiological-layer-compr",
+          "level": 3,
+          "title": "⟨b) The Constitution of the Lived Body as Such in Its Aesthesiological Layer. ⟨Compresence in the Apperception of the Lived Body⟩⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 2: Extract from My Oldest Sheets on Empathy before 1909 (⟨Extract Made c. 1916⟩)",
+            "⟨b) The Constitution of the Lived Body as Such in Its Aesthesiological Layer. ⟨Compresence in the Apperception of the Lived Body⟩⟩"
+          ],
+          "anchor": "b-the-constitution-of-the-lived-body-as-such-in-its-aesthesiological-layer-compresence-in-the-apperception-of-the-lived-body",
+          "line_start": 419,
+          "line_end": 432,
+          "words": 1016
+        },
+        {
+          "id": "h2-appendix-viii-better-terminology-appresence-as-reproductively-constituted-compre",
+          "level": 2,
+          "title": "Appendix VIII: Better Terminology: ⟨Appresence as Reproductively Constituted Compresence. Preliminary (Straight) and Recurrent (Reverse) Compresence⟩ (⟨c. 1916,⟩ read February 1927)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix VIII: Better Terminology: ⟨Appresence as Reproductively Constituted Compresence. Preliminary (Straight) and Recurrent (Reverse) Compresence⟩ (⟨c. 1916,⟩ read February 1927)"
+          ],
+          "anchor": "appendix-viii-better-terminology-appresence-as-reproductively-constituted-compresence-preliminary-straight-and-recurrent-reverse-compresence-c-1916-read-february-1927",
+          "line_start": 433,
+          "line_end": 466,
+          "words": 1172
+        },
+        {
+          "id": "h2-appendix-ix-against-the-theory-of-analogical-inference-to-foreign-i-s-critique-o",
+          "level": 2,
+          "title": "Appendix IX: ⟨Against the Theory of Analogical Inference to Foreign I's. Critique of Benno Erdmann⟩ (⟨probably 1907 or 1908⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix IX: ⟨Against the Theory of Analogical Inference to Foreign I's. Critique of Benno Erdmann⟩ (⟨probably 1907 or 1908⟩)"
+          ],
+          "anchor": "appendix-ix-against-the-theory-of-analogical-inference-to-foreign-is-critique-of-benno-erdmann-probably-1907-or-1908",
+          "line_start": 467,
+          "line_end": 492,
+          "words": 1125
+        },
+        {
+          "id": "h2-appendix-x-the-theory-of-analogical-inference-is-probably-false-but-lipps-s-crit",
+          "level": 2,
+          "title": "Appendix X: ⟨The Theory of Analogical Inference Is Probably False, but Lipps's Critique and My Original Critique Are False Too⟩ (⟨c. 1916⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix X: ⟨The Theory of Analogical Inference Is Probably False, but Lipps's Critique and My Original Critique Are False Too⟩ (⟨c. 1916⟩)"
+          ],
+          "anchor": "appendix-x-the-theory-of-analogical-inference-is-probably-false-but-lippss-critique-and-my-original-critique-are-false-too-c-1916",
+          "line_start": 493,
+          "line_end": 512,
+          "words": 1545
+        },
+        {
+          "id": "h2-text-no-3-empathy-texts-from-1909-partly-in-later-copy-and-revision",
+          "level": 2,
+          "title": "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)"
+          ],
+          "anchor": "text-no-3-empathy-texts-from-1909-partly-in-later-copy-and-revision",
+          "line_start": 513,
+          "line_end": 514,
+          "words": 0
+        },
+        {
+          "id": "h3-a-two-basic-kinds-of-perception-perception-of-physical-bodies-and-perception-of",
+          "level": 3,
+          "title": "⟨a) Two Basic Kinds of Perception: Perception of Physical Bodies and Perception of Lived Bodies⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)",
+            "⟨a) Two Basic Kinds of Perception: Perception of Physical Bodies and Perception of Lived Bodies⟩"
+          ],
+          "anchor": "a-two-basic-kinds-of-perception-perception-of-physical-bodies-and-perception-of-lived-bodies",
+          "line_start": 515,
+          "line_end": 522,
+          "words": 248
+        },
+        {
+          "id": "h3-b-the-synthesis-of-external-things-and-the-synthesis-of-bodily-unity",
+          "level": 3,
+          "title": "⟨b) The Synthesis of External Things and the Synthesis of Bodily Unity⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)",
+            "⟨b) The Synthesis of External Things and the Synthesis of Bodily Unity⟩"
+          ],
+          "anchor": "b-the-synthesis-of-external-things-and-the-synthesis-of-bodily-unity",
+          "line_start": 523,
+          "line_end": 542,
+          "words": 1119
+        },
+        {
+          "id": "h3-c-empathy-as-a-presentifying-apprehension-and-interpretation-the-lived-body-as-a",
+          "level": 3,
+          "title": "⟨c) Empathy as a Presentifying Apprehension and \"Interpretation\". The Lived Body as a Two-Layered Unity. Empathy and Memory⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)",
+            "⟨c) Empathy as a Presentifying Apprehension and \"Interpretation\". The Lived Body as a Two-Layered Unity. Empathy and Memory⟩"
+          ],
+          "anchor": "c-empathy-as-a-presentifying-apprehension-and-interpretation-the-lived-body-as-a-two-layered-unity-empathy-and-memory",
+          "line_start": 543,
+          "line_end": 596,
+          "words": 2641
+        },
+        {
+          "id": "h4-later-supplement-1914-or-1915-intuitive-clarification-of-the-perception-of-the-o",
+          "level": 4,
+          "title": "⟨Later Supplement (1914 or 1915): Intuitive Clarification of the Perception of the Other by Transferring the Foreign Body into the Null-Point of Orientation⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 3: Empathy. Texts from 1909 (Partly in Later Copy and Revision)",
+            "⟨c) Empathy as a Presentifying Apprehension and \"Interpretation\". The Lived Body as a Two-Layered Unity. Empathy and Memory⟩",
+            "⟨Later Supplement (1914 or 1915): Intuitive Clarification of the Perception of the Other by Transferring the Foreign Body into the Null-Point of Orientation⟩"
+          ],
+          "anchor": "later-supplement-1914-or-1915-intuitive-clarification-of-the-perception-of-the-other-by-transferring-the-foreign-body-into-the-null-point-of-orientation",
+          "line_start": 597,
+          "line_end": 606,
+          "words": 561
+        },
+        {
+          "id": "h2-appendix-xi-the-intuitive-similarity-of-one-s-own-and-the-foreign-lived-body-on",
+          "level": 2,
+          "title": "Appendix XI: ⟨The Intuitive Similarity of One's Own and the Foreign Lived Body on the Basis of Phenomenal Overlaying Coincidence. Apprehension and Original Perception. The Role of My Body in the Perception of the Foreign Body⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XI: ⟨The Intuitive Similarity of One's Own and the Foreign Lived Body on the Basis of Phenomenal Overlaying Coincidence. Apprehension and Original Perception. The Role of My Body in the Perception of the Foreign Body⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xi-the-intuitive-similarity-of-ones-own-and-the-foreign-lived-body-on-the-basis-of-phenomenal-overlaying-coincidence-apprehension-and-original-perception-the-role-of-my-body-in-the-perception-of-the-foreign-body-1914-or-1915",
+          "line_start": 607,
+          "line_end": 664,
+          "words": 2432
+        },
+        {
+          "id": "h2-appendix-xii-present-and-presentified-how-can-they-conflict-1914-or-1915",
+          "level": 2,
+          "title": "Appendix XII: Present and Presentified — How Can They Conflict? (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XII: Present and Presentified — How Can They Conflict? (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xii-present-and-presentified--how-can-they-conflict-1914-or-1915",
+          "line_start": 665,
+          "line_end": 678,
+          "words": 591
+        },
+        {
+          "id": "h2-text-no-4-levels-of-empathy-c-1910",
+          "level": 2,
+          "title": "Text No. 4: Levels of Empathy (⟨c. 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 4: Levels of Empathy (⟨c. 1910⟩)"
+          ],
+          "anchor": "text-no-4-levels-of-empathy-c-1910",
+          "line_start": 679,
+          "line_end": 724,
+          "words": 1673
+        },
+        {
+          "id": "h2-appendix-xiii-levels-of-empathy-or-of-the-constitution-of-the-lived-body-c-1913",
+          "level": 2,
+          "title": "Appendix XIII: ⟨Levels of Empathy, or of the Constitution of the Lived Body⟩ (⟨c. 1913⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XIII: ⟨Levels of Empathy, or of the Constitution of the Lived Body⟩ (⟨c. 1913⟩)"
+          ],
+          "anchor": "appendix-xiii-levels-of-empathy-or-of-the-constitution-of-the-lived-body-c-1913",
+          "line_start": 725,
+          "line_end": 742,
+          "words": 540
+        },
+        {
+          "id": "h2-appendix-xiv-the-psychophysical-unity-c-1913",
+          "level": 2,
+          "title": "Appendix XIV: ⟨The \"Psychophysical\" Unity⟩ (⟨c. 1913⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XIV: ⟨The \"Psychophysical\" Unity⟩ (⟨c. 1913⟩)"
+          ],
+          "anchor": "appendix-xiv-the-psychophysical-unity-c-1913",
+          "line_start": 743,
+          "line_end": 760,
+          "words": 442
+        },
+        {
+          "id": "h2-appendix-xv-body-and-expression-c-1913",
+          "level": 2,
+          "title": "Appendix XV: ⟨Body and Expression⟩ (⟨c. 1913⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XV: ⟨Body and Expression⟩ (⟨c. 1913⟩)"
+          ],
+          "anchor": "appendix-xv-body-and-expression-c-1913",
+          "line_start": 761,
+          "line_end": 770,
+          "words": 443
+        },
+        {
+          "id": "h2-appendix-xvi-lipps-s-theory-of-empathy-excerpts-and-critical-remarks-probably-c",
+          "level": 2,
+          "title": "Appendix XVI: Lipps's Theory of Empathy. ⟨Excerpts and Critical Remarks⟩ (⟨probably c. 1913⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XVI: Lipps's Theory of Empathy. ⟨Excerpts and Critical Remarks⟩ (⟨probably c. 1913⟩)"
+          ],
+          "anchor": "appendix-xvi-lippss-theory-of-empathy-excerpts-and-critical-remarks-probably-c-1913",
+          "line_start": 771,
+          "line_end": 832,
+          "words": 2394
+        },
+        {
+          "id": "h2-text-no-5-preparation-for-the-lecture-course-of-1910-11-on-pure-psychology-and-t",
+          "level": 2,
+          "title": "Text No. 5: Preparation for the Lecture Course of 1910/11 on Pure Psychology and the Human Sciences, History and Sociology. Pure Psychology and Phenomenology. The Intersubjective Reduction as Reduction to Psychologically Pure Intersubjectivity (early October 1910)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 5: Preparation for the Lecture Course of 1910/11 on Pure Psychology and the Human Sciences, History and Sociology. Pure Psychology and Phenomenology. The Intersubjective Reduction as Reduction to Psychologically Pure Intersubjectivity (early October 1910)"
+          ],
+          "anchor": "text-no-5-preparation-for-the-lecture-course-of-191011-on-pure-psychology-and-the-human-sciences-history-and-sociology-pure-psychology-and-phenomenology-the-intersubjective-reduction-as-reduction-to-psychologically-pure-intersubjectivity-early-october-1910",
+          "line_start": 833,
+          "line_end": 850,
+          "words": 824
+        },
+        {
+          "id": "h3-exclusion-of-one-s-own-i",
+          "level": 3,
+          "title": "Exclusion of One's Own I",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 5: Preparation for the Lecture Course of 1910/11 on Pure Psychology and the Human Sciences, History and Sociology. Pure Psychology and Phenomenology. The Intersubjective Reduction as Reduction to Psychologically Pure Intersubjectivity (early October 1910)",
+            "Exclusion of One's Own I"
+          ],
+          "anchor": "exclusion-of-ones-own-i",
+          "line_start": 851,
+          "line_end": 880,
+          "words": 2271
+        },
+        {
+          "id": "h3-descriptive-research-into-mind-history",
+          "level": 3,
+          "title": "Descriptive Research into Mind; History",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 5: Preparation for the Lecture Course of 1910/11 on Pure Psychology and the Human Sciences, History and Sociology. Pure Psychology and Phenomenology. The Intersubjective Reduction as Reduction to Psychologically Pure Intersubjectivity (early October 1910)",
+            "Descriptive Research into Mind; History"
+          ],
+          "anchor": "descriptive-research-into-mind-history",
+          "line_start": 881,
+          "line_end": 884,
+          "words": 202
+        },
+        {
+          "id": "h2-appendix-xvii-reflection-on-the-relation-between-the-second-psychological-and-th",
+          "level": 2,
+          "title": "Appendix XVII: ⟨Reflection on the Relation between the Second, Psychological, and the Third, Human-Scientific, Way to Pure Consciousness. Understanding Mental Motivation and the Motivational Connection of Individual Minds⟩ (⟨c. 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XVII: ⟨Reflection on the Relation between the Second, Psychological, and the Third, Human-Scientific, Way to Pure Consciousness. Understanding Mental Motivation and the Motivational Connection of Individual Minds⟩ (⟨c. 1910⟩)"
+          ],
+          "anchor": "appendix-xvii-reflection-on-the-relation-between-the-second-psychological-and-the-third-human-scientific-way-to-pure-consciousness-understanding-mental-motivation-and-the-motivational-connection-of-individual-minds-c-1910",
+          "line_start": 885,
+          "line_end": 926,
+          "words": 2784
+        },
+        {
+          "id": "h3-the-acts-constitutive-of-sociality-the-communicative-acts",
+          "level": 3,
+          "title": "The Acts Constitutive of Sociality, the \"Communicative\" Acts",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XVII: ⟨Reflection on the Relation between the Second, Psychological, and the Third, Human-Scientific, Way to Pure Consciousness. Understanding Mental Motivation and the Motivational Connection of Individual Minds⟩ (⟨c. 1910⟩)",
+            "The Acts Constitutive of Sociality, the \"Communicative\" Acts"
+          ],
+          "anchor": "the-acts-constitutive-of-sociality-the-communicative-acts",
+          "line_start": 927,
+          "line_end": 930,
+          "words": 178
+        },
+        {
+          "id": "h2-appendix-xviii-the-givenness-of-concrete-social-objectivities-and-formations-and",
+          "level": 2,
+          "title": "Appendix XVIII: The Givenness of Concrete Social Objectivities and Formations and the Clarification of Concepts Relating to Them. Social Ontology and Descriptive Sociology (⟨c. 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XVIII: The Givenness of Concrete Social Objectivities and Formations and the Clarification of Concepts Relating to Them. Social Ontology and Descriptive Sociology (⟨c. 1910⟩)"
+          ],
+          "anchor": "appendix-xviii-the-givenness-of-concrete-social-objectivities-and-formations-and-the-clarification-of-concepts-relating-to-them-social-ontology-and-descriptive-sociology-c-1910",
+          "line_start": 931,
+          "line_end": 950,
+          "words": 1286
+        },
+        {
+          "id": "h3-social-ontology-and-descriptive-sociology",
+          "level": 3,
+          "title": "Social Ontology and Descriptive Sociology",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XVIII: The Givenness of Concrete Social Objectivities and Formations and the Clarification of Concepts Relating to Them. Social Ontology and Descriptive Sociology (⟨c. 1910⟩)",
+            "Social Ontology and Descriptive Sociology"
+          ],
+          "anchor": "social-ontology-and-descriptive-sociology",
+          "line_start": 951,
+          "line_end": 966,
+          "words": 933
+        },
+        {
+          "id": "h2-appendix-xix-community-and-norm-1910",
+          "level": 2,
+          "title": "Appendix XIX: ⟨Community and Norm⟩ (1910)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XIX: ⟨Community and Norm⟩ (1910)"
+          ],
+          "anchor": "appendix-xix-community-and-norm-1910",
+          "line_start": 967,
+          "line_end": 984,
+          "words": 1108
+        },
+        {
+          "id": "h2-appendix-xx-human-societies-and-communities-probably-1910",
+          "level": 2,
+          "title": "Appendix XX: Human Societies and Communities (⟨probably 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XX: Human Societies and Communities (⟨probably 1910⟩)"
+          ],
+          "anchor": "appendix-xx-human-societies-and-communities-probably-1910",
+          "line_start": 985,
+          "line_end": 1014,
+          "words": 1122
+        },
+        {
+          "id": "h2-text-no-6-from-the-lectures-basic-problems-of-phenomenology-winter-semester-1910",
+          "level": 2,
+          "title": "Text No. 6: From the Lectures Basic Problems of Phenomenology, Winter Semester 1910/11",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 6: From the Lectures Basic Problems of Phenomenology, Winter Semester 1910/11"
+          ],
+          "anchor": "text-no-6-from-the-lectures-basic-problems-of-phenomenology-winter-semester-191011",
+          "line_start": 1015,
+          "line_end": 1018,
+          "words": 35
+        },
+        {
+          "id": "h2-appendix-xxi-disposition-of-the-lectures-of-1910-11-on-intersubjectivity-written",
+          "level": 2,
+          "title": "Appendix XXI: Disposition of the Lectures of 1910/11 (on Intersubjectivity) (written down in one of the following years)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXI: Disposition of the Lectures of 1910/11 (on Intersubjectivity) (written down in one of the following years)"
+          ],
+          "anchor": "appendix-xxi-disposition-of-the-lectures-of-191011-on-intersubjectivity-written-down-in-one-of-the-following-years",
+          "line_start": 1019,
+          "line_end": 1038,
+          "words": 434
+        },
+        {
+          "id": "h2-appendix-xxii-to-s10-immanent-philosophy-avenarius-probably-from-1915",
+          "level": 2,
+          "title": "Appendix XXII (to §10): Immanent Philosophy: Avenarius (probably from 1915)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXII (to §10): Immanent Philosophy: Avenarius (probably from 1915)"
+          ],
+          "anchor": "appendix-xxii-to-10-immanent-philosophy-avenarius-probably-from-1915",
+          "line_start": 1039,
+          "line_end": 1058,
+          "words": 1000
+        },
+        {
+          "id": "h3-eidetic-analysis-of-found-items-as-such",
+          "level": 3,
+          "title": "Eidetic Analysis of Found Items as Such",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXII (to §10): Immanent Philosophy: Avenarius (probably from 1915)",
+            "Eidetic Analysis of Found Items as Such"
+          ],
+          "anchor": "eidetic-analysis-of-found-items-as-such",
+          "line_start": 1059,
+          "line_end": 1066,
+          "words": 286
+        },
+        {
+          "id": "h2-appendix-xxiii-to-pp-152-f-the-relations-between-phenomenological-and-positive-o",
+          "level": 2,
+          "title": "Appendix XXIII (to pp. 152 f.): ⟨The Relations between Phenomenological and Positive (Ontic and Ontological) Truth. The Synthetic Unity of Positive and Phenomenological Themes. Dogmatic and Transcendentally Clarified Positivity.⟩ Revision of the Note on p. ⟨153⟩ of the Lecture ⟨Basic Problems of Phenomenology⟩ of 1910/11 (⟨from 1924 or a little later⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXIII (to pp. 152 f.): ⟨The Relations between Phenomenological and Positive (Ontic and Ontological) Truth. The Synthetic Unity of Positive and Phenomenological Themes. Dogmatic and Transcendentally Clarified Positivity.⟩ Revision of the Note on p. ⟨153⟩ of the Lecture ⟨Basic Problems of Phenomenology⟩ of 1910/11 (⟨from 1924 or a little later⟩)"
+          ],
+          "anchor": "appendix-xxiii-to-pp-152-f-the-relations-between-phenomenological-and-positive-ontic-and-ontological-truth-the-synthetic-unity-of-positive-and-phenomenological-themes-dogmatic-and-transcendentally-clarified-positivity-revision-of-the-note-on-p-153-of-the-lecture-basic-problems-of-phenomenology-of-191011-from-1924-or-a-little-later",
+          "line_start": 1067,
+          "line_end": 1122,
+          "words": 3822
+        },
+        {
+          "id": "h2-appendix-xxiv-to-pp-159-ff-the-primacy-of-the-problem-of-the-unity-of-phenomenol",
+          "level": 2,
+          "title": "Appendix XXIV (to pp. 159 ff.): ⟨The Primacy of the Problem of the Unity of Phenomenological Experience over the Critique of Phenomenological Experience.⟩ Self-Clarification about the Guiding Thoughts ⟨of the Fourth and Fifth Chapters of the Lecture Basic Problems of Phenomenology of 1910/11⟩ (⟨probably from 1924⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXIV (to pp. 159 ff.): ⟨The Primacy of the Problem of the Unity of Phenomenological Experience over the Critique of Phenomenological Experience.⟩ Self-Clarification about the Guiding Thoughts ⟨of the Fourth and Fifth Chapters of the Lecture Basic Problems of Phenomenology of 1910/11⟩ (⟨probably from 1924⟩)"
+          ],
+          "anchor": "appendix-xxiv-to-pp-159-ff-the-primacy-of-the-problem-of-the-unity-of-phenomenological-experience-over-the-critique-of-phenomenological-experience-self-clarification-about-the-guiding-thoughts-of-the-fourth-and-fifth-chapters-of-the-lecture-basic-problems-of-phenomenology-of-191011-probably-from-1924",
+          "line_start": 1123,
+          "line_end": 1144,
+          "words": 821
+        },
+        {
+          "id": "h2-appendix-xxv-to-s36-the-intersubjectivity-of-the-knowledge-we-call-natural-scien",
+          "level": 2,
+          "title": "Appendix XXV (to §36): The Intersubjectivity of the Knowledge We Call Natural Science (1910)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXV (to §36): The Intersubjectivity of the Knowledge We Call Natural Science (1910)"
+          ],
+          "anchor": "appendix-xxv-to-36-the-intersubjectivity-of-the-knowledge-we-call-natural-science-1910",
+          "line_start": 1145,
+          "line_end": 1192,
+          "words": 2061
+        },
+        {
+          "id": "h2-appendix-xxvi-memory-stream-of-consciousness-and-empathy-self-reflection-on-the",
+          "level": 2,
+          "title": "Appendix XXVI: Memory, Stream of Consciousness and Empathy. Self-Reflection on the Guiding Thoughts ⟨of the Fifth and Sixth Chapters of the Lectures Basic Problems of Phenomenology of Winter Semester 1910/11⟩ (written during the lectures, ⟨November or December 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXVI: Memory, Stream of Consciousness and Empathy. Self-Reflection on the Guiding Thoughts ⟨of the Fifth and Sixth Chapters of the Lectures Basic Problems of Phenomenology of Winter Semester 1910/11⟩ (written during the lectures, ⟨November or December 1910⟩)"
+          ],
+          "anchor": "appendix-xxvi-memory-stream-of-consciousness-and-empathy-self-reflection-on-the-guiding-thoughts-of-the-fifth-and-sixth-chapters-of-the-lectures-basic-problems-of-phenomenology-of-winter-semester-191011-written-during-the-lectures-november-or-december-1910",
+          "line_start": 1193,
+          "line_end": 1222,
+          "words": 2074
+        },
+        {
+          "id": "h2-appendix-xxvii-empathy-as-apperception-and-appresentation-its-empty-intention-in",
+          "level": 2,
+          "title": "Appendix XXVII: ⟨Empathy as⟩ Apperception and Appresentation. ⟨Its Empty Intention, Intuitive Illustration and Fulfilment.⟩ Additions from the Summer Semester 1921 ⟨to Appendix XXVI, \"Memory, Stream of Consciousness and Empathy\" (November or December 1910), of the Lecture Basic Problems of Phenomenology of 1910/11⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXVII: ⟨Empathy as⟩ Apperception and Appresentation. ⟨Its Empty Intention, Intuitive Illustration and Fulfilment.⟩ Additions from the Summer Semester 1921 ⟨to Appendix XXVI, \"Memory, Stream of Consciousness and Empathy\" (November or December 1910), of the Lecture Basic Problems of Phenomenology of 1910/11⟩"
+          ],
+          "anchor": "appendix-xxvii-empathy-as-apperception-and-appresentation-its-empty-intention-intuitive-illustration-and-fulfilment-additions-from-the-summer-semester-1921-to-appendix-xxvi-memory-stream-of-consciousness-and-empathy-november-or-december-1910-of-the-lecture-basic-problems-of-phenomenology-of-191011",
+          "line_start": 1223,
+          "line_end": 1230,
+          "words": 857
+        },
+        {
+          "id": "h2-appendix-xxviii-to-s39-the-identification-of-the-time-of-one-s-own-and-the-forei",
+          "level": 2,
+          "title": "Appendix XXVIII (to §39): ⟨The Identification of the Time of One's Own and the Foreign Consciousness. The Other I's in the Phenomenological Reduction. Nature as Index for Empathized Systems of Experience and as Condition of the Mirroring of the Monads⟩ (Revision of the Text from p. 189, line 24, to p. 191, line 14, of the Lecture Basic Problems of Phenomenology of 1910/11) (⟨probably 1921⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXVIII (to §39): ⟨The Identification of the Time of One's Own and the Foreign Consciousness. The Other I's in the Phenomenological Reduction. Nature as Index for Empathized Systems of Experience and as Condition of the Mirroring of the Monads⟩ (Revision of the Text from p. 189, line 24, to p. 191, line 14, of the Lecture Basic Problems of Phenomenology of 1910/11) (⟨probably 1921⟩)"
+          ],
+          "anchor": "appendix-xxviii-to-39-the-identification-of-the-time-of-ones-own-and-the-foreign-consciousness-the-other-is-in-the-phenomenological-reduction-nature-as-index-for-empathized-systems-of-experience-and-as-condition-of-the-mirroring-of-the-monads-revision-of-the-text-from-p-189-line-24-to-p-191-line-14-of-the-lecture-basic-problems-of-phenomenology-of-191011-probably-1921",
+          "line_start": 1231,
+          "line_end": 1248,
+          "words": 890
+        },
+        {
+          "id": "h2-appendix-xxix-to-s39-bodiliness-as-mediation-between-minds-probably-c-1912",
+          "level": 2,
+          "title": "Appendix XXIX (to §39): ⟨Bodiliness as Mediation between Minds⟩ (⟨probably c. 1912⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXIX (to §39): ⟨Bodiliness as Mediation between Minds⟩ (⟨probably c. 1912⟩)"
+          ],
+          "anchor": "appendix-xxix-to-39-bodiliness-as-mediation-between-minds-probably-c-1912",
+          "line_start": 1249,
+          "line_end": 1262,
+          "words": 608
+        },
+        {
+          "id": "h2-appendix-xxx-reflections-on-the-thoughts-of-the-phenomenological-reduction-and-o",
+          "level": 2,
+          "title": "Appendix XXX: ⟨Reflections on the Thoughts of the Phenomenological Reduction and of the Independence and Connection of the Monads in the Lectures Basic Problems of Phenomenology of 1910/11⟩ (⟨probably from 1921⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXX: ⟨Reflections on the Thoughts of the Phenomenological Reduction and of the Independence and Connection of the Monads in the Lectures Basic Problems of Phenomenology of 1910/11⟩ (⟨probably from 1921⟩)"
+          ],
+          "anchor": "appendix-xxx-reflections-on-the-thoughts-of-the-phenomenological-reduction-and-of-the-independence-and-connection-of-the-monads-in-the-lectures-basic-problems-of-phenomenology-of-191011-probably-from-1921",
+          "line_start": 1263,
+          "line_end": 1290,
+          "words": 2030
+        },
+        {
+          "id": "h2-text-no-7-how-is-the-reality-human-being-constituted-how-does-my-body-gain-real",
+          "level": 2,
+          "title": "Text No. 7: How Is the Reality Human Being Constituted? How Does My Body Gain Real Unity with My Subjective Life for Me, and Before That in Others? (1914 or 1915)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 7: How Is the Reality Human Being Constituted? How Does My Body Gain Real Unity with My Subjective Life for Me, and Before That in Others? (1914 or 1915)"
+          ],
+          "anchor": "text-no-7-how-is-the-reality-human-being-constituted-how-does-my-body-gain-real-unity-with-my-subjective-life-for-me-and-before-that-in-others-1914-or-1915",
+          "line_start": 1291,
+          "line_end": 1314,
+          "words": 1795
+        },
+        {
+          "id": "h2-appendix-xxxi-the-commercium-of-personalities-by-means-of-bodies-as-the-individu",
+          "level": 2,
+          "title": "Appendix XXXI: ⟨The Commercium of Personalities by Means of Bodies as the Individualizing Form of the World of Minds⟩ (⟨c. 1910⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXI: ⟨The Commercium of Personalities by Means of Bodies as the Individualizing Form of the World of Minds⟩ (⟨c. 1910⟩)"
+          ],
+          "anchor": "appendix-xxxi-the-commercium-of-personalities-by-means-of-bodies-as-the-individualizing-form-of-the-world-of-minds-c-1910",
+          "line_start": 1315,
+          "line_end": 1334,
+          "words": 1077
+        },
+        {
+          "id": "h3-self-and-person-of-the-community",
+          "level": 3,
+          "title": "Self and Person of the Community",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXI: ⟨The Commercium of Personalities by Means of Bodies as the Individualizing Form of the World of Minds⟩ (⟨c. 1910⟩)",
+            "Self and Person of the Community"
+          ],
+          "anchor": "self-and-person-of-the-community",
+          "line_start": 1335,
+          "line_end": 1348,
+          "words": 566
+        },
+        {
+          "id": "h2-appendix-xxxii-on-the-constitution-of-the-empirical-i-origin-of-the-empirical-i",
+          "level": 2,
+          "title": "Appendix XXXII: On the Constitution of the Empirical I. Origin of the Empirical I (⟨c. 1912⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXII: On the Constitution of the Empirical I. Origin of the Empirical I (⟨c. 1912⟩)"
+          ],
+          "anchor": "appendix-xxxii-on-the-constitution-of-the-empirical-i-origin-of-the-empirical-i-c-1912",
+          "line_start": 1349,
+          "line_end": 1356,
+          "words": 664
+        },
+        {
+          "id": "h2-appendix-xxxiii-the-constitution-of-the-i-in-contrast-to-the-thou-and-the-pure-i",
+          "level": 2,
+          "title": "Appendix XXXIII: ⟨The Constitution of the I in Contrast to the Thou, and the Pure I⟩ (⟨probably c. 1914⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXIII: ⟨The Constitution of the I in Contrast to the Thou, and the Pure I⟩ (⟨probably c. 1914⟩)"
+          ],
+          "anchor": "appendix-xxxiii-the-constitution-of-the-i-in-contrast-to-the-thou-and-the-pure-i-probably-c-1914",
+          "line_start": 1357,
+          "line_end": 1370,
+          "words": 317
+        },
+        {
+          "id": "h2-appendix-xxxiv-relation-of-the-i-to-the-now-and-here-c-1914",
+          "level": 2,
+          "title": "Appendix XXXIV: ⟨Relation of the I to the Now and Here⟩ (⟨c. 1914⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXIV: ⟨Relation of the I to the Now and Here⟩ (⟨c. 1914⟩)"
+          ],
+          "anchor": "appendix-xxxiv-relation-of-the-i-to-the-now-and-here-c-1914",
+          "line_start": 1371,
+          "line_end": 1390,
+          "words": 594
+        },
+        {
+          "id": "h2-appendix-xxxv-whether-the-i-is-given-locally-in-the-body-c-1914",
+          "level": 2,
+          "title": "Appendix XXXV: Whether the I Is Given Locally in the Body (⟨c. 1914⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXV: Whether the I Is Given Locally in the Body (⟨c. 1914⟩)"
+          ],
+          "anchor": "appendix-xxxv-whether-the-i-is-given-locally-in-the-body-c-1914",
+          "line_start": 1391,
+          "line_end": 1394,
+          "words": 207
+        },
+        {
+          "id": "h2-text-no-8-the-possibility-of-presenting-a-foreign-i-before-actually-experiencing",
+          "level": 2,
+          "title": "Text No. 8: ⟨The Possibility of Presenting a Foreign I Before Actually Experiencing It⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 8: ⟨The Possibility of Presenting a Foreign I Before Actually Experiencing It⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "text-no-8-the-possibility-of-presenting-a-foreign-i-before-actually-experiencing-it-1914-or-1915",
+          "line_start": 1395,
+          "line_end": 1502,
+          "words": 5951
+        },
+        {
+          "id": "h2-appendix-xxxvi-empathy-the-possibility-of-the-other-before-actual-experience-of",
+          "level": 2,
+          "title": "Appendix XXXVI: Empathy. ⟨The Possibility of the Other Before Actual Experience of Him. The Foreign I as Analogue of the \"I There\"⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXVI: Empathy. ⟨The Possibility of the Other Before Actual Experience of Him. The Foreign I as Analogue of the \"I There\"⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xxxvi-empathy-the-possibility-of-the-other-before-actual-experience-of-him-the-foreign-i-as-analogue-of-the-i-there-1914-or-1915",
+          "line_start": 1503,
+          "line_end": 1518,
+          "words": 615
+        },
+        {
+          "id": "h2-text-no-9-the-problem-of-grasping-the-similarity-of-the-foreign-and-one-s-own-bo",
+          "level": 2,
+          "title": "Text No. 9: ⟨The Problem of Grasping the Similarity of the Foreign and One's Own Body-as-Thing⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 9: ⟨The Problem of Grasping the Similarity of the Foreign and One's Own Body-as-Thing⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "text-no-9-the-problem-of-grasping-the-similarity-of-the-foreign-and-ones-own-body-as-thing-1914-or-1915",
+          "line_start": 1519,
+          "line_end": 1564,
+          "words": 3148
+        },
+        {
+          "id": "h2-appendix-xxxvii-main-points-on-the-relation-of-null-appearance-inner-appearance",
+          "level": 2,
+          "title": "Appendix XXXVII: Main Points ⟨on the Relation of Null-Appearance (Inner Appearance) and Outer Appearance⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXVII: Main Points ⟨on the Relation of Null-Appearance (Inner Appearance) and Outer Appearance⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xxxvii-main-points-on-the-relation-of-null-appearance-inner-appearance-and-outer-appearance-1914-or-1915",
+          "line_start": 1565,
+          "line_end": 1586,
+          "words": 875
+        },
+        {
+          "id": "h2-appendix-xxxviii-the-possibility-of-presentifying-my-body-as-thing-outside-me-19",
+          "level": 2,
+          "title": "Appendix XXXVIII: ⟨The Possibility of Presentifying My Body-as-Thing Outside Me⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXVIII: ⟨The Possibility of Presentifying My Body-as-Thing Outside Me⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xxxviii-the-possibility-of-presentifying-my-body-as-thing-outside-me-1914-or-1915",
+          "line_start": 1587,
+          "line_end": 1594,
+          "words": 636
+        },
+        {
+          "id": "h2-appendix-xxxix-discussions-in-the-purely-tactual-sphere-how-does-the-body-become",
+          "level": 2,
+          "title": "Appendix XXXIX: ⟨Discussions in the Purely Tactual Sphere: How Does the Body Become a Thing Like Another, and How Does the Apperception \"Foreign Human Being\" Come About?⟩ Objective Motion and Self-Motion (⟨probably 1916⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XXXIX: ⟨Discussions in the Purely Tactual Sphere: How Does the Body Become a Thing Like Another, and How Does the Apperception \"Foreign Human Being\" Come About?⟩ Objective Motion and Self-Motion (⟨probably 1916⟩)"
+          ],
+          "anchor": "appendix-xxxix-discussions-in-the-purely-tactual-sphere-how-does-the-body-become-a-thing-like-another-and-how-does-the-apperception-foreign-human-being-come-about-objective-motion-and-self-motion-probably-1916",
+          "line_start": 1595,
+          "line_end": 1644,
+          "words": 2576
+        },
+        {
+          "id": "h2-text-no-10-studies-on-intuitive-presentifications-memories-phantasies-image-pres",
+          "level": 2,
+          "title": "Text No. 10: Studies on Intuitive Presentifications, Memories, Phantasies, Image-Presentifications, with Special Regard to the Question of the I Presentified in Them and the Possibility of Presenting I's to Oneself (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 10: Studies on Intuitive Presentifications, Memories, Phantasies, Image-Presentifications, with Special Regard to the Question of the I Presentified in Them and the Possibility of Presenting I's to Oneself (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "text-no-10-studies-on-intuitive-presentifications-memories-phantasies-image-presentifications-with-special-regard-to-the-question-of-the-i-presentified-in-them-and-the-possibility-of-presenting-is-to-oneself-1914-or-1915",
+          "line_start": 1645,
+          "line_end": 1714,
+          "words": 4816
+        },
+        {
+          "id": "h3-contemplation-of-an-ideal-landscape-in-a-painting",
+          "level": 3,
+          "title": "Contemplation of an Ideal Landscape in a Painting",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 10: Studies on Intuitive Presentifications, Memories, Phantasies, Image-Presentifications, with Special Regard to the Question of the I Presentified in Them and the Possibility of Presenting I's to Oneself (⟨1914 or 1915⟩)",
+            "Contemplation of an Ideal Landscape in a Painting"
+          ],
+          "anchor": "contemplation-of-an-ideal-landscape-in-a-painting",
+          "line_start": 1715,
+          "line_end": 1776,
+          "words": 4116
+        },
+        {
+          "id": "h3-correction-to-the-not-fully-thought-out-discussions",
+          "level": 3,
+          "title": "Correction to the Not Fully Thought-Out Discussions",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 10: Studies on Intuitive Presentifications, Memories, Phantasies, Image-Presentifications, with Special Regard to the Question of the I Presentified in Them and the Possibility of Presenting I's to Oneself (⟨1914 or 1915⟩)",
+            "Correction to the Not Fully Thought-Out Discussions"
+          ],
+          "anchor": "correction-to-the-not-fully-thought-out-discussions",
+          "line_start": 1777,
+          "line_end": 1786,
+          "words": 507
+        },
+        {
+          "id": "h2-appendix-xl-real-i-and-phantasy-i-1914-or-1915",
+          "level": 2,
+          "title": "Appendix XL: ⟨Real I and Phantasy-I⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XL: ⟨Real I and Phantasy-I⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xl-real-i-and-phantasy-i-1914-or-1915",
+          "line_start": 1787,
+          "line_end": 1798,
+          "words": 664
+        },
+        {
+          "id": "h2-appendix-xli-remarks-on-the-preceding-studies-probably-1920s",
+          "level": 2,
+          "title": "Appendix XLI: ⟨Remarks on the Preceding Studies⟩ (⟨Probably 1920s⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLI: ⟨Remarks on the Preceding Studies⟩ (⟨Probably 1920s⟩)"
+          ],
+          "anchor": "appendix-xli-remarks-on-the-preceding-studies-probably-1920s",
+          "line_start": 1799,
+          "line_end": 1812,
+          "words": 421
+        },
+        {
+          "id": "h2-text-no-11-is-empathy-analogizing-empathy-as-positing-presentification-without-i",
+          "level": 2,
+          "title": "Text No. 11: Is Empathy Analogizing? ⟨Empathy as Positing Presentification without I-Identification⟩ (⟨August 1914 or August 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 11: Is Empathy Analogizing? ⟨Empathy as Positing Presentification without I-Identification⟩ (⟨August 1914 or August 1915⟩)"
+          ],
+          "anchor": "text-no-11-is-empathy-analogizing-empathy-as-positing-presentification-without-i-identification-august-1914-or-august-1915",
+          "line_start": 1813,
+          "line_end": 1834,
+          "words": 1596
+        },
+        {
+          "id": "h2-text-no-12-main-presentation-systematic-development-of-the-problems-of-the-const",
+          "level": 2,
+          "title": "Text No. 12: Main Presentation: ⟨Systematic Development of the Problems of the Constitution of the Foreign Body⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 12: Main Presentation: ⟨Systematic Development of the Problems of the Constitution of the Foreign Body⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "text-no-12-main-presentation-systematic-development-of-the-problems-of-the-constitution-of-the-foreign-body-1914-or-1915",
+          "line_start": 1835,
+          "line_end": 1904,
+          "words": 3789
+        },
+        {
+          "id": "h2-appendix-xlii-the-lived-body-is-constituted-as-a-body-among-bodies-copy-c-1916",
+          "level": 2,
+          "title": "Appendix XLII: The Lived Body Is Constituted as a Body among Bodies (Copy ⟨c. 1916⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLII: The Lived Body Is Constituted as a Body among Bodies (Copy ⟨c. 1916⟩)"
+          ],
+          "anchor": "appendix-xlii-the-lived-body-is-constituted-as-a-body-among-bodies-copy-c-1916",
+          "line_start": 1905,
+          "line_end": 1914,
+          "words": 661
+        },
+        {
+          "id": "h2-text-no-13-critique-of-the-concepts-of-empathy-and-transfer-by-analogy-for-the-a",
+          "level": 2,
+          "title": "Text No. 13: ⟨Critique of the Concepts of \"Empathy\" and \"Transfer by Analogy\" for the Apperception of Foreign Psychic Life. The Possibility of the Constitution of a Plurality of I's. The Covering of One's Own I by the Presentified I. Sign-Apperception and Understanding Apperception. \"Origin\" of Understanding Apperception⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 13: ⟨Critique of the Concepts of \"Empathy\" and \"Transfer by Analogy\" for the Apperception of Foreign Psychic Life. The Possibility of the Constitution of a Plurality of I's. The Covering of One's Own I by the Presentified I. Sign-Apperception and Understanding Apperception. \"Origin\" of Understanding Apperception⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "text-no-13-critique-of-the-concepts-of-empathy-and-transfer-by-analogy-for-the-apperception-of-foreign-psychic-life-the-possibility-of-the-constitution-of-a-plurality-of-is-the-covering-of-ones-own-i-by-the-presentified-i-sign-apperception-and-understanding-apperception-origin-of-understanding-apperception-1914-or-1915",
+          "line_start": 1915,
+          "line_end": 1926,
+          "words": 550
+        },
+        {
+          "id": "h3-that-empathy-is-a-false-expression",
+          "level": 3,
+          "title": "That \"Empathy\" Is a False Expression",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 13: ⟨Critique of the Concepts of \"Empathy\" and \"Transfer by Analogy\" for the Apperception of Foreign Psychic Life. The Possibility of the Constitution of a Plurality of I's. The Covering of One's Own I by the Presentified I. Sign-Apperception and Understanding Apperception. \"Origin\" of Understanding Apperception⟩ (⟨1914 or 1915⟩)",
+            "That \"Empathy\" Is a False Expression"
+          ],
+          "anchor": "that-empathy-is-a-false-expression",
+          "line_start": 1927,
+          "line_end": 1982,
+          "words": 2838
+        },
+        {
+          "id": "h2-appendix-xliii-the-problem-of-the-back-reference-of-perception-of-others-to-self",
+          "level": 2,
+          "title": "Appendix XLIII: ⟨The Problem of the Back-Reference of Perception of Others to Self-Perception⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLIII: ⟨The Problem of the Back-Reference of Perception of Others to Self-Perception⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xliii-the-problem-of-the-back-reference-of-perception-of-others-to-self-perception-1914-or-1915",
+          "line_start": 1983,
+          "line_end": 1992,
+          "words": 577
+        },
+        {
+          "id": "h2-appendix-xliv-apperception-as-analogizing-interpretation-the-apperception-of-oth",
+          "level": 2,
+          "title": "Appendix XLIV: ⟨Apperception as Analogizing Interpretation. The Apperception of Others Is No New Basic Form of Apperception⟩ (⟨1914 or 1915⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLIV: ⟨Apperception as Analogizing Interpretation. The Apperception of Others Is No New Basic Form of Apperception⟩ (⟨1914 or 1915⟩)"
+          ],
+          "anchor": "appendix-xliv-apperception-as-analogizing-interpretation-the-apperception-of-others-is-no-new-basic-form-of-apperception-1914-or-1915",
+          "line_start": 1993,
+          "line_end": 2004,
+          "words": 600
+        },
+        {
+          "id": "h3-analogical-apperceiving",
+          "level": 3,
+          "title": "Analogical Apperceiving",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLIV: ⟨Apperception as Analogizing Interpretation. The Apperception of Others Is No New Basic Form of Apperception⟩ (⟨1914 or 1915⟩)",
+            "Analogical Apperceiving"
+          ],
+          "anchor": "analogical-apperceiving",
+          "line_start": 2005,
+          "line_end": 2008,
+          "words": 473
+        },
+        {
+          "id": "h2-appendix-xlv-the-phenomenological-problems-of-origin-on-clarifying-the-sense-and",
+          "level": 2,
+          "title": "Appendix XLV: The Phenomenological Problems of Origin. On Clarifying the Sense and Method of Phenomenological Constitution (⟨1916⟩/1917)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLV: The Phenomenological Problems of Origin. On Clarifying the Sense and Method of Phenomenological Constitution (⟨1916⟩/1917)"
+          ],
+          "anchor": "appendix-xlv-the-phenomenological-problems-of-origin-on-clarifying-the-sense-and-method-of-phenomenological-constitution-19161917",
+          "line_start": 2009,
+          "line_end": 2012,
+          "words": 97
+        },
+        {
+          "id": "h3-a-psychological-and-phenomenological-origin",
+          "level": 3,
+          "title": "⟨a) Psychological and Phenomenological Origin⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLV: The Phenomenological Problems of Origin. On Clarifying the Sense and Method of Phenomenological Constitution (⟨1916⟩/1917)",
+            "⟨a) Psychological and Phenomenological Origin⟩"
+          ],
+          "anchor": "a-psychological-and-phenomenological-origin",
+          "line_start": 2013,
+          "line_end": 2054,
+          "words": 2524
+        },
+        {
+          "id": "h3-b-connection-between-psychological-origin-and-phenomenological-origin",
+          "level": 3,
+          "title": "⟨b)⟩ Connection between Psychological Origin and Phenomenological Origin",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLV: The Phenomenological Problems of Origin. On Clarifying the Sense and Method of Phenomenological Constitution (⟨1916⟩/1917)",
+            "⟨b)⟩ Connection between Psychological Origin and Phenomenological Origin"
+          ],
+          "anchor": "b-connection-between-psychological-origin-and-phenomenological-origin",
+          "line_start": 2055,
+          "line_end": 2074,
+          "words": 889
+        },
+        {
+          "id": "h3-c-psychological-and-phenomenological-origin",
+          "level": 3,
+          "title": "⟨c)⟩ Psychological and Phenomenological Origin",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLV: The Phenomenological Problems of Origin. On Clarifying the Sense and Method of Phenomenological Constitution (⟨1916⟩/1917)",
+            "⟨c)⟩ Psychological and Phenomenological Origin"
+          ],
+          "anchor": "c-psychological-and-phenomenological-origin",
+          "line_start": 2075,
+          "line_end": 2108,
+          "words": 1850
+        },
+        {
+          "id": "h2-appendix-xlvi-problem-of-apperception-c-1920",
+          "level": 2,
+          "title": "Appendix XLVI: Problem of Apperception (⟨c. 1920⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLVI: Problem of Apperception (⟨c. 1920⟩)"
+          ],
+          "anchor": "appendix-xlvi-problem-of-apperception-c-1920",
+          "line_start": 2109,
+          "line_end": 2128,
+          "words": 671
+        },
+        {
+          "id": "h2-text-no-14-solipsistic-and-intersubjective-normality-and-the-constitution-of-obj",
+          "level": 2,
+          "title": "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)"
+          ],
+          "anchor": "text-no-14-solipsistic-and-intersubjective-normality-and-the-constitution-of-objectivity-between-1915-and-1917",
+          "line_start": 2129,
+          "line_end": 2130,
+          "words": 0
+        },
+        {
+          "id": "h3-s-1-psychophysical-conditionality-and-body-thing-causality-in-the-solipsistic-at",
+          "level": 3,
+          "title": "⟨§ 1. Psychophysical Conditionality and Body-Thing Causality in the Solipsistic Attitude⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 1. Psychophysical Conditionality and Body-Thing Causality in the Solipsistic Attitude⟩"
+          ],
+          "anchor": "psychophysical-conditionality-and-body-thing-causality-in-the-solipsistic-attitude",
+          "line_start": 2131,
+          "line_end": 2152,
+          "words": 1113
+        },
+        {
+          "id": "h3-s-2-the-possibility-of-anomaly-in-solipsistic-experience-the-system-of-orthologi",
+          "level": 3,
+          "title": "⟨§ 2. The Possibility of Anomaly in Solipsistic Experience. The System of Orthological Perceptions⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 2. The Possibility of Anomaly in Solipsistic Experience. The System of Orthological Perceptions⟩"
+          ],
+          "anchor": "the-possibility-of-anomaly-in-solipsistic-experience-the-system-of-orthological-perceptions",
+          "line_start": 2153,
+          "line_end": 2192,
+          "words": 1870
+        },
+        {
+          "id": "h3-s-3-the-problem-of-the-relativization-of-appearances-in-the-solipsistic-subject",
+          "level": 3,
+          "title": "⟨§ 3. The Problem of the Relativization of Appearances in the Solipsistic Subject through the Psychophysical Relation⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 3. The Problem of the Relativization of Appearances in the Solipsistic Subject through the Psychophysical Relation⟩"
+          ],
+          "anchor": "the-problem-of-the-relativization-of-appearances-in-the-solipsistic-subject-through-the-psychophysical-relation",
+          "line_start": 2193,
+          "line_end": 2202,
+          "words": 692
+        },
+        {
+          "id": "h3-s-4-transition-to-the-community-of-subjects-the-conditions-of-the-possibility-of",
+          "level": 3,
+          "title": "⟨§ 4. Transition to the Community of Subjects. The Conditions of the Possibility of an Intersubjective World⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 4. Transition to the Community of Subjects. The Conditions of the Possibility of an Intersubjective World⟩"
+          ],
+          "anchor": "transition-to-the-community-of-subjects-the-conditions-of-the-possibility-of-an-intersubjective-world",
+          "line_start": 2203,
+          "line_end": 2244,
+          "words": 2505
+        },
+        {
+          "id": "h3-s-5-the-orthological-manifold-of-aspects-as-common-property-of-all-subjects-and",
+          "level": 3,
+          "title": "⟨§ 5. The Orthological Manifold of Aspects as Common Property of All Subjects and Anomaly⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 5. The Orthological Manifold of Aspects as Common Property of All Subjects and Anomaly⟩"
+          ],
+          "anchor": "the-orthological-manifold-of-aspects-as-common-property-of-all-subjects-and-anomaly",
+          "line_start": 2245,
+          "line_end": 2262,
+          "words": 1305
+        },
+        {
+          "id": "h3-s-6-logical-mathematical-objectivity-as-necessary-intersubjectivity-over-against",
+          "level": 3,
+          "title": "⟨§ 6. Logical-Mathematical Objectivity as Necessary Intersubjectivity over against the Manifold of Different Orthological Systems of Experience of the Single Subjects⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 14: ⟨Solipsistic and Intersubjective Normality and the Constitution of Objectivity⟩ (⟨between 1915 and 1917⟩)",
+            "⟨§ 6. Logical-Mathematical Objectivity as Necessary Intersubjectivity over against the Manifold of Different Orthological Systems of Experience of the Single Subjects⟩"
+          ],
+          "anchor": "logical-mathematical-objectivity-as-necessary-intersubjectivity-over-against-the-manifold-of-different-orthological-systems-of-experience-of-the-single-subjects",
+          "line_start": 2263,
+          "line_end": 2292,
+          "words": 1549
+        },
+        {
+          "id": "h2-appendix-xlvii-the-constitution-of-intersubjectively-in-itself-existing-nature-o",
+          "level": 2,
+          "title": "Appendix XLVII: ⟨The Constitution of Intersubjectively In-Itself Existing Nature on the Basis of the Constitution of the Psychophysical at the Solipsistic and Higher Level of Apperception. The Inverted Introjection of Appearances into the Body⟩ (1918)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLVII: ⟨The Constitution of Intersubjectively In-Itself Existing Nature on the Basis of the Constitution of the Psychophysical at the Solipsistic and Higher Level of Apperception. The Inverted Introjection of Appearances into the Body⟩ (1918)"
+          ],
+          "anchor": "appendix-xlvii-the-constitution-of-intersubjectively-in-itself-existing-nature-on-the-basis-of-the-constitution-of-the-psychophysical-at-the-solipsistic-and-higher-level-of-apperception-the-inverted-introjection-of-appearances-into-the-body-1918",
+          "line_start": 2293,
+          "line_end": 2350,
+          "words": 1348
+        },
+        {
+          "id": "h2-appendix-xlviii-going-mad-and-death-as-cessation-of-the-constitution-of-a-common",
+          "level": 2,
+          "title": "Appendix XLVIII: ⟨Going Mad and Death as Cessation of the Constitution of a Common World⟩ (⟨between 1915 and 1917⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLVIII: ⟨Going Mad and Death as Cessation of the Constitution of a Common World⟩ (⟨between 1915 and 1917⟩)"
+          ],
+          "anchor": "appendix-xlviii-going-mad-and-death-as-cessation-of-the-constitution-of-a-common-world-between-1915-and-1917",
+          "line_start": 2351,
+          "line_end": 2358,
+          "words": 310
+        },
+        {
+          "id": "h2-text-no-15-on-the-theory-of-empathy-bernau-september-1918",
+          "level": 2,
+          "title": "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)"
+          ],
+          "anchor": "text-no-15-on-the-theory-of-empathy-bernau-september-1918",
+          "line_start": 2359,
+          "line_end": 2362,
+          "words": 159
+        },
+        {
+          "id": "h3-a-straightforward-simply-presentifying-empathy-and-oblique-reflecting-in-the-pre",
+          "level": 3,
+          "title": "⟨a)⟩ Straightforward (Simply Presentifying) Empathy and Oblique (Reflecting in the Presentification) Empathy",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "⟨a)⟩ Straightforward (Simply Presentifying) Empathy and Oblique (Reflecting in the Presentification) Empathy"
+          ],
+          "anchor": "a-straightforward-simply-presentifying-empathy-and-oblique-reflecting-in-the-presentification-empathy",
+          "line_start": 2363,
+          "line_end": 2386,
+          "words": 1032
+        },
+        {
+          "id": "h3-convictions-resolutions-and-similar-havings-of-the-i-opinions-hexis-and-person",
+          "level": 3,
+          "title": "Convictions, Resolutions and Similar Havings of the I: \"Opinions\". Hexis and Person",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Convictions, Resolutions and Similar Havings of the I: \"Opinions\". Hexis and Person"
+          ],
+          "anchor": "convictions-resolutions-and-similar-havings-of-the-i-opinions-hexis-and-person",
+          "line_start": 2387,
+          "line_end": 2392,
+          "words": 555
+        },
+        {
+          "id": "h3-supplement",
+          "level": 3,
+          "title": "Supplement",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Supplement"
+          ],
+          "anchor": "supplement",
+          "line_start": 2393,
+          "line_end": 2404,
+          "words": 1277
+        },
+        {
+          "id": "h3-b-the-psychophysical-in-the-solipsistic-abstraction-and-the-psychophysical-in-em",
+          "level": 3,
+          "title": "⟨b) The Psychophysical in the Solipsistic Abstraction and the Psychophysical in Empathy. Inwardness and Outwardness. The Problem of the Intersubjective Identity of Modes of Appearance and of Sensations⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "⟨b) The Psychophysical in the Solipsistic Abstraction and the Psychophysical in Empathy. Inwardness and Outwardness. The Problem of the Intersubjective Identity of Modes of Appearance and of Sensations⟩"
+          ],
+          "anchor": "b-the-psychophysical-in-the-solipsistic-abstraction-and-the-psychophysical-in-empathy-inwardness-and-outwardness-the-problem-of-the-intersubjective-identity-of-modes-of-appearance-and-of-sensations",
+          "line_start": 2405,
+          "line_end": 2422,
+          "words": 522
+        },
+        {
+          "id": "h3-the-solipsistic-world-view-and-inwardness-the-intersubjective-world-view-solipsi",
+          "level": 3,
+          "title": "The Solipsistic World-View and Inwardness. The Intersubjective World-View. Solipsistic Perception of the Body; Perception of the Alien Body",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "The Solipsistic World-View and Inwardness. The Intersubjective World-View. Solipsistic Perception of the Body; Perception of the Alien Body"
+          ],
+          "anchor": "the-solipsistic-world-view-and-inwardness-the-intersubjective-world-view-solipsistic-perception-of-the-body-perception-of-the-alien-body",
+          "line_start": 2423,
+          "line_end": 2438,
+          "words": 725
+        },
+        {
+          "id": "h3-identity-of-empathized-sensations-and-appearances-with-my-possible-appearances-m",
+          "level": 3,
+          "title": "Identity of Empathized Sensations and Appearances with My Possible Appearances, My Possible Orientations",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Identity of Empathized Sensations and Appearances with My Possible Appearances, My Possible Orientations"
+          ],
+          "anchor": "identity-of-empathized-sensations-and-appearances-with-my-possible-appearances-my-possible-orientations",
+          "line_start": 2439,
+          "line_end": 2452,
+          "words": 849
+        },
+        {
+          "id": "h3-my-overall-aspect-of-the-world-their-overall-aspects-empathized-into-the-others",
+          "level": 3,
+          "title": "My Overall Aspect of the World; Their Overall Aspects Empathized into the Others",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "My Overall Aspect of the World; Their Overall Aspects Empathized into the Others"
+          ],
+          "anchor": "my-overall-aspect-of-the-world-their-overall-aspects-empathized-into-the-others",
+          "line_start": 2453,
+          "line_end": 2456,
+          "words": 257
+        },
+        {
+          "id": "h3-sphere-of-original-experience",
+          "level": 3,
+          "title": "Sphere of \"Original Experience\"",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Sphere of \"Original Experience\""
+          ],
+          "anchor": "sphere-of-original-experience",
+          "line_start": 2457,
+          "line_end": 2462,
+          "words": 159
+        },
+        {
+          "id": "h3-constitution-of-natural-movement-in-the-bodily-i-move",
+          "level": 3,
+          "title": "Constitution of Natural Movement in the Bodily I-Move",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Constitution of Natural Movement in the Bodily I-Move"
+          ],
+          "anchor": "constitution-of-natural-movement-in-the-bodily-i-move",
+          "line_start": 2463,
+          "line_end": 2474,
+          "words": 694
+        },
+        {
+          "id": "h3-outer-perception-in-the-proper-sense-as-distinct-from-perception-of-one-s-own-bo",
+          "level": 3,
+          "title": "Outer Perception in the Proper Sense as Distinct from Perception of One's Own Body, Self-Perception and Perception (or Intuition) of the I-Human",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Outer Perception in the Proper Sense as Distinct from Perception of One's Own Body, Self-Perception and Perception (or Intuition) of the I-Human"
+          ],
+          "anchor": "outer-perception-in-the-proper-sense-as-distinct-from-perception-of-ones-own-body-self-perception-and-perception-or-intuition-of-the-i-human",
+          "line_start": 2475,
+          "line_end": 2508,
+          "words": 2752
+        },
+        {
+          "id": "h3-c-survey-of-everything-subjective-before-empathy-and-as-the-content-that-is-empa",
+          "level": 3,
+          "title": "⟨c)⟩ Survey of Everything \"Subjective\" before Empathy and as the Content That Is Empathized and Empirically Objectivated. ⟨The Constitution of the Personal I before Empathy and through Empathy⟩ (18 September 1918 and following days)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "⟨c)⟩ Survey of Everything \"Subjective\" before Empathy and as the Content That Is Empathized and Empirically Objectivated. ⟨The Constitution of the Personal I before Empathy and through Empathy⟩ (18 September 1918 and following days)"
+          ],
+          "anchor": "c-survey-of-everything-subjective-before-empathy-and-as-the-content-that-is-empathized-and-empirically-objectivated-the-constitution-of-the-personal-i-before-empathy-and-through-empathy-18-september-1918-and-following-days",
+          "line_start": 2509,
+          "line_end": 2552,
+          "words": 3590
+        },
+        {
+          "id": "h3-critique",
+          "level": 3,
+          "title": "Critique",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 15: On the Theory of Empathy (Bernau, September 1918)",
+            "Critique"
+          ],
+          "anchor": "critique",
+          "line_start": 2553,
+          "line_end": 2560,
+          "words": 237
+        },
+        {
+          "id": "h2-appendix-xlix-the-understanding-of-expression-marginal-note-to-the-expositions-o",
+          "level": 2,
+          "title": "Appendix XLIX: The Understanding of Expression (Marginal Note to the Expositions of a First Carefully Composed Analysis of Empathy from Bernau, Summer Holidays 1918) (⟨1920s⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix XLIX: The Understanding of Expression (Marginal Note to the Expositions of a First Carefully Composed Analysis of Empathy from Bernau, Summer Holidays 1918) (⟨1920s⟩)"
+          ],
+          "anchor": "appendix-xlix-the-understanding-of-expression-marginal-note-to-the-expositions-of-a-first-carefully-composed-analysis-of-empathy-from-bernau-summer-holidays-1918-1920s",
+          "line_start": 2561,
+          "line_end": 2572,
+          "words": 189
+        },
+        {
+          "id": "h2-appendix-l-double-sense-of-psychophysical-relation-around-1918",
+          "level": 2,
+          "title": "Appendix L: Double Sense of \"Psychophysical Relation\" (⟨around 1918⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix L: Double Sense of \"Psychophysical Relation\" (⟨around 1918⟩)"
+          ],
+          "anchor": "appendix-l-double-sense-of-psychophysical-relation-around-1918",
+          "line_start": 2573,
+          "line_end": 2592,
+          "words": 850
+        },
+        {
+          "id": "h2-text-no-16-naturalized-and-pure-subjectivity-and-the-correlative-kinds-of-experi",
+          "level": 2,
+          "title": "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)"
+          ],
+          "anchor": "text-no-16-naturalized-and-pure-subjectivity-and-the-correlative-kinds-of-experience-pure-reflection-proper-and-improper-empathy-the-transcendental-reduction-to-intersubjectivity-june-1920",
+          "line_start": 2593,
+          "line_end": 2598,
+          "words": 357
+        },
+        {
+          "id": "h3-s1-three-level-psychophysical-experience-and-its-correlate-despiritualized-pure",
+          "level": 3,
+          "title": "⟨§1. Three-Level Psychophysical Experience and Its Correlate: Despiritualized Pure Nature with Subjects as Annex⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§1. Three-Level Psychophysical Experience and Its Correlate: Despiritualized Pure Nature with Subjects as Annex⟩"
+          ],
+          "anchor": "three-level-psychophysical-experience-and-its-correlate-despiritualized-pure-nature-with-subjects-as-annex",
+          "line_start": 2599,
+          "line_end": 2610,
+          "words": 589
+        },
+        {
+          "id": "h3-s2-the-reflective-experience-of-the-i-am",
+          "level": 3,
+          "title": "⟨§2. The Reflective Experience of the I-Am⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§2. The Reflective Experience of the I-Am⟩"
+          ],
+          "anchor": "the-reflective-experience-of-the-i-am",
+          "line_start": 2611,
+          "line_end": 2614,
+          "words": 399
+        },
+        {
+          "id": "h3-s3-the-mediacy-of-self-experience-as-a-human-being-and-the-other-s-i-am-in-its-p",
+          "level": 3,
+          "title": "⟨§3. The Mediacy of Self-Experience as a Human Being, and the Other's I-Am in Its Pure Reflection⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§3. The Mediacy of Self-Experience as a Human Being, and the Other's I-Am in Its Pure Reflection⟩"
+          ],
+          "anchor": "the-mediacy-of-self-experience-as-a-human-being-and-the-others-i-am-in-its-pure-reflection",
+          "line_start": 2615,
+          "line_end": 2620,
+          "words": 511
+        },
+        {
+          "id": "h3-s4-knowledge-of-the-other-s-i-am-through-the-medium-of-animal-psychophysical-exp",
+          "level": 3,
+          "title": "⟨§4. Knowledge of the Other's I-Am through the Medium of Animal (Psychophysical) Experience. Absolute Empathic Taking-Cognizance⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§4. Knowledge of the Other's I-Am through the Medium of Animal (Psychophysical) Experience. Absolute Empathic Taking-Cognizance⟩"
+          ],
+          "anchor": "knowledge-of-the-others-i-am-through-the-medium-of-animal-psychophysical-experience-absolute-empathic-taking-cognizance",
+          "line_start": 2621,
+          "line_end": 2634,
+          "words": 1050
+        },
+        {
+          "id": "h3-s5-the-absolute-i-as-personality-and-the-absolute-modes-of-its-momentary-givenne",
+          "level": 3,
+          "title": "⟨§5.⟩ The Absolute I as Personality and the Absolute Modes of Its Momentary Givenness",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§5.⟩ The Absolute I as Personality and the Absolute Modes of Its Momentary Givenness"
+          ],
+          "anchor": "the-absolute-i-as-personality-and-the-absolute-modes-of-its-momentary-givenness",
+          "line_start": 2635,
+          "line_end": 2638,
+          "words": 485
+        },
+        {
+          "id": "h3-s6-the-double-attitude-in-empathy-the-intersubjective-reduction",
+          "level": 3,
+          "title": "⟨§6. The Double Attitude in Empathy. The Intersubjective Reduction⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§6. The Double Attitude in Empathy. The Intersubjective Reduction⟩"
+          ],
+          "anchor": "the-double-attitude-in-empathy-the-intersubjective-reduction",
+          "line_start": 2639,
+          "line_end": 2650,
+          "words": 843
+        },
+        {
+          "id": "h3-s7-the-attitude-of-practical-life-and-of-the-sciences-the-entry-of-settled-spiri",
+          "level": 3,
+          "title": "⟨§7. The Attitude of Practical Life and of the Sciences. The Entry of \"Settled Spirituality\" into Nature⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§7. The Attitude of Practical Life and of the Sciences. The Entry of \"Settled Spirituality\" into Nature⟩"
+          ],
+          "anchor": "the-attitude-of-practical-life-and-of-the-sciences-the-entry-of-settled-spirituality-into-nature",
+          "line_start": 2651,
+          "line_end": 2658,
+          "words": 967
+        },
+        {
+          "id": "h3-s8-the-limits-of-psychophysical-parallelism-the-incalculability-of-the-i",
+          "level": 3,
+          "title": "⟨§8. The Limits of Psychophysical Parallelism: The Incalculability of the I⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§8. The Limits of Psychophysical Parallelism: The Incalculability of the I⟩"
+          ],
+          "anchor": "the-limits-of-psychophysical-parallelism-the-incalculability-of-the-i",
+          "line_start": 2659,
+          "line_end": 2666,
+          "words": 864
+        },
+        {
+          "id": "h3-s9-proper-empathy-as-source-of-a-basic-kind-of-experience-of-its-own-empathy-and",
+          "level": 3,
+          "title": "⟨§9.⟩ Proper Empathy as Source of a Basic Kind of Experience of Its Own. Empathy and Recollection",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§9.⟩ Proper Empathy as Source of a Basic Kind of Experience of Its Own. Empathy and Recollection"
+          ],
+          "anchor": "proper-empathy-as-source-of-a-basic-kind-of-experience-of-its-own-empathy-and-recollection",
+          "line_start": 2667,
+          "line_end": 2674,
+          "words": 734
+        },
+        {
+          "id": "h3-s10-the-i-as-subject-of-acts-and-substance",
+          "level": 3,
+          "title": "⟨§10.⟩ The I as Subject of Acts and \"Substance\"",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§10.⟩ The I as Subject of Acts and \"Substance\""
+          ],
+          "anchor": "the-i-as-subject-of-acts-and-substance",
+          "line_start": 2675,
+          "line_end": 2678,
+          "words": 156
+        },
+        {
+          "id": "h3-s11-improper-empathy-as-the-experience-of-natural-scientific-psychology-proper-e",
+          "level": 3,
+          "title": "⟨§11. Improper Empathy as the Experience of Natural-Scientific Psychology; Proper Empathy as the Experience of the Human Sciences⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§11. Improper Empathy as the Experience of Natural-Scientific Psychology; Proper Empathy as the Experience of the Human Sciences⟩"
+          ],
+          "anchor": "improper-empathy-as-the-experience-of-natural-scientific-psychology-proper-empathy-as-the-experience-of-the-human-sciences",
+          "line_start": 2679,
+          "line_end": 2684,
+          "words": 253
+        },
+        {
+          "id": "h3-s12-supplements-my-bodiliness-as-first-psychophysical-givenness-natural-scientif",
+          "level": 3,
+          "title": "⟨§12.⟩ Supplements: ⟨My Bodiliness as First Psychophysical Givenness. Natural-Scientific Investigation of the Human Being and \"Inner\" Investigation of Subjects⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§12.⟩ Supplements: ⟨My Bodiliness as First Psychophysical Givenness. Natural-Scientific Investigation of the Human Being and \"Inner\" Investigation of Subjects⟩"
+          ],
+          "anchor": "supplements-my-bodiliness-as-first-psychophysical-givenness-natural-scientific-investigation-of-the-human-being-and-inner-investigation-of-subjects",
+          "line_start": 2685,
+          "line_end": 2692,
+          "words": 440
+        },
+        {
+          "id": "h3-s13-further-notes-on-this-the-being-of-subjectivity-as-being-in-itself-and-being",
+          "level": 3,
+          "title": "⟨§13.⟩ Further Notes on This: ⟨The Being of Subjectivity as Being-in-Itself and Being-for-Itself before the Naturalizing Apperception of Empathy. Determination of Nature and Understanding of Subjectivity⟩",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Text No. 16: ⟨Naturalized and Pure Subjectivity and the Correlative Kinds of Experience: Pure Reflection, Proper and Improper Empathy. The Transcendental Reduction to Intersubjectivity⟩ (June 1920)",
+            "⟨§13.⟩ Further Notes on This: ⟨The Being of Subjectivity as Being-in-Itself and Being-for-Itself before the Naturalizing Apperception of Empathy. Determination of Nature and Understanding of Subjectivity⟩"
+          ],
+          "anchor": "further-notes-on-this-the-being-of-subjectivity-as-being-in-itself-and-being-for-itself-before-the-naturalizing-apperception-of-empathy-determination-of-nature-and-understanding-of-subjectivity",
+          "line_start": 2693,
+          "line_end": 2718,
+          "words": 2726
+        },
+        {
+          "id": "h2-appendix-li-the-human-being-as-a-unity-of-outer-experience-around-1920",
+          "level": 2,
+          "title": "Appendix LI: ⟨The Human Being as a Unity of Outer Experience⟩ (⟨around 1920⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LI: ⟨The Human Being as a Unity of Outer Experience⟩ (⟨around 1920⟩)"
+          ],
+          "anchor": "appendix-li-the-human-being-as-a-unity-of-outer-experience-around-1920",
+          "line_start": 2719,
+          "line_end": 2722,
+          "words": 115
+        },
+        {
+          "id": "h2-appendix-lii-person-as-factual-theme-and-the-others-thematically-as-i-subjects-c",
+          "level": 2,
+          "title": "Appendix LII: ⟨Person as Factual Theme, and the Others Thematically as I-Subjects Communicating with Me⟩ (⟨around 1920⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LII: ⟨Person as Factual Theme, and the Others Thematically as I-Subjects Communicating with Me⟩ (⟨around 1920⟩)"
+          ],
+          "anchor": "appendix-lii-person-as-factual-theme-and-the-others-thematically-as-i-subjects-communicating-with-me-around-1920",
+          "line_start": 2723,
+          "line_end": 2734,
+          "words": 1212
+        },
+        {
+          "id": "h3-communicative-experience-experience-through-tradition",
+          "level": 3,
+          "title": "Communicative Experience: Experience through \"Tradition\"",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LII: ⟨Person as Factual Theme, and the Others Thematically as I-Subjects Communicating with Me⟩ (⟨around 1920⟩)",
+            "Communicative Experience: Experience through \"Tradition\""
+          ],
+          "anchor": "communicative-experience-experience-through-tradition",
+          "line_start": 2735,
+          "line_end": 2738,
+          "words": 296
+        },
+        {
+          "id": "h2-appendix-liii-being-determined-by-others-as-objects-and-being-determined-by-othe",
+          "level": 2,
+          "title": "Appendix LIII: ⟨Being Determined by Others as Objects and Being Determined by Others as Persons⟩ (⟨around 1920⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LIII: ⟨Being Determined by Others as Objects and Being Determined by Others as Persons⟩ (⟨around 1920⟩)"
+          ],
+          "anchor": "appendix-liii-being-determined-by-others-as-objects-and-being-determined-by-others-as-persons-around-1920",
+          "line_start": 2739,
+          "line_end": 2750,
+          "words": 461
+        },
+        {
+          "id": "h2-appendix-liv-empathy-as-inner-experience-the-monads-have-windows-summer-semester",
+          "level": 2,
+          "title": "Appendix LIV: ⟨Empathy as \"Inner Experience\". The Monads Have Windows⟩ (Summer Semester 1920)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LIV: ⟨Empathy as \"Inner Experience\". The Monads Have Windows⟩ (Summer Semester 1920)"
+          ],
+          "anchor": "appendix-liv-empathy-as-inner-experience-the-monads-have-windows-summer-semester-1920",
+          "line_start": 2751,
+          "line_end": 2770,
+          "words": 2257
+        },
+        {
+          "id": "h2-appendix-lv-to-p-455-path-for-a-serious-theory-of-empathy-the-founding-of-improp",
+          "level": 2,
+          "title": "Appendix LV (to p. 455): Path for a Serious \"Theory\" of Empathy. ⟨The Founding of Improper Empathy by Mere Association⟩ (⟨between 1920 and 1922⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LV (to p. 455): Path for a Serious \"Theory\" of Empathy. ⟨The Founding of Improper Empathy by Mere Association⟩ (⟨between 1920 and 1922⟩)"
+          ],
+          "anchor": "appendix-lv-to-p-455-path-for-a-serious-theory-of-empathy-the-founding-of-improper-empathy-by-mere-association-between-1920-and-1922",
+          "line_start": 2771,
+          "line_end": 2786,
+          "words": 1248
+        },
+        {
+          "id": "h2-appendix-lvi-to-p-455-proper-and-improper-perception-of-the-other-probably-1927",
+          "level": 2,
+          "title": "Appendix LVI (to p. 455): ⟨Proper and Improper Perception of the Other⟩ (⟨probably 1927⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LVI (to p. 455): ⟨Proper and Improper Perception of the Other⟩ (⟨probably 1927⟩)"
+          ],
+          "anchor": "appendix-lvi-to-p-455-proper-and-improper-perception-of-the-other-probably-1927",
+          "line_start": 2787,
+          "line_end": 2802,
+          "words": 603
+        },
+        {
+          "id": "h2-appendix-lvii-to-p-463-the-human-being-as-object-and-as-constituting-subject-the",
+          "level": 2,
+          "title": "Appendix LVII (to p. 463): ⟨The Human Being as Object and as Constituting Subject. The Absolute as the Intersubjective Relatedness of Absolute Subjectivities to One Another (Revision of the Footnote on p. 463)⟩ (⟨probably 1927⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LVII (to p. 463): ⟨The Human Being as Object and as Constituting Subject. The Absolute as the Intersubjective Relatedness of Absolute Subjectivities to One Another (Revision of the Footnote on p. 463)⟩ (⟨probably 1927⟩)"
+          ],
+          "anchor": "appendix-lvii-to-p-463-the-human-being-as-object-and-as-constituting-subject-the-absolute-as-the-intersubjective-relatedness-of-absolute-subjectivities-to-one-another-revision-of-the-footnote-on-p-463-probably-1927",
+          "line_start": 2803,
+          "line_end": 2814,
+          "words": 730
+        },
+        {
+          "id": "h2-appendix-lviii-to-p-465-necessity-and-function-of-a-naturalistic-anthropology-co",
+          "level": 2,
+          "title": "Appendix LVIII (to p. 465): ⟨Necessity and Function of a Naturalistic Anthropology. Continuation of Text No. 16⟩ (Copy ⟨probably from 1927 of a text from 1920 or somewhat later⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LVIII (to p. 465): ⟨Necessity and Function of a Naturalistic Anthropology. Continuation of Text No. 16⟩ (Copy ⟨probably from 1927 of a text from 1920 or somewhat later⟩)"
+          ],
+          "anchor": "appendix-lviii-to-p-465-necessity-and-function-of-a-naturalistic-anthropology-continuation-of-text-no-16-copy-probably-from-1927-of-a-text-from-1920-or-somewhat-later",
+          "line_start": 2815,
+          "line_end": 2836,
+          "words": 849
+        },
+        {
+          "id": "h2-appendix-lix-to-p-465-the-relation-of-inner-and-outer-consideration-the-being-fo",
+          "level": 2,
+          "title": "Appendix LIX (to p. 465): ⟨The Relation of Inner and Outer Consideration. The Being-for-One-Another of Subjects and the Being-for-One-Another of Bodies⟩ (⟨probably around 1920⟩)",
+          "path": [
+            "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität, Erster Teil: 1905–1920 (Husserliana XIII)",
+            "Appendix LIX (to p. 465): ⟨The Relation of Inner and Outer Consideration. The Being-for-One-Another of Subjects and the Being-for-One-Another of Bodies⟩ (⟨probably around 1920⟩)"
+          ],
+          "anchor": "appendix-lix-to-p-465-the-relation-of-inner-and-outer-consideration-the-being-for-one-another-of-subjects-and-the-being-for-one-another-of-bodies-probably-around-1920",
+          "line_start": 2837,
+          "line_end": 2848,
+          "words": 684
         }
       ]
     },
