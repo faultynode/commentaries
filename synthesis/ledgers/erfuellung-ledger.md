@@ -666,6 +666,7 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 221 term hits, no record
 - `heidegger-sein-und-zeit-commentary` - 89 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 89 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 81 term hits, no record
@@ -718,7 +719,6 @@
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 2 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 2 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 1 term hit, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 1 term hit, no record
 - `kern-husserl-and-kant-commentary` - 1 term hit, no record

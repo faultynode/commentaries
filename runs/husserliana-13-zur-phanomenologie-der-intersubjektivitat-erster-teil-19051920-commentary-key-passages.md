@@ -1,6 +1,6 @@
 # Key passages: Husserl, *Zur Phänomenologie der Intersubjektivität*, Erster Teil (Hua XIII), Texts No. 1–16 and Appendices I–LIX
 
-Commentary: commentaries/husserl/husserliana-13-editors-introduction-commentary.md (the file holds Kern's introduction and the commentary on the rest of the volume; Text No. 6 §§1–42 is in husserliana-13-basic-problems-of-phenomenology-commentary.md, with its own list)
+Commentary: commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.md (the file holds Kern's introduction and the commentary on the rest of the volume; Text No. 6 §§1–42 is in husserliana-13-basic-problems-of-phenomenology-commentary.md, with its own list)
 Source: sources/husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md (faultynode/sources; German), checked against the PDF of the edition (Nijhoff 1973, text layer by ABBYY FineReader). Citation by Hua XIII page.
 
 Translations in this file are my working renderings, not a published translation. The English leads and the original follows in parentheses.
