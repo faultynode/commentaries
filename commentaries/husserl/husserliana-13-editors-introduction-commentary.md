@@ -2157,3 +2157,69 @@ Yet the subjects keep speaking of *one* world, holding and knowing it as the sam
 If the world is to be one, in itself over against all subjective appearances, and if it is therefore to be possible to state objectively valid truths that can no longer be drawn into the relativism of subjectivity, which every rational being must necessarily recognize, then there must be stocks of determinations of things that are accessible to every subject in the same way and *necessarily* common to all subjects, that is, in principle free of the "contingent" relation to subjects, that belong to all if they belong to one. Space, time and all purely logical concepts belong here. The deduction of the objective: what is necessarily common, not just in fact. Space, time, logic.
 
 *Transcendental deduction of the mathematical determination of things*: necessity of a physics that works out the *logos of every real thing*. That, then, is a great theme. A second is this: here the question also arises whether the *solipsistic subject* must not already be the subject of a possible physics, and whether, if it experimented with its body and penetrated the psychophysical sphere, it would not come upon a relativism of appearances and then ask about the *in-itself*. What is the significance of *this* in-itself? So long as my body is "normal" I take the things and causalities seen for the true ones. Now I see that there is a relativism of my appearances, related to the relativism of the causalities of my body in relation to things. "*Two relativisms cross.*" The "true being" is the non-sensuous; it is determined by physics, and the physical outer thing and the physical body stand in physical causality, to which the stocks of subjectivity are attached psychophysically. *This* in-itself must *coincide* with the in-itself over against the changing sensuous mode of appearance of the communicating subjects, but it is first defined otherwise. Two routes to the in-itself, solipsistic-experimental and communicative. They must coincide but are defined differently: the open question that Appendix XLVII, of 1918, takes up.
+
+## Appendix XLVII: ⟨The Constitution of Intersubjectively In-Itself Existing Nature on the Basis of the Constitution of the Psychophysical at the Solipsistic and Higher Level of Apperception. The Inverted Introjection of Appearances into the Body⟩ (1918)
+
+The heading: the constitutive lower layer of world-apperception, including the body as thing, which possibly (and necessarily?) comes first in genesis. The appendix opens by asking what must be constituted before any psychophysical apperception can be, and leaves the necessity of that order in question.
+
+A first world-view without psychophysical apperception: kinaesthetic courses run, appearances run with them, and things are constituted as unities of what appears under the if–so of free movement. The body cannot be constituted first; rather the if–so already in force for things is carried over to the body and its organs. A note separates two senses of "the body's modes of appearance": those that really occur, and those prescribed as motivated possibilities; for the body the whole system cannot be realized, since parts of it can never be seen. The body is constituted after things and on their model, and it is the thing whose system of appearances is necessarily incomplete.
+
+Everything that appears is constituted as spatial, and the body with it; working out how is the task of a solipsistic phenomenology of space. Space comes before the psychophysical, already at the solipsistic level.
+
+The freedom to run through appearances is the ground of all this. A note sketches still lower abstractive levels: the system of the two eyes taken alone, the space of touch taken alone, where there is as yet no body. Husserl peels off layers below even the bodily thing, so that what he calls first is itself a stratum among strata.
+
+At the first level the body is a thing among things, but a distinguished one: the central member, the sense organ, freely movable, bearer of the sense fields, organ of praxis, bearer of subjectivity. The list gathers in one place the functions that *Ideas II* distributes over several sections.
+
+Real things as realities stand in causal relations, and the body as a thing is a substrate of such relations too. The body enters causality as a thing before it enters as a lived body.
+
+Other psychophysical "causalities" belong here as well: pain when struck, tickling. Perception, however, comes before perception taken as bodily, and the causality between material things that mediates seeing (rays of light) is accessory, added later. The order of constitution is not the order of physics: I see before I know that seeing depends on light falling on an eye.
+
+It is doubtful whether at this level I may call appearances subjective at all. "The introjection of sensations and appearances into a subject, or their apprehension as merely subjective, stems from intersubjectivity." Solipsistically I have freedom over the course of appearances, but they are not yet "mine" as opposed to the thing's; only through empathy do material objectivity and subjectivity come apart, and it is this division that suggests the inverted introjection of the appearances into the body. This is the sense of the title: the error of putting appearances "in" the body, as effects inside the head, is not a solipsistic datum but a misreading of a split that only intersubjectivity produces.
+
+The regulation now concerns the body's adaptation (*Leibesadaption*): colour is relative to the eye without any causality between material things being involved, and the type "eye" belongs to the intentional content of the experience. The text passes here from the end of p. 389 to this sentence without a transition, which appears to be how the manuscript stands. Dependence on the organ is a phenomenological relation before it is a physical one.
+
+A connection with interphysical causality makes a new apperceptive layer and a new layer of the body's reality: the sense fields become real attachments of the body, something that holds in itself. At this level the sense fields are reified, which is the precondition of psychophysics proper.
+
+The touching hand: a burned or heated hand gives a different picture of the same thing. Experiences at one level are re-evaluated at the next, and what counted as the thing's property is recounted as the organ's state.
+
+Suppose a constitutive system in which, after taking santonin, everything turns yellowish. A uniform change across all things is referred to the subject's side, not to the things. The santonin example is the solipsistic analogue of the colour-blind other: anomaly can be discovered without a second subject, by a change against one's own earlier normality.
+
+What does every development first presuppose? A "somatic-chrematic causality" (between body and things). A note glosses the anomalous changes as "meant: later referred back to bodily anomaly". *Chrema* (thing in use) gives Husserl a name for causality between the body and the things it deals with, distinct from both physics and the psychophysical.
+
+It is of course presupposed that the normal course is in place first, so that deviations can show as deviations. Normality comes first in the order of development, anomaly is its later contrast.
+
+This is to be thought through as follows: every constitution "within an organ" has its own normality, and the organ can be varied while the others stay normal. The method is to vary one organ at a time and see what remains.
+
+An organ becoming anomalous: the anomalous finger; blindness in an extended sense, wherever an organ fails to deliver its layer. Blindness becomes a general concept for the loss of any organ's contribution.
+
+New experiences bring a new constitution: normal and anomalous are relative, and the object loses nothing if a layer of its givenness drops out. The thing is not diminished by my losing a sense; only my access to it is.
+
+What remains in question is only what may be qualitatively proper to an organ, colour above all. The proper sensibles are the hard case for the claim that the object loses nothing.
+
+In this relativism the object is to stay the same. The identity of the object is a requirement here, not a finding.
+
+"Why must all ἴδια be convertible into κοινά?" Husserl takes Aristotle's division between the sensibles proper to one sense and those common to several, and asks why the proper must be translatable into the common.
+
+An ἴδιον shows the object; it is a sign for a κοινόν. A colour, proper to sight, points to a spatial determination that touch could also give.
+
+What does the "in-itself" mean? Communication can be symbolic between systems of experience not shared, and theories are made in common. The in-itself is what subjects with different organs can still talk about and theorize together.
+
+This does not imply that the secondary qualities are mere appearance; one might "say with Berkeley: were there no secondary qualities, there would be no primary ones". Space and time are foundations; the in-itself is the identical in sense-thing presentation, and the sensuous is its manifestation (*Bekundung*), not a mere sign. Husserl corrects his own previous paragraph: "sign" was too weak, the sensuous quality really shows the thing. He sides with Berkeley against the reduction of secondary to primary qualities, without following him further.
+
+It is wrong when Berkeley goes on to dissolve the thing into ideas. The agreement with Berkeley stops at the inseparability of the qualities.
+
+It is fundamentally wrong again to posit the physical world as absolute. The rejection is symmetrical: neither the sensuous alone nor the physical alone is being.
+
+The latter is of course right in one respect: "Animal life … need not be, but life in general must be, for there to be a world." It is thinkable that there were no world. A world requires life in general, consciousness, though not animal bodies; but consciousness does not require a world. This is the *Ideas I* thesis of the possible annihilation of the world, restated at the end of an analysis of the body.
+
+Natural science (physics) is the science of the world's "in-itself". One in-itself is that of nature, determined by physics.
+
+The world has an in-itself in another sense too: consciousness. Open questions follow: is each stream without beginning or end; what is it to become an animal? The appendix ends with the second in-itself and the questions it opens about birth and death, which Appendix XLVIII takes up.
+
+## Appendix XLVIII: ⟨Going Mad and Death as Cessation of the Constitution of a Common World⟩ (⟨between 1915 and 1917⟩)
+
+The solipsistic subject, as subject of a spatio-temporally real world, stands under a definite rule: its appearances must run in an order that lets a world be constituted. Having a world is a matter of rule-governed experience, not a given.
+
+"We can also think of a solipsistic subject that is as anomalous as you like, that is mad (*verrückt*), and finally such that it no longer achieves a world." Madness is defined constitutively, as the failure of experience to hold together into a world. The subject remains; the world goes.
+
+When we observe death in our world, what we see is a body ceasing to express a psychic life. So far I have grounds to suppose that the stream ends, sensations no longer felt by anyone. "But death is departure from the world", and the possibility of a consciousness outside this world, which is a world for communicating subjects, cannot be ruled out by any inferences from experience, since such inferences are bound to the givenness of this world. "Were a ceasing of the I-stream unthinkable, death would mean continuance outside the world." Husserl leaves the alternative open: death is certain as departure from the common world, but whether it is the end of the stream is not something experience of the world can decide.
