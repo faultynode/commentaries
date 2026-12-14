@@ -2,15 +2,15 @@
   "schema_version": 1,
   "theme": "intentionalitaet",
   "commentary": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary",
-  "source_sha256": "7824dfc668eb525991d53ab3355fb32c76040ee942ce34e20338a34d494b2530",
-  "extracted_at": "2026-09-09",
+  "source_sha256": "e111e182665648d6cd8b808024eed6b00372516d61b6279bbf31af906fc5a051",
+  "extracted_at": "2026-12-13",
   "extractor": {
     "agent": "claude-code",
-    "prompt": "Extract key instances of intentionality/intentional from Husserliana 33 editors' introduction",
-    "note": "Partial extraction focused on editors' introduction (Sections I-V), which presents Husserl's doctrine of intentional consciousness, discusses the problematic status of the primal process as intentional consciousness, and introduces the double intentionality of absolute retentional consciousness. A complete pass would extend to all six main text groups."
+    "prompt": "synthesis/prompts/extraction-prompt.md",
+    "note": "2026-12-13: P6 refresh plus extension (scheduled Stage 1 run). Units 001-014 (editors' introduction, pass of 2026-09-09, which ran an ad-hoc prompt) re-checked against the current file and unchanged; digest updated. Units 015-025 and the three absences come from a close reading of Part III, Texts Nr. 9-12 (lines 592-751), chosen because gap-011 names Texts 1-22 as unextracted. Supplements VI-X were read and yield no unit (diagram and notation). No stratum field: these sections do not assign their text to either Bernau stay. model omitted: the running session did not expose its model identifier."
   },
   "coverage": "partial",
-  "coverage_note": "Covers editors' introduction (Sections I-V): intentional consciousness framework, problems with intentional apprehension schema, the question of whether the primal process is intentional, double intentionality (transverse/longitudinal), passive/genetic intentionality. Not covered: the six main text groups (Texts 1-22).",
+  "coverage_note": "Covers the editors' introduction (Sections I-V): intentional consciousness framework, problems with the intentional apprehension schema, whether the primal process is intentional, double intentionality, passive/genetic intentionality. Also covers Part III, Texts Nr. 9-12 with Supplements V-X (lines 592-751): double objectivation in outer perception, modification as non-apprehending, the two possibilities for the primal process, the regress and the non-intentional primal process, the alternative model without apprehension. Not covered: Parts I-II (Texts 1-8) and Texts 13-22.",
   "units": [
     {
       "id": "intentionalitaet/hua33/001",
@@ -123,7 +123,157 @@
       "status": "presupposed",
       "claim": "In genetic phenomenology, consciousness of presentness arises from the retentional and protentional intentionality of the passively experienced primal stream.",
       "quote": "The consciousness of presentness arises from the interplay of the retentional and protentional intentionality of the passively experienced primal stream."
+    },
+    {
+      "id": "intentionalitaet/hua33/015",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-1-outer-perception-is-founded-in-the-time-objects-of-immanent-perception",
+      "primary_locator": "Hua XXXIII Text Nr. 9 § 1",
+      "term": "second intentionality",
+      "status": "presupposed",
+      "claim": "Every outer perception is an interweaving of a double objectivation: a continuous course of inner perceptions of immanent temporalities, through which a second intentionality runs that constitutes the outer object through representation.",
+      "quote": "Every outer perception is an interweaving of a double objectivation: outer perception is in its essence a continuous course of \"inner\" perceptions (perceptions of immanent temporalities), through which a second intentionality runs"
+    },
+    {
+      "id": "intentionalitaet/hua33/016",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-2-living-functioning-and-apprehending-grasping-of-differently-constituted-imma",
+      "primary_locator": "Hua XXXIII Text Nr. 9 § 2",
+      "term": "intentionalities",
+      "status": "presupposed",
+      "claim": "The stream of experiencing with all its intentionalities is in flow whether or not it is grasped; only attentive turning actualizes the constitutive system into a perception of an object.",
+      "quote": "under all circumstances, the stream of experiencing with all its intentionalities and constitutions is in flow, whether we are grasping or not"
+    },
+    {
+      "id": "intentionalitaet/hua33/017",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-various-concepts-of-apprehension-in-outer-and-immanent-perception-the-intent",
+      "primary_locator": "Hua XXXIII Text Nr. 9 § 3",
+      "term": "intentional nature",
+      "status": "revised",
+      "claim": "No consciousness that modifies by its own intentional nature is an apprehending of its modificate; Husserl calls it wrong to have regarded phantasy as an apprehending with phantasmata as apprehension-contents.",
+      "quote": "no consciousness that in itself modifies (by its own intentional nature) is an apprehending regarding its modificate. It was wrong to regard phantasy as a peculiar apprehending with \"phantasmata\" as apprehension-contents"
+    },
+    {
+      "id": "intentionalitaet/hua33/018",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-4-does-the-relation-of-the-time-constituting-flow-to-the-core-data-still-have",
+      "primary_locator": "Hua XXXIII Text Nr. 9 § 4",
+      "term": "intentionalities",
+      "status": "presupposed",
+      "claim": "Immanent perception consists of continua of intentionalities with wholly non-independent phases, including punctual ur-data, and protentions and retentions, which are modifications and not apprehensions.",
+      "quote": "He finds continua of intentionalities whose phases are wholly non-independent, among which are sensory ur-data (ur-sensation-data) with merely punctual and fleeting existence"
+    },
+    {
+      "id": "intentionalitaet/hua33/019",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-5-does-the-constitution-of-time-objects-require-a-grasping-perception-is-there",
+      "primary_locator": "Hua XXXIII Text Nr. 10 § 5",
+      "term": "intentionally objectual",
+      "status": "introduced",
+      "claim": "Two possibilities are set out: either a constitutive process runs before any grasping in which events are intentionally objectual, constituted as time-objects without attention, or ur-experiences follow one another without the apprehension that would make time-consciousness possible.",
+      "quote": "The \"first possibility\" is that before any grasping, a constitutive process already runs wherein events are intentionally objectual—constituted as time-objects without the favor of attention."
+    },
+    {
+      "id": "intentionalitaet/hua33/020",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-6-further-consideration-of-the-hypothesis-that-the-constitution-of-temporality",
+      "primary_locator": "Hua XXXIII Text Nr. 10 § 6",
+      "term": "non-intentional",
+      "status": "criticized",
+      "claim": "Husserl tests the hypothesis of unconscious, non-intentional, non-constituted processes and finds that recourse to apprehended novelty- and modification-moments to yield time leads to infinite regress and is fundamentally wrong.",
+      "quote": "Husserl tests the hypothesis of \"unconscious,\" non-intentional, non-constituted processes."
+    },
+    {
+      "id": "intentionalitaet/hua33/021",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-a-precision-of-the-question",
+      "primary_locator": "Hua XXXIII Text Nr. 10, Supplement V a)",
+      "term": "intentional experiences",
+      "status": "presupposed",
+      "claim": "Under the first possibility the primal process is a consciousness-process of intentional experiences constituting time even without grasping; Husserl argues that a primal process not conscious of itself is unthinkable.",
+      "quote": "Under (1), the primal process is constantly time-constituting—a consciousness-process of intentional experiences constituting time with time-filling objects even without grasping."
+    },
+    {
+      "id": "intentionalitaet/hua33/022",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-7-the-danger-of-infinite-regress-in-originary-consciousness-of-the-present-pri",
+      "primary_locator": "Hua XXXIII Text Nr. 11 § 7",
+      "term": "intentionality",
+      "status": "criticized",
+      "claim": "If the ur-process and its phases are not intentional experiences, it is unclear how grasping can reach them; Husserl says whoever finds no stumbling-block here has not understood what is proper to intentionality.",
+      "quote": "The deeper difficulty: if the ur-process and its phases are not intentional experiences, how can the grasping reach them?"
+    },
+    {
+      "id": "intentionalitaet/hua33/023",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-9-attempted-solution-immediate-consciousness-of-the-present-of-the-primal-proc",
+      "primary_locator": "Hua XXXIII Text Nr. 11 § 9",
+      "term": "immanent intentionality",
+      "status": "introduced",
+      "claim": "At the transition-point where retentional and protentional stretches meet, a single momentary consciousness is signified with two extensions of immanent intentionality, the zero-point of mediacy.",
+      "quote": "a single consciousness is here signified as momentary consciousness, with two extensions of immanent intentionality"
+    },
+    {
+      "id": "intentionalitaet/hua33/024",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-1-outline-of-the-analysis-of-the-flow-of-ur-impressional-givennesses-and-reten",
+      "primary_locator": "Hua XXXIII Text Nr. 12 § 1",
+      "term": "most primordial intentionality",
+      "status": "presupposed",
+      "claim": "The primal process of ur-springing impression and ur-springing retention is the seat of the most primordial intentionality, from which the first objective time arises; apprehension-moments taken as data lead to infinite regress.",
+      "quote": "This primal process is the seat of the most primordial intentionality, from which the first \"objective\" time with the first transcendental events arises."
+    },
+    {
+      "id": "intentionalitaet/hua33/025",
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-2-development-of-the-alternative-model-the-primal-process-in-its-arising-and-m",
+      "primary_locator": "Hua XXXIII Text Nr. 12 § 2",
+      "term": "intentional apprehension",
+      "status": "revised",
+      "claim": "In the alternative model the primal process before any grasping involves no apprehension or representation; only the ego's reflectively perceiving grasping of ur-data and fadings requires an intentional apprehension.",
+      "quote": "before any grasping, the primal process is a mere process of ur-arising and fading without any apprehension or representation"
     }
   ],
-  "absences": []
+  "absences": [
+    {
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-the-perceivability-of-temporal-objects-of-various-levels-perception-with-and",
+      "expected_because": "The section reaches the self-consciousness of the last primal process, the point at which the question whether that process is intentional arises.",
+      "note": "The section states the last primal process as consciousness and consciousness of itself without the theme's vocabulary.",
+      "absent_terms": [
+        "Intentionalität",
+        "intentional",
+        "intentionality",
+        "intending",
+        "directedness",
+        "aboutness",
+        "noesis",
+        "noema",
+        "noetic",
+        "noematic"
+      ]
+    },
+    {
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-5-counter-view-retention-is-not-founded-in-reell-given-present-data",
+      "expected_because": "The counter-view sets out the structure of ur-presence and retentional modification against the apprehension model, where the rest of Text Nr. 11 uses the vocabulary of intentionality.",
+      "absent_terms": [
+        "Intentionalität",
+        "intentional",
+        "intentionality",
+        "intending",
+        "directedness",
+        "aboutness",
+        "noesis",
+        "noema",
+        "noetic",
+        "noematic"
+      ]
+    },
+    {
+      "locator": "husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-investigation-of-the-aporias-of-the-constitution-of-ur-data-and-fadings-as-t",
+      "expected_because": "The section resolves the regress in favour of the alternative model, which § 2 framed as confining intentional apprehension to the ego's grasping.",
+      "note": "The section calls the primal process pre-objectivating and does not use the theme's terms.",
+      "absent_terms": [
+        "Intentionalität",
+        "intentional",
+        "intentionality",
+        "intending",
+        "directedness",
+        "aboutness",
+        "noesis",
+        "noema",
+        "noetic",
+        "noematic"
+      ]
+    }
+  ]
 }
