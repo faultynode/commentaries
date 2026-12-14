@@ -4,11 +4,11 @@ Commentary: commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubj
 Source: sources/husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md (faultynode/sources; German, Hua XIV ed. Iso Kern, Nijhoff 1973). Citation system: Hua XIV page numbers in parentheses, as the commentary uses them (roman for Kern's introduction). The file is not on the "Unsafe to quote" list and has no entry in `conversion-history.md`.
 Close readings: outputs/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary-close-readings.md. Close readings: complete; all 40 approved rows done, none blocked (2026-11-28).
 
-**Backfill: complete, Editor's Introduction through Appendix XXVI (No. 10's last appendix) (2026-11-02).** That is the whole of the commentary as it stands.
+**Backfill: complete, Editor's Introduction through Appendix XXVI (No. 10's last appendix) (2026-11-02).** That was the whole of the commentary at the time.
 
 All 40 rows approved by the user on 2026-11-04.
 
-**The commentary itself stops at Hua XIV p. 217** (Appendix XXVI). It covers Kern's introduction and Section I only as far as Appendix XXVI. The rest of Section I (Appendices XXVII–XLI, Nos. 11–13, pp. 217–302), Section II (pp. 303–392) and Section III (pp. 393 ff.) have no commentary, so this list cannot reach them.
+**The commentary now covers the whole volume (Hua XIV pp. XVII–561).** It stopped at p. 217 (Appendix XXVI) until 2026-12-14, when it was continued from Appendix XXVII to No. 37 (pp. 217–561) under the commentary prompt, working from the German source file and checked against a PDF of the printed volume where the file is damaged. Rows 41–80 were nominated during that drafting pass, not by a backfill. They are `nominated` and await the user's approval. They have not been through Stage 2 (the source-wording search) or the read-range checks that rows 1–40 got, and their `src` pointers name the key sentence's line only.
 
 Translations of German in this file are my own working renderings.
 
@@ -30,6 +30,19 @@ Translations of German in this file are my own working renderings.
 - **Footnotes** are numbered per text and often restart at `[^1]`; Kern's notes ("Anm. d. Hrsg." [editor's note]) and Husserl's marginalia share the series. A note number never resolves without its text.
 - **Splice found by the close readings (2026-11-27).** L1099 (No. 2, Hua XIV 28–29): Kern's note 2 breaks off at "und das" and runs on with body text ("flektives Bewusstsein ist erforderlich, um den Pol zu erfassen …"), which continues the body's "Denn ein zweites re-" at the end of L1093. The rest of note 2 is lost. Do not quote either across the seam.
 - **Stage 2 searched** italic markup; „…" and ,,…'' quoted single terms; hyphenated coinages; Greek and Latin (*solus ipse*, *intellectus agens*, *eo ipso*, *causa sui*); definitional phrasing *heisst* [means], *besagt* [says], *das Wort* [the word], *bedeutet* [means]; marginal-correction phrasing (*später*, *Trugschluss* [fallacy], *unvollkommen* [imperfect], *Anm. d. Hrsg.*); and the names Leibniz, Locke, Lipps, Hume, Tönnies, Scheler, Fichte, Aristotle, Condillac, Spencer, Schäffle.
+- **Damage met while extending the commentary (pp. 217–561, 2026-12-14).** These were found while segmenting against the PDF. They are cited by Hua page; no source-file line was fixed for each. Do not quote across any of them without the PDF.
+  - App. XXIX, pp. 230–231: text scrambled.
+  - No. 12, p. 241: a footnote is spliced into the body. No. 13: note 35 is spliced into the body. App. XLI, p. 301: Kern's note 74 is spliced into mid-paragraph.
+  - No. 14: the "Nr. 15" heading is glued to the end of its last line. No. 15: note 8 has lost its number, and the contents summary (*Inhaltsübersicht*) is merged into the text. The page marker for p. 317 is inaccurate.
+  - No. 16: body lines have become footnotes ^25–^38, and body text is rendered as `###` headings, so the TOC mirrors the damage.
+  - A "BEILAGE XXXIX 297" running head sits inside Appendix XXXVIII.
+  - Section III (pp. 393–561) was drafted from the PDF, and the file was only spot-checked there. Running heads are glued mid-line at page breaks (e.g. `<!-- TEXT NR. 35 -->`, L11875), and leaked margin line numbers recur ("35 Leibkörper dort…", L11191).
+- **Editorial facts the extension relies on** (all in the print, recorded in the commentary blocks).
+  - No. 26, p. 462: Kern's note 4 says a manuscript sheet ends there and the continuation is not seamless; Appendix LIX may stand in for the missing piece.
+  - Appendix LXIII has an a) but no b).
+  - Appendix LXVIII, pp. 496–497: the print layout is skewed, so paragraph breaks were inferred.
+  - Appendix LXXI, p. 517: a paragraph is partly struck in the manuscript (editor's note).
+  - Appendix LXX takes its title from Husserl's own note to the text.
 
 ## Nominations
 
@@ -75,6 +88,46 @@ Translations of German in this file are my own working renderings.
 | 38 | No. 10 §6 (203) | No. 10 §6.8 | "The communal person, the communal spirituality … is really and truly personal…" | b | both: the thesis of Nos. 9–10. The communal person "is really and truly personal": a higher essential concept (*Wesens-Oberbegriff*) binds individual and communal person, "analogy … not a mere image but a community of genus", like cell and organism. It is prepared by §6.2 ("no mere analogy … no mere image", L4561), and the question of the people follows at once (L4582). src L4580 Read: L4580 (Hua XIV 203); context L4556 (pp. 200–201), L4561, L4563 (p. 201), L4575–4578 (pp. 202–203), L4582 (p. 203); §3 L4484 (p. 196); App. XXV L4596–4645 (pp. 205–206). | done |
 | 39 | App. XXVI (211) | App. XXVI "Personal Life".5 | "But self-determination is not the determination of being…" | d, a | both: "self-determination is not determination of being, ontic and predicative determination, but determination is here a 'practical' act". The argument turns on the double sense of *Bestimmung* (determining as predicating, and as resolving or making), with "practical" in quotation marks, and it grounds the I–Thou determination that follows. src L4742–4744 Read: L4742–4757 (Hua XIV 211; page head L4738); context L4731–4737 (p. 210), L4739–4741 (p. 211), L4758–4759 (p. 211); No. 9 L4175 (p. 180), L3960–3966 (p. 171); No. 10 §3 L4484 (p. 196); Hua XXVII: Hua 27 - Aufsätze und Vorträge (1922-1937).md:423 (Hua XXVII 23). | done |
 | 40 | App. XXVI (211) | App. XXVI "Personal Life".9 | "I can see the other bodily, see his eyes in doing so, and yet not 'look him in the eyes'…" | d | both: seeing his eyes against "looking him in the eyes" (*ihm „in die Augen sehen"*, in quotation marks). The idiom carries the distinction between understanding someone and addressing him, and it returns as the reciprocal "looking each other in the eyes" (L4779). It takes up No. 9 §2's figurative "look each other in the eye" (L3896). src L4764 Read: L4763–4772 (Hua XIV 211; chk.py false FAIL at the line-end hyphen "In-die-Augen-/sehen", L4768–4769); context L4761–4762, L4773–4782 (p. 211, L4779 reciprocal looking); No. 9 §2 L3892–3897 (p. 167), L3946 (p. 170, Fernmitteilung); §5 (p. 172); L4819–4825 (p. 212); Nr. 28 L10588–10593 (p. 486). | done |
+| 41 | App. XXVIII (223) | App. XXVIII.3 | "What I produce originally, by primal instituting (urstiftend), is…" | a, b | both: "What I produce originally, by primal instituting (*urstiftend*), is mine. But I am a 'child of the time'." Primal institution (*Urstiftung*) enters as a term against the inherited ground of tradition, which rules out a Cartesian beginning from nothing; "generative" names the dimension of the 1930s. src L5220 | nominated |
+| 42 | App. XXIX (231) | App. XXIX "Positionality".4 | "Universal self-reflection and science; traditional and original, inauthentic and…" | a, b | both: the "primal tradition" (*Urtradition*) is the pregiven world itself: the deepest presupposition of science is a sedimented founding. The late concept of the life-world appears here under another name. src L5408 | nominated |
+| 43 | No. 12 (243) | No. 12 "Against Lipps".1 | "But it is not the thing there but the…" | c | both: the reply to Lipps's objection that I should feel the other's sensations. Only my "null thing" (*Nullding*) can disappoint expectations of my sensations; analogy is not a prediction about my stream. src L5650 | nominated |
+| 44 | App. XXXIII (283–284) | App. XXXIII.6 | "For the perceptual constitution of the body, then, the…" | a | both: compresentation (*Kompräsentation*) defined against appresentation: the body's layers co-give each other with original fulfilment, which the other's body lacks for me. src L6339 | nominated |
+| 45 | App. XXXV (289–290) | App. XXXV.1 | "Every object is meant as the same that anyone…" | a, b | both: open intersubjectivity (*offene Intersubjektivität*) as part of the sense of every object, before any actual other is met; perceiving myself as a human being is no more originary than perceiving another. src L6508 | nominated |
+| 46 | App. XXXVII (296) | App. XXXVII.16 | "If by a "monad of monads" we understand such…" | a, c | both: the "monad of monads" (*Monade der Monaden*) as the only substance in Descartes's higher sense. Spinoza's argument for the uniqueness of substance is transposed to intersubjectivity. src L6597 | nominated |
+| 47 | App. XLI (302) | App. XLI.12 | "Is an ego conceivable that encompasses all egos, that…" | b | both: the question of an ego that encompasses all egos, the divine super-monad, closed by Husserl's "?!". The volume's limit-case for intersubjectivity, held at a distance. src L6741 | nominated |
+| 48 | No. 14 (306–307) | No. 14 "Egological Validity".2 | "Under that hypothesis, all truths proper to the phenomenological…" | b | both: validity "for everyone" is a property added to an eidetic truth's content, not part of it. Objectivity of content is separated from intersubjectivity of validity. src L6772 | nominated |
+| 49 | No. 15 (318–319) | No. 15 "Other's Body".13 | "On the other hand (later struck), by my direct…" | b, d | both: I see my body as the body of a soul "with the eyes of the other" (*mit den Augen des Anderen*). My psychophysical self-apprehension is borrowed from empathy. The phrase is a marginal note. src L6984 | nominated |
+| 50 | No. 16 (335–336) | No. 16.55 | "We may take as exemplary basis only what we…" | c | both: against Scheler's direct perception of the other's experience and the "bad nativism" behind it. Only what we have as self-giving experience may serve as the exemplary basis. src L7461 | nominated |
+| 51 | No. 17 (350) | No. 17.17 | "It is absurd to regard the connection of subjectivity…" | a, d | both: "absurdity" (*Widersinn*; in the following text, "nonsense in the sharpest sense") of a cause outside all possible experience. The verdict is logical, not polemical. src L7757–7758 | nominated |
+| 52 | No. 18 (360) | No. 18 "Transcendental Coexistence".2 | "Accordingly the monads have windows of a specifically monadic…" | b, c | both: "the monads have windows of a specifically monadic causality for one another". The title's "no windows" is reversed; monads are concrete only in community. Leibniz is turned against himself. src L7920 | nominated |
+| 53 | App. XLV (373–374) | App. XLV.10 | "3) In this full sense everything is concretely one…" | a, b | both: full concretion (*volle Konkretion*): only an all of egos (*Ichall*) is fully concrete, since what can be intuited together includes other subjects. Intersubjective drives are named. src L8356, L8362 | nominated |
+| 54 | No. 19 (390–391) | No. 19 (d).3 | "But of course the worldly has the categorial form…" | a | both: "the worldly has the categorial form of intersubjectivity", nature included. The work of art as bound ideality is noted in passing. src L8712 | nominated |
+| 55 | No. 21 (405–406) | No. 21.9 | "I would further point out that every connected intersubjectivity…" | b, c | both: the criterion for a personality of higher order is ego-centring and lasting habituality. The state has it, the dance party (*Tanzgesellschaft*) only a momentary "we". The text also criticizes the "common spirit" (*Gemeingeist*) of the human sciences. src L8917, L8977 | nominated |
+| 56 | App. XLVII (409) | App. XLVII.1 | "We, or I, in relation to the "surroundings" actual…" | a | both: "functioning" (*fungierende*) against realized intersubjectivity, the subject at work in its life as against the subject found in the world. src L9000–9004 | nominated |
+| 57 | No. 22 (415–417) | No. 22.14 | "How do I become experienceable to myself as an…" | b | both: I become experienceable to myself as a human being only "by a detour" (*auf dem Umwege*) through others. My self-experience is one mode of appearance of my soul. src L9157 | nominated |
+| 58 | App. XLVIII (418) | App. XLVIII.3 | "To apprehend the other as a human being is…" | b, d | both: "The other is the first human being, not I." Spaced in the original. It reverses the order of CM V's analogy. src L9225 | nominated |
+| 59 | App. IL (421) | App. IL.7 | "The subjective apperception of a subjective body, an "*aistheton*"…" | a, b | both: the *aistheton* of the primordial aesthetic sphere apperceived as another's body. The common concept of the ego already contains the "other of the other". src L9338, L9342 | nominated |
+| 60 | App. L (424) | App. L.6 | "As ego, the human being has experiences, performs acts…" | a, c | both: habituality from within against "empirical character" seen from outside as an inductive property. Kant's term is taken into the phenomenology of the apperception of persons. src L9449 | nominated |
+| 61 | No. 24 (430–431) | No. 24.6 | "Generally speaking: when I perform a *cogito*, the *cogitatum*…" | b, d | both: "I am not my life, but live in my life" (*Ich bin nicht mein Leben, sondern lebe in meinem Leben*). The ego-pole is distinguished from the stream it lives in. src L9548–9549 | nominated |
+| 62 | App. LIII (442) | App. LIII.11 | "A *second transcendence*: transcendence proper. With the world of…" | a | both: a "second transcendence" (*zweite Transzendenz*), transcendence proper, beyond the immanent transcendence of the original world. src L9801 | nominated |
+| 63 | App. LVII (456–457) | App. LVII.6 | "I have before me the world as the world…" | b | both: the human being is not a merely inductive connection of body and soul; the body is subject-object. The title's thesis. src L10193 | nominated |
+| 64 | App. LVIII (460) | App. LVIII "Physical Nature".2 | "The subject itself is not nature. As I find…" | b | both: the subject is not nature and is not originally inductive; all psychology is originally personal psychology. src L10232 | nominated |
+| 65 | No. 26 (466) | No. 26 "Transition".3 | "But it is clear that the new life I…" | a, d | both: renouncing being a "child of the world" (*Weltkindschaft*) in the transcendental reduction. The ethical-religious figure names the new life the reduction sets in play. src L10346 | nominated |
+| 66 | App. LXII (477) | App. LXII.1 | "The problem of empathy would be formulated as follows…" | a, b | both: the problem of empathy as one of "fictive genesis" (*fiktive Genesis*) and of static phenomenology. Genetic reconstruction is offered as a method without the claim of factual history. src L10583–10585 | nominated |
+| 67 | App. LXIV (483) | App. LXIV.6 | "The analogy of that other thing with my body…" | b | both: the "amusing" body-swap in an embrace (*Umarmung*). This variation shows that the zero-body cannot be displaced while the outer analogue can. src L10710 | nominated |
+| 68 | No. 28 (486) | No. 28.3 | "When I speak with another, when I look him…" | b, d | both: "when I look him in the eyes" (*ihm in die Augen sehe*): the most vivid consciousness of the other's presence, set against image-consciousness. It continues row 40 (App. XXVI). src L10780 | nominated |
+| 69 | No. 29 (490) | No. 29.8 | "One can say that it is not excluded that…" | b | both: the child who sees beside its hand a second, wholly similar one and "presupposes" its sensations. A genetic thought experiment on how association could first lead to appresentation. src L10930–10933 | nominated |
+| 70 | No. 30 (499–500) | No. 30.4 | "What has been awakened in the as-if as inner…" | b | both: the other moving toward a puddle of water (*Wasserlache*), eyes "directed" at it, as the paradigm of fulfilment of the as-if. src L11191–11193 | nominated |
+| 71 | No. 30 (502) | No. 30.9 | "The *alter ego* is therefore a modification like the…" | a, d | both: the alter ego as a modification "like the past". The other's subjectivity is "mirrored" (*spiegelt sich*, in quotation marks) in mine by overlapping. Leibniz's term is reread through coincidence. src L11262 | nominated |
+| 72 | No. 31 (504) | No. 31.4 | "But is this kind of fulfilment *necessary* for me…" | b | both: whether the synthesis of my self-experience with myself empathized into the other is necessary is left open. Child and mother and the I–thou are named as its genetic places. src L11324 | nominated |
+| 73 | No. 32 (507) | No. 32.9 | "So in this way I can transpose myself to…" | a, b | both: "in this way I can transpose myself to every place". Space is the system of places to which I can transpose myself, and empathic appresentation is already at work in apprehending my own body. src L11361 | nominated |
+| 74 | App. LXIX (508–509) | App. LXIX.1 | "So the visual mirror-image too is an image. The…" | b | both: every mirror-apprehension of myself is founded on empathy. The mirror image is the "visual translation" of my zero-body, which is my look for another. src L11391 | nominated |
+| 75 | No. 34 (522) | No. 34.7 | "That was my old interpretation. The question is whether…" | b | both: "That was my old interpretation." Husserl questions whether empathy needs the contradictory outer presentation of my self-movement. This is the turn toward CM V's pairing and confirmation. src L11743 | nominated |
+| 76 | No. 35 (531) | No. 35 "Pairing".3 | "Now, though, we have phenomenal unity in mutual awakening…" | a | both: "coincidence at a distance" (*Deckung in Distanz*) as the formula for static pairing, which precedes explicit comparison. src L11833–11836 | nominated |
+| 77 | No. 36 (545) | No. 36 "Constitution of the Movement".12 | "My body is a body like another. If I…" | b | both: continuous fulfilment of expectations awakened in the as-if turns presentification into positing: "an ego-analogue" (*Ichanalogon*) holds sway in that body. src L12147 | nominated |
+| 78 | App. LXXIV (547) | App. LXXIV.1 | "In fact the kinaestheses are localized in my bodily…" | b | both: a bodiless constitution of nature is thinkable, but I would be condemned to being *solus*: "empathy presupposes bodily nature". Embodiment is required by intersubjectivity rather than by nature. src L12228 | nominated |
+| 79 | App. LXXVI (551) | App. LXXVI.3 | "Now if far-seeing is possible: the changes of appearance…" | b | both: without locomotion the far is "only an empty possibility" (*leere Möglichkeit*), neither existent nor non-existent, beyond hypothesis and experiment. src L12395 | nominated |
+| 80 | No. 37 (561) | No. 37.12 | "The world and we, abstracting from individual and communal…" | a, b | both: the ideality of the open horizon abstracts from death. "Rupture" (*Bruch*) is a real possibility, which calls for a phenomenology of irrationalities correlated with that of reason. src L12680 | nominated |
 
 ## Nominations per division
 
@@ -91,7 +144,31 @@ Translations of German in this file are my own working renderings.
 | No. 8 | 2 (#29–30) |
 | No. 9 with Appendices XXIII–XXIV | 5 (#31–35) |
 | No. 10 with Appendices XXV–XXVI | 5 (#36–40) |
-| **Total** | **40** |
+| No. 10 (cont.) Appendices XXVII–XXIX | 2 (#41–42) |
+| No. 12 | 1 (#43) |
+| No. 13 with Appendices XXXI–XLI | 4 (#44–47) |
+| No. 14 | 1 (#48) |
+| No. 15 | 1 (#49) |
+| No. 16 with Appendices XLII–XLIII | 1 (#50) |
+| No. 17 | 1 (#51) |
+| No. 18 with Appendices XLIV–XLVI | 2 (#52–53) |
+| No. 19 | 1 (#54) |
+| No. 21 with Appendix XLVII | 2 (#55–56) |
+| No. 22 with Appendices XLVIII–L | 4 (#57–60) |
+| No. 24 with Appendices LI–LV | 2 (#61–62) |
+| No. 25 with Appendices LVI–LVIII | 2 (#63–64) |
+| No. 26 with Appendices LIX–LXI | 1 (#65) |
+| No. 27 with Appendices LXII–LXVI | 2 (#66–67) |
+| No. 28 | 1 (#68) |
+| No. 29 | 1 (#69) |
+| No. 30 | 2 (#70–71) |
+| No. 31 | 1 (#72) |
+| No. 32 with Appendix LXIX | 2 (#73–74) |
+| No. 34 | 1 (#75) |
+| No. 35 | 1 (#76) |
+| No. 36 with Appendices LXXIII–LXXIX | 3 (#77–79) |
+| No. 37 | 1 (#80) |
+| **Total** | **80** (40 approved and done; 40 nominated) |
 
 ## Considered and dropped
 
