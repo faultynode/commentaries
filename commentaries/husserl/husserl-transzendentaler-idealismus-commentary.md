@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Husserl, Hua 36 — Transzendentaler Idealismus
 redirect_from:
   - "/commentaries/husserl/Husserl - Transzendentaler Idealismus Commentary.html"
 ---
