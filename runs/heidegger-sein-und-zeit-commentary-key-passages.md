@@ -1,7 +1,7 @@
 # Key passages: Heidegger, *Sein und Zeit*
 
 Commentary: commentaries/heidegger/heidegger-sein-und-zeit-commentary.md
-Source: sources/heidegger/heidegger-sein-und-zeit.md  (German, Niemeyer pagination "SZ n"; text of the 9th-edition reprint, Vorbemerkung :174. Not on the "Unsafe to quote" list, but 30 lost pages were restored from the PDF text layer on 2026-10-27, so line pointers from before then are stale; see `docs/conversion-history.md` §"*Sein und Zeit*: 30 lost pages")
+Source: sources/heidegger/heidegger-sein-und-zeit.md  (German, Niemeyer pagination "SZ n"; 11th, unchanged edition (title page :152), whose Vorbemerkung :174 is the 9th-edition reprint's note. Not on the "Unsafe to quote" list, but 30 lost pages were restored from the PDF text layer on 2026-10-27, so line pointers from before then are stale; see `docs/conversion-history.md` §"*Sein und Zeit*: 30 lost pages")
 Close readings: outputs/heidegger-sein-und-zeit-commentary-close-readings.md — 91 rows done, 0 blocked as of 2026-12-15
 
 Backfill: complete, Vorbemerkung through §83 (2026-11-30). All 91 rows approved by the user on 2026-12-01.
@@ -183,7 +183,7 @@ None applied (the brief forbids editing the commentary in this run).
 ### Open, not corrected
 
 - **Epigraph (SZ1.1).** The block's "perplexity (Verlegenheit)" is right against the print; the source file has the OCR error *Verlegung* (:405). This is source damage, not a commentary error, and is listed in the caveats.
-- **Corpus map.** `docs/corpus-map.md` gives the source as the "11th ed."; the file's Vorbemerkung (:174) is the 9th-edition reprint's text, which later reprints repeat. Not checked against a title page; flagged, not changed.
+- **Edition.** The title page (:152) reads "Elfte, unveränderte Auflage" [eleventh, unchanged edition], so the corpus map's "11th ed." is right; the Vorbemerkung (:174) is the 9th-edition reprint's note, which later reprints repeat. (Corrected 2026-12-15: an earlier note here wrongly flagged the map.)
 - **§65.10 (row 73).** The block quotes the formula as "gewesend-gegenwärtigende Zukunft"; the source file has *gewesend-gegenwärtige Zukunft* (:5327, SZ 326). Either the file dropped a syllable or the block supplied one; check against the print before correcting either.
 - **§4, SZ 12 (:596), source.** The file ends the paragraph "Die ontische Auszeichnung des Daseins liegt darin, daß es ontisch *ist*" [The ontic distinction of Dasein lies in the fact that it *is* ontically], which as written repeats its subject. Check the adjective against the print before quoting; the reading of row 85 quotes only the sentence before it.
 - **§77 (:6409, :6502, :6507), source.** The file has "untertragener Maßen" in Yorck's letter (one would expect *übertragener*), and spells the name "York" twice against "Yorck" elsewhere. Not checked against the print.
