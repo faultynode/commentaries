@@ -3472,6 +3472,7 @@
 
 - `henry-phenomenologie-de-la-vie-1-commentary` - 229 term hits, no record
 - `husserl-hua15-commentary` - 186 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 138 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 121 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 116 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 100 term hits, no record
@@ -3495,6 +3496,5 @@
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 1 term hit, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 1 term hit, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 1 term hit, no record
-- `husserliana-13-editors-introduction-commentary` - 1 term hit, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 1 term hit, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 1 term hit, no record

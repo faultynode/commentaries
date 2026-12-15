@@ -1312,6 +1312,7 @@
 - `husserl-transzendentaler-idealismus-commentary` - 337 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 232 term hits, no record
 - `husserl-hua15-commentary` - 228 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 223 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 196 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 172 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 165 term hits, no record
@@ -1346,7 +1347,6 @@
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 10 term hits, no record
 - `leibniz-monadology-commentary` - 10 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 9 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 9 term hits, no record
 - `aristotle-de-anima-commentary` - 7 term hits, no record
 - `freud-das-unbewusste-commentary` - 7 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 7 term hits, no record
