@@ -5,6 +5,57 @@ title: 'Is the Ground of Metaphysics Finite? The Argument of Heidegger''s Kant a
 
 # Is the Ground of Metaphysics Finite?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Heidegger's Kant and the Problem of Metaphysics in Its Key Passages](#the-argument-of-heideggers-kant-and-the-problem-of-metaphysics-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The idea of a laying of the ground (Introduction, §§1–3)](#2-the-idea-of-a-laying-of-the-ground-introduction-13)
+  - [2.1 Introduction, GA 3 2: an essence is determined only from its ground](#21-introduction-ga-3-2-an-essence-is-determined-only-from-its-ground)
+  - [2.2 §§2–3, GA 3 13, 16: the Copernican turn and transcendence](#22-23-ga-3-13-16-the-copernican-turn-and-transcendence)
+- [3. Finite knowledge and the source of the ground (§§4–7)](#3-finite-knowledge-and-the-source-of-the-ground-47)
+  - [3.1 §4, GA 3 21–24: knowing is primarily intuiting](#31-4-ga-3-2124-knowing-is-primarily-intuiting)
+  - [3.2 §5, GA 3 31–32: Ent-stand, the being as it arises](#32-5-ga-3-3132-ent-stand-the-being-as-it-arises)
+  - [3.3 §6, GA 3 37: the common root, "perhaps" and "unknown to us"](#33-6-ga-3-37-the-common-root-perhaps-and-unknown-to-us)
+- [4. The first three stages: from pure knowledge to the horizon of objectivity (§§8–18)](#4-the-first-three-stages-from-pure-knowledge-to-the-horizon-of-objectivity-818)
+  - [4.1 §14, GA 3 62–63: the imagination as the source of synthesis](#41-14-ga-3-6263-the-imagination-as-the-source-of-synthesis)
+  - [4.2 §16, GA 3 72–75: letting-stand-over-against as holding oneself into the nothing](#42-16-ga-3-7275-letting-stand-over-against-as-holding-oneself-into-the-nothing)
+  - [4.3 §17, GA 3 80–84: the imagination "before" apperception](#43-17-ga-3-8084-the-imagination-before-apperception)
+- [5. The last two stages: schematism and the full essence of transcendence (§§19–25)](#5-the-last-two-stages-schematism-and-the-full-essence-of-transcendence-1925)
+  - [5.1 §§20–21, GA 3 96–98: the schema-image](#51-2021-ga-3-9698-the-schema-image)
+  - [5.2 §22, GA 3 103–104: time as pure image](#52-22-ga-3-103104-time-as-pure-image)
+  - [5.3 §24, GA 3 118–119: "at the same time" and the unity of transcendence](#53-24-ga-3-118119-at-the-same-time-and-the-unity-of-transcendence)
+  - [5.4 §25, GA 3 123–124: transcendence as the original truth](#54-25-ga-3-123124-transcendence-as-the-original-truth)
+- [6. The root and the retreat (§§26–31)](#6-the-root-and-the-retreat-2631)
+  - [6.1 §27, GA 3 136–139: the forming middle as the unknown root](#61-27-ga-3-136139-the-forming-middle-as-the-unknown-root)
+  - [6.2 §§28–30, GA 3 143–159: receptive spontaneity in intuition, thought and respect](#62-2830-ga-3-143159-receptive-spontaneity-in-intuition-thought-and-respect)
+  - [6.3 §31, GA 3 160–161: "Kant shrank back"](#63-31-ga-3-160161-kant-shrank-back)
+  - [6.4 §31, GA 3 167–171: the abyss, and a question left undecided](#64-31-ga-3-167171-the-abyss-and-a-question-left-undecided)
+- [7. The imagination as original time (§§32–35)](#7-the-imagination-as-original-time-3235)
+  - [7.1 §§32–33, GA 3 174–187: recognition as the forming of the future](#71-3233-ga-3-174187-recognition-as-the-forming-of-the-future)
+  - [7.2 §34, GA 3 189–190: time as pure self-affection](#72-34-ga-3-189190-time-as-pure-self-affection)
+  - [7.3 §34, GA 3 191–193: "they are the same"](#73-34-ga-3-191193-they-are-the-same)
+  - [7.4 §35, GA 3 196–202: the ground is time](#74-35-ga-3-196202-the-ground-is-time)
+- [8. From Kant's result to the understanding of being (§§36–41)](#8-from-kants-result-to-the-understanding-of-being-3641)
+  - [8.1 §§36–37, GA 3 205–213: the apparent result, anthropology](#81-3637-ga-3-205213-the-apparent-result-anthropology)
+  - [8.2 §38, GA 3 214–217: the retreat as the proper result](#82-38-ga-3-214217-the-retreat-as-the-proper-result)
+  - [8.3 §§39–40, GA 3 219–226: the question of being and the understanding of being](#83-3940-ga-3-219226-the-question-of-being-and-the-understanding-of-being)
+  - [8.4 §41, GA 3 228–230: the understanding of being as the ground of finitude](#84-41-ga-3-228230-the-understanding-of-being-as-the-ground-of-finitude)
+- [9. Fundamental ontology and the return to Kant (§§42–45)](#9-fundamental-ontology-and-the-return-to-kant-4245)
+  - [9.1 §§42–43, GA 3 233–238: remembering-again, and a warning about anxiety](#91-4243-ga-3-233238-remembering-again-and-a-warning-about-anxiety)
+  - [9.2 §44, GA 3 240–242: being as constancy in presence, and the "and"](#92-44-ga-3-240242-being-as-constancy-in-presence-and-the-and)
+  - [9.3 §45, GA 3 243–246: why Kant came upon time, and the questions that close the book](#93-45-ga-3-243246-why-kant-came-upon-time-and-the-questions-that-close-the-book)
+- [Research register](#research-register)
+  - [1. Materials and offset](#1-materials-and-offset)
+  - [2. The re-sort](#2-the-re-sort)
+  - [3. Points resting on the commentary without a source check](#3-points-resting-on-the-commentary-without-a-source-check)
+  - [4. Source damage met, and what each reading rests on instead](#4-source-damage-met-and-what-each-reading-rests-on-instead)
+  - [5. Errors and tensions in the commentary, run file and close readings](#5-errors-and-tensions-in-the-commentary-run-file-and-close-readings)
+  - [6. Directions not taken](#6-directions-not-taken)
+  - [7. Word counts by part](#7-word-counts-by-part)
+  - [8. Style-guide deviations, by rule ID](#8-style-guide-deviations-by-rule-id)
+<!-- toc:end -->
+
 ## The Argument of Heidegger's *Kant and the Problem of Metaphysics* in Its Key Passages
 
 *Kant and the Problem of Metaphysics* has been read, almost since it appeared in 1929, as a trial of its own fidelity. Its readers have asked whether the Kant it presents is Kant, or the author of *Being and Time* in Kant's clothing, and the book has made the question hard to avoid. Its first sentence announces that it will interpret the *Critique of Pure Reason* "as a laying of the ground of metaphysics, in order thus to bring the problem of metaphysics before our eyes as the problem of a fundamental ontology", and it defines fundamental ontology at once as "the ontological analytic of the finite human essence".[^o1] Twenty years later, in the preface to the second edition, Heidegger conceded the charge in advance: "People take constant offence at the violence of my interpretations", and the charge "can be well documented in this text".[^o2] He did not answer it. He declined to patch the book with additions and closed the preface with a sentence that turns the concession into a lesson: "Those who think learn more lastingly from what is lacking." The question of fidelity has therefore been settled, so to speak, by the defendant's plea. What the plea leaves untouched is a different question, and it is the one this study asks. Whatever the book does to Kant, it claims to prove something: that the ground the *Critique* lays for metaphysics is finitude, and that a laying of the ground of metaphysics is therefore itself a metaphysics of the finite being that asks. Is that claim established by the book's own argument, and in what sense of "finite"?
