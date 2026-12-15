@@ -2,7 +2,7 @@
 
 Commentary: commentaries/heidegger/heidegger-sein-und-zeit-commentary.md
 Source: sources/heidegger/heidegger-sein-und-zeit.md  (German, Niemeyer pagination "SZ n"; text of the 9th-edition reprint, Vorbemerkung :174. Not on the "Unsafe to quote" list, but 30 lost pages were restored from the PDF text layer on 2026-10-27, so line pointers from before then are stale; see `docs/conversion-history.md` §"*Sein und Zeit*: 30 lost pages")
-Close readings: none yet.
+Close readings: outputs/heidegger-sein-und-zeit-commentary-close-readings.md — 91 rows done, 0 blocked as of 2026-12-15
 
 Backfill: complete, Vorbemerkung through §83 (2026-11-30). All 91 rows approved by the user on 2026-12-01.
 
@@ -117,8 +117,8 @@ Translations in the "opening (English)" column and in brackets are working rende
 | 87 | §81, SZ 421 (:6819) | §81.2 | "'For this is time: what is counted in the motion encountered in the horizon of the earlier and later.'" | c, d | both: Aristotle's definition from the *Physics* (note :6979, 219b 1), in clean Greek and Heidegger's interpretive translation, read as confirming the derivation of the now-time | done |
 | 88 | §81, SZ 425 (:6844) | §81.10 | "The anyone never dies, because it *cannot* die, since death is in each case mine…" | b, d | both: the infinity of vulgar time grounded in the anyone's flight from death; the italic *kann* carries the argument | done |
 | 89 | §82, SZ 431, 434 (:6916–:6918, :7026) | §82a.6–7, §82b.4 | "'Time, as the negative unity of being-outside-itself…'" / "'…time is the concept itself that *is there*…'" | c | both: Hegel's definitions of time quoted from his own texts (sources in the notes), read as the most radical form of the vulgar now-time | done |
-| 90 | §82, SZ 436 (:7077) | §82b.8 | "'Spirit' does not first fall into time, but *exists as* original *temporalizing* of temporality." | b, c | both: the counter-thesis to Hegel's "fall of spirit into time"; the commentary calls it the book's last word against the tradition | approved |
-| 91 | §83, SZ 437 (:7102) | §83.3 | "Does a way lead from original *time* to the meaning of *being*? Does time itself reveal itself as the horizon of *being*?" | b | both: the closing questions; the book ends on its unanswered program, which the 1953 Vorbemerkung (row 1) concedes | approved |
+| 90 | §82, SZ 435–36 (:7074–:7077) | §82b.8 | "'Spirit' does not first fall into time, but *exists as* original *temporalizing* of temporality." | b, c | both: the counter-thesis to Hegel's "fall of spirit into time"; the commentary calls it the book's last word against the tradition | done |
+| 91 | §83, SZ 437 (:7102) | §83.4 | "Does a way lead from original *time* to the meaning of *being*? Does time itself reveal itself as the horizon of *being*?" | b | both: the closing questions; the book ends on its unanswered program, which the 1953 Vorbemerkung (row 1) concedes | done |
 
 ## Nominations per division
 
@@ -188,4 +188,4 @@ None applied (the brief forbids editing the commentary in this run).
 - **§4, SZ 12 (:596), source.** The file ends the paragraph "Die ontische Auszeichnung des Daseins liegt darin, daß es ontisch *ist*" [The ontic distinction of Dasein lies in the fact that it *is* ontically], which as written repeats its subject. Check the adjective against the print before quoting; the reading of row 85 quotes only the sentence before it.
 - **§77 (:6409, :6502, :6507), source.** The file has "untertragener Maßen" in Yorck's letter (one would expect *übertragener*), and spells the name "York" twice against "Yorck" elsewhere. Not checked against the print.
 - **§82 a (:6916), source.** The file's quotation of Hegel's definition (*Encyclopedia* § 258) reads "das angedeutete Werden" [the intimated becoming]; the next sentence quotes it as "das »angeschaute Werden«" [intuited becoming]. The file contradicts itself; check the quotation against the print. Row 89's reading does not rest on it.
-- **Row 89 unit.** The row was nominated as §82b.5; the quotation at :7026 is the fourth paragraph under § 82 b), the commentary's "fourth unit". The unit cell now reads §82b.4.
+- **Row 89 unit.** The row was nominated as §82b.5; the quotation at :7026 is the fourth paragraph under § 82 b), the commentary's "fourth unit". The unit cell now reads §82b.4. Likewise row 91 was nominated as §83.3; the closing questions are the fourth and last paragraph under § 83 (the commentary's "closing unit"), and the cell now reads §83.4.
