@@ -22,6 +22,18 @@ wordpress_id: 205
 - [TRANSITION: Fixing the thematic field, setting out from ἀληθεύειν](#transition-fixing-the-thematic-field-setting-out-from-ἀληθεύειν)
 - [MAIN PART: PLATONIC BEING-RESEARCH — INTERPRETATION OF THE SOPHIST](#main-part-platonic-being-research--interpretation-of-the-sophist)
   - [Preliminary remarks](#preliminary-remarks)
+  - [Introduction: The preparation of the conversation (Sophist 216a–219a)](#introduction-the-preparation-of-the-conversation-sophist-216a219a)
+  - [First Section: The search for the λόγος of the factical existence of the sophist (Sophist 219a–237b). First Chapter: An example of the method of defining. The definition of the ἀσπαλιευτής (angler) (219a–221c)](#first-section-the-search-for-the-λόγος-of-the-factical-existence-of-the-sophist-sophist-219a237b-first-chapter-an-example-of-the-method-of-defining-the-definition-of-the-ἀσπαλιευτής-angler-219a221c)
+  - [First Section, Second Chapter: The definitions of the sophist. First to fifth definitions (221c–226a)](#first-section-second-chapter-the-definitions-of-the-sophist-first-to-fifth-definitions-221c226a)
+  - [First Section, Third Chapter. Excursus: Orientation on Plato's stance toward λόγος. Plato's stance toward rhetoric. Interpretations of the Phaedrus](#first-section-third-chapter-excursus-orientation-on-platos-stance-toward-λόγος-platos-stance-toward-rhetoric-interpretations-of-the-phaedrus)
+  - [First Section, Fourth Chapter: The definitions of the sophist. Sixth and seventh definitions (226a–236c)](#first-section-fourth-chapter-the-definitions-of-the-sophist-sixth-and-seventh-definitions-226a236c)
+  - [Second Section: Ontological discussion. The being of non-being (236e–264b). Introduction (236e–237a)](#second-section-ontological-discussion-the-being-of-non-being-236e264b-introduction-236e237a)
+  - [Second Section, First Chapter: The difficulties in the concept of non-being (237a–242b)](#second-section-first-chapter-the-difficulties-in-the-concept-of-non-being-237a242b)
+  - [Second Section, Second Chapter: The difficulties in the concept of being. The discussion of the old and contemporary doctrines of ὄν (242b–250e). Introduction](#second-section-second-chapter-the-difficulties-in-the-concept-of-being-the-discussion-of-the-old-and-contemporary-doctrines-of-ὄν-242b250e-introduction)
+  - [Second Section, Second Chapter, I: The discussion of the old doctrines of ὄν (242c–245c)](#second-section-second-chapter-i-the-discussion-of-the-old-doctrines-of-ὄν-242c245c)
+  - [Second Section, Second Chapter, II: The discussion of the contemporary doctrines of ὄν. The γιγαντομαχία περὶ τῆς οὐσίας (battle of giants about being) (246a–250e)](#second-section-second-chapter-ii-the-discussion-of-the-contemporary-doctrines-of-ὄν-the-γιγαντομαχία-περὶ-τῆς-οὐσίας-battle-of-giants-about-being-246a250e)
+  - [Second Section, Second Chapter, III: The discussion of the summary of the theses about ὄν (249b–251a)](#second-section-second-chapter-iii-the-discussion-of-the-summary-of-the-theses-about-ὄν-249b251a)
+  - [Second Section, Third Chapter: The positive resolution of the problem through the κοινωνία τῶν γενῶν (communion of kinds) (251a–264c)](#second-section-third-chapter-the-positive-resolution-of-the-problem-through-the-κοινωνία-τῶν-γενῶν-communion-of-kinds-251a264c)
 <!-- toc:end -->
 
 *Marburg lecture course, Winter Semester 1924/25. Edited by Ingeborg Schüßler. Citations follow the marginal pagination of the Klostermann Gesamtausgabe (GA 19), which the edition prints throughout; passages of the dialogue are additionally keyed to Stephanus numbers as Heidegger gives them.*
