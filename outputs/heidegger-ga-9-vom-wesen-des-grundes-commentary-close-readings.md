@@ -29,6 +29,19 @@ title: "Heidegger, Vom Wesen des Grundes: close readings of key passages"
 - [II, GA 9 159: the world-entry of beings](#ii-ga-9-159-the-world-entry-of-beings)
 - [II, GA 9 160: Plato's ἐπέκεινα as transcendence](#ii-ga-9-160-platos-ἐπέκεινα-as-transcendence)
 - [II, GA 9 161–162: the "ex-centric" centre](#ii-ga-9-161162-the-ex-centric-centre)
+- [III, GA 9 163–164: the surpassing to world is freedom itself](#iii-ga-9-163164-the-surpassing-to-world-is-freedom-itself)
+- [III, GA 9 164–165: freedom for ground, not a kind of causality](#iii-ga-9-164165-freedom-for-ground-not-a-kind-of-causality)
+- [III, GA 9 165: grounding strewn into three ways](#iii-ga-9-165-grounding-strewn-into-three-ways)
+- [III, GA 9 166: absorption and the "simultaneity" of grounding](#iii-ga-9-166-absorption-and-the-simultaneity-of-grounding)
+- [III, GA 9 167: excess and withdrawal](#iii-ga-9-167-excess-and-withdrawal)
+- [III, GA 9 168–169: justifying and the first-and-last primal answer](#iii-ga-9-168169-justifying-and-the-first-and-last-primal-answer)
+- [III, GA 9 169–170: ground means possibility, basis, demonstration](#iii-ga-9-169170-ground-means-possibility-basis-demonstration)
+- [III, GA 9 170–171: the essence of ground as threefold strewing](#iii-ga-9-170171-the-essence-of-ground-as-threefold-strewing)
+- [III, GA 9 171: one title for three ways, and the care for constancy](#iii-ga-9-171-one-title-for-three-ways-and-the-care-for-constancy)
+- [III, GA 9 172–173: the birthplace of the principle and the "rather than"](#iii-ga-9-172173-the-birthplace-of-the-principle-and-the-rather-than)
+- [III, GA 9 173–174: freedom as the ground of ground and the abyss of Dasein](#iii-ga-9-173174-freedom-as-the-ground-of-ground-and-the-abyss-of-dasein)
+- [III, GA 9 174–175: thrown freedom and the essence of finitude](#iii-ga-9-174175-thrown-freedom-and-the-essence-of-finitude)
+- [III, GA 9 175: the human being as a creature of distance](#iii-ga-9-175-the-human-being-as-a-creature-of-distance)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-9-vom-wesen-des-grundes-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-9-vom-wesen-des-grundes-commentary.md) reconstructs the argument of the whole treatise block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how the wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the treatise and in his other works.

@@ -23,6 +23,23 @@ title: "Heidegger, Phänomenologische Interpretationen zu Aristoteles (GA 61): c
 - [Part III introduction, GA 61 82–83: "life" as a verb with two directions](#part-iii-introduction-ga-61-8283-life-as-a-verb-with-two-directions)
 - [Part III ch. 1 A, GA 61 85–86: world as the "something" of living's prepositions](#part-iii-ch-1-a-ga-61-8586-world-as-the-something-of-livings-prepositions)
 - [Part III ch. 1 B, GA 61 90: caring, and privation as its basic how](#part-iii-ch-1-b-ga-61-90-caring-and-privation-as-its-basic-how)
+- [Part III ch. 1 B b, GA 61 94 and 98: direction, and intentionality as in-struction](#part-iii-ch-1-b-b-ga-61-94-and-98-direction-and-intentionality-as-in-struction)
+- [Part III ch. 1 C c, GA 61 105–107: sequestration, and the self met in its disguises](#part-iii-ch-1-c-c-ga-61-105107-sequestration-and-the-self-met-in-its-disguises)
+- [Part III ch. 1 C d, GA 61 108–109: the easy, and the one way](#part-iii-ch-1-c-d-ga-61-108109-the-easy-and-the-one-way)
+- [Part III ch. 1 D, GA 61 111–112: one task-circle, three problem groups](#part-iii-ch-1-d-ga-61-111112-one-task-circle-three-problem-groups)
+- [Part III ch. 1 E, GA 61 119–120: relucence and prestruction](#part-iii-ch-1-e-ga-61-119120-relucence-and-prestruction)
+- [Part III ch. 1 F, GA 61 c. 128: formation as image and struere](#part-iii-ch-1-f-ga-61-c-128-formation-as-image-and-struere)
+- [Part III ch. 2, GA 61 131: ruinance](#part-iii-ch-2-ga-61-131-ruinance)
+- [Part III ch. 2, GA 61 131–132: did intentionality come down from heaven?](#part-iii-ch-2-ga-61-131132-did-intentionality-come-down-from-heaven)
+- [Part III ch. 2, GA 61 132–133: the "against", the presupposition, and the counter-movement](#part-iii-ch-2-ga-61-132133-the-against-the-presupposition-and-the-counter-movement)
+- [Part III ch. 2 A a, GA 61 135–136: concern, caring that takes itself into care as "it"](#part-iii-ch-2-a-a-ga-61-135136-concern-caring-that-takes-itself-into-care-as-it)
+- [Part III ch. 2 A b, GA 61 137–139: the kairological, and time as a mode of movedness](#part-iii-ch-2-a-b-ga-61-137139-the-kairological-and-time-as-a-mode-of-movedness)
+- [Part III ch. 2 B, B a, GA 61 140–142: the indication that forbids](#part-iii-ch-2-b-b-a-ga-61-140142-the-indication-that-forbids)
+- [Part III ch. 2 B b, GA 61 144–148: the nothingness of factical life, and nullification](#part-iii-ch-2-b-b-ga-61-144148-the-nothingness-of-factical-life-and-nullification)
+- [Part III ch. 2 B d, GA 61 154–155: privation, and a sense of being that may be fractured](#part-iii-ch-2-b-d-ga-61-154155-privation-and-a-sense-of-being-that-may-be-fractured)
+- [Appendix I, GA 61 172–175: the weight on the "am"](#appendix-i-ga-61-172175-the-weight-on-the-am)
+- [Appendix II p. 1, GA 61 182: the motto, stopping at the beginning](#appendix-ii-p-1-ga-61-182-the-motto-stopping-at-the-beginning)
+- [Appendix II p. 16, GA 61 197: philosophy as a-theistic, "away" from God](#appendix-ii-p-16-ga-61-197-philosophy-as-a-theistic-away-from-god)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary.md) maps the argument of the whole Freiburg lecture course of winter 1921–22 at equal depth. Each reading here follows one understanding a passage carries: what Heidegger means by a term or a claim, how the wording builds it, what the passage does between its neighbours, and where the understanding leads in the rest of the course and in his other works.

@@ -27,6 +27,23 @@ title: "Heidegger, Einführung in die phänomenologische Forschung: close readin
 - [§14d, GA 17 97: the care for known knowledge as fear before Dasein](#14d-ga-17-97-the-care-for-known-knowledge-as-fear-before-dasein)
 - [§15b–c, GA 17 102–103: "to the matters themselves" as the summons of all-bindingness](#15bc-ga-17-102103-to-the-matters-themselves-as-the-summons-of-all-bindingness)
 - [§16a, GA 17 105–106: every care is seeing](#16a-ga-17-105106-every-care-is-seeing)
+- [§17, GA 17 110: existentials](#17-ga-17-110-existentials)
+- [§20, GA 17 118–119: building-itself-shut, and Destruktion as dismantling](#20-ga-17-118119-building-itself-shut-and-destruktion-as-dismantling)
+- [§21, GA 17 125–126: the way of distance, from the true to truth as value](#21-ga-17-125126-the-way-of-distance-from-the-true-to-truth-as-value)
+- [§22, GA 17 127: curiosity as providing-for-itself](#22-ga-17-127-curiosity-as-providing-for-itself)
+- [§23, GA 17 130–131: verum and falsum in one enactment](#23-ga-17-130131-verum-and-falsum-in-one-enactment)
+- [§24, GA 17 133–134: the ontological securing of the criterion](#24-ga-17-133134-the-ontological-securing-of-the-criterion)
+- [§30, GA 17 172–174: adaequatio, and the true in the intellect](#30-ga-17-172174-adaequatio-and-the-true-in-the-intellect)
+- [§37, GA 17 222: the detour through the certum](#37-ga-17-222-the-detour-through-the-certum)
+- [§37, GA 17 223–224: mis-grasping](#37-ga-17-223224-mis-grasping)
+- [§40, GA 17 232: the uncertain as false, the false as non-being](#40-ga-17-232-the-uncertain-as-false-the-false-as-non-being)
+- [§§42–44, GA 17 242 and 249: having-oneself-along](#4244-ga-17-242-and-249-having-oneself-along)
+- [§44, GA 17 250: object-aptness lost, and the perversion of what was seen](#44-ga-17-250-object-aptness-lost-and-the-perversion-of-what-was-seen)
+- [§44, GA 17 251: the cogito sum as formal indication](#44-ga-17-251-the-cogito-sum-as-formal-indication)
+- [§46, GA 17 256–257: being as possible domain-being for a science](#46-ga-17-256257-being-as-possible-domain-being-for-a-science)
+- [§48a, GA 17 271–272: intentionality disfigured into theoretical comporting](#48a-ga-17-271272-intentionality-disfigured-into-theoretical-comporting)
+- [§50b, GA 17 288: distortion](#50b-ga-17-288-distortion)
+- [§50c, GA 17 289–290: uncanniness, the threat that Dasein is](#50c-ga-17-289290-uncanniness-the-threat-that-dasein-is)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary.md) maps the argument of the whole course at equal depth. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.

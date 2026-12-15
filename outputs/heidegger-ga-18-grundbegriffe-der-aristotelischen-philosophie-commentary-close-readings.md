@@ -28,6 +28,20 @@ title: "Heidegger, Grundbegriffe der aristotelischen Philosophie: close readings
 - [§13, GA 18 107–108: the definition of the human as a reputable opinion](#13-ga-18-107108-the-definition-of-the-human-as-a-reputable-opinion)
 - [§13, GA 18 109: falling to language as the ground-danger of Greek Dasein](#13-ga-18-109-falling-to-language-as-the-ground-danger-of-greek-dasein)
 - [§14a, GA 18 115–119: rhetoric as a possibility of seeing what speaks for a matter](#14a-ga-18-115119-rhetoric-as-a-possibility-of-seeing-what-speaks-for-a-matter)
+- [§14c, GA 18 126–131: the time-character of what is spoken about, and the temporality of everydayness](#14c-ga-18-126131-the-time-character-of-what-is-spoken-about-and-the-temporality-of-everydayness)
+- [§15d, GA 18 151: doxa as the orientedness of average being-with-one-another](#15d-ga-18-151-doxa-as-the-orientedness-of-average-being-with-one-another)
+- [§15e, GA 18 160: aporia as not getting through on the way of speaking](#15e-ga-18-160-aporia-as-not-getting-through-on-the-way-of-speaking)
+- [§17b, GA 18 178: fear as the affect through which the pathē became a question of theology](#17b-ga-18-178-fear-as-the-affect-through-which-the-pathē-became-a-question-of-theology)
+- [§17c, GA 18 180: concern as care about oneself, hidden in the concept of hexis](#17c-ga-18-180-concern-as-care-about-oneself-hidden-in-the-concept-of-hexis)
+- [§18c, GA 18 197–198: pathos as a being-carried-off of Dasein](#18c-ga-18-197198-pathos-as-a-being-carried-off-of-dasein)
+- [§19d, GA 18 233–235: life as being-at (Dabeisein)](#19d-ga-18-233235-life-as-being-at-dabeisein)
+- [§20, GA 18 244–246: hēdonē as the presentness of being-in-the-world](#20-ga-18-244246-hēdonē-as-the-presentness-of-being-in-the-world)
+- [§21b, GA 18 252: nearness as a condition of fear, and death as what impends but is not near](#21b-ga-18-252-nearness-as-a-condition-of-fear-and-death-as-what-impends-but-is-not-near)
+- [§21c, GA 18 254: no parallelism of the fearful and being-afraid](#21c-ga-18-254-no-parallelism-of-the-fearful-and-being-afraid)
+- [§21g, GA 18 261: anxiety, the uncanny, and the genesis of speaking](#21g-ga-18-261-anxiety-the-uncanny-and-the-genesis-of-speaking)
+- [§21g, GA 18 262: fear as the condition of the possibility of courage](#21g-ga-18-262-fear-as-the-condition-of-the-possibility-of-courage)
+- [§21g, GA 18 262–263: the pathē as the ground from which speaking grows](#21g-ga-18-262263-the-pathē-as-the-ground-from-which-speaking-grows)
+- [§22a, GA 18 265–266: alētheuein as a hexis of being-able-to-be-there-unconcealed](#22a-ga-18-265266-alētheuein-as-a-hexis-of-being-able-to-be-there-unconcealed)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary.md) reconstructs the argument of the course's Einleitung and Erster Teil block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the course and in his other work.

@@ -28,6 +28,20 @@ title: "Heidegger, Hegels Begriff der Erfahrung: close readings of key passages"
 - [Abs. 12, GA 5 169–70: an ihm selbst, giving and not giving](#abs-12-ga-5-16970-an-ihm-selbst-giving-and-not-giving)
 - [Abs. 12, GA 5 172: the true "for it", truth "for us"](#abs-12-ga-5-172-the-true-for-it-truth-for-us)
 - [Abs. 13, GA 5 175: the levelling of the differences](#abs-13-ga-5-175-the-levelling-of-the-differences)
+- [Abs. 13, GA 5 175–76: the ambiguity of ὄν](#abs-13-ga-5-17576-the-ambiguity-of-ὄν)
+- [Abs. 13, GA 5 176–77: the dis-essence of metaphysics](#abs-13-ga-5-17677-the-dis-essence-of-metaphysics)
+- [Abs. 13, GA 5 178: the "behind" as a "before"](#abs-13-ga-5-178-the-behind-as-a-before)
+- [Abs. 14, GA 5 180: experience as the name of being](#abs-14-ga-5-180-experience-as-the-name-of-being)
+- [Abs. 14, GA 5 182–83: being as moving itself on its way](#abs-14-ga-5-18283-being-as-moving-itself-on-its-way)
+- [Abs. 14, GA 5 183–84: the dialectical as διαλέγεσθαι](#abs-14-ga-5-18384-the-dialectical-as-διαλέγεσθαι)
+- [Abs. 14, GA 5 185: experiencing as faring](#abs-14-ga-5-185-experiencing-as-faring)
+- [Abs. 15, GA 5 188–89: the "we" as those provided with being](#abs-15-ga-5-18889-the-we-as-those-provided-with-being)
+- [Abs. 15, GA 5 190–91: leaving-out as a doing, and experience as will](#abs-15-ga-5-19091-leaving-out-as-a-doing-and-experience-as-will)
+- [Abs. 15, GA 5 195: onto-theology and "theiology"](#abs-15-ga-5-195-onto-theology-and-theiology)
+- [Abs. 16, GA 5 197–98: the dialectical-speculative genitive](#abs-16-ga-5-19798-the-dialectical-speculative-genitive)
+- [Abs. 16, GA 5 202–03: "it is accomplished" and the theology of the absolute](#abs-16-ga-5-20203-it-is-accomplished-and-the-theology-of-the-absolute)
+- [Abs. 16, GA 5 204–05: "with us" become "not without us"](#abs-16-ga-5-20405-with-us-become-not-without-us)
+- [Abs. 16, GA 5 205–06: no introduction to being, and "abstract" being](#abs-16-ga-5-20506-no-introduction-to-being-and-abstract-being)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-5-hegels-begriff-der-erfahrung-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-5-hegels-begriff-der-erfahrung-commentary.md) maps the argument of the whole essay at equal depth. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds it, what work the passage does between its neighbours, and where the understanding leads in the rest of the essay and in his other works.

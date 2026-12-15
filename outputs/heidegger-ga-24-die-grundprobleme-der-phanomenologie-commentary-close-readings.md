@@ -31,6 +31,11 @@ title: "Heidegger, Die Grundprobleme der Phänomenologie: close readings of key 
 - [§9b, GA 24 77–79: Kant's ambiguity as an index](#9b-ga-24-7779-kants-ambiguity-as-an-index)
 - [§9b, GA 24 82: intentio and intentum in their dark unity](#9b-ga-24-82-intentio-and-intentum-in-their-dark-unity)
 - [§9b, GA 24 84–86: the relation that perceiving is](#9b-ga-24-8486-the-relation-that-perceiving-is)
+- [§9b, GA 24 89–90: transcendence consists in intentionality](#9b-ga-24-8990-transcendence-consists-in-intentionality)
+- [§9b, GA 24 91: intentionality as the ratio cognoscendi of transcendence](#9b-ga-24-91-intentionality-as-the-ratio-cognoscendi-of-transcendence)
+- [§9c, GA 24 96–97: perceivedness as no real predicate](#9c-ga-24-9697-perceivedness-as-no-real-predicate)
+- [§9c, GA 24 104–105: the logic of being and innateness as "the earlier"](#9c-ga-24-104105-the-logic-of-being-and-innateness-as-the-earlier)
+- [§9c, GA 24 106–107: the ontology of Dasein as the latent goal](#9c-ga-24-106107-the-ontology-of-dasein-as-the-latent-goal)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary.md) maps the Introduction and the first chapter of Part One (§§1–9) block by block, and it stops there; so do these readings. Each reading follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.

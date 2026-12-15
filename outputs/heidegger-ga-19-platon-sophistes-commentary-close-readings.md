@@ -26,6 +26,22 @@ title: "Heidegger, Platon: Sophistes: close readings of key passages"
 - [§12b, GA 19 84–85: Plato's failing as a sense of being taken for a being](#12b-ga-19-8485-platos-failing-as-a-sense-of-being-taken-for-a-being)
 - [§15a, GA 19 103: the Idea-friends concealed to themselves](#15a-ga-19-103-the-idea-friends-concealed-to-themselves)
 - [§16a, GA 19 123–24: the good as being-finished](#16a-ga-19-12324-the-good-as-being-finished)
+- [§16b, GA 19 126–27: ἀπορία as not getting through](#16b-ga-19-12627-ἀπορία-as-not-getting-through)
+- [§23c, GA 19 163–64: the Augen-blick and time as discrimen](#23c-ga-19-16364-the-augen-blick-and-time-as-discrimen)
+- [§24b, GA 19 171: properness measured by the always](#24b-ga-19-171-properness-measured-by-the-always)
+- [§25b, GA 19 175: Befindlichkeit in pure beholding](#25b-ga-19-175-befindlichkeit-in-pure-beholding)
+- [§26b, GA 19 182–83: λόγος as the condition of falsehood](#26b-ga-19-18283-λόγος-as-the-condition-of-falsehood)
+- [§26b, GA 19 186–88: being-true as a character of the encountered, and the open "where?"](#26b-ga-19-18688-being-true-as-a-character-of-the-encountered-and-the-open-where)
+- [§27, GA 19 192–93: the "revolution" of the sense of being](#27-ga-19-19293-the-revolution-of-the-sense-of-being)
+- [§28a, GA 19 196–97: λόγος as idle talk, dialectic as breaking through](#28a-ga-19-19697-λόγος-as-idle-talk-dialectic-as-breaking-through)
+- [§30b, GA 19 215–16: γνωριστική, πειραστική, φαινομένη](#30b-ga-19-21516-γνωριστική-πειραστική-φαινομένη)
+- [§31b, GA 19 219: the sophists hold no doctrine](#31b-ga-19-219-the-sophists-hold-no-doctrine)
+- [§31d, GA 19 220–21: from ἀληθεύειν to the sophist](#31d-ga-19-22021-from-ἀληθεύειν-to-the-sophist)
+- [§32a, GA 19 223–24: the lost question of the formal characters of being](#32a-ga-19-22324-the-lost-question-of-the-formal-characters-of-being)
+- [§32b, GA 19 225: metaphysics logical and logic metaphysical](#32b-ga-19-225-metaphysics-logical-and-logic-metaphysical)
+- [§33, GA 19 227–28: letting the text speak as an obligation to be further](#33-ga-19-22728-letting-the-text-speak-as-an-obligation-to-be-further)
+- [§34, GA 19 230–31: un-matter-directedness sharpened to matter-lessness](#34-ga-19-23031-un-matter-directedness-sharpened-to-matter-lessness)
+- [§35a, GA 19 232–33: shell and kernel as a picture of matter and form](#35a-ga-19-23233-shell-and-kernel-as-a-picture-of-matter-and-form)
 <!-- toc:end -->
 
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-19-platon-sophistes-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-19-platon-sophistes-commentary.md) reconstructs the course block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.
