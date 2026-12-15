@@ -15,7 +15,7 @@ Theme: the concept of nature in *Ideen II*. Thesis: nature is privative, an abst
 - Ricœur, "Analyses et problèmes dans *Ideen II*".
 - A clean English *Ideas II* (CW3).
 
-**Received at the gate and used.** Hua XXXII, Hua Mat IV, *Signes* (2026-12-09). Their file names are not normalized; see the sources corpus map.
+**Received at the gate and used.** Hua XXXII, Hua Mat IV, *Signes* (2026-12-09). Their files were renamed on 2026-12-15 to `husserl-hua-32-natur-und-geist.md`, `husserl-hua-mat-4-natur-und-geist.md` and `merleau-ponty-signes.md`.
 
 **Held but unread.**
 - Hua IX §§ 4–5 (1925), which is contemporary with the late changes.
