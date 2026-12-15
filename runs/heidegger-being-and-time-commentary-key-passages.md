@@ -2,7 +2,7 @@
 
 Commentary: commentaries/heidegger/heidegger-being-and-time-commentary.md
 Source: sources/heidegger/heidegger-being-and-time.md  (English: Cyril Welch, *Being and Time: An Annotated Translation*, Yale 2026, translated from the 1927 "special edition"; citation by § and SZ page from the translation's margin numbers, "SZ n", plus source line `:n`. Not on the sources repo's "Unsafe to quote" list and not in `conversion-history.md`; see the caveats below)
-Close readings: none yet.
+Close readings: outputs/heidegger-being-and-time-commentary-close-readings.md — rows 1–59 done, 0 blocked as of 2026-12-15
 
 Backfill: complete, Prefatory paragraphs through §83 (2026-12-01). All 59 rows approved by the user on 2026-12-01.
 
@@ -84,8 +84,8 @@ Backfill: complete, Prefatory paragraphs through §83 (2026-12-01). All 59 rows 
 | 55 | §74, SZ 383–384 (:5601) | §74.1 | "…discloses the reigning factical possibilities of authentic ex-sisting *from the inheritance* it *takes over* as thrown." | a, d | both: heritage, fate and destiny (*Erbe*, *Schicksal*, *Geschick*) and *überliefert sich* [hands itself down]. Welch renders *Schicksal* as "destiny" (:5601), the commentary's word for *Geschick*: check before quoting | done |
 | 56 | §77, SZ 397 (:5671) | §77.1 | "…illuminated more penetratingly by the ideas of Count Yorck von Wartenburg." | c | both: Dilthey's work and Yorck's letters, quoted at length, are taken up as the work's own forerunners on historicity. One block covers SZ 397–404 | done |
 | 57 | §82, SZ 428 (:6077) | §82.1–2 | "Thus it is that 'the unfolding of history falls into time.'" | c, d | both: Hegel quoted and turned: spirit does not fall into time but exists as a temporalizing of temporality (:6123); the reading turns on the quoted phrase | done |
-| 58 | §82, SZ 436 (:6123) | §82.2 | "…it rather *ex-sists as* a primordial *fructification* of temporality." | b | source: the counter-thesis to row 57, in the closing paragraph of §82; the commentary's block summarizes it without the wording | approved |
-| 59 | §83, SZ 437 (:6133) | §83.1–2 | "Does *time* itself reveal itself as the horizon of *being*?" | b | both: the work ends in questions; the commentary notes the unwritten Third Division and *Temporalität* [Temporality] against *Zeitlichkeit* [temporality] | approved |
+| 58 | §82, SZ 436 (:6123) | §82.2 | "…it rather *ex-sists as* a primordial *fructification* of temporality." | b | source: the counter-thesis to row 57, in the closing paragraph of §82; the commentary's block summarizes it without the wording | done |
+| 59 | §83, SZ 437 (:6133) | §83.1–2 | "Does *time* itself reveal itself as the horizon of *being*?" | b | both: the work ends in questions; the commentary notes the unwritten Third Division and *Temporalität* [Temporality] against *Zeitlichkeit* [temporality] | done |
 
 ## Nominations per division
 
@@ -150,7 +150,10 @@ None applied.
 
 - §77.1 (commentary line 1241): the block says the Dilthey–Yorck correspondence is where "the distinction between the 'ontic' and the 'historical' was worked out in a proto-existential way". In the source Yorck *demands* the distinction and faults Dilthey for stressing it "too little" (:5693, SZ 399); Heidegger then says it can be worked out "only if" fundamental ontology has first secured its guideline, and that Yorck's "ontic" reflects the dominance of ancient ontology (:5749, SZ 403–404). The block also leaves out the relocation of the "generic difference" into the idea of being (:5741–:5747).
 
+- §82.2 (commentary line 1265): the block says factical existence "falls *out of* primordial temporality into the 'world-time' from which the vulgar now-concept is abstracted". The source has existence "fall" as falling *out of* primordial, authentic temporality, with no destination named; world-time is what the temporalizing that "spirit" exists as *temporalizes* ("This it is that fructifies world-time", :6123, SZ 436), not where the fall lands. The block's "despite its profundity" and "for all its power" have no counterpart; the source's concession is that the construction "reveals a primordial kinship" of spirit and time (:6119, SZ 435).
+
 ### Open, not corrected
 
 - **Grain.** From §28 on, the blocks thin out. §29 (SZ 134–140) has 6 blocks, and §§35–37 have 2–3 each. In Division Two most sections are a single block: §§49, 51–53, 61–64, 66–67, 70–81. For example, §53 (SZ 260–267) is one block (line 1085) and §77 (SZ 397–404) is one block (line 1241). The early sections are one block per source paragraph, so the later ones fall well short of the commentary prompt's coverage rule. Rows 48, 56 and 58 rest on such blocks.
 - **Base text.** The commentary's two *Vorbemerkung* [preliminary remark] blocks (lines 127–129) and its German parentheses follow the German later-edition text, not this file. The commentary is presented as keyed to the English translation, but its vocabulary is not Welch's (see caveats). Which text the commentary was written from should be settled before any reading quotes this file against a block.
+- **German cross-check file (not a commentary correction).** Where Welch has a form of "fructify" (= *zeitigen*), the corpus's `heidegger-sein-und-zeit.md` twice reads a form of *zeigen* [show]: "der durch sie gezeigten Verdeckungen" (SZ 22, :777) and "die sich eigentlich zeigt als Vorlaufen" (SZ 337, :5462). At SZ 428 (:6893) it has Hegel's "das unsinnliche Sinnliche" where Welch has "what's entirely abstract, something sensuous" (:6077). The readings for rows 53, 54 and 57 flag these and rest nothing on them; the print should settle them.
