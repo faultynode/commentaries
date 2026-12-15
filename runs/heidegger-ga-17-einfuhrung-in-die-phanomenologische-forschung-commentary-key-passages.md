@@ -2,7 +2,7 @@
 
 Commentary: commentaries/heidegger/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary.md
 Source: sources/heidegger/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung.md  (German, Klostermann pagination "GA 17 n"; not on the "Unsafe to quote" list, but see the caveats below: foreign invented text in the front matter, and lost pages)
-Close readings: none yet.
+Close readings: outputs/heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary-close-readings.md — rows 1–36 done, 0 blocked, as of 2026-12-15
 
 Backfill: complete, Vorbemerkung through §50 (2026-12-01). All 36 rows approved by the user on 2026-12-01.
 
@@ -70,7 +70,7 @@ Backfill: complete, Vorbemerkung through §50 (2026-12-01). All 36 rows approved
 | 33 | §46, GA 17 256–257 (:3037–:3042) | §§46–47.1 | "…being equals possible domain-being for working-up by a science…" | b, c | both: the concept of being that Descartes leaves to Husserl, with the founding of ever-new disciplines "heightened today into the grotesque" (*ins Groteske gesteigert*) | done |
 | 34 | §48a, GA 17 271–272 (:3161–:3167) | §§48–49.1 | "…intentionality… always grasped as a *specific theoretical comporting*." | c | both: *verunstalten* [disfigure] and the first of three disfigurements; intentionality rendered *Meinen* [meaning, opining], "the willing, loving, hating meaning". It sets up §50's limiting of intentionality | done |
 | 35 | §50b, GA 17 288 (:3307–:3309) | §50.2–3 | "…a ground-phenomenon of Dasein that I designate as *distortion*." | a, b | both: *Verdrehung* [distortion], "long since determined as reflection", against "something relates itself to something"; Dasein as the being one *is*; anxiety "a phenomenon of Dasein itself", not a being-related-to (:3309) | done |
-| 36 | §50c, GA 17 289–290 (:3332, :3352–:3357) | §50.3 | "*That it is* is the threat of Dasein itself." | a, b, d | both: *Bedrohung* [threat] and *Unheimlichkeit* [uncanniness, literally not-being-at-home], read off the "whither" of flight, curiosity's wish to become *heimisch* [at home] in beings; the italic *Daß es ist* [that it is] and the *heimisch*/*unheimlich* pair carry the course's last step | approved |
+| 36 | §50c, GA 17 289–290 (:3332, :3352–:3357) | §50.3 | "*That it is* is the threat of Dasein itself." | a, b, d | both: *Bedrohung* [threat] and *Unheimlichkeit* [uncanniness, literally not-being-at-home], read off the "whither" of flight, curiosity's wish to become *heimisch* [at home] in beings; the italic *Daß es ist* [that it is] and the *heimisch*/*unheimlich* pair carry the course's last step | done |
 
 ## Nominations per division
 
