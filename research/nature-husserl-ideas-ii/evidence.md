@@ -128,7 +128,7 @@ Step 8 of `prompts/study-prompt.md`, 2026-12-09. Built by a scratch script from 
 | N123 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 6352 | Beilage XII, II § 12 | 367 | nämlich für die jeweiligen Naturforscher | CW3 | 3199 | 377 |
 | N124 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 6226–6227 | Beilage XII, II § 10 | 361 | Die Natur muß ein System eindeutiger Bestimmbarkeit alles Seienden sein | CW3 | 3147 | 371 |
 | N125 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 6221–6222 | Beilage XII, II § 10 | 361 | die Einheit der zeitlichen Daseinsordnung | CW3 | 3147 | 371 |
-| K14 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2812–2814 | Beilage XV, title | 220 | BEILAGE XV (zu § 14 u. § 16): Die Natur der normalen Wahrnehmung (der Wahrnehmungsbilder) | — | — | — |
+| K14 | `husserl/husserl-hua-32-natur-und-geist.md` | 2812–2814 | Beilage XV, title | 220 | BEILAGE XV (zu § 14 u. § 16): Die Natur der normalen Wahrnehmung (der Wahrnehmungsbilder) | — | — | — |
 | N126 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 7539 | apparatus to p. 297 | 414 | 297,25 -intersubjektive | — | — | — |
 | V4 | `husserl/husserl-hua-5-ideen-iii-die-phanomenologie-und-die-fundamente-der-wissenschaften.md` | 1639 | Hua V, Beilage I § 4 | 117 | die materielle Welt ist innerhalb der gesamten objektiven Welt, die wir Natur nennen, eine in sich geschlossene und eigene Welt | — | — | — |
 | E1 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 513 | editor's introduction | XVII | wie auch aus seinen Manuskripten zu den Kollegs von 1913 und 1915 aufnahm | — | — | — |
@@ -166,16 +166,16 @@ Step 8 of `prompts/study-prompt.md`, 2026-12-09. Built by a scratch script from 
 | N146 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3169 | § 44 | 163 | Es ist die raum-zeitlich-materielle Natur. | CW3 | 1611 | 171 |
 | N147 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3169 | § 44 | 163 | in solche, die nicht nur einem Subjekt urpräsent sein können | CW3 | 1611 | 171 |
 | N148 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 6201–6203 | Beilage XII, II § 10 | 361 | Dabei aber vollzieht der Psychologe als Naturforscher die Setzung der physischen Natur | CW3 | 3147 | 371 |
-| M7 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1350 | II. Teil | 150 | Die Welt hat ja ihren apriorischen Stufenbau | — | — | — |
-| M8 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1350 | II. Teil | 150 | Die unterste Stufe ist aber unter allen Umständen die der physischen Natur | — | — | — |
-| M9 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1276 | II. Teil | 140 | die Natur als die Welt bloßer Realitäten, als die bedeutungslos betrachtete Welt | — | — | — |
-| M10 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1282 | editor, note to p. 140 | 140 | Nicht gelesen versehen | — | — | — |
-| K16 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 3336 | Fink transcript | 266 | Natur als abstrakte Fundamentalschicht der konkreten Welt | — | — | — |
-| K17 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 3336 | Fink transcript | 266 | wie sie eine abstrakte Einstellung auf die Fundamentalschicht der realen Gegenständlichkeit zunächst gibt | — | — | — |
-| K18 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1344 | § 14 | 76 | Vielleicht nun, dass es eine Verfälschung des Sinnes von Wahrheit und Wissenschaft besagt | — | — | — |
-| K19 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1348 | § 14 | 77 | Was wir hier uns offen lassen wollen, ist weiteres. | — | — | — |
-| P14 | `merleau-ponty/Signes.md` | 7574–7575 | Le philosophe et son ombre | — | il y a plus de choses dans le monde et en nous que ce qui est sensible au sens restreint du mot | — | — | — |
-| P15 | `merleau-ponty/Signes.md` | 7587–7588 | Le philosophe et son ombre | — | tout ce qui s'y dessine, même en creux | — | — | — |
+| M7 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1350 | II. Teil | 150 | Die Welt hat ja ihren apriorischen Stufenbau | — | — | — |
+| M8 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1350 | II. Teil | 150 | Die unterste Stufe ist aber unter allen Umständen die der physischen Natur | — | — | — |
+| M9 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1276 | II. Teil | 140 | die Natur als die Welt bloßer Realitäten, als die bedeutungslos betrachtete Welt | — | — | — |
+| M10 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1282 | editor, note to p. 140 | 140 | Nicht gelesen versehen | — | — | — |
+| K16 | `husserl/husserl-hua-32-natur-und-geist.md` | 3336 | Fink transcript | 266 | Natur als abstrakte Fundamentalschicht der konkreten Welt | — | — | — |
+| K17 | `husserl/husserl-hua-32-natur-und-geist.md` | 3336 | Fink transcript | 266 | wie sie eine abstrakte Einstellung auf die Fundamentalschicht der realen Gegenständlichkeit zunächst gibt | — | — | — |
+| K18 | `husserl/husserl-hua-32-natur-und-geist.md` | 1344 | § 14 | 76 | Vielleicht nun, dass es eine Verfälschung des Sinnes von Wahrheit und Wissenschaft besagt | — | — | — |
+| K19 | `husserl/husserl-hua-32-natur-und-geist.md` | 1348 | § 14 | 77 | Was wir hier uns offen lassen wollen, ist weiteres. | — | — | — |
+| P14 | `merleau-ponty/merleau-ponty-signes.md` | 7574–7575 | Le philosophe et son ombre | — | il y a plus de choses dans le monde et en nous que ce qui est sensible au sens restreint du mot | — | — | — |
+| P15 | `merleau-ponty/merleau-ponty-signes.md` | 7587–7588 | Le philosophe et son ombre | — | tout ce qui s'y dessine, même en creux | — | — | — |
 | V1 | `husserl/husserl-hua-5-ideen-iii-die-phanomenologie-und-die-fundamente-der-wissenschaften.md` | 1639 | Hua V, Beilage I § 4 | 117 | stellen wir uns auf den Boden der Natur | — | — | — |
 | V2 | `husserl/husserl-hua-5-ideen-iii-die-phanomenologie-und-die-fundamente-der-wissenschaften.md` | 1639 | Hua V, Beilage I § 4 | 117 | Die seelische Realität ist in der leiblichen Materie fundiert, nicht ist aber umgekehrt diese in der Seele fundiert. | — | — | — |
 | V3 | `husserl/husserl-hua-5-ideen-iii-die-phanomenologie-und-die-fundamente-der-wissenschaften.md` | 1639 | Hua V, Beilage I § 4 | 117 | an die Existenz einer Natur im ersten Sinn, dem der materiellen Natur, gebunden | — | — | — |
@@ -183,42 +183,42 @@ Step 8 of `prompts/study-prompt.md`, 2026-12-09. Built by a scratch script from 
 | G1 | `heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs.md` | 2735 | GA 20 § 13 | 172 | Die Fundamentalschicht bleibt das Naturwirkliche, daraufgebaut ist das Seelische und auf dieses das Geistige. | — | — | — |
 | D1 | `moran/moran-cohen-the-husserl-dictionary.md` | 1492 | Dictionary, "Nature" | — | the objective correlate of a very specific theoretical attitude, which Husserl calls the naturalistic attitude | — | — | — |
 | D2 | `moran/moran-cohen-the-husserl-dictionary.md` | 1492 | Dictionary, "Nature" | — | an artificial product of method | — | — | — |
-| K15 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 3064 | editor, note to Beilage XV | 220 | [^87]: Wohl Frühling 1927. | — | — | — |
+| K15 | `husserl/husserl-hua-32-natur-und-geist.md` | 3064 | editor, note to Beilage XV | 220 | [^87]: Wohl Frühling 1927. | — | — | — |
 | G2 | `heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs.md` | 2735 | GA 20 § 13 | 172 | Zwar wird die echte Natürlichkeit der personalistischen Einstellung thematisch betont, die ausführende Betrachtung gibt aber doch der Untersuchung der Natur den Vorrang. | — | — | — |
-| M1 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 255 | Einleitung | 9 | dieser Naturbegriff keineswegs eine selbstverständliche Vorgegebenheit war | — | — | — |
-| M2 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1085 | II. Teil | 118 | die Welt als Welt des vortheoretischen Bewusstseins zu betrachten | — | — | — |
-| M3 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1094 | II. Teil | 119 | für die wir die noch völlig unklaren Titel "Natur" und "Geist" haben | — | — | — |
-| M4 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1288 | II. Teil | 141 | Die ideell unterste Stufe ist dabei bloße Natur, die eine beständig durchgehende Struktur auch in der geistig gestalteten Welt ist. | — | — | — |
-| M5 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1290 | II. Teil | 141 | Einerseits ist es Subjekt möglicher passiv sinnlicher Apperzeptionen, d.h. solcher, die ohne Mitbeteiligung geistiger Leistung ihren Sinnesgehalt gewinnen. Anders ausgedrückt, es ist Subjekt einer bloßen Natur. | — | — | — |
-| M6 | `husserl/Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md` | 1296 | II. Teil | 142 | bedeutungsfreien oder unter Absehung von aller Bedeutung betrachteten | — | — | — |
-| K1 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 738 | § 1 | 3 | Natur bezeichnet das allgemeine Thema der Naturwissenschaften, Geist das Thema der Geisteswissenschaften? | — | — | — |
-| K2 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1344 | § 14 | 76 | wobei ohne weiteres Welt und Realitätenwelt identifiziert werden | — | — | — |
-| K3 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1304 | § 14, n. | 72 | Was der Naturforscher Phänomen nennt, ist schon wahres Ding des gewöhnlichen Lebens. | — | — | — |
-| K4 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1348 | § 14 | 77 | die also verkehrterweise als Prototyp aller echten Wissenschaft gilt | — | — | — |
-| K5 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1334 | § 14 | 75 | Das sozusagen erste anschauliche Ding ist das normale der normalen Gemeinschaft. | — | — | — |
-| K6 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2823 | Beilage XV | 220 | Die Natur als Einheit einstimmiger Erfahrung, und zwar meiner Erfahrung im Rahmen meines "normalen" Wahrnehmens. | — | — | — |
-| K7 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2844 | Beilage XV | 223 | Eine Transzendenz, der kein unverständlicher metaphysischer Sinn unterlegt werden darf. | — | — | — |
-| K8 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2846 | Beilage XV | 223 | Das Satzsystem der Theorie ist der identische Sinn dieser sinnlichen Welt | — | — | — |
-| K9 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2472 | Beilage V | 193 | Die anschauliche Welt als subjektiv-relative Umwelt, meine und unsere. | — | — | — |
-| K10 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2477 | Beilage V | 193 | Idee einer objektiven Natur und schließlich einer objektiven Welt als Welt an sich seiender Realitäten | — | — | — |
-| K11 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2483 | Beilage V | 194 | mit all dem bloß Subjektiven, das die objektive Wissenschaft ausschaltet | — | — | — |
-| K12 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2483 | Beilage V | 194 | eine Art Subjektivität-Relativität mit sich führen | — | — | — |
-| K13 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 2499 | Beilage VI | 195 | Die empirischen Wissenschaften von der Natur in der Erfahrung selbst ergeben Wahrheiten, die bloß relativ sind | — | — | — |
-| K20 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 900 | § 3 | 25 | in den Wissenschaften von der Allnatur oder der realen Welt | — | — | — |
-| K21 | `husserl/Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md` | 1131 | § 9 | 52 | So kommen wir schließlich auf die universale Natur als eine Alleinheit physischer Realität | — | — | — |
-| P1 | `merleau-ponty/Signes.md` | 7232 | Le philosophe et son ombre | — | Nous ne vivons pas naturellement dans l'univers des blosze Sachen. | — | — | — |
-| P2 | `merleau-ponty/Signes.md` | 7336–7338 | Le philosophe et son ombre | — | Il y a incontestablement quelque chose entre la Nature transcendante, l'en soi du naturalisme, et l'immanence de l'esprit | — | — | — |
-| P3 | `merleau-ponty/Signes.md` | 7190–7192 | Le philosophe et son ombre | — | Mais peut-être n'est-ce pas selon la bifurcation de la Nature et de l'esprit que nous avons à penser le monde et nous-mêmes. | — | — | — |
-| P4 | `merleau-ponty/Signes.md` | 7301–7302 | Le philosophe et son ombre | — | Son opération propre est de dévoiler la couche préthéorétique où les deux idéalisations trouvent leur droit relatif et sont dépassées. | — | — | — |
-| P5 | `merleau-ponty/Signes.md` | 7585–7586 | Le philosophe et son ombre | — | Husserl retrouve le sensible comme forme universelle de l'être brut. | — | — | — |
-| P6 | `merleau-ponty/Signes.md` | 7770 | Le philosophe et son ombre | — | Cercle encore entre la Nature et les personnes | — | — | — |
-| P7 | `merleau-ponty/Signes.md` | 7296–7298 | Le philosophe et son ombre | — | Nous ne citons ces lignes que pour faire contrepoids à celles qui affirmaient la relativité de la Nature et l'irrelativité de l'esprit | — | — | — |
-| P8 | `merleau-ponty/Signes.md` | 7557–7558 | Le philosophe et son ombre | — | c'est « idéalement » (idealiter) que ce qui est donné à un sujet l'est par principe à tout autre | — | — | — |
-| P9 | `merleau-ponty/Signes.md` | 7312–7313 | Le philosophe et son ombre | — | signalent un impensé à penser | — | — | — |
-| P13 | `merleau-ponty/Signes.md` | 8032 | Le philosophe et son ombre, n. 36 | — | 36 *Ibid.,* p. 27. | — | — | — |
-| P16 | `merleau-ponty/Signes.md` | 7589–7590 | Le philosophe et son ombre | — | même à titre d'écart et comme une certaine absence | — | — | — |
-| P17 | `merleau-ponty/Signes.md` | 7559 | Le philosophe et son ombre | — | la « présence originaire » du sensible | — | — | — |
+| M1 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 255 | Einleitung | 9 | dieser Naturbegriff keineswegs eine selbstverständliche Vorgegebenheit war | — | — | — |
+| M2 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1085 | II. Teil | 118 | die Welt als Welt des vortheoretischen Bewusstseins zu betrachten | — | — | — |
+| M3 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1094 | II. Teil | 119 | für die wir die noch völlig unklaren Titel "Natur" und "Geist" haben | — | — | — |
+| M4 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1288 | II. Teil | 141 | Die ideell unterste Stufe ist dabei bloße Natur, die eine beständig durchgehende Struktur auch in der geistig gestalteten Welt ist. | — | — | — |
+| M5 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1290 | II. Teil | 141 | Einerseits ist es Subjekt möglicher passiv sinnlicher Apperzeptionen, d.h. solcher, die ohne Mitbeteiligung geistiger Leistung ihren Sinnesgehalt gewinnen. Anders ausgedrückt, es ist Subjekt einer bloßen Natur. | — | — | — |
+| M6 | `husserl/husserl-hua-mat-4-natur-und-geist.md` | 1296 | II. Teil | 142 | bedeutungsfreien oder unter Absehung von aller Bedeutung betrachteten | — | — | — |
+| K1 | `husserl/husserl-hua-32-natur-und-geist.md` | 738 | § 1 | 3 | Natur bezeichnet das allgemeine Thema der Naturwissenschaften, Geist das Thema der Geisteswissenschaften? | — | — | — |
+| K2 | `husserl/husserl-hua-32-natur-und-geist.md` | 1344 | § 14 | 76 | wobei ohne weiteres Welt und Realitätenwelt identifiziert werden | — | — | — |
+| K3 | `husserl/husserl-hua-32-natur-und-geist.md` | 1304 | § 14, n. | 72 | Was der Naturforscher Phänomen nennt, ist schon wahres Ding des gewöhnlichen Lebens. | — | — | — |
+| K4 | `husserl/husserl-hua-32-natur-und-geist.md` | 1348 | § 14 | 77 | die also verkehrterweise als Prototyp aller echten Wissenschaft gilt | — | — | — |
+| K5 | `husserl/husserl-hua-32-natur-und-geist.md` | 1334 | § 14 | 75 | Das sozusagen erste anschauliche Ding ist das normale der normalen Gemeinschaft. | — | — | — |
+| K6 | `husserl/husserl-hua-32-natur-und-geist.md` | 2823 | Beilage XV | 220 | Die Natur als Einheit einstimmiger Erfahrung, und zwar meiner Erfahrung im Rahmen meines "normalen" Wahrnehmens. | — | — | — |
+| K7 | `husserl/husserl-hua-32-natur-und-geist.md` | 2844 | Beilage XV | 223 | Eine Transzendenz, der kein unverständlicher metaphysischer Sinn unterlegt werden darf. | — | — | — |
+| K8 | `husserl/husserl-hua-32-natur-und-geist.md` | 2846 | Beilage XV | 223 | Das Satzsystem der Theorie ist der identische Sinn dieser sinnlichen Welt | — | — | — |
+| K9 | `husserl/husserl-hua-32-natur-und-geist.md` | 2472 | Beilage V | 193 | Die anschauliche Welt als subjektiv-relative Umwelt, meine und unsere. | — | — | — |
+| K10 | `husserl/husserl-hua-32-natur-und-geist.md` | 2477 | Beilage V | 193 | Idee einer objektiven Natur und schließlich einer objektiven Welt als Welt an sich seiender Realitäten | — | — | — |
+| K11 | `husserl/husserl-hua-32-natur-und-geist.md` | 2483 | Beilage V | 194 | mit all dem bloß Subjektiven, das die objektive Wissenschaft ausschaltet | — | — | — |
+| K12 | `husserl/husserl-hua-32-natur-und-geist.md` | 2483 | Beilage V | 194 | eine Art Subjektivität-Relativität mit sich führen | — | — | — |
+| K13 | `husserl/husserl-hua-32-natur-und-geist.md` | 2499 | Beilage VI | 195 | Die empirischen Wissenschaften von der Natur in der Erfahrung selbst ergeben Wahrheiten, die bloß relativ sind | — | — | — |
+| K20 | `husserl/husserl-hua-32-natur-und-geist.md` | 900 | § 3 | 25 | in den Wissenschaften von der Allnatur oder der realen Welt | — | — | — |
+| K21 | `husserl/husserl-hua-32-natur-und-geist.md` | 1131 | § 9 | 52 | So kommen wir schließlich auf die universale Natur als eine Alleinheit physischer Realität | — | — | — |
+| P1 | `merleau-ponty/merleau-ponty-signes.md` | 7232 | Le philosophe et son ombre | — | Nous ne vivons pas naturellement dans l'univers des blosze Sachen. | — | — | — |
+| P2 | `merleau-ponty/merleau-ponty-signes.md` | 7336–7338 | Le philosophe et son ombre | — | Il y a incontestablement quelque chose entre la Nature transcendante, l'en soi du naturalisme, et l'immanence de l'esprit | — | — | — |
+| P3 | `merleau-ponty/merleau-ponty-signes.md` | 7190–7192 | Le philosophe et son ombre | — | Mais peut-être n'est-ce pas selon la bifurcation de la Nature et de l'esprit que nous avons à penser le monde et nous-mêmes. | — | — | — |
+| P4 | `merleau-ponty/merleau-ponty-signes.md` | 7301–7302 | Le philosophe et son ombre | — | Son opération propre est de dévoiler la couche préthéorétique où les deux idéalisations trouvent leur droit relatif et sont dépassées. | — | — | — |
+| P5 | `merleau-ponty/merleau-ponty-signes.md` | 7585–7586 | Le philosophe et son ombre | — | Husserl retrouve le sensible comme forme universelle de l'être brut. | — | — | — |
+| P6 | `merleau-ponty/merleau-ponty-signes.md` | 7770 | Le philosophe et son ombre | — | Cercle encore entre la Nature et les personnes | — | — | — |
+| P7 | `merleau-ponty/merleau-ponty-signes.md` | 7296–7298 | Le philosophe et son ombre | — | Nous ne citons ces lignes que pour faire contrepoids à celles qui affirmaient la relativité de la Nature et l'irrelativité de l'esprit | — | — | — |
+| P8 | `merleau-ponty/merleau-ponty-signes.md` | 7557–7558 | Le philosophe et son ombre | — | c'est « idéalement » (idealiter) que ce qui est donné à un sujet l'est par principe à tout autre | — | — | — |
+| P9 | `merleau-ponty/merleau-ponty-signes.md` | 7312–7313 | Le philosophe et son ombre | — | signalent un impensé à penser | — | — | — |
+| P13 | `merleau-ponty/merleau-ponty-signes.md` | 8032 | Le philosophe et son ombre, n. 36 | — | 36 *Ibid.,* p. 27. | — | — | — |
+| P16 | `merleau-ponty/merleau-ponty-signes.md` | 7589–7590 | Le philosophe et son ombre | — | même à titre d'écart et comme une certaine absence | — | — | — |
+| P17 | `merleau-ponty/merleau-ponty-signes.md` | 7559 | Le philosophe et son ombre | — | la « présence originaire » du sensible | — | — | — |
 | N149 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3541 | § 53 | 208 | Dann kommen die Animalien an die Reihe | CW3 | 1945 | 219 |
-| P10 | `merleau-ponty/Signes.md` | 7772 | Le philosophe et son ombre | — | est pour commencer le tout du monde | — | — | — |
-| P11 | `merleau-ponty/Signes.md` | 7544–7546 | Le philosophe et son ombre | — | le sensible, qui s'annonce à moi dans ma vie la plus strictement privée, interpelle en elle toute autre corporéité | — | — | — |
-| P12 | `merleau-ponty/Signes.md` | 7583–7584 | Le philosophe et son ombre | — | nous usons là d'une notion mutilée du sensible et de la Nature | — | — | — |
+| P10 | `merleau-ponty/merleau-ponty-signes.md` | 7772 | Le philosophe et son ombre | — | est pour commencer le tout du monde | — | — | — |
+| P11 | `merleau-ponty/merleau-ponty-signes.md` | 7544–7546 | Le philosophe et son ombre | — | le sensible, qui s'annonce à moi dans ma vie la plus strictement privée, interpelle en elle toute autre corporéité | — | — | — |
+| P12 | `merleau-ponty/merleau-ponty-signes.md` | 7583–7584 | Le philosophe et son ombre | — | nous usons là d'une notion mutilée du sensible et de la Nature | — | — | — |

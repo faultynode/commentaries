@@ -298,13 +298,13 @@ Files are in the `sources` repository under `sources/husserl/`, `sources/merleau
 - Part 5: § 64 `:4710`–`:4712` (297 / 311); apparatus to p. 297 `:7539` (414); the unused manuscript for § 64 `:7560`–`:7570` (414–15, textual notes).
 - Editor's introduction `:513`–`:526` (XVII–XVIII); textual notes on Stein's second elaboration `:7370` (400).
 
-**Husserl, *Natur und Geist*, SS 1919 (Hua Mat IV, ed. M. Weiler, 2002)**, `Hua-Mat 4 - Natur und Geist Vorlesungen 1919.md`: Einleitung `:255` (9); Part II `:1085`–`:1094` (118–19), `:1276`–`:1296` (140–42), `:1350` (150). No English exists.
+**Husserl, *Natur und Geist*, SS 1919 (Hua Mat IV, ed. M. Weiler, 2002)**, `husserl-hua-mat-4-natur-und-geist.md`: Einleitung `:255` (9); Part II `:1085`–`:1094` (118–19), `:1276`–`:1296` (140–42), `:1350` (150). No English exists.
 
-**Husserl, *Natur und Geist*, SS 1927 (Hua XXXII, ed. M. Weiler, 2001)**, `Hua 32 - Natur und Geist Vorlesungen Sommersemester 1927.md`: § 1 `:738` (3); § 3 `:900` (25); § 9 `:1131` (52); § 14 `:1304`–`:1348` (72–77); Beilage V `:2472`–`:2483` (193–94); Beilage VI `:2499` (195); Beilage XV `:2812`–`:2846` (220–23), the editor's dating `:3064` (220); Fink's transcript `:3336` (266). No English exists.
+**Husserl, *Natur und Geist*, SS 1927 (Hua XXXII, ed. M. Weiler, 2001)**, `husserl-hua-32-natur-und-geist.md`: § 1 `:738` (3); § 3 `:900` (25); § 9 `:1131` (52); § 14 `:1304`–`:1348` (72–77); Beilage V `:2472`–`:2483` (193–94); Beilage VI `:2499` (195); Beilage XV `:2812`–`:2846` (220–23), the editor's dating `:3064` (220); Fink's transcript `:3336` (266). No English exists.
 
 **Husserl, *Ideen III* (Hua V)**, Beilage I § 4 `:1639` (117). **Husserl, *Ideen I* (Hua III/1)**, `…-recheck.md`, § 152 `:7110` (355), checked against CW2 (Kersten) `:4351` (365).
 
-**Merleau-Ponty, "Le philosophe et son ombre"**, in *Signes* (1960), `merleau-ponty/Signes.md` `:7190`–`:7772`, notes `:8031`–`:8034`; cited by line (no page markers).
+**Merleau-Ponty, "Le philosophe et son ombre"**, in *Signes* (1960), `merleau-ponty/merleau-ponty-signes.md` `:7190`–`:7772`, notes `:8031`–`:8034`; cited by line (no page markers).
 
 **Heidegger, GA 20 § 13** `:2735` (172). **Bernet, "The Body as a 'Legitimate Naturalization of Consciousness'"** (2013), abstract `:35`–`:36` and § 1 `:165`–`:166` (45). **Moran and Cohen, *The Husserl Dictionary*, "Nature"** `:1492`.
 
