@@ -5,6 +5,49 @@ title: 'An Axiom or a Task? The Argument of Husserl''s Cartesian Meditations in 
 
 # An Axiom or a Task?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Husserl's Cartesian Meditations in Its Key Passages](#the-argument-of-husserls-cartesian-meditations-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The Cartesian form: a beginning without a prejudged science (§§1–3)](#2-the-cartesian-form-a-beginning-without-a-prejudged-science-13)
+  - [2.1 §§1–2, Hua I 44–46: the prototype and the tendency](#21-12-hua-i-4446-the-prototype-and-the-tendency)
+  - [2.2 §3, Hua I 48–49: the fateful prejudice](#22-3-hua-i-4849-the-fateful-prejudice)
+- [3. The way to the transcendental ego (First Meditation, §§6–11)](#3-the-way-to-the-transcendental-ego-first-meditation-611)
+  - [3.1 §6, Hua I 55–56: apodicticity is not adequacy](#31-6-hua-i-5556-apodicticity-is-not-adequacy)
+  - [3.2 §7, Hua I 57–58: the world becomes a validity-phenomenon](#32-7-hua-i-5758-the-world-becomes-a-validity-phenomenon)
+  - [3.3 §8, Hua I 60–61: the epochē and the reduction](#33-8-hua-i-6061-the-epochē-and-the-reduction)
+  - [3.4 §9, Hua I 63: the apodictic core and its horizon](#34-9-hua-i-63-the-apodictic-core-and-its-horizon)
+  - [3.5 §10, Hua I 63–64: the ego as a little tail-end of the world](#35-10-hua-i-6364-the-ego-as-a-little-tail-end-of-the-world)
+  - [3.6 §11, Hua I 65: the transcendental and the transcendent](#36-11-hua-i-65-the-transcendental-and-the-transcendent)
+- [4. The field of transcendental experience (Second Meditation, §§12–22)](#4-the-field-of-transcendental-experience-second-meditation-1222)
+  - [4.1 §§12–13, Hua I 66–69: from premise to field; solipsism as a substage](#41-1213-hua-i-6669-from-premise-to-field-solipsism-as-a-substage)
+  - [4.2 §14, Hua I 71–72: the third member of the ego cogito](#42-14-hua-i-7172-the-third-member-of-the-ego-cogito)
+  - [4.3 §15, Hua I 73: the disinterested spectator](#43-15-hua-i-73-the-disinterested-spectator)
+  - [4.4 §§19–20, Hua I 82–85: intentional analysis as disclosure](#44-1920-hua-i-8285-intentional-analysis-as-disclosure)
+  - [4.5 §22, Hua I 90–91: the system of objects as a regulative idea](#45-22-hua-i-9091-the-system-of-objects-as-a-regulative-idea)
+- [5. Being, truth and the world as idea (Third Meditation, §§23–29)](#5-being-truth-and-the-world-as-idea-third-meditation-2329)
+  - [5.1 §23, Hua I 91–92: being and non-being as characters of sense](#51-23-hua-i-9192-being-and-non-being-as-characters-of-sense)
+  - [5.2 §27, Hua I 95–96: the "in itself" as the ego's "I can always again"](#52-27-hua-i-9596-the-in-itself-as-the-egos-i-can-always-again)
+  - [5.3 §28, Hua I 96–97: the world as correlate-idea of a perfect evidence](#53-28-hua-i-9697-the-world-as-correlate-idea-of-a-perfect-evidence)
+- [6. The ego's self-constitution and transcendental idealism (Fourth Meditation, §§30–41)](#6-the-egos-self-constitution-and-transcendental-idealism-fourth-meditation-3041)
+  - [6.1 §§32–33, Hua I 100–102: habituality and the monad](#61-3233-hua-i-100102-habituality-and-the-monad)
+  - [6.2 §34, Hua I 105: transcendental analysis becomes eidetic](#62-34-hua-i-105-transcendental-analysis-becomes-eidetic)
+  - [6.3 §§37–39, Hua I 109–114: motivation, genesis and association](#63-3739-hua-i-109114-motivation-genesis-and-association)
+  - [6.4 §41, Hua I 116–119: the countersense of transcendence and transcendental idealism](#64-41-hua-i-116119-the-countersense-of-transcendence-and-transcendental-idealism)
+- [7. The other and the community of monads (Fifth Meditation, §§42–62)](#7-the-other-and-the-community-of-monads-fifth-meditation-4262)
+  - [7.1 §42, Hua I 121–122: the objection of the solus ipse](#71-42-hua-i-121122-the-objection-of-the-solus-ipse)
+  - [7.2 §44, Hua I 127–128: the sphere of ownness and my living body](#72-44-hua-i-127128-the-sphere-of-ownness-and-my-living-body)
+  - [7.3 §50, Hua I 139–141: appresentation, an apperception not an inference](#73-50-hua-i-139141-appresentation-an-apperception-not-an-inference)
+  - [7.4 §54, Hua I 147–148: an ego in the mode There](#74-54-hua-i-147148-an-ego-in-the-mode-there)
+  - [7.5 §60, Hua I 166–167: one community of monads, one world](#75-60-hua-i-166167-one-community-of-monads-one-world)
+  - [7.6 §62, Hua I 175–177: in me, and not mine](#76-62-hua-i-175177-in-me-and-not-mine)
+- [8. The deferred critique and the close (§§63–64)](#8-the-deferred-critique-and-the-close-6364)
+  - [8.1 §63, Hua I 177–178: the task of a critique of transcendental experience](#81-63-hua-i-177178-the-task-of-a-critique-of-transcendental-experience)
+  - [8.2 §64, Hua I 178–183: self-reflection, not an axiom](#82-64-hua-i-178183-self-reflection-not-an-axiom)
+- [Research register](#research-register)
+<!-- toc:end -->
+
 ## The Argument of Husserl's *Cartesian Meditations* in Its Key Passages
 
 The *Cartesian Meditations* end by saying that they have "essentially fulfilled" their purpose, which was to show "the concrete possibility of the Cartesian idea of a philosophy as universal science out of absolute grounding".[^1] One section earlier, the same text admits that it has "lost sight of" the demand with which it began, the demand for an apodictic cognition, "the only one to be carried through in a genuinely scientific way", and that it has preferred to sketch the problems of a phenomenology still affected by an "apodictic naivety" rather than undertake its "self-critique".[^2] The two statements do not contradict each other, but they do not sit easily together either. The book began by asking for a first evidence that could not be doubted, and it ends by calling itself complete while that evidence has not been examined. This is the standing question of the *Meditations*, and it is the work's own: in what sense has a philosophy been grounded if its ground has not yet been criticised?

@@ -5,6 +5,52 @@ title: 'Does Time Reveal Itself as the Horizon of Being? The Argument of Heidegg
 
 # Does Time Reveal Itself as the Horizon of Being?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Heidegger's Being and Time in Its Key Passages](#the-argument-of-heideggers-being-and-time-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The question of being and the being that asks it (§§1–4)](#2-the-question-of-being-and-the-being-that-asks-it-14)
+  - [2.1 §1, SZ 4: the self-evident as an enigma](#21-1-sz-4-the-self-evident-as-an-enigma)
+  - [2.2 §2, SZ 5–8: being is not a being, and the questioner is interrogated](#22-2-sz-58-being-is-not-a-being-and-the-questioner-is-interrogated)
+  - [2.3 §4, SZ 12–13: existence and the priority of Dasein](#23-4-sz-1213-existence-and-the-priority-of-dasein)
+- [3. The plan and the method of the inquiry (§§5–7)](#3-the-plan-and-the-method-of-the-inquiry-57)
+  - [3.1 §5, SZ 17–19: temporality, and the Temporality of being](#31-5-sz-1719-temporality-and-the-temporality-of-being)
+  - [3.2 §6, SZ 22–26: the destruction, and being as presence](#32-6-sz-2226-the-destruction-and-being-as-presence)
+  - [3.3 §7, SZ 27–38: phenomenology as the method of ontology](#33-7-sz-2738-phenomenology-as-the-method-of-ontology)
+- [4. Existence and world (Division One, §§9–24)](#4-existence-and-world-division-one-924)
+  - [4.1 §9, SZ 41–44: the essence of Dasein lies in its existence](#41-9-sz-4144-the-essence-of-dasein-lies-in-its-existence)
+  - [4.2 §§12–13, SZ 53–62: being-in-the-world, and knowing as a founded mode](#42-1213-sz-5362-being-in-the-world-and-knowing-as-a-founded-mode)
+  - [4.3 §§15–16, SZ 66–75: readiness-to-hand, and the world announcing itself](#43-1516-sz-6675-readiness-to-hand-and-the-world-announcing-itself)
+  - [4.4 §18, SZ 84–88: involvement, significance and worldhood](#44-18-sz-8488-involvement-significance-and-worldhood)
+- [5. The who and the there (Division One, §§25–38)](#5-the-who-and-the-there-division-one-2538)
+  - [5.1 §27, SZ 126–30: the anyone](#51-27-sz-12630-the-anyone)
+  - [5.2 §§28–29, SZ 132–36: the there, and thrownness](#52-2829-sz-13236-the-there-and-thrownness)
+  - [5.3 §§31–32, SZ 142–53: projection, meaning and the circle](#53-3132-sz-14253-projection-meaning-and-the-circle)
+  - [5.4 §33, SZ 154–60: assertion as a derivative mode of interpretation](#54-33-sz-15460-assertion-as-a-derivative-mode-of-interpretation)
+- [6. Care, reality and truth (Division One, §§39–44)](#6-care-reality-and-truth-division-one-3944)
+  - [6.1 §40, SZ 184–89: anxiety and the world as such](#61-40-sz-18489-anxiety-and-the-world-as-such)
+  - [6.2 §41, SZ 191–96: the being of Dasein as care](#62-41-sz-19196-the-being-of-dasein-as-care)
+  - [6.3 §43, SZ 202–12: reality and care](#63-43-sz-20212-reality-and-care)
+  - [6.4 §44, SZ 212–30: truth as uncovering, and the being of truth](#64-44-sz-21230-truth-as-uncovering-and-the-being-of-truth)
+- [7. Wholeness and its attestation (Division Two, §§45–60)](#7-wholeness-and-its-attestation-division-two-4560)
+  - [7.1 §45, SZ 231–35: the preparatory analytic was neither original nor whole](#71-45-sz-23135-the-preparatory-analytic-was-neither-original-nor-whole)
+  - [7.2 §§47–52, SZ 237–59: the existential concept of death](#72-4752-sz-23759-the-existential-concept-of-death)
+  - [7.3 §53, SZ 260–67: anticipation, and the limit of an ontological possibility](#73-53-sz-26067-anticipation-and-the-limit-of-an-ontological-possibility)
+  - [7.4 §§54–58, SZ 267–89: the call of care, and guilt as being-the-ground of a nullity](#74-5458-sz-26789-the-call-of-care-and-guilt-as-being-the-ground-of-a-nullity)
+  - [7.5 §60, SZ 295–301: resoluteness and the situation](#75-60-sz-295301-resoluteness-and-the-situation)
+- [8. Temporality as the meaning of care (Division Two, §§61–66)](#8-temporality-as-the-meaning-of-care-division-two-6166)
+  - [8.1 §62, SZ 305–10: anticipatory resoluteness, and the factical ideal](#81-62-sz-30510-anticipatory-resoluteness-and-the-factical-ideal)
+  - [8.2 §63, SZ 310–16: violence and the circle](#82-63-sz-31016-violence-and-the-circle)
+  - [8.3 §65, SZ 323–31: temporality as the ontological meaning of care](#83-65-sz-32331-temporality-as-the-ontological-meaning-of-care)
+- [9. The temporal repetition of the analytic, and the closing questions (Division Two, §§66–83)](#9-the-temporal-repetition-of-the-analytic-and-the-closing-questions-division-two-6683)
+  - [9.1 §§67–69, SZ 334–66: the horizonal schemata, and the transcendence of the world](#91-6769-sz-33466-the-horizonal-schemata-and-the-transcendence-of-the-world)
+  - [9.2 §§72–74, SZ 372–86: historicity, fate and repetition](#92-7274-sz-37286-historicity-fate-and-repetition)
+  - [9.3 §§79–81, SZ 406–26: world-time and the ordinary concept of time](#93-7981-sz-40626-world-time-and-the-ordinary-concept-of-time)
+  - [9.4 §83, SZ 436–37: the closing questions](#94-83-sz-43637-the-closing-questions)
+- [Research register](#research-register)
+<!-- toc:end -->
+
 ## The Argument of Heidegger's *Being and Time* in Its Key Passages
 
 *Being and Time* names its goal on its first page. After quoting Plato's Stranger, who admits that he once thought he understood what "being" means and now does not, the book asks whether we today have an answer to that question, and replies: "Not at all." It then states its intention, "the concrete working-out of the question of the meaning of *being*", and its "provisional aim": "the interpretation of *time* as the possible horizon of every understanding of being whatsoever".[^s0a] The book's last paragraph returns to the same words, but as a question: "Does a way lead from original *time* to the meaning of *being*? Does time itself reveal itself as the horizon of *being*?"[^s0b] What the first page announced as an aim, the last page asks as a question. Between them lie two divisions of a work planned in six, and a prefatory note, written for a reprint a quarter-century after the first edition, in which Heidegger strikes the words "First Half" from the title page because the second half "can no longer be joined on without the first being presented anew".[^s0c]
