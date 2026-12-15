@@ -1733,6 +1733,7 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `husserl-hua15-commentary` - 689 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 639 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 563 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 419 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 358 term hits, no record
@@ -1783,5 +1784,4 @@
 - `leibniz-monadology-commentary` - 23 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 21 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 20 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 19 term hits, no record
 - `aristotle-de-anima-commentary` - 17 term hits, no record

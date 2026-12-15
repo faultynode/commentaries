@@ -43,6 +43,49 @@ Count by sub-division: §§17–21 (Hegel), 6; §§22–29 (the Kant book), 7; �
 
 Considered and dropped (they qualify, but are weaker than the rows above): §17 ¶10, the central thesis "the manifestation-of-self is the essence of manifestation" (b); §20 ¶5, "intellectualism, whether Hegel's or Freud's, is a doctrine of the unconscious" (c); §25.7, the Kant book's "unknown" and the untruth "older" than truth (c); §27.4, transcendence cannot secure its own receptivity (b); §33.10, the *Humanismus* sentence and Merleau-Ponty (Henry's nn. 106–107) (c); §35.3, the ellipsis that cuts "intime et" (e); §36, "the immanent essence is the essence of immanence" and the immediate (a, d).
 
+## §§ 58–77 (Section IV continued, and the Appendix)
+
+Nominated while drafting the commentary for §§ 58–77, so these rows are not backfill. Units follow the convention above, with three additions:
+
+- The "*Note on sigla*" paragraph under § 58 and the "*Note on the Appendix*" paragraph under § 71 are not blocks.
+- In § 70, Henry's `* * *` rule (source ¶40) is not a block. From there on the block ordinal is one less than the source paragraph. The Hölderlin couplet (source ¶¶46–47, two verse lines) is one block, § 70.45.
+- The `---` lines that close § 70 and § 77 in the source are not paragraphs.
+
+Block counts match the source: § 58: 19, § 59: 11, § 60: 9, § 61: 17, § 62: 20, § 63: 9, § 64: 25, § 65: 27, § 66: 23, § 67: 24, § 68: 10, § 69: 10, § 70: 46, § 71: 6, § 72: 12, § 73: 10, § 74: 12, § 75: 6, § 76: 13, § 77: 16.
+
+| # | citation | unit | opening (English) | criterion | reason | status |
+| --- | --- | --- | --- | --- | --- | --- |
+| 19 | § 58 | § 58.18 | "The substitution of respect for love…" | b, c | both: in Kant, putting respect in the place of love amounts to putting a pure affection in the place of affectivity. This is the turn that closes the reading of Kant. src L3078 | nominated |
+| 20 | § 60 | § 60.6 | Lachelier reversed | c, d | commentary: "the truth of pain is pain itself". Henry turns Lachelier's formula on the truth of feeling. src L3118 | nominated |
+| 21 | § 61 | § 61.12 | Affectivity as the original essence of the Logos | a, c, d | both: Henry sets the Logos of affectivity against the Logos of the world "from Parmenides to the present". The term returns as "the Logos of life" in § 70.22. src L3150 | nominated |
+| 22 | § 61 | § 61.16 | "The original Logos has no history" | c | source: this thesis is the ground for the immanent "history" of tonalities in § 70.17–18. src L3158 | nominated |
+| 23 | § 62 | § 62.17 | Love does not grasp the lovable | b, c | both: aimed against Sartre's "feeling aims in its own way". src L3196 | nominated |
+| 24 | § 64 | § 64.8 | Scheler: "the same relation … an intentional relation" | c | source: the sentence on which the whole critique of Scheler (§§ 64–69) turns. src L3240 | nominated |
+| 25 | § 65 | § 65.18 | No fear on the ground of the ekstatic relation alone | c | both: the decisive objection to the treatment of *Befindlichkeit* (attunement) in *Sein und Zeit*. src L3312 | nominated |
+| 26 | § 66 | § 66.10 | The amputees | a | both: the "phantom limb" as proof that sensory feeling is constituted. This fixes the pair original being / constituted being. src L3352 | nominated |
+| 27 | § 67 | § 67.13 | The plurality of egos rests on the plurality of real affective spheres | a, b | commentary: the book's only thesis on intersubjectivity. It reverses Scheler's perception of other minds. src L3406 | nominated |
+| 28 | § 67 | § 67.21 | Sartre: all feelings unreal; "play the comedy of suffering" (*EN* 135) | c, d | both: Sartre's critique of La Rochefoucauld is turned back on Sartre himself. "The fundamental ontological categories are reversed." src L3422 | nominated |
+| 29 | § 68 | § 68.6 | "Every affective state is by essence positive" | b | both: Freud and sensualism are right against Scheler, and positivity means reality, not value. src L3442 | nominated |
+| 30 | § 69 | § 69.2 | "Man's impotence before God is nothing other than the impotence of action with respect to affectivity" | d | both: Henry translates grace and predestination (Luther, Paul) into the ontology of immanence. src L3456 | nominated |
+| 31 | § 70 | § 70.5 | "Being, affectivity, is by essence suffering" | a, b | both: the step from *souffrir* (undergoing) to *souffrance* (suffering). The French verb carries both senses. src L3484 | nominated |
+| 32 | § 70 | § 70.13 | "Suffering is joy … joy is suffering"; *douceur* (sweetness) | a, d | both: the most quoted formulas of the section. src L3500 | nominated |
+| 33 | § 70 | § 70.32 | Kierkegaard defines the fundamental tonalities from immanence | c | source: Henry's n. 208 rejects *SZ* 235 n. 1 (Kierkegaard "under Hegel's sway") and the claim that Heidegger gave *The Concept of Anxiety* its ontology. src L3538 | nominated |
+| 34 | § 70 | § 70.44–45 | "Little knowledge, but much joy" | d | both: the "little" and "much" (*peu*, *beaucoup*) of ¶45 are set up for the Hölderlin couplet. The French wording is kept for that reason. src L3564–3568 | nominated |
+| 35 | § 72 | § 72.10 | "Negativity is not an essence; it is a category" | a | both: the Appendix's title thesis. src L4070 | nominated |
+| 36 | § 77 | § 77.10 | "The vanity of the dialectic that leads from consciousness to self-consciousness" | c | both: the central charge against the *Phenomenology*. src L4186 | nominated |
+| 37 | § 77 | § 77.14 | No presence through the form of objectivity alone | b | commentary: Henry states the book's thesis in his own voice against every monist philosophy. src L4194 | nominated |
+| 38 | § 77 | § 77.16 | "… the abandonment of man to the absolute milieu of exteriority, despair" | d | commentary: the book's last word ties back to § 70's Kierkegaard. src L4198 | nominated |
+
+Source text defects noted in the commentary, all present in the PDF too, so they are not conversion errors:
+
+- § 70.35 (src L3544): *me expérience* for *une expérience*.
+- § 71.4 (src L4044): *se bisser* for *se hisser*.
+- § 72.10 (src L4070): *me essence*.
+- § 76.7 (src L4152): *bientôt plutôt*.
+- § 77.15 (src L4196): *contexte* where *contenu* seems meant.
+
+They were flagged, not repaired.
+
 ## Corrections to the commentary
 
 - §18 ¶8 (§18.29, §18.31): the commentary renders Henry's "existentielle ou, pour mieux dire, existentiale" as "*existential* (or, better said, *existentiell*)". Its gloss then pairs "existential" with *existenziell* and "existentiell" with *existenzial*, and calls §4 of *Sein und Zeit* its source. The French has "existentiale" as the better word (the French rendering of *existenzial*), so in the English the two terms are swapped. Source: henry-lessence-de-la-manifestation.md:923.

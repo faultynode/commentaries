@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "reduktion",
-  "commentary": "husserliana-13-editors-introduction-commentary",
+  "commentary": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary",
   "source_sha256": "977937c46151d7bf4ad90837b73a5916a68580d269068d4929a5658fe69c8ec6",
   "extracted_at": "2026-09-14",
   "extractor": {
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "reduktion/hua13-intro/001",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXIV-XXV",
       "term": "phenomenological reduction",
       "status": "presupposed",
@@ -23,7 +23,7 @@
     },
     {
       "id": "reduktion/hua13-intro/002",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "term": "phenomenological reduction (first occurrence)",
       "status": "presupposed",
       "claim": "By Husserl's own judgement the concept and correct use of the phenomenological reduction are first found in the manuscript complex of summer 1905, and the method was developed in the courses of 1906/07 and 1907.",
@@ -31,7 +31,7 @@
     },
     {
       "id": "reduktion/hua13-intro/003",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "term": "reduction (and intersubjectivity)",
       "status": "revised",
       "claim": "The position of the reduction forced Husserl into the problem of how a plurality of mutually separate absolute consciousnesses can be reached on a method that goes back to pure and absolute consciousness.",
@@ -39,7 +39,7 @@
     },
     {
       "id": "reduktion/hua13-intro/004",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "term": "reduction (its solipsistic reading)",
       "status": "criticized",
       "claim": "The picture on which the reduction first isolates a solipsistic sphere that intersubjectivity is later called in to repair is inverted by the documents.",
@@ -47,7 +47,7 @@
     },
     {
       "id": "reduktion/hua13-intro/005",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXXV-XXXVI",
       "term": "universal intersubjective reduction",
       "status": "revised",
@@ -56,7 +56,7 @@
     },
     {
       "id": "reduktion/hua13-intro/006",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Erste Philosophie, 1923/24",
       "term": "phenomenological reduction (Husserl's retrospect)",
       "status": "criticized",
@@ -65,7 +65,7 @@
     },
     {
       "id": "reduktion/hua13-intro/007",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "term": "double reduction of re-presentation",
       "status": "introduced",
       "claim": "The achievement consists above all in the double reduction of re-presentation, in which the re-presented experiences contained in a re-presenting act are also grasped as phenomenologically pure consciousness.",
@@ -73,7 +73,7 @@
     },
     {
       "id": "reduktion/hua13-intro/008",
-      "locator": "husserliana-13-editors-introduction-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Text No. 5 ('Preparation', October 1910)",
       "term": "reduction to intersubjectivity",
       "status": "revised",

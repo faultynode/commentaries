@@ -2,15 +2,16 @@
   "schema_version": 1,
   "theme": "intentionalitaet",
   "commentary": "husserliana-4-ideas-ii-commentary",
-  "source_sha256": "5edb5103ea6db8e048cd4823f8d833ebe634ec0cd959e5c2b9321ab2b5f727be",
-  "extracted_at": "2026-09-09",
+  "source_sha256": "2e7340890722d729923363647d61363211b9f3ff6d6ed7ec65717d82c752a175",
+  "extracted_at": "2026-12-02",
   "extractor": {
     "agent": "claude-code",
     "prompt": "synthesis/prompts/extraction-prompt.md",
-    "note": "source_sha256 is the LF digest (CRLF checkout; local validate reports a false staleness, CI on LF passes). Closely read First Section Chapter 1 §§ 4-8 (theoretical acts and pre-giving intentional experiences, spontaneity/passivity, the transition into the theoretical attitude vs. reflection, objectivating and non-objectivating acts, the sense-objects), First Chapter of the Second Section §§ 22, 25-27, 29 (the pure ego as ego-pole, the polarity of acts, enduring opinions as deposits), Third Chapter § 39 (feeling-sensations as hyletic stuff, non-localization of the intentional experiences), and Second Chapter §§ 54-56 and Beilage d (motivation as the fundamental lawfulness of the spiritual world, the personal ego as subject of intentionality, association as motivation, nature as a web of motivations). Not read in detail: the bulk of the material-nature constitution analysis (§§ 1-3, 9-18, 30-38, 40-47) and the personalistic-attitude / spirit chapters beyond §§ 54-56 (§§ 48-53, 57-64 and their expanded Beilagen versions). chronology.json entry is resolved with seven strata (1912 draft, the 1913 third-section manuscript, 1915 working-out, two Stein copies 1916/1918, Landgrebe typescript 1924/25, Husserl's insertions 1924-1928); the paragraph-by-paragraph commentary text does not assign individual passages to a stratum, so no per-unit stratum is set. Re-checked by a strata re-tagging pass 2026-09-15 over the sections this record covers, and the non-assignment holds for a reason the commentary states: parts of the 1912 draft were incorporated into the first 33 paragraphs \"in a criss-cross fashion\", §§ 18, 25 and 33 were expanded again in the 1918 working-out, the text from p. 143 onward was assembled anew without the commentary saying which § that is, and the third section rests on a 1913 manuscript that Stein expanded from other analyses. Section number is therefore a bound, not a layer, and no unit here can be tagged without interpreting past the commentary."
+    "note": "source_sha256 is the LF digest (CRLF checkout; local validate reports a false staleness, CI on LF passes). Closely read First Section Chapter 1 §§ 4-8 (theoretical acts and pre-giving intentional experiences, spontaneity/passivity, the transition into the theoretical attitude vs. reflection, objectivating and non-objectivating acts, the sense-objects), First Chapter of the Second Section §§ 22, 25-27, 29 (the pure ego as ego-pole, the polarity of acts, enduring opinions as deposits), Third Chapter § 39 (feeling-sensations as hyletic stuff, non-localization of the intentional experiences), and Second Chapter §§ 54-56 and Beilage d (motivation as the fundamental lawfulness of the spiritual world, the personal ego as subject of intentionality, association as motivation, nature as a web of motivations). Not read in detail: the bulk of the material-nature constitution analysis (§§ 1-3, 9-18, 30-38, 40-47) and the personalistic-attitude / spirit chapters beyond §§ 54-56 (§§ 48-53, 57-64 and their expanded Beilagen versions). chronology.json entry is resolved with seven strata (1912 draft, the 1913 third-section manuscript, 1915 working-out, two Stein copies 1916/1918, Landgrebe typescript 1924/25, Husserl's insertions 1924-1928); the paragraph-by-paragraph commentary text does not assign individual passages to a stratum, so no per-unit stratum is set. Re-checked by a strata re-tagging pass 2026-09-15 over the sections this record covers, and the non-assignment holds for a reason the commentary states: parts of the 1912 draft were incorporated into the first 33 paragraphs \"in a criss-cross fashion\", §§ 18, 25 and 33 were expanded again in the 1918 working-out, the text from p. 143 onward was assembled anew without the commentary saying which § that is, and the third section rests on a 1913 manuscript that Stein expanded from other analyses. Section number is therefore a bound, not a layer, and no unit here can be tagged without interpreting past the commentary. P6 refresh 2026-12-02 against the rewritten commentary: units 019-023 re-quoted from the current text (ids kept, claims adjusted only where the commentary's wording changed); units 001-018 still resolved unchanged. Units 024-028 extend the pass into §§ 50, 54 and the close of § 55.",
+    "model": "claude-opus-5-5"
   },
   "coverage": "partial",
-  "coverage_note": "Covers Ideas II's account of intentionality across the doxic/axiological/practical attitudes and the motivation-doctrine: the pre-theoretical constitution of objects through certain (not all) intentional experiences, feeling-experiences as themselves intentional and constitutive of new object-strata, Wertnehmung as an analogue of perception in the feeling-sphere, empty vs. fulfilled feeling-intentions and inadequate value-apprehension with feeling-horizons, the a priori possibility of a change of attitude into a theoretical one, the distinction of merely having/carrying out acts from being directed toward their objects, the passage of spontaneity into passivity, value-predicates as not reflection- or relation-predicates, every non-objectivating act as implicitly objectivating, the sense-objects as primordial objects; the ego-ray and the pure ego's varying modes of object-relatedness (desire, love, hate), actuality vs. inactuality, the polarity of every act (ego-pole and counter-pole), enduring opinions/convictions as deposits whose habitus belongs to the pure ego and the noesis/noema distinction for the persisting conviction; feeling-sensations as hyletic stuff for value-constitution; the intentional relation as not a real relation, motivation-causality, the personal ego as the subject of intentionality, association as motivation, and the dissolution of all nature into a web of immanent motivations. Not covered: the detailed constitution of material and animal nature, the body-constitution analysis, empathy, and the personalistic/naturalistic-attitude contrast.",
+  "coverage_note": "Covers Ideas II's account of intentionality across the doxic/axiological/practical attitudes and the motivation-doctrine: the pre-theoretical constitution of objects through certain (not all) intentional experiences, feeling-experiences as themselves intentional and constitutive of new object-strata, Wertnehmung as an analogue of perception in the feeling-sphere, empty vs. fulfilled feeling-intentions and inadequate value-apprehension with feeling-horizons, the a priori possibility of a change of attitude into a theoretical one, the distinction of merely having/carrying out acts from being directed toward their objects, the passage of spontaneity into passivity, value-predicates as not reflection- or relation-predicates, every non-objectivating act as implicitly objectivating, the sense-objects as primordial objects; the ego-ray and the pure ego's varying modes of object-relatedness (desire, love, hate), actuality vs. inactuality, the polarity of every act (ego-pole and counter-pole), enduring opinions/convictions as deposits whose habitus belongs to the pure ego and the noesis/noema distinction for the persisting conviction; feeling-sensations as hyletic stuff for value-constitution; the intentional relation as not a real relation, motivation-causality, the personal ego as the subject of intentionality, association as motivation, and the dissolution of all nature into a web of immanent motivations.; and, from the personalistic-attitude chapters, § 50 (the surrounding world as correlate of the person's acts and as a world 'for me', the new sense of 'stimulus' as motivation-relation), § 54 (the subject of intentionality as the subjective in the proper sense) and the close of § 55 (the two senses of 'intentional'). Not covered: the detailed constitution of material and animal nature, the body-constitution analysis, empathy, the rest of the personalistic/naturalistic-attitude contrast (§§ 48-49, 51-53), and §§ 56 (c), (e)-(g) and 57-64.",
   "units": [
     {
       "id": "intentionalitaet/hua4/001",
@@ -180,8 +181,8 @@
       "primary_locator": "Ideas II § 55",
       "term": "intentional relation vs. real relation",
       "status": "introduced",
-      "claim": "The ego of intentionality is in the cogito related to its real surrounding world not by a real relation but by an intentional relation to something real: the real relation drops away if the thing does not exist, while the intentional relation persists.",
-      "quote": "This relation is immediately not a real relation but an intentional relation to something real. The real relation drops away if the thing does not exist; the intentional relation persists."
+      "claim": "The ego of intentionality is in the cogito related to its real surrounding world not by a real relation but by an intentional relation to something real: the real relation drops away if the thing does not exist, while the intentional relation remains.",
+      "quote": "The real relation drops away if the thing does not exist; the intentional relation remains."
     },
     {
       "id": "intentionalitaet/hua4/020",
@@ -189,8 +190,8 @@
       "primary_locator": "Ideas II § 55",
       "term": "motivation-causality",
       "status": "introduced",
-      "claim": "Between the spiritual subject and its posited objects there obtain relations of a subjective-objective causality that is not real causality but motivation-causality: experienced objects exercise a stimulus, awaken an interest, and by virtue of it a tendency of turning-toward, all of which plays itself out between ego and intentional object.",
-      "quote": "Experienced objects of the surrounding world exercise a greater or lesser \"stimulus,\" \"awaken\" an interest, and by virtue of this interest a tendency of turning-toward, which freely flows out in the turning-toward or flows out only after counter-tendencies are weakened and overcome."
+      "claim": "Between the spiritual subject and its posited objects there obtain relations of a subjective-objective causality that is not real causality but motivational causality: experienced objects exert a stimulus, awaken an interest, and by virtue of it a tendency to turn toward them, all of which plays out between ego and intentional object.",
+      "quote": "Experienced objects of the surrounding world are sometimes noticed and sometimes not, and if they are, they exert a greater or lesser \"stimulus,\" \"awaken\" an interest, and by virtue of this interest a tendency to turn toward them"
     },
     {
       "id": "intentionalitaet/hua4/021",
@@ -198,8 +199,8 @@
       "primary_locator": "Ideas II § 56",
       "term": "personal ego as subject of intentionality",
       "status": "introduced",
-      "claim": "By the spiritual or personal ego is to be understood the subject of intentionality, and motivation is the fundamental lawfulness of spiritual life, ranging from reason-motivation (position-takings by position-takings within evidence) to the whole realm of associations and habits.",
-      "quote": "We see that by the spiritual or personal ego is to be understood the subject of intentionality, and that motivation is the lawfulness of spiritual life."
+      "claim": "By the spiritual or personal ego is to be understood the subject of intentionality, and motivation is the lawfulness of spiritual life.",
+      "quote": "We see, then, that by the spiritual or personal ego is to be understood the subject of intentionality, and that motivation is the lawfulness of spiritual life"
     },
     {
       "id": "intentionalitaet/hua4/022",
@@ -207,8 +208,8 @@
       "primary_locator": "Ideas II § 56 (b)",
       "term": "association as motivation",
       "status": "introduced",
-      "claim": "The realm of associations and habits is a form of motivation, but not motivation of position-takings by position-takings: it is motivation of experiences of any kind, whether precipitates of earlier reason-acts or entirely reason-less pregivennesses of the sphere of passivity, with 'psychical grounds' seekable through psychoanalysis.",
-      "quote": "This is not motivation of position-takings by position-takings (active theses by active theses), but of experiences of any kind: those that are \"precipitates\" of earlier reason-acts, or those that are entirely reason-less"
+      "claim": "The realm of associations and habits is a form of motivation, but not motivation of position-takings by position-takings: it is motivation of experiences of any kind, whether sediments of earlier reason-acts or wholly reason-less pregivennesses of the sphere of passivity, with 'psychic grounds' that can be brought to light by psychoanalysis.",
+      "quote": "Here it is not a matter of the motivation of position-takings by position-takings, of active theses by active theses, but of experiences of any kind"
     },
     {
       "id": "intentionalitaet/hua4/023",
@@ -217,7 +218,52 @@
       "term": "nature as a web of motivations",
       "status": "introduced",
       "claim": "Grasping the structure of thing-constituting consciousness, all nature with space, time, and causality is fully dissolved into a web of immanent motivations, considerable either noetically (positing motivating positing in the character of 'as a consequence') or noematically in the belongingness of the themes.",
-      "quote": "Husserl shows that all nature with space, time, causality, and so on is fully dissolved into a web of immanent motivations."
+      "quote": "we see that all nature with space, time, causality and the rest is completely dissolved into a web of immanent motivations"
+    },
+    {
+      "id": "intentionalitaet/hua4/024",
+      "locator": "husserliana-4-ideas-ii-commentary#h3-s50-the-person-as-center-of-a-surrounding-world",
+      "primary_locator": "Ideas II § 50",
+      "term": "surrounding world (Umwelt)",
+      "status": "introduced",
+      "claim": "The person is subject of a surrounding world, defined as the world perceived, remembered, thought, surmised or inferred by the person in its acts, of which the personal ego is conscious and to which it relates theoretically, by feeling and valuing, or practically.",
+      "quote": "The surrounding world is the world perceived, remembered, grasped in thought, surmised or inferred by the person in her acts, the world of which this personal ego is conscious, which is there for it"
+    },
+    {
+      "id": "intentionalitaet/hua4/025",
+      "locator": "husserliana-4-ideas-ii-commentary#h3-s50-the-person-as-center-of-a-surrounding-world",
+      "primary_locator": "Ideas II § 50",
+      "term": "surrounding world as world \"for me\"",
+      "status": "introduced",
+      "claim": "Physical reality belongs to a person's surrounding world only so far as the person knows of it or has it co-given in its horizon; the surrounding world is not a world in itself but a world for its ego-subject, posited in its intentional experiences with a respective sense-content and always in becoming.",
+      "quote": "Quite generally the surrounding world is no world \"in itself\" but a world \"for me,\" the surrounding world of its ego-subject, experienced or otherwise conscious, posited in its intentional experiences with a respective sense-content"
+    },
+    {
+      "id": "intentionalitaet/hua4/026",
+      "locator": "husserliana-4-ideas-ii-commentary#h3-s50-the-person-as-center-of-a-surrounding-world",
+      "primary_locator": "Ideas II § 50",
+      "term": "stimulus / motivation-relation",
+      "status": "revised",
+      "claim": "On the ground of the intentional subject-object relation the concept of stimulus takes on a new sense: the causal relation between things and human beings as natural realities is replaced by the motivation-relation between persons and experienced or meant things as intentional objectualities of personal consciousness.",
+      "quote": "In place of the causal relation between things and human beings as natural realities steps the motivation-relation between persons and things"
+    },
+    {
+      "id": "intentionalitaet/hua4/027",
+      "locator": "husserliana-4-ideas-ii-commentary#h3-s54-the-ego-in-the-inspectio-sui",
+      "primary_locator": "Ideas II § 54",
+      "term": "subject of intentionality as the proper subjective",
+      "status": "introduced",
+      "claim": "Two kinds of subjective being are distinguished, the being and behaviour of the ego and the being for the subject (sensation-material and constituted objects, including the body and the human-ego); what remains as subjective in the original and proper sense is only the subject of intentionality, of acts.",
+      "quote": "There remains, then, of what is given in the inner attitude, only the subject of intentionality, of acts, as the subjective in the original and proper sense."
+    },
+    {
+      "id": "intentionalitaet/hua4/028",
+      "locator": "husserliana-4-ideas-ii-commentary#h3-s55-the-spiritual-ego-in-its-behavior-toward-its-surrounding-world",
+      "primary_locator": "Ideas II § 55",
+      "term": "\"intentional\" in a new sense",
+      "status": "revised",
+      "claim": "The object posited as existing enters into a relation to the subject that is intentional in a new sense, in which the subject behaves toward the object and the object stimulates and motivates the subject; the commentary distinguishes this motivational sense from the constitutive sense in which the noema is made conscious.",
+      "quote": "Two senses of \"intentional\" are now distinguished within the one relation: the constitutive sense in which the noema is made conscious, and the new, motivational sense in which the constituted object acts on the subject and the subject reacts."
     }
   ],
   "absences": []

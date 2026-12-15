@@ -5,6 +5,36 @@ title: "Heidegger, Being and Time: close readings of key passages"
 
 # Heidegger, *Being and Time*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Prelude, SZ 1: time as the possible horizon of the understanding of being](#prelude-sz-1-time-as-the-possible-horizon-of-the-understanding-of-being)
+- [§1, SZ 3: being as transcendens](#1-sz-3-being-as-transcendens)
+- [§2, SZ 5: the three moments of a question](#2-sz-5-the-three-moments-of-a-question)
+- [§2, SZ 7–8: laying bare the ground, not deriving from it](#2-sz-78-laying-bare-the-ground-not-deriving-from-it)
+- [§4, SZ 12: a being whose being is at issue for it](#4-sz-12-a-being-whose-being-is-at-issue-for-it)
+- [§4, SZ 12–13: existence, existentiell and existential](#4-sz-1213-existence-existentiell-and-existential)
+- [§5, SZ 17: temporality as the meaning of the being of Dasein](#5-sz-17-temporality-as-the-meaning-of-the-being-of-dasein)
+- [§6, SZ 22: destruction as a loosening of the tradition](#6-sz-22-destruction-as-a-loosening-of-the-tradition)
+- [§6, SZ 25–26: being as presence](#6-sz-2526-being-as-presence)
+- [§7, SZ 28–29: the phenomenon as what shows itself](#7-sz-2829-the-phenomenon-as-what-shows-itself)
+- [§7, SZ 32–34: logos as letting be seen, and the "location" of truth](#7-sz-3234-logos-as-letting-be-seen-and-the-location-of-truth)
+- [§7, SZ 37–38: phenomenology of Dasein as hermeneutics](#7-sz-3738-phenomenology-of-dasein-as-hermeneutics)
+- [§7, SZ 38: "Being is the transcendens pure and simple", and the later note against it](#7-sz-38-being-is-the-transcendens-pure-and-simple-and-the-later-note-against-it)
+- [§7, SZ 38–39: the missing "grammar" of being](#7-sz-3839-the-missing-grammar-of-being)
+- [§9, SZ 42: the "essence" of Dasein lies in its to-be](#9-sz-42-the-essence-of-dasein-lies-in-its-to-be)
+- [§9, SZ 42–43: authenticity as being one's own](#9-sz-4243-authenticity-as-being-ones-own)
+- [§9, SZ 44–45: existentials and categories](#9-sz-4445-existentials-and-categories)
+- [§10, SZ 46–48: the person as performer of acts, and the unasked question of its being](#10-sz-4648-the-person-as-performer-of-acts-and-the-unasked-question-of-its-being)
+- [§12, SZ 53: being-in-the-world as one phenomenon](#12-sz-53-being-in-the-world-as-one-phenomenon)
+- [§12, SZ 54: being-in as dwelling](#12-sz-54-being-in-as-dwelling)
+- [§12, SZ 56–57: concern as a term, and care announced](#12-sz-5657-concern-as-a-term-and-care-announced)
+- [§13, SZ 62: knowing as a founded mode of being-in-the-world](#13-sz-62-knowing-as-a-founded-mode-of-being-in-the-world)
+- [§14, SZ 64–65: the four senses of "world", and the one the term keeps](#14-sz-6465-the-four-senses-of-world-and-the-one-the-term-keeps)
+- [§15, SZ 68: pragmata, and the name for what concern meets](#15-sz-68-pragmata-and-the-name-for-what-concern-meets)
+- [§15, SZ 69: readiness-to-hand as the in-itself of equipment](#15-sz-69-readiness-to-hand-as-the-in-itself-of-equipment)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-being-and-time-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-being-and-time-commentary.md) reconstructs the argument of the whole work, paragraph by paragraph. Each reading here instead follows one understanding that a passage carries: what Heidegger means by a term or a claim, how the wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the work.
 
 The text quoted is Cyril Welch's *Being and Time: An Annotated Translation* (Yale, 2026), made from the 1927 "special edition". Passages are cited by § and by the page of that edition, "SZ n", taken from the margin numbers Welch prints. In the converted file these numbers survive only as bare numerals inside the text, so a page can be one out, and they are silently dropped from the quotations here. Unit references such as "§9.4" name the fourth paragraph of the main commentary under § 9.

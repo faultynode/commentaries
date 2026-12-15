@@ -4,7 +4,7 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-126 units and 1 recorded absences from 12 commentaries.
+133 units and 1 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -463,7 +463,12 @@
   `henry-the-essence-of-manifestation-commentary#h2-s-3-the-overcoming-of-intuitionism-and-the-liberation-of-the-universal-phenomeno` · EM § 3 · [§ 3\. The overcoming of intuitionism and the liberation of the universal phenomenological horizon](https://faultynode.github.io/commentaries/commentaries/henry/henry-the-essence-of-manifestation-commentary.html#the-overcoming-of-intuitionism-and-the-liberation-of-the-universal-phenomenological-horizon)
   > Henry proposes beginning from the confused, non-intuitive consciousness — the consciousness before fulfillment, still immersed in the horizon as such.
 
-*Partial pass: § 1 and § 3 (lines 27-58 and 97-148): the paragraphs carrying fulfilment vocabulary. Not read: §§ 10, 37, 41, 49, 50 and 51 (4-10 hits each, mostly in very long sections) and the rest of the commentary.*
+- **criticized** · `erfuellung/henry-em/010` · *kategoriale Anschauung*
+  Intuition, named as the central concept of monist phenomenology and said to run from Plato's theoria through Husserl's kategoriale Anschauung, is declared structurally inadequate to immanence because it presupposes an opposition of intuiting subject and intuited content.
+  `henry-the-essence-of-manifestation-commentary#h2-s-37-the-internal-structure-of-immanence` · [§ 37\. The internal structure of immanence](https://faultynode.github.io/commentaries/commentaries/henry/henry-the-essence-of-manifestation-commentary.html#the-internal-structure-of-immanence)
+  > The structural critique of *intuition* (the central concept of monist phenomenology, from Plato's *theoria* through Husserl's *kategoriale Anschauung*) is now made explicit. Even the supposedly "immediate" grasping of intuition operates within an opposition (intuiting subject ↔ intuited content) that the immanent essence does not contain. Intuition is structurally inadequate to immanence.
+
+*Partial pass: § 1, § 3 and § 37 (lines 27-58, 97-148 and the paragraph at line 1843): the paragraphs carrying fulfilment vocabulary. Searched but yielding no unit: §§ 10, 41, 49, 50 and 51 (their hits are "coincidence" in the sense of non-coincidence of being with itself, "verification", "in person", "disappointed"; none is intuitive fulfilment). Not read in full: § 37 beyond the one paragraph, §§ 7, 32, 57 and the rest of the commentary.*
 
 ### 1989 - Commentary on Jean-Luc Marion, Réduction et donation: Recherches sur Husserl, Heidegger et la phénoménologie
 
@@ -625,12 +630,43 @@
   `husserl-erfahrung-und-urteil-commentary#h3-s48-cognitive-action-paralleled-with-practical-action` · EU § 48 · [§48. Cognitive Action Paralleled with Practical Action](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#cognitive-action-paralleled-with-practical-action)
   > Every step of cognition is determined by the fact that it means not merely fulfillment with clarity and intuitiveness but at the same time fulfillment of the cognitive striving and thereby its rising satisfaction.
 
-*Partial pass: Term-led reading of the paragraphs carrying fulfilment vocabulary in § 5 a) (mere judging), § 16, § 21 with § 21 a) (origin of negation), and § 48. Not read: § 8, § 17, the two-memberedness of the predicative process, and the remaining sections with hits.*
+- **introduced** · `erfuellung/eu/009` · *horizon*
+  Every experience has a horizon of possibilities that only actual experience decides, actualizing one over against the others.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > only actual experience decides for the determinate possibility, actualizing it over against other possibilities.
+
+- **introduced** · `erfuellung/eu/010` · *fore-intuitioning*
+  Fore-intuitioning of unseen sides yields an intuitive presentation of indeterminate generality, not an individually binding determinacy.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > Every such fore-intuitioning (Vorveranschaulichung) of what belongs to this real "a priori" has the essential character of indeterminate generality.
+
+- **introduced** · `erfuellung/eu/011` · *fulfilling determination*
+  Whatever becomes actually known is incorporated into the total type as a more or less completely fulfilling determination.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > into which everything that becomes actually known is incorporated as a particularizing, more or less completely fulfilling determination.
+
+- **introduced** · `erfuellung/eu/012` · *empty horizon*
+  What affects from the background is known in advance only as an empty form of determinability with an empty horizon of determinations.
+  `husserl-erfahrung-und-urteil-commentary#h3-s8-the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-indiv` · EU § 8 · [§8. The Horizon-Structure of Experience; Typical Pre-Acquaintance with Every Individual Object of Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#the-horizon-structure-of-experience-typical-pre-acquaintance-with-every-individual-object-of-experience)
+  > it is conscious in the empty form of determinability, hence equipped with an empty horizon of determinations
+
+- **presupposed** · `erfuellung/eu/013` · *original bodily presence*
+  Perceiving includes mere consciousness in original appearances, which present objects in original bodily presence, already in pure passivity.
+  `husserl-erfahrung-und-urteil-commentary#h3-s17-affection-and-ego-turning-receptivity-as-the-lowest-level-of-egoic-activity` · EU § 17 · [§17. Affection and Ego-Turning. Receptivity as the Lowest Level of Egoic Activity](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#affection-and-ego-turning-receptivity-as-the-lowest-level-of-egoic-activity)
+  > the mere being-conscious in original appearances (which present objects in original bodily presence)
+
+- **introduced** · `erfuellung/eu/014` · *fulfillment of the determining intention*
+  The active ego brings the determining intention upon S in its sense-enrichment to fulfillment by carrying out the transition to p.
+  `husserl-erfahrung-und-urteil-commentary#h4-a-the-two-memberedness-of-the-predicative-process` · EU § 50 a) · [a) The Two-Memberedness of the Predicative Process](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-erfahrung-und-urteil-commentary.html#a-the-two-memberedness-of-the-predicative-process)
+  > thereby bring to fulfillment the determining intention
+
+*Partial pass: Term-led reading of the paragraphs carrying fulfilment vocabulary in § 5 a) (mere judging), § 8 (horizon structure), § 16, § 17 (affection and ego-turning), § 21 with § 21 a) (origin of negation), § 48 and § 50 a) (two-memberedness of the predicative process). Not read: the remaining sections with hits, including § 21 b)-d), §§ 24, 40, 67-70, 81 and 87.*
 
 ## Not covered by this ledger
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 221 term hits, no record
 - `heidegger-sein-und-zeit-commentary` - 89 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 89 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 81 term hits, no record
@@ -683,7 +719,6 @@
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 2 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 2 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 1 term hit, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 1 term hit, no record
 - `kern-husserl-and-kant-commentary` - 1 term hit, no record

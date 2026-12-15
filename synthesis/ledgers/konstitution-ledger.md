@@ -714,9 +714,9 @@
   > This is the correlation of constituted unity and constituting life, the core of transcendental phenomenology, here derived by reflection on scientific work. The guard against the fabrication-reading: "makes itself" does not mean the mind invents the object, but that the object is constituted as the identical pole of a having.
 
 - **introduced** · `konstitution/hua7/004` · *constitutes itself*
-  It is no simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.
+  It is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.
   `husserliana-7-erste-philosophie-i-commentary#h3-seventeenth-lecture-on-the-question-of-the-constitution-of-externality-the-carte` · Hua VII, Seventeenth Lecture · [Seventeenth Lecture: On the question of the constitution of "externality": the Cartesian evidence of the self-givenness of things in perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-7-erste-philosophie-i-commentary.html#seventeenth-lecture-on-the-question-of-the-constitution-of-externality-the-cartesian-evidence-of-the-self-givenness-of-things-in-perception)
-  > it is nothing less than a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections
+  > it is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections
 
 - **introduced** · `konstitution/hua7/005` · *sense-giving consciousness*
   Objects of every conceivable sense have their sense, constituting them as so-determined objects, out of the sense-giving consciousness.
@@ -1843,6 +1843,7 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `husserl-hua15-commentary` - 970 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 593 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 468 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 267 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 167 term hits, no record
@@ -1872,7 +1873,6 @@
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 24 term hits, no record
 - `husserl-prolegomena-commentary` - 22 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 13 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 12 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 11 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 11 term hits, no record

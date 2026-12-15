@@ -5,6 +5,34 @@ title: "Heidegger, Sein und Zeit: close readings of key passages"
 
 # Heidegger, *Sein und Zeit*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Vorbemerkung, SZ [v]: the torso as a way](#vorbemerkung-sz-v-the-torso-as-a-way)
+- [Opening page, SZ 1: the meaning of "being" and the lost perplexity](#opening-page-sz-1-the-meaning-of-being-and-the-lost-perplexity)
+- [§1, SZ 4: the enigma in self-evidence](#1-sz-4-the-enigma-in-self-evidence)
+- [§2, SZ 5–6: what is asked about, and the "is" that being is not](#2-sz-56-what-is-asked-about-and-the-is-that-being-is-not)
+- [§2, SZ 7–8: the question affected by what it asks](#2-sz-78-the-question-affected-by-what-it-asks)
+- [§3, SZ 9: a science's capacity for crisis](#3-sz-9-a-sciences-capacity-for-crisis)
+- [§4, SZ 12: the being for which its being is at issue](#4-sz-12-the-being-for-which-its-being-is-at-issue)
+- [§4, SZ 13: fundamental ontology sought in the existential analytic](#4-sz-13-fundamental-ontology-sought-in-the-existential-analytic)
+- [§5, SZ 17–19: temporality and Temporality](#5-sz-1719-temporality-and-temporality)
+- [§6, SZ 22: destruction as loosening](#6-sz-22-destruction-as-loosening)
+- [§6, SZ 25–26: ousia as presence, understood from the present](#6-sz-2526-ousia-as-presence-understood-from-the-present)
+- [§7, SZ 27–28: "to the things themselves!"](#7-sz-2728-to-the-things-themselves)
+- [§7 A, SZ 28–29: the phenomenon as what shows itself in itself](#7-a-sz-2829-the-phenomenon-as-what-shows-itself-in-itself)
+- [§7 B, SZ 32–33: logos as letting be seen](#7-b-sz-3233-logos-as-letting-be-seen)
+- [§7 C, SZ 35, 38: ontology possible only as phenomenology](#7-c-sz-35-38-ontology-possible-only-as-phenomenology)
+- [§9, SZ 42: the "essence" of Dasein lies in its existence](#9-sz-42-the-essence-of-dasein-lies-in-its-existence)
+- [§9, SZ 42–43: authenticity as being one's own](#9-sz-4243-authenticity-as-being-ones-own)
+- [§9, SZ 44: existentials and categories](#9-sz-44-existentials-and-categories)
+- [§10, SZ 48–49: the two guiding threads of anthropology](#10-sz-4849-the-two-guiding-threads-of-anthropology)
+- [§12, SZ 53: being-in-the-world as a unitary phenomenon](#12-sz-53-being-in-the-world-as-a-unitary-phenomenon)
+- [§12, SZ 54: being-in as dwelling](#12-sz-54-being-in-as-dwelling)
+- [§12, SZ 56–57: concern as the title for being-in](#12-sz-5657-concern-as-the-title-for-being-in)
+- [§13, SZ 62: knowing as already being outside](#13-sz-62-knowing-as-already-being-outside)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-sein-und-zeit-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-sein-und-zeit-commentary.md) works through the whole book at equal depth. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between its neighbours, and where the understanding goes in the rest of the book and, where the corpus allows, in his other works.
 
 The text is the German of *Sein und Zeit* in the Niemeyer edition, in the text of the reprint whose Vorbemerkung calls it the ninth edition. Passages are cited by § and by the Niemeyer page, "SZ n". Unit references such as "§18.11" name the eleventh paragraph of the main commentary under § 18; lettered subsections count as their own headings ("§7A.1", "§43a.10"). All English renderings are my working translations, made close enough to show the structure under discussion. They are not the corpus's English version (Cyril Welch's annotated translation), which is named where it is cited. Other works are cited by their Gesamtausgabe volume and page where the corpus file carries the pagination, and otherwise by the file's section.

@@ -5,6 +5,29 @@ title: "Heidegger, Platon: Sophistes: close readings of key passages"
 
 # Heidegger, *Platon: Sophistes*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§3a, GA 19 15–16: truth as privation](#3a-ga-19-1516-truth-as-privation)
+- [§3a, GA 19 17: unconcealment as a character of beings insofar as they are encountered](#3a-ga-19-17-unconcealment-as-a-character-of-beings-insofar-as-they-are-encountered)
+- [§4a, GA 19 23–24: being-true as a determination of Dasein, and truth as matter-directedness](#4a-ga-19-2324-being-true-as-a-determination-of-dasein-and-truth-as-matter-directedness)
+- [§4b, GA 19 26: the chain from judging to value](#4b-ga-19-26-the-chain-from-judging-to-value)
+- [§4b, GA 19 25, 27: speaking in the middle of every uncovering](#4b-ga-19-25-27-speaking-in-the-middle-of-every-uncovering)
+- [§5a, GA 19 29: the first ontological distinction as the world itself](#5a-ga-19-29-the-first-ontological-distinction-as-the-world-itself)
+- [§6a, GA 19 33–34: being interpreted out of time](#6a-ga-19-3334-being-interpreted-out-of-time)
+- [§7c, GA 19 47: τέχνη as the ground on which the εἶδος first becomes visible](#7c-ga-19-47-τέχνη-as-the-ground-on-which-the-εἶδος-first-becomes-visible)
+- [§8b, GA 19 51–52: φρόνησις as ἀ-ληθεύειν, saved by σωφροσύνη](#8b-ga-19-5152-φρόνησις-as-ἀ-ληθεύειν-saved-by-σωφροσύνη)
+- [§8c, GA 19 54–55: φρόνησις has no ἀρετή but is ἀρετή](#8c-ga-19-5455-φρόνησις-has-no-ἀρετή-but-is-ἀρετή)
+- [§8c, GA 19 56: the λήθη passage (blocked)](#8c-ga-19-56-the-λήθη-passage-blocked)
+- [§9c, GA 19 62–63: θεωρία as seeing said twice](#9c-ga-19-6263-θεωρία-as-seeing-said-twice)
+- [§10, GA 19 69: ἀκριβής read as un-concealed](#10-ga-19-69-ἀκριβής-read-as-un-concealed)
+- [§11b, GA 19 71–72: the nexus of making-present](#11b-ga-19-7172-the-nexus-of-making-present)
+- [§11c, GA 19 76–78: the cause that becomes origin](#11c-ga-19-7678-the-cause-that-becomes-origin)
+- [§12b, GA 19 84–85: Plato's failing as a sense of being taken for a being](#12b-ga-19-8485-platos-failing-as-a-sense-of-being-taken-for-a-being)
+- [§15a, GA 19 103: the Idea-friends concealed to themselves](#15a-ga-19-103-the-idea-friends-concealed-to-themselves)
+- [§16a, GA 19 123–24: the good as being-finished](#16a-ga-19-12324-the-good-as-being-finished)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-19-platon-sophistes-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-19-platon-sophistes-commentary.md) reconstructs the course block by block. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.
 
 The text is the German of GA 19, the Marburg lecture course of winter 1924/25, edited by Ingeborg Schüßler (Klostermann). Passages are cited by § and by the printed page, "GA 19 n". Aristotle is cited by Bekker number and Plato by Stephanus number, as Heidegger gives them. Unit references such as "§3a.1" name the first paragraph of the main commentary under § 3 a; the commentary gives no page numbers, so every page here comes from the source file. All English renderings of German and Greek are my own working translations, close enough to show the structure under discussion. No published English translation of GA 19 is in the corpus, so none is compared. Other works are cited by Gesamtausgabe volume and page, and *Sein und Zeit* by the Niemeyer page ("SZ n").

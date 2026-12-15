@@ -4,7 +4,7 @@
 
 *The shape of care across GA 17 → GA 18 → GA 19 → GA 20 → SZ is visible mainly in what is not yet there. Absences carry the periodization.*
 
-39 units and 12 recorded absences from 5 commentaries.
+41 units and 12 recorded absences from 5 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -287,6 +287,18 @@
   `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-32-the-result-and-the-task-of-the-fundamental-dasein-analysis-the-working-out` · GA 20 § 32 · [§ 32. The result and the task of the fundamental Dasein-analysis: the working-out of the question of being itself](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary.html#the-result-and-the-task-of-the-fundamental-dasein-analysis-the-working-out-of-the-question-of-being-itself)
   > Care is thus the *primary wholeness* of the being-constitution of Dasein, which as this wholeness lays itself in each case into this or that way of its being-able-to-be
 
+#### Stratum not assigned by the commentary
+
+- **introduced** · `sorge/ga20/011` · *Sorge*
+  Fore-having, fore-sight and fore-conception are said to belong to every interpretation because interpretation is a mode of understanding, understanding has the being of care, and care is being-ahead-of-itself-in-already-being-alongside.
+  `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-31-care-as-the-being-of-dasein` · GA 20 § 31d · [§ 31. Care as the being of Dasein](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary.html#care-as-the-being-of-dasein)
+  > The three belong to every interpretation, scientific interpretation included, because interpretation is the mode of understanding, understanding has the being of care, and care is being-ahead-of-itself-in-already-being-alongside.
+
+- **criticized** · `sorge/ga20/012` · *Sorge*
+  Seen from care, intentionality is said to be fragmentary: directing-oneself-toward is to be set back into care's unitary structure, of which it is the phenomenon taken improperly in one direction.
+  `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-31-care-as-the-being-of-dasein` · GA 20 § 31f · [§ 31. Care as the being of Dasein](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary.html#care-as-the-being-of-dasein)
+  > Bare directing-oneself-toward must be set back into the unitary structure of being-ahead-of-itself-in-being-alongside, which is the proper phenomenon; intentionality is that phenomenon taken improperly, in one isolated direction.
+
 #### Recorded absences
 
 - **absent** · `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-12-exhibiting-the-neglect-of-the-question-of-the-being-of-the-intentional`
@@ -298,7 +310,7 @@
   Short section (358 words); the absence may be an artifact of the commentary's compression rather than of the course.
   [§ 35. The phenomenon of wanting-to-have-conscience and of being-guilty](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary.html#the-phenomenon-of-wanting-to-have-conscience-and-of-being-guilty)
 
-*Partial pass: Chapter Four (§§ 27-32), where care is introduced and worked out. §§ 19-26, 33-36 carry term hits and have not been extracted; see synthesis/STATUS.md.*
+*Partial pass: §§ 27, 28, 31 (a, b, d, f, Cura fable) and 32, where care is introduced and worked out. Not extracted: § 31 c (care and uncoveredness, the 'I can') and the further term hits in §§ 19-26, 29, 30, 33-36; see synthesis/STATUS.md.*
 
 ## Not covered by this ledger
 
@@ -332,6 +344,7 @@
 - `henry-genealogie-de-la-psychanalyse-commentary` - 41 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 41 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 39 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 37 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 37 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 36 term hits, no record
 - `husserl-formal-and-transcendental-logic-commentary` - 34 term hits, no record
@@ -368,5 +381,4 @@
 - `freud-das-unbewusste-commentary` - 3 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 3 term hits, no record
 - `leibniz-monadology-commentary` - 2 term hits, no record
-- `husserliana-13-editors-introduction-commentary` - 1 term hit, no record
 - `mohanty-philosophy-of-edmund-husserl-commentary` - 1 term hit, no record

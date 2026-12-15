@@ -2,15 +2,15 @@
   "schema_version": 1,
   "theme": "intentionalitaet",
   "commentary": "husserliana-3-ideas-i-commentary",
-  "source_sha256": "0f40bb506a3cb3ce3ab197b64c92a50782bb9d16455890379fd490b14e6d691b",
-  "extracted_at": "2026-09-08",
+  "source_sha256": "f4fe16f52368bee740ae23ad770020485275a3281a9205b9d77273562cc50ba7",
+  "extracted_at": "2026-12-12",
   "extractor": {
     "agent": "claude-code",
     "prompt": "synthesis/prompts/extraction-prompt.md",
     "note": "source_sha256 is the LF digest (CRLF checkout; local validate reports a false staleness, CI on LF passes). This is a compact section-by-section commentary on Ideas I SS 111-153; each section is a short paragraph. Closely read SS 114-135 (the neutrality/positionality doctrine, founded noeses and value-noemata, the archontic thesis, syntheses and nominalization, the Logos layer, the noematic sense and the determinable X, the noematic proposition, the transition to the phenomenology of reason) and SS 148-153 (formal ontology, the problem of phenomenological constitution, the regional guiding thread, transfer to other regions). Not read: SS 111-113, 126-127, 136-147 (the phenomenology of reason and evidence chapter). Chronology entry exists but is unresolved (the commentary's opening names the volume and SS 111-153 but no date)."
   },
   "coverage": "partial",
-  "coverage_note": "Covers Ideas I SS 114-135 and 148-153 as summarised by this commentary: neutrality vs. positionality as a universal consciousness-difference, the extended concept of act and act-stirrings, founded noeses and the new dimension of value-sense, the archontic thesis and the objectivating character of all acts, polythetic/monothetic conversion and nominalization, the expressive Logos layer (Sinn/Bedeutung), the noematic content/sense and the determinable X, the noematic proposition, object-consciousness correlation and the turn to reason, and the problem of phenomenological constitution across regions. Not covered: SS 111-113, 126-127, and the phenomenology-of-reason chapter (SS 136-147).",
+  "coverage_note": "Covers Ideas I SS 114-135 and 148-153 as summarised by this commentary: neutrality vs. positionality as a universal consciousness-difference, the extended concept of act and act-stirrings, founded noeses and the new dimension of value-sense, the archontic thesis and the objectivating character of all acts, polythetic/monothetic conversion and nominalization, the expressive Logos layer (Sinn/Bedeutung), the noematic content/sense and the determinable X, the noematic proposition, object-consciousness correlation and the turn to reason, and the problem of phenomenological constitution across regions. Not covered: SS 111-113, 126-127, and the phenomenology-of-reason chapter (SS 136-147). P6 refresh 2026-12-12: SS 149-151 re-read in the rewritten file; unit 016 re-quoted, units 018-023 added from SS 149-150, one absence recorded at SS 151.",
   "units": [
     {
       "id": "intentionalitaet/hua3-i/001",
@@ -153,8 +153,8 @@
       "primary_locator": "Ideas I § 149",
       "term": "the problem of phenomenological constitution",
       "status": "introduced",
-      "claim": "Every objective region constitutes itself in consciousness, and the regional idea of the thing, its identical X with its determining sense-content posited as being, prescribes rules for determinately ordered, infinitely progressing manifolds of appearances.",
-      "quote": "The regional idea of the thing—its identical X with its determining sense-content, posited as being—**prescribes rules for manifolds of appearances**."
+      "claim": "Every objective region constitutes itself in consciousness; taking the region material thing as guiding thread yields the problem of the general constitution of the objectualities of the region Thing in transcendental consciousness, with a method that holds for every region.",
+      "quote": "the **problem of the general “constitution” of the objectualities of the region Thing in transcendental consciousness**, or more briefly, “the phenomenological constitution of the thing in general.”"
     },
     {
       "id": "intentionalitaet/hua3-i/017",
@@ -164,7 +164,74 @@
       "status": "revised",
       "claim": "Every distinctive type of realities carries with it its own constitutive phenomenology and thereby a new concrete doctrine of reason, the founded unities being genuinely novel and never reducible to mere sums of other realities.",
       "quote": "**Every distinctive type of such realities carries with it its own constitutive phenomenology** and thereby a new concrete doctrine of reason."
+    },
+    {
+      "id": "intentionalitaet/hua3-i/018",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of",
+      "primary_locator": "Ideas I § 149",
+      "term": "group of possible noemata",
+      "status": "introduced",
+      "claim": "To every noema there corresponds by essence an ideally closed group of possible noemata unified by synthetic coincidence; where the noema is harmonious, the group contains originarily giving noemata in which the others are fulfilled and from which positional ones draw confirmation.",
+      "quote": "To every noema there corresponds by essence an **ideally closed group of possible noemata**, unified by their capacity for synthetic unification through coincidence."
+    },
+    {
+      "id": "intentionalitaet/hua3-i/019",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of",
+      "primary_locator": "Ideas I § 149",
+      "term": "boundlessness in progression (Grenzenlosigkeit im Fortgang)",
+      "status": "introduced",
+      "claim": "The rule that the inadequately given region thing prescribes for possible perceptions consists in ideal possibilities, belonging to the essence of the thing-noema, of boundlessness in progression of harmonious intuitions, with parallel boundlessness in the series of the corresponding noeses.",
+      "quote": "to the essence of such a thing-noema there belong, with absolute insight, ideal possibilities of **“boundlessness in progression”** (*Grenzenlosigkeit im Fortgang*) of harmonious intuitions, along typically prefigured directions, with parallel boundlessness in the continuous series of the corresponding noeses."
+    },
+    {
+      "id": "intentionalitaet/hua3-i/020",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of",
+      "primary_locator": "Ideas I § 149",
+      "term": "the “etc.” of the thing-noema",
+      "status": "introduced",
+      "claim": "The Idea Thing is grasped with evidence and adequately in the consciousness of the boundlessness of harmonious intuitions, and the “etc.” is an insightful and absolutely indispensable moment of the thing-noema.",
+      "quote": "The **“etc.” is an insightful and absolutely indispensable moment of the thing-noema**."
+    },
+    {
+      "id": "intentionalitaet/hua3-i/021",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of",
+      "primary_locator": "Ideas I § 149",
+      "term": "the determinable X",
+      "status": "revised",
+      "claim": "The regional Idea of the thing is grasped as the identical persisting through determinate infinities of course, announced in infinite series of noemata; the determinable X of § 131 receives its full sense as the identical in an infinity given as an Idea.",
+      "quote": "The determinable X of §131 here receives its full sense: it is the identical in an infinity that is given as an Idea, not the sum of perceptions so far."
+    },
+    {
+      "id": "intentionalitaet/hua3-i/022",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-150-continuation-the-region-thing-as-transcendental-guiding-thread",
+      "primary_locator": "Ideas I § 150",
+      "term": "necessary correlate",
+      "status": "presupposed",
+      "claim": "In the noematic sphere the question is what the positing intuition-propositions and the mere appearances look like in which one and the same thing comes to givenness as the necessary correlate of an appearance-manifold.",
+      "quote": "What do the mere appearances look like that bring one and the same thing “to appearance”—the thing that belongs to this appearance-manifold as a **necessary correlate**?"
+    },
+    {
+      "id": "intentionalitaet/hua3-i/023",
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-150-continuation-the-region-thing-as-transcendental-guiding-thread",
+      "primary_locator": "Ideas I § 150",
+      "term": "manifolds of appearances",
+      "status": "presupposed",
+      "claim": "The regional idea of the thing, posited as being, prescribes rules for determinately ordered, in infinitum progressing series of appearances, whose organization is connected with the partial ideas of the thing-idea and within which the thing-schema constitutes its own layer.",
+      "quote": "The regional idea of the thing, posited as being, **prescribes rules for manifolds of appearances**—not arbitrary manifolds but determinately ordered, in infinitum progressing series of appearances"
     }
   ],
-  "absences": []
+  "absences": [
+    {
+      "locator": "husserliana-3-ideas-i-commentary#h2-s-151-layers-of-the-transcendental-constitution-of-the-thing-supplements",
+      "expected_because": "§ 150 frames the investigations of thing-constitution as noetic and noematic questions; § 151 sets out the levels and layers of that constitution without noetic-noematic or intentional vocabulary.",
+      "absent_terms": [
+        "noesis",
+        "noema",
+        "noetic",
+        "noematic",
+        "intentional",
+        "intentionality"
+      ]
+    }
+  ]
 }

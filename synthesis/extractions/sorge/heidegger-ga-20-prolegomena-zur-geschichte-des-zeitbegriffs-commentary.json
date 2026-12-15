@@ -2,15 +2,16 @@
   "schema_version": 1,
   "theme": "sorge",
   "commentary": "heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary",
-  "source_sha256": "30416fcea761ee439a1e714cce8c61ed361ef1ef9e776b844fe15ad7cf060e0c",
-  "extracted_at": "2026-08-04",
+  "source_sha256": "32d8e7c6dc1e123239305fdb80bcf015d9147948019327fff79d36c63393c8d3",
+  "extracted_at": "2026-12-08",
   "extractor": {
     "agent": "claude-code",
+    "model": "claude-sonnet-5-5",
     "prompt": "synthesis/prompts/extraction-prompt.md",
-    "note": "Seed record written while building the pipeline; it is a real pass, not a fixture."
+    "note": "P6 refresh after the commentary was revised (new sub-sections in § 31, contents block, restructured sections). Units 001-010 kept with their ids and re-read against the current text; 011-012 are new."
   },
   "coverage": "partial",
-  "coverage_note": "Chapter Four (§§ 27-32), where care is introduced and worked out. §§ 19-26, 33-36 carry term hits and have not been extracted; see synthesis/STATUS.md.",
+  "coverage_note": "§§ 27, 28, 31 (a, b, d, f, Cura fable) and 32, where care is introduced and worked out. Not extracted: § 31 c (care and uncoveredness, the 'I can') and the further term hits in §§ 19-26, 29, 30, 33-36; see synthesis/STATUS.md.",
   "units": [
     {
       "id": "sorge/ga20/001",
@@ -111,6 +112,24 @@
       "status": "presupposed",
       "claim": "Care is the primary wholeness of Dasein's being-constitution; the equiprimordial structures belong to it rather than composing it.",
       "quote": "Care is thus the *primary wholeness* of the being-constitution of Dasein, which as this wholeness lays itself in each case into this or that way of its being-able-to-be"
+    },
+    {
+      "id": "sorge/ga20/011",
+      "locator": "heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-31-care-as-the-being-of-dasein",
+      "primary_locator": "GA 20 § 31d",
+      "term": "Sorge",
+      "status": "introduced",
+      "claim": "Fore-having, fore-sight and fore-conception are said to belong to every interpretation because interpretation is a mode of understanding, understanding has the being of care, and care is being-ahead-of-itself-in-already-being-alongside.",
+      "quote": "The three belong to every interpretation, scientific interpretation included, because interpretation is the mode of understanding, understanding has the being of care, and care is being-ahead-of-itself-in-already-being-alongside."
+    },
+    {
+      "id": "sorge/ga20/012",
+      "locator": "heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary#h4-s-31-care-as-the-being-of-dasein",
+      "primary_locator": "GA 20 § 31f",
+      "term": "Sorge",
+      "status": "criticized",
+      "claim": "Seen from care, intentionality is said to be fragmentary: directing-oneself-toward is to be set back into care's unitary structure, of which it is the phenomenon taken improperly in one direction.",
+      "quote": "Bare directing-oneself-toward must be set back into the unitary structure of being-ahead-of-itself-in-being-alongside, which is the proper phenomenon; intentionality is that phenomenon taken improperly, in one isolated direction."
     }
   ],
   "absences": [

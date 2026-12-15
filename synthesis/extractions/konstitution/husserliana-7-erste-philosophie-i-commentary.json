@@ -2,8 +2,8 @@
   "schema_version": 1,
   "theme": "konstitution",
   "commentary": "husserliana-7-erste-philosophie-i-commentary",
-  "source_sha256": "caeb8c837e2fc6f2afe18b07a39cebcd9f50a3476698bd72417fd9cebd8c9703",
-  "extracted_at": "2026-09-14",
+  "source_sha256": "74ec54b3f04ef7b8337cc8e1c0d796ef2154fc4fd9fd479095c96b453da99fcf",
+  "extracted_at": "2026-12-05",
   "extractor": {
     "agent": "claude-code",
     "prompt": "synthesis/prompts/extraction-prompt.md"
@@ -43,9 +43,9 @@
       "locator": "husserliana-7-erste-philosophie-i-commentary#h3-seventeenth-lecture-on-the-question-of-the-constitution-of-externality-the-carte",
       "primary_locator": "Hua VII, Seventeenth Lecture",
       "term": "constitutes itself",
-      "claim": "It is no simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.",
+      "claim": "It is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream and its synthetic connections.",
       "status": "introduced",
-      "quote": "it is nothing less than a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections"
+      "quote": "it is anything but a simple matter to understand how externality constitutes itself in the experiencing consciousness-stream itself and its synthetic connections"
     },
     {
       "id": "konstitution/hua7/005",

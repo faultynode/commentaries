@@ -5,6 +5,34 @@ title: "Heidegger, Die Grundprobleme der Phänomenologie: close readings of key 
 
 # Heidegger, *Die Grundprobleme der Phänomenologie*: close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [§1, GA 24 1: treating what phenomenology treats](#1-ga-24-1-treating-what-phenomenology-treats)
+- [§1, GA 24 3: phenomenology as the title for a method](#1-ga-24-3-phenomenology-as-the-title-for-a-method)
+- [§2, GA 24 12–13: Kant's world-concept of philosophy as ontology of human Dasein](#2-ga-24-1213-kants-world-concept-of-philosophy-as-ontology-of-human-dasein)
+- [§2, GA 24 13–14: being, which "is not", and which "there is"](#2-ga-24-1314-being-which-is-not-and-which-there-is)
+- [§3, GA 24 15–16: ontological against ontic, and the "wooden iron"](#3-ga-24-1516-ontological-against-ontic-and-the-wooden-iron)
+- [§3, GA 24 17: "positive science" from positum](#3-ga-24-17-positive-science-from-positum)
+- [§3, GA 24 18–19: the inverted world of philosophy](#3-ga-24-1819-the-inverted-world-of-philosophy)
+- [§4, GA 24 21–22: temporality and Temporalität](#4-ga-24-2122-temporality-and-temporalität)
+- [§4, GA 24 22–23: the ontological difference](#4-ga-24-2223-the-ontological-difference)
+- [§5, GA 24 26–27: the ontic foundation of ontology](#5-ga-24-2627-the-ontic-foundation-of-ontology)
+- [§5, GA 24 27: the a priori as the "earlier"](#5-ga-24-27-the-a-priori-as-the-earlier)
+- [§5, GA 24 29: the reduction in wording, not in substance](#5-ga-24-29-the-reduction-in-wording-not-in-substance)
+- [§7, GA 24 36–37: Kant's Dasein renamed on-handness](#7-ga-24-3637-kants-dasein-renamed-on-handness)
+- [§7, GA 24 48: reality and existence in different classes of categories](#7-ga-24-48-reality-and-existence-in-different-classes-of-categories)
+- [§8a, GA 24 56–58: reality as thinghood](#8a-ga-24-5658-reality-as-thinghood)
+- [§8a, GA 24 58: "being is itself no being"](#8a-ga-24-58-being-is-itself-no-being)
+- [§8a, GA 24 62: a window afflicted with a perception](#8a-ga-24-62-a-window-afflicted-with-a-perception)
+- [§8b, GA 24 64–65: perceiving, perceived, perceivedness](#8b-ga-24-6465-perceiving-perceived-perceivedness)
+- [§8b, GA 24 65–66: perception as the mode of access](#8b-ga-24-6566-perception-as-the-mode-of-access)
+- [§9a, GA 24 72–75: the sciences dream of being](#9a-ga-24-7275-the-sciences-dream-of-being)
+- [§9b, GA 24 77–79: Kant's ambiguity as an index](#9b-ga-24-7779-kants-ambiguity-as-an-index)
+- [§9b, GA 24 82: intentio and intentum in their dark unity](#9b-ga-24-82-intentio-and-intentum-in-their-dark-unity)
+- [§9b, GA 24 84–86: the relation that perceiving is](#9b-ga-24-8486-the-relation-that-perceiving-is)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary.md) maps the Introduction and the first chapter of Part One (§§1–9) block by block, and it stops there; so do these readings. Each reading follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what the passage does between what precedes and what follows it, and where the understanding leads in the rest of the course and in his other works.
 
 The text is the German of GA 24, the Marburg lecture course of summer 1927, edited by Friedrich-Wilhelm von Herrmann (Klostermann). Passages are cited by § and by the printed page, "GA 24 n". Unit references such as "§2.8" name the eighth paragraph of the main commentary under § 2, and "§8b.3" the third under § 8 b). All English renderings are my working translations, close enough to show the structure under discussion. They are not Albert Hofstadter's published translation, which is in the corpus in a revised edition but plays no part here: where the German is lost, the English has not been used to supply it. Other works are cited by Gesamtausgabe volume and page, and *Sein und Zeit* by the Niemeyer page ("SZ n"), as the converted files give them.

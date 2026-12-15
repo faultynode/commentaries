@@ -859,7 +859,7 @@
 - **introduced** · `zeitlichkeit/ftl/005` · *sedimentation*
   The retentional self-modification runs to an essential limit where the prominent flows into the background, the so-called unconscious, called a limit-mode of consciousness and not a phenomenological nothing.
   `husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · Appendix II, § 2 c · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
-  > this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is nothing less than a phenomenological nothing but itself a limit-mode of consciousness
+  > this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is anything but a phenomenological nothing; it is itself a limit-mode of consciousness
 
 - **introduced** · `zeitlichkeit/ftl/006` · *secondary sensibility*
   The retentional is the first-in-itself non-original givenness-mode of the judgment, the original action transforming in retentional continuity into a passive form of secondary sensibility.
@@ -1373,6 +1373,7 @@
 - `husserl-hua15-commentary` - 294 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 223 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 221 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 143 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 79 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 68 term hits, no record
 - `husserl-transzendentaler-idealismus-commentary` - 59 term hits, no record

@@ -5,6 +5,26 @@ title: "Heidegger, Phänomenologische Interpretationen zu Aristoteles (GA 61): c
 
 # Heidegger, *Phänomenologische Interpretationen zu Aristoteles. Einführung in die phänomenologische Forschung* (GA 61): close readings of key passages
 
+<!-- toc:start -->
+**Contents**
+
+- [Part I B b, GA 61 6–7: the Christian life-consciousness was already Greek](#part-i-b-b-ga-61-67-the-christian-life-consciousness-was-already-greek)
+- [Part II ch. 1 A a, GA 61 17: definition as decision](#part-ii-ch-1-a-a-ga-61-17-definition-as-decision)
+- [Part II ch. 1 A a, GA 61 19–20: the definition that indicates](#part-ii-ch-1-a-a-ga-61-1920-the-definition-that-indicates)
+- [Part II ch. 1 B a, GA 61 32–34: the "im-" of the improper](#part-ii-ch-1-b-a-ga-61-3234-the-im--of-the-improper)
+- [Part II ch. 1 B a, GA 61 34–35: questionability as the foundation](#part-ii-ch-1-b-a-ga-61-3435-questionability-as-the-foundation)
+- [Part II ch. 1 B c, GA 61 39: philosophy against the flight into the world](#part-ii-ch-1-b-c-ga-61-39-philosophy-against-the-flight-into-the-world)
+- [Part II ch. 2 A, GA 61 42–43: starting from a turn of speech](#part-ii-ch-2-a-ga-61-4243-starting-from-a-turn-of-speech)
+- [Part II ch. 2 A a, GA 61 46–48: "philosophize" as "making music"](#part-ii-ch-2-a-a-ga-61-4648-philosophize-as-making-music)
+- [Part II ch. 2 A b, GA 61 48–51: philosophizing as an intransitive](#part-ii-ch-2-a-b-ga-61-4851-philosophizing-as-an-intransitive)
+- [Part II ch. 2 B, GA 61 52–53: comportment and its three senses](#part-ii-ch-2-b-ga-61-5253-comportment-and-its-three-senses)
+- [Part II ch. 2 B b, GA 61 58–61: the definition that returns on the one who holds it](#part-ii-ch-2-b-b-ga-61-5861-the-definition-that-returns-on-the-one-who-holds-it)
+- [Part III introduction, GA 61 80: repetition as the taking-back of life](#part-iii-introduction-ga-61-80-repetition-as-the-taking-back-of-life)
+- [Part III introduction, GA 61 82–83: "life" as a verb with two directions](#part-iii-introduction-ga-61-8283-life-as-a-verb-with-two-directions)
+- [Part III ch. 1 A, GA 61 85–86: world as the "something" of living's prepositions](#part-iii-ch-1-a-ga-61-8586-world-as-the-something-of-livings-prepositions)
+- [Part III ch. 1 B, GA 61 90: caring, and privation as its basic how](#part-iii-ch-1-b-ga-61-90-caring-and-privation-as-its-basic-how)
+<!-- toc:end -->
+
 These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary.md) maps the argument of the whole Freiburg lecture course of winter 1921–22 at equal depth. Each reading here follows one understanding a passage carries: what Heidegger means by a term or a claim, how the wording builds it, what the passage does between its neighbours, and where the understanding leads in the rest of the course and in his other works.
 
 The German text of GA 61 is not in the corpus, and these readings do not quote it. They work from Richard Rojcewicz's English translation (*Studies in Continental Thought*), and they compare Philippe Arjakovsky's French translation wherever the two differ. Every passage quotation is Rojcewicz's English, given once as a block. French wording is quoted in the discussion with my working English rendering first. German appears only where one of the translations prints it: in Rojcewicz's square-bracketed interpolations, his notes and his German–English glossary, and in the German words Arjakovsky sets in parentheses or discusses in his notes. The main commentary was keyed to a German text and quotes German that neither translation contains. Its German is not used here as evidence. Where its wording differs from both translations, the reading says so and the difference is logged in the key-passage list. Two consequences follow for the whole file. Rojcewicz's vocabulary is not Heidegger's: his "maturation" (for what the French and the commentary render as temporalizing), "actualization" (enactment), "sequestration" and "Greekanizing" are a translator's choices, and a reading that argues from an English word argues only about the English. And where the two translations disagree on wording that a reading would turn on, the reading was not written. That is the case for Part I A, GA 61 2 (philosophy and revelation) and for Part II ch. 1 A b, GA 61 24 (the Kierkegaard line on principle). Both are marked `blocked` in the list.

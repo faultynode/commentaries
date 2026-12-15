@@ -6,6 +6,36 @@ taken, texts to acquire. Read before planning a study
 entry through when a later study or an acquisition settles it, and say
 which.
 
+## nature-husserl-ideas-ii-study (2026-12-09)
+
+Theme: the concept of nature in *Ideen II*. Thesis: nature is privative, an abstract layer (Hua XXXII 266). The late Husserl refuses to identify the universe of realities with the world.
+
+**Acquire.**
+- Merleau-Ponty, *La Nature* (the Husserl lectures): does it qualify the critique of "Le philosophe et son ombre" in part 2.5?
+- Ricœur, "Analyses et problèmes dans *Ideen II*".
+- A clean English *Ideas II* (CW3).
+
+**Received at the gate and used.** Hua XXXII, Hua Mat IV, *Signes* (2026-12-09). Their file names are not normalized; see the sources corpus map.
+
+**Held but unread.**
+- Hua IX §§ 4–5 (1925), which is contemporary with the late changes.
+- Hua XIII/XIV on § 44's "for everyone".
+- The 1927 course beyond § 14 and the supplements cited.
+
+**Directions not taken.**
+- The thing-constitution of §§ 13–18.
+- *Krisis* § 9 as the later home of 1927 Beilage V.
+- Beilage XV's three natures as a series.
+
+**Left open in the study.** Hua Mat IV 150, the "apriorischer Stufenbau" [a priori stepped structure] with physical nature lowest. The syntax of the unused manuscript for § 64.
+
+**Settles from earlier entries.** The two *Natur und Geist* courses requested by the constitution studies are now held and read in part. Their bearing on the dating of § 64 was not tested.
+
+**Write-back done 9 Dec 2026.**
+- `sources/notes/constitution-ideen-ii-layers.md`: new part "Nature".
+- `sources/notes/bernet-interpretive-frame.md`: the connection on § 46.
+- Corpus map: Hua XXXII, Hua Mat IV, `merleau-ponty/`, and the Hua IV "Seide" misreading.
+
 ## genetic-phenomenology-husserl-hua-11-study (2026-11-16)
 
 Theme: what the genetic method does in the lectures of Hua XI, by dated layer. Result: a genesis seen (1920/21) and a genesis built under an as-if and the rule of § 34 (1925/26); § 48's "history" a guiding thought.
