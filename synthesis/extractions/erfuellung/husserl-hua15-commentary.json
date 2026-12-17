@@ -2,15 +2,16 @@
   "schema_version": 1,
   "theme": "erfuellung",
   "commentary": "husserl-hua15-commentary",
-  "source_sha256": "a06c7989853e84884898bc123673c36cfef81dcac1cd12bf134f6dc8d74e4445",
-  "extracted_at": "2026-12-14",
+  "source_sha256": "15789a8a5d060306429dc72d3e3f4eaac1ce19414381e4b339ea417e0fae2e2c",
+  "extracted_at": "2026-12-17",
   "extractor": {
     "agent": "claude-code",
     "model": "claude-opus-5-5",
-    "prompt": "synthesis/prompts/extraction-prompt.md"
+    "prompt": "synthesis/prompts/extraction-prompt.md",
+    "note": "2026-12-17: P6 refresh plus extension. The commentary changed only by additions (front matter and text after Appendix XX); units 001-022 re-checked against the current file with quotes and locators unchanged. Units 023-034 and the absence are new."
   },
   "coverage": "partial",
-  "coverage_note": "Read in full: No. 6 (Hua XV 81-90) with its subsections 'Two Forms of Fulfilment of the Perception of Others' and 'Supplementary Remarks'. No. 19: only the paragraphs containing 'fulfil', 'empty' or 'confirm'; none extracted. Appendix IV (Hua XV 91-98) read in full, 2026-12-14. Not read: Appendices XVI and XX, 'Recollection and Empathy', No. 20, the Theory of Empathy section and the rest of the volume's 212 term hits.",
+  "coverage_note": "Read in full: No. 6 (Hua XV 81-90) with its subsections 'Two Forms of Fulfilment of the Perception of Others' and 'Supplementary Remarks'. No. 19: only the paragraphs containing 'fulfil', 'empty' or 'confirm'; none extracted. Appendix IV (Hua XV 91-98) read in full, 2026-12-14. No. 20 (Hua XV 337-350) with 'Recollection and Empathy', and Appendix XX (Hua XV 350-357) with 'The Ego in Its Habitual Ownness' and 'Others', read in full, 2026-12-17. Not read: Appendix XVI, No. 19 beyond its term-bearing paragraphs, the Theory of Empathy section, everything the commentary added after 2026-12-14 (from the heading after Appendix XX onward), and the rest of the volume's term hits.",
   "units": [
     {
       "id": "erfuellung/hua-15/001",
@@ -209,7 +210,125 @@
       "status": "criticized",
       "claim": "Behaviourism clings to symbolically empty expressiveness and does not systematically produce an intuition of the spiritual.",
       "quote": "Behaviourism clings to symbolically empty expressiveness and does not even systematically produce an intuition of the spiritual, still less make the modes of experiencing the spiritual a theme"
+    },
+    {
+      "id": "erfuellung/hua-15/023",
+      "locator": "husserl-hua15-commentary#h3-no-20-constitution-of-intermonadic-time-recollection-and-empathy-20-22-september",
+      "primary_locator": "Hua XV 341",
+      "term": "self-givenness",
+      "status": "presupposed",
+      "claim": "A body is not given by the intuition of its extension; it comes to self-givenness only when its causality is taken into account.",
+      "quote": "But this intuition does not yet give me the body; it comes to self-givenness only when I take its causality into account"
+    },
+    {
+      "id": "erfuellung/hua-15/024",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 343–346",
+      "term": "future horizon already fulfilled",
+      "status": "introduced",
+      "claim": "Every recollectingly living present has a future horizon that is already fulfilled in the past that streamed on.",
+      "quote": "every recollectingly living present has a future horizon already fulfilled in past streaming on"
+    },
+    {
+      "id": "erfuellung/hua-15/025",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 343–346",
+      "term": "protentional direction of fulfilment",
+      "status": "presupposed",
+      "claim": "From each recollection one can advance continuously, in the protentional direction of fulfilment, to new recollection.",
+      "quote": "of advancing continuously from each in the protentional direction of fulfilment to continuously new recollection"
+    },
+    {
+      "id": "erfuellung/hua-15/026",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 347",
+      "term": "confirmation",
+      "status": "presupposed",
+      "claim": "Temporalization that has already done its work can be reactivated again and again in the form of confirmation.",
+      "quote": "can be reactivated capably again and again in the form of confirmation"
+    },
+    {
+      "id": "erfuellung/hua-15/027",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 349",
+      "term": "fulfilment",
+      "status": "introduced",
+      "claim": "What occurs as now in primal intuitiveness is the becoming-intuitive of fulfilment, performed by the primal-impressional present itself.",
+      "quote": "What occurs as now in primal intuitiveness is the becoming-intuitive of fulfilment, the making-intuitive that primal-impressional present itself performs, fulfilling."
+    },
+    {
+      "id": "erfuellung/hua-15/028",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 349",
+      "term": "primally streaming fulfilling",
+      "status": "revised",
+      "claim": "The primally streaming fulfilling acquires future only through sinking into retentional modes under coincidence and through recollection.",
+      "quote": "But this primally streaming fulfilling acquires future really only through sinking into the retentional modes under coincidence and through the achievement of recollection."
+    },
+    {
+      "id": "erfuellung/hua-15/029",
+      "locator": "husserl-hua15-commentary#h4-recollection-and-empathy",
+      "primary_locator": "Hua XV 349",
+      "term": "empty future",
+      "status": "presupposed",
+      "claim": "Rising from a recollected present one lives into a future that has already become past, not the undetermined, empty future but one already acquired.",
+      "quote": "so living into the future, into the future that has already become past, not the undetermined, empty future, but already acquired"
+    },
+    {
+      "id": "erfuellung/hua-15/030",
+      "locator": "husserl-hua15-commentary#h3-appendix-xx-the-ego-and-everything-my-own-the-ego-in-its-habitual-ownness-the-eg",
+      "primary_locator": "Hua XV 350–351",
+      "term": "empty anticipations",
+      "status": "presupposed",
+      "claim": "The empty anticipations and horizons constantly anticipate the coincidences of the ego-pole that disclosure will bring out.",
+      "quote": "The empty anticipations, their mediacies, the horizons: in them lies anticipated constantly also anticipation of the coincidences disclosed in disclosure."
+    },
+    {
+      "id": "erfuellung/hua-15/031",
+      "locator": "husserl-hua15-commentary#h4-the-ego-in-its-habitual-ownness",
+      "primary_locator": "Hua XV 352–353",
+      "term": "fulfilments or disappointments",
+      "status": "presupposed",
+      "claim": "The ego of decisions is constantly striving, directed forward in pre-intentions and in fulfilments or disappointments.",
+      "quote": "The ego is constantly striving, in modes of striving, living as such directed forward in pre-intentions and in fulfilments or disappointments."
+    },
+    {
+      "id": "erfuellung/hua-15/032",
+      "locator": "husserl-hua15-commentary#h4-others",
+      "primary_locator": "Hua XV 354",
+      "term": "presentified, never perception",
+      "status": "presupposed",
+      "claim": "In perceiving another, only bodily corporeality is properly perceived; the other ego and its life remain only presentified and can never become a perception, though valid as co-present.",
+      "quote": "The other ego and all its conscious life, everything its own as ego, is and remains always only presentified; it can never be transformed for me into a presentation, a perception, though it is valid as a there-with, a co-present."
+    },
+    {
+      "id": "erfuellung/hua-15/033",
+      "locator": "husserl-hua15-commentary#h4-others",
+      "primary_locator": "Hua XV 356",
+      "term": "progressive confirmation",
+      "status": "revised",
+      "claim": "The other ego can be brought to clarity and to progressive confirmation of its validity of being only through presentification, never transformable into perception.",
+      "quote": "can be brought to progressive clarity only in the manner of a presentification, likewise as to confirmation of its validity of being to progressive confirmation: so without the presentifications ever being transformable for me into perceptions"
+    },
+    {
+      "id": "erfuellung/hua-15/034",
+      "locator": "husserl-hua15-commentary#h4-others",
+      "primary_locator": "Hua XV 357",
+      "term": "co-validity",
+      "status": "presupposed",
+      "claim": "In original perception of another the other's ego is appresented in a mode that can never be surpassed; its constant co-validity makes up the other's being-there-himself.",
+      "quote": "In the original perception of another human being, his ego is presentified, yet appresented despite the fact that this mode can never be surpassed, so that it is always co-valid, and this co-validity makes up the other's being-there-himself"
     }
   ],
-  "absences": []
+  "absences": [
+    {
+      "locator": "husserl-hua15-commentary#h3-no-20-constitution-of-intermonadic-time-recollection-and-empathy-20-22-september",
+      "expected_because": "No. 20 constitutes intermonadic simultaneity through the coincidence of my primal-modal present with the empathically appresented present of the other, the act No. 6 had treated under forms of fulfilment of the perception of others; the section uses neither fulfilment nor confirmation.",
+      "absent_terms": [
+        "fulfil",
+        "Erfüllung",
+        "confirm"
+      ]
+    }
+  ]
 }
