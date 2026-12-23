@@ -37,7 +37,7 @@ All files are in `../sources/sources/husserl/`.
 | PP | `husserl-hua-9-phenomenological-psychology-lectures.md` | English | lectures of 1925 | §9 a–e |
 | TC | `husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | English; the file is damaged by scanning | time lectures, 1905 | opening of §1 |
 | IP | `husserl-hua-2-die-idee-der-phanomenologie-funf-vorlesungen.md` | German | *The Idea of Phenomenology*, 1907 | one passage |
-| PSW | `Hua 25 - Aufsätze und Vorträge (1911-1921).md` | German | "Philosophy as Rigorous Science", 1911 | two passages on word-analysis and on history |
+| PSW | `husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | German | "Philosophy as Rigorous Science", 1911 | two passages on word-analysis and on history |
 | CM | `husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` | German | *Cartesian Meditations*, 1929–31 | §§20–21; opening of §34 |
 | PS | `husserl-hua-11-analysen-zur-passiven-synthesis.md` | German | text "Static and genetic phenomenological method", printed among the volume's supplementary texts | opening and close |
 | KR | `husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` | German | *Crisis*, 1936 | two passages on historical method |

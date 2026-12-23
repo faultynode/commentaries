@@ -44,7 +44,7 @@ arrangement that contains it.
 | Hua XV (1929–1935) | `husserl/husserl-hua-15-…` | de | yes | 1929–35 (title) | After the study's span; see reading log |
 | Hua XVI, *Ding und Raum* | `husserl/husserl-hua-16-…` | de | yes | 1907 (title) | Antecedent of the thing-constitution in section 1 ("Stufen der Raumkonstitution", `:5195`) |
 | Hua IX, *Phänomenologische Psychologie* | `husserl/husserl-hua-9-phaanomenologische-…`; English `husserl-hua-9-phenomenological-psychology-lectures.md` | de / en | de yes | SS 1925 (title) | Same months as Landgrebe's typescript; Heidegger names it (GA 20 `:2560`ff.) |
-| Hua XXV, *Aufsätze und Vorträge 1911–1921*, incl. "Philosophie als strenge Wissenschaft" | `husserl/Hua 25 - …` (unnormalized name) | de | check | Logos I (heading `:264`; SZ n. dates it 1910) | The personalistic tendency Heidegger traces |
+| Hua XXV, *Aufsätze und Vorträge 1911–1921*, incl. "Philosophie als strenge Wissenschaft" | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | de | check | Logos I (heading `:264`; SZ n. dates it 1910) | The personalistic tendency Heidegger traces |
 | Hua XI, passive synthesis | `husserl/husserl-hua-11-…` | de | yes | lectures 1920–26 (corpus map / transcendence note) | Motivation and association, genetic |
 | Hua I, *Cartesianische Meditationen* | `husserl/husserl-hua-1-…` | de | yes | 1929 lectures; 1931 French (unchecked here) | Static and genetic constitution (CM IV) |
 | Heidegger, GA 20 | `heidegger/heidegger-ga-20-prolegomena-…` | de | yes | SS 1925 | § 13 c–d (`:2493`–`:2620`): the reading of *Ideen II* from the manuscript; **stale-pointer warning** (re-converted file) |

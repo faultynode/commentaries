@@ -391,7 +391,7 @@ Files are in the `sources` repository under `sources/husserl/` and `sources/heid
 
 **Husserl, *Zur Phänomenologie der Intersubjektivität I* (Hua XIII).** `husserl-hua-13-…`. Beilage XLVII (1918) `:8256`–`:8362` (385–91). German only.
 
-**Husserl, "Philosophie als strenge Wissenschaft" (Hua XXV).** `Hua 25 - Aufsätze und Vorträge (1911-1921).md` `:526` (38; *Logos* [320]). German only.
+**Husserl, "Philosophie als strenge Wissenschaft" (Hua XXV).** `husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` `:526` (38; *Logos* [320]). German only.
 
 **Heidegger, *Prolegomena zur Geschichte des Zeitbegriffs* (GA 20, summer 1925).** `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs.md`. § 13 c–d `:2529`–`:2612` (168–73). English (Kisiel) held, `heidegger-ga-20-history-of-the-concept-of-time.md`; lines located (`:1326`, `:1336`, `:1342`–`:1348`), pages not marked in the file.
 

@@ -23,7 +23,7 @@ FILES = {
     "H3": "husserl/husserl-hua-3-1-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie-recheck.md",
     "G20": "heidegger/heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs.md",
     "MC": "moran/moran-cohen-the-husserl-dictionary.md",
-    "NY": "new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - M Brainard; Burt C Hopkins; Steven Galt Crowell.md",
+    "NY": "new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-6-2006.md",
 }
 EN = "husserl/husserl-cw3-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-second-book.md"
 

@@ -19,7 +19,7 @@ date marked *memory* is a lead, not a fact.
 | Husserl, *Phänomenologische Psychologie* (Hua IX) | `husserl/husserl-hua-9-phaanomenologische-…-1925.md` | German | yes (868) | `husserl-hua-9-phenomenological-psychology-lectures.md` (Scanlon; main text only) | SS 1925 (title `:15`): between the second and third versions of the logic course | 1962 (`:40`) | not assessed for the ranges needed |
 | Husserl, Hua XV (*Intersubjektivität* III) | `husserl/husserl-hua-15-…-1929-1935.md` | German | yes | none | 1929–1935 (title) | 1973 (*memory*) | not assessed; outside the study's dates (see reading log) |
 | Husserl, *Logische Untersuchungen* II/1 (Hua XIX/1) | `husserl/husserl-hua-19-1-…-erster-teil.md` | German | A/B markers | `husserl-logical-investigations-1.md` / `-2.md` (Findlay/Moran; no shared pagination) | 1901; 2nd ed. 1913 | Hua XIX/1 | only for the early, psychological sense of "genetisch" |
-| Brentano, descriptive against genetic psychology | `brentano/Brentano - Psychologie descriptive 1950 Editions Gallimard.md` | French | none | — | lectures (dates to take from the file) | French edition | filename unnormalized; a translation, so wording is not Brentano's German |
+| Brentano, descriptive against genetic psychology | `brentano/brentano-psychologie-descriptive.md` | French | none | — | lectures (dates to take from the file) | French edition | a translation, so wording is not Brentano's German |
 
 ## Hua XI: layers and damage
 
