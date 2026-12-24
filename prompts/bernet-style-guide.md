@@ -38,7 +38,7 @@ All files are in `../sources/sources/bernet/`. "No translator stated" means the 
 | GAD ● | `bernet-gadamer-on-the-subjects-participation-in-the-game-of-truth.md` | English; from French by Basil Vassilicos | 2005 | long research article | whole |
 | MAP ● | `bernet-mapping-the-imagination-distinct-acts-objects-and-modalities.md` | English; no translator stated | 2020 | research article | whole |
 | BER ● | `bernet-husserls-new-phenomenology-of-time-consciousness-in-the-bernau-manuscripts.md` | English; from German by Mark Green and the author | 2010 (German 2002) | overview chapter | whole |
-| REV ● | `bernet-book-review-rudolf-bernet.md` | English; no translator stated | 1994–95 | book review | whole |
+| REV ● | `bernet-review-of-strategies-of-deconstruction.md` | English; no translator stated | 1994–95 | book review | whole |
 | LOH ● | `bernet-levinas-et-lombre-de-heidegger.md` | French; no translator stated | 2002 | critical study of a book | whole |
 | TEL ● | `bernet-zur-teleologie-der-erkenntnis-eine-antwort-an-rudolf-boehm.md` | German; no translator stated | 1978 | published reply in letter form | whole |
 | ISO ● | `bernet-an-intentionality-without-subject-or-object.md` | English; Michael Newman | 1994 | research article | opening, close |
@@ -48,12 +48,12 @@ All files are in `../sources/sources/bernet/`. "No translator stated" means the 
 | TIR ● | `bernet-husserls-transcendental-idealism-revisited.md` | English; from French by Basil Vassilicos | 2004 | research article | opening, close, last sections |
 | LCH ● | `bernet-levinass-critique-of-husserl.md` | English; Dale Kidd | 2006 | companion chapter | opening |
 | SAR ● | `bernet-sartres-consciousness-of-drive-and-desire.md` | English; from French by Basil Vassilicos and the author | 2002 | research article | opening, close |
-| SCH ● | `bernet-schopenhauer-on-the-will-as-drive-of-my-libidinal-body-and-as-natural-force-of-material-bodies-1.md` | English; from French by Sarah Allen | 2013 | research article | opening |
+| SCH ● | `bernet-schopenhauer-on-the-will-as-drive-of-my-libidinal-body-and-as-natural-force-of-material-bodies.md` | English; from French by Sarah Allen | 2013 | research article | opening |
 | TRA ● | `bernet-the-traumatized-subject.md` | English; Paul Crowe | 2000 | research article | opening, close |
 | TP15 ● | `bernet-transcendental-phenomenology-2015.md` | English; from German by Hanne Jacobs and Trevor Perri | 2015 | research article | opening, close |
 | UNC ● | `bernet-unconscious-consciousness-in-husserl-and-freud.md` | English; Christopher Jupp and Paul Crowe | 2002 (German 1997) | research article | opening, close |
 | BDF ● | `bernet-bergson-on-the-driven-force-of-consciousness-and-life.md` | English; from French by Trevor Perri | none in file | research article | opening, close |
-| SEC ● | `bernet-the-secret-according-to-heidegger-and-the-purloined-letter-bernet-rudolf1-university-of-leuven-louvain-belgium.md` | English; from French by Dominique Poncelet | 2014 | research article | opening, close |
+| SEC ● | `bernet-the-secret-according-to-heidegger-and-the-purloined-letter-by-poe-b.md` | English; from French by Dominique Poncelet | 2014 | research article | opening, close |
 | ITP ● | `bernet-is-the-present-ever-present-phenomenology-and-the-metaphysics-of-presence.md` | English; Wilson Brown | none in file | research article | opening, close |
 | DTK ● | `bernet-desiring-to-know-through-intuition.md` | English; from French by Basil Vassilicos | 2003 | research article | opening, close |
 | LIM ● | `bernet-the-limits-of-conceptual-thinking.md` | English; no translator stated | 2014 | research article | opening, close |
@@ -71,12 +71,12 @@ All files are in `../sources/sources/bernet/`. "No translator stated" means the 
 | LST ● | `bernet-le-sujet-traumatise.md` | French; no translator stated (original of TRA) | 2000 | research article | opening, close |
 | SES ● | `bernet-sublimation-et-symbolisation-presentation-dune-psychanalyse-aristotelicienne.md` | French; no translator stated | none in file | critical study of a book | opening, close |
 | VSM ● | `bernet-la-vie-secrete-de-madame-husserl-sous-loccupation-allemande.md` | French; no translator stated | 2015 | historical narrative for a general journal | opening, close |
-| LVS | `bernet-la-vie-du-sujet-recherches-sur-linterprtation-de-husserl.md` | French; no translator stated | 1994 | book of reworked essays | foreword, start of introduction, last page |
-| CEE | `bernet-conscience-et-existence-perspectives-phenomenologiques-rudolf-bernet-cairn-info.md` | French; no translator stated | 2004 | book | start of introduction |
-| FDD | `bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | English; Sarah Allen | none found | book | start of introduction |
+| LVS | `bernet-la-vie-du-sujet.md` | French; no translator stated | 1994 | book of reworked essays | foreword, start of introduction, last page |
+| CEE | `bernet-conscience-et-existence.md` | French; no translator stated | 2004 | book | start of introduction |
+| FDD | `bernet-force-drive-desire-b.md` | English; Sarah Allen | none found | book | start of introduction |
 | VBW | `Bernet - Philosophy and the Natural Life in Van Breda and De Waelhens.md` | Dutch; a note thanks a colleague for correcting the author's Dutch | 2015 | commemorative article | opening, summary |
 
-The single-line file `bernet-a-present-folded-back-on-the-past-bergson-bernet-rudolfuniversity-of-leuven.md` (English, by Basil Vassilicos in consultation with the author, 2005) belongs to the 40 article files but cannot be cited by line and is not quoted.
+The single-line file `bernet-a-present-folded-back-on-the-past-bergson.md` (English, by Basil Vassilicos in consultation with the author, 2005) belongs to the 40 article files but cannot be cited by line and is not quoted.
 
 ## 1. Profile
 

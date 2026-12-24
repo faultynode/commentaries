@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "transzendenz",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
   "source_sha256": "420fa4fc5a2515a86e1abd413a8003659f5fe4e917f7e6fb57088970b2866590",
   "extracted_at": "2026-10-15",
   "extractor": {
@@ -15,7 +15,7 @@
   "units": [
     {
       "id": "transzendenz/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations",
       "primary_locator": "FTL § 38",
       "term": "\"transcendent\" objects",
       "status": "presupposed",
@@ -24,7 +24,7 @@
     },
     {
       "id": "transzendenz/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
       "term": "transcendence",
       "status": "introduced",
       "claim": "Categorial formations are not objectualities only while judging takes place; transcendence lies in their own being-sense, as enduring acquisitions.",
@@ -32,7 +32,7 @@
     },
     {
       "id": "transzendenz/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c",
       "primary_locator": "FTL § 48",
       "term": "\"transcendent\"",
       "status": "presupposed",
@@ -41,7 +41,7 @@
     },
     {
       "id": "transzendenz/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
       "primary_locator": "FTL § 61",
       "term": "transcendent object",
       "status": "introduced",
@@ -50,7 +50,7 @@
     },
     {
       "id": "transzendenz/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious",
       "primary_locator": "FTL § 62",
       "term": "\"transcendence\"",
       "status": "revised",
@@ -59,7 +59,7 @@
     },
     {
       "id": "transzendenz/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism",
       "primary_locator": "FTL § 65",
       "term": "immanent temporality",
       "status": "criticized",
@@ -68,7 +68,7 @@
     },
     {
       "id": "transzendenz/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience",
       "term": "immanent perception",
       "status": "criticized",
       "claim": "Even immanent perception gives only a starting-point; full objectification of a psychic datum requires retention, protention and recollection.",
@@ -76,7 +76,7 @@
     },
     {
       "id": "transzendenz/ftl/008",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
       "term": "immanent temporality",
       "status": "presupposed",
       "claim": "The universal essential form of intentional genesis is the constitution of immanent temporality, in which every experience receives and retains its identical time-position.",
@@ -85,7 +85,7 @@
   ],
   "absences": [
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
       "expected_because": "Evidence as self-giving is introduced here, and §61 states how the transcendent object consists within synthetic experience as an identity-pole.",
       "absent_terms": [
         "transcendence",

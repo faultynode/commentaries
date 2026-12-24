@@ -104,7 +104,7 @@ Husserl and Heidegger files are in the `sources` repository under `sources/husse
 
 **Husserl, *Erste Philosophie I* (Hua VII, lectures of 1923/24).** `husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` Berkeley and Leibniz `:2698`–`:2702` (pp. 153–54); Leibniz and Kant on method `:3118`–`:3132` (pp. 195–99); Appendix XVIII, "Zur Kritik Kants und Leibniz'", c. 1924 `:5978`–`:5996` (pp. 365–67).
 
-**Husserl, *Zur Phänomenologie der Intersubjektivität* I (Hua XIII).** `husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` Beilage LIV (summer semester 1920) `:9813` (p. 473).
+**Husserl, *Zur Phänomenologie der Intersubjektivität* I (Hua XIII).** `husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` Beilage LIV (summer semester 1920) `:9813` (p. 473).
 
 **Husserl, *Zur Phänomenologie der Intersubjektivität* II (Hua XIV).** `husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` Text no. 13, § 4 (1921/22) `:5698`–`:5709` (pp. 258–60); Beilage XXXVII `:6389`–`:6396` (pp. 294–95); Text no. 18 (texts of 1923–1925) `:7723`–`:7728` (p. 360).
 

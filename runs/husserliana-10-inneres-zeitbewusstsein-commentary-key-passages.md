@@ -1,7 +1,7 @@
 # Key passages: Husserl, *Vorlesungen zur Phänomenologie des inneren Zeitbewußtseins* (Hua X)
 
 Commentary: commentaries/husserl/husserliana-10-inneres-zeitbewusstsein-commentary.md
-Source: sources/husserl/husserl-hua-10-vorlesungen-zur-phanomenologie-des-inneren-zeitbewusstseins.md (faultynode/sources; German, Hua X, ed. Boehm 1966). The commentary cites no pages: it uses Husserl's § numbers only. Pages here are Hua X pages read off the file's running heads ("Hua X n"). The file is not on the "Unsafe to quote" list. English CW4 (Brough, `husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md`) was not used for any nomination.
+Source: sources/husserl/husserl-hua-10-vorlesungen-zur-phanomenologie-des-inneren-zeitbewusstseins.md (faultynode/sources; German, Hua X, ed. Boehm 1966). The commentary cites no pages: it uses Husserl's § numbers only. Pages here are Hua X pages read off the file's running heads ("Hua X n"). The file is not on the "Unsafe to quote" list. English CW4 (Brough, `husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md`) was not used for any nomination.
 Close readings: outputs/husserliana-10-inneres-zeitbewusstsein-commentary-close-readings.md. Close readings: rows 1–24 done (2026-11-04).
 
 **Backfill: complete, Introduction through §45 (2026-11-03).**

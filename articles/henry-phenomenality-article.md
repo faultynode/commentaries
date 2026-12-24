@@ -147,7 +147,7 @@ Volume III, *De l'art et du politique* (`henry-phenomenologie-de-la-vie-iii-de-l
 - **AP** "Art et phénoménologie de la vie".
 - **ML** "Phénoménologie matérielle et langage", Cerisy colloquium of 1996, published 2000.
 
-Husserl, *Time*: `husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md`. *SZ*: `heidegger-sein-und-zeit.md`. Dates are those given in the notes of the files.
+Husserl, *Time*: `husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md`. *SZ*: `heidegger-sein-und-zeit.md`. Dates are those given in the notes of the files.
 
 ### Limits
 

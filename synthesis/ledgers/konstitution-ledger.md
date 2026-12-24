@@ -1070,65 +1070,65 @@
 
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
-`husserl-formal-and-transcendental-logic-commentary`
+`husserliana-17-formal-and-transcendental-logic-commentary`
 
 #### Original text, Jahrbuch fuer Philosophie und phaenomenologische Forschung, 1929
 
 - **criticized** · `konstitution/ftl/001` · *consciousness constituting objective sense*
   The tradition did not ask the deepest clarification of the possibility of genuine sciences from the universality of consciousness constituting objective sense in itself.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > the deepest clarification and grounding of the possibility of genuine sciences (and thereby of a true objectivity itself) from the universality of consciousness constituting objective sense in itself, let alone develop the method of solution
 
 - **introduced** · `konstitution/ftl/002` · *constitutional insight*
   What science has before it as its domain is, according to sense and being, domain for the researchers from sources of their own consciousness-achievement.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > What science has before it as its domain, given to theoretical work, is according to sense and being domain for the researchers from sources of their own consciousness-achievement
 
 - **introduced** · `konstitution/ftl/003` · *constituted*
   The being-for-us of a theory is not transcendentally understandable as constituted from sources of individual subjectivity and intersubjectivity.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · Formale und transzendentale Logik, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > the being-for-us of the theory is not transcendentally understandable, just as little as the being-for-us of the thing is understandable in this respect — namely as constituted from sources of the individual subjectivity and intersubjectivity, as that which it is for us
 
 - **introduced** · `konstitution/ftl/004` · *constituting subjectivity*
   Every science has a third thematic sphere of critique concerning the constituting subjectivity belonging to every domain.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri` · Formale und transzendentale Logik S 66 · [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri` · Formale und transzendentale Logik S 66 · [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
   > But every science has a third thematic sphere, also one of critique, but of a differently turned kind. This concerns the constituting subjectivity belonging to every domain.
 
 - **introduced** · `konstitution/ftl/005` · *constitutive origin-sources*
   The transcendental critique of cognition is the critique of the constitutive origin-sources of the positional sense and right of pregivennesses, actions and results.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri` · Formale und transzendentale Logik S 66 · [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri` · Formale und transzendentale Logik S 66 · [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
   > we here have to do with a quite differently constituted critique of cognition — that of the constitutive origin-sources of their positional sense and right
 
 - **presupposed** · `konstitution/ftl/006` · *constitutive investigations*
   The origin of the concept of formal ontology is traced back to the Philosophy of Arithmetic, where constitutive investigations of categorial objectualities like sets and numbers were first undertaken.
-  `husserl-formal-and-transcendental-logic-commentary#h5-a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-phil` · Formale und transzendentale Logik, Appendix a) · [a) The First Constitutive Investigations of Categorial Objectualities in the Philosophy of Arithmetic](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-philosophy-of-arithmetic)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-phil` · Formale und transzendentale Logik, Appendix a) · [a) The First Constitutive Investigations of Categorial Objectualities in the Philosophy of Arithmetic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-philosophy-of-arithmetic)
   > where he first undertook constitutive investigations of categorial objectualities like sets and numbers, asking how such objects are constituted in the acts of collecting, counting, and ordering.
 
 - **introduced** · `konstitution/ftl/007` · *constitutive research*
   Constitutive research is only initially reflection and ongoing uncovering of the factually and unconsciously exercised method; in its progress it is critique.
-  `husserl-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h` · Formale und transzendentale Logik, Appendix b) · [b) Clarification of the Basic Concepts to be Distinguished as Uncovering of the Hidden Subjective Formation-Method and as Critique of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-hidden-subjective-formation-method-and-as-critique-of-the-same)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h` · Formale und transzendentale Logik, Appendix b) · [b) Clarification of the Basic Concepts to be Distinguished as Uncovering of the Hidden Subjective Formation-Method and as Critique of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-hidden-subjective-formation-method-and-as-critique-of-the-same)
   > The constitutive research is only initially such reflection and ongoing uncovering of the factually and "unconsciously" exercised method. In its progress, it is "critique"
 
 - **introduced** · `konstitution/ftl/008` · *creative constitution*
   Such critique is creative constitution of the relevant objectualities in the unity of consistent self-givenness; every constitutive analysis is creative and the constitutive unities acquired are norms.
-  `husserl-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h` · Formale und transzendentale Logik, Appendix b) · [b) Clarification of the Basic Concepts to be Distinguished as Uncovering of the Hidden Subjective Formation-Method and as Critique of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-hidden-subjective-formation-method-and-as-critique-of-the-same)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h` · Formale und transzendentale Logik, Appendix b) · [b) Clarification of the Basic Concepts to be Distinguished as Uncovering of the Hidden Subjective Formation-Method and as Critique of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-hidden-subjective-formation-method-and-as-critique-of-the-same)
   > Such critique is creative constitution of the relevant objectualities in the unity of consistent self-givenness and creation of their essences and essential concepts. Every constitutive analysis is creative in this respect; the creatively acquired constitutive unities are norms
 
 - **introduced** · `konstitution/ftl/009` · *constituting activity*
   What was once posited in validity through genuinely constituting activity can resurface in memory as still valid, with the certainty of being able to reactivate the constitutive process.
-  `husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · Formale und transzendentale Logik, Appendix f) · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · Formale und transzendentale Logik, Appendix f) · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
   > What was once posited in validity through genuinely constituting activity can resurface in memory, and not merely as having been in validity but as still valid. But this resurfacing includes the certainty of being able to reactivate the constitutive process, to restore it in its continued validity.
 
 - **revised** · `konstitution/ftl/010` · *constituted in the judging community*
   With the communalization of judging the categorial objectualities are those constituted in the judging community: not nature for me but nature for us.
-  `husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · Formale und transzendentale Logik, Appendix f) · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · Formale und transzendentale Logik, Appendix f) · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
   > The categorial objectualities are then those constituted in the judging community. Not "nature for me" but "nature for us," "for us natural scientists," "for the natural science of our time."
 
 #### Recorded absences
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h5-b-the-correlative-double-sense-of-formal-logic`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-correlative-double-sense-of-formal-logic`
   Expected because: The correlative double sense of formal logic is the doctrine that apophantics and formal ontology are two directions on one and the same categorial formations, which the neighbouring appendix section a) states as their constitutive investigation. The section works out the correlation with no term of the family.
-  [b) The Correlative Double Sense of Formal Logic](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-the-correlative-double-sense-of-formal-logic)
+  [b) The Correlative Double Sense of Formal Logic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-correlative-double-sense-of-formal-logic)
 
 *Partial pass: The Introduction, S 66, and the sections a), b) and f) of the appended analyses - the places where the theme carries argument. The term family is thin in this commentary relative to its length: no section reaches six hits, and several run to 450-500 words with none at all; one is recorded as an absence. No stratum: the commentary states no date for its own text.*
 
@@ -1842,14 +1842,14 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserl-hua15-commentary` - 970 term hits, no record
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 593 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 468 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 970 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 593 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 468 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 267 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 167 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 167 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 135 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 96 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 82 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 82 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 76 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 61 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 61 term hits, no record

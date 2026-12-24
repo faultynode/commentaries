@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "theme": "zeitlichkeit",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
-  "source_sha256": "88248537466009c3622b18a734bb7f532cea47d42935216a28a02a8a97d81c1c",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
+  "source_sha256": "7ac4f3a4a4af679b2f0d9665d30047d2d7034ba577814944a9e769e84e1031bd",
   "extracted_at": "2026-12-04",
   "extractor": {
     "agent": "claude-code",
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "zeitlichkeit/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
       "primary_locator": "Appendix II, § 2 b",
       "term": "immanent temporality",
       "status": "introduced",
@@ -23,7 +23,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
       "primary_locator": "Appendix II, § 2 b",
       "term": "original institution",
       "status": "introduced",
@@ -32,7 +32,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
       "primary_locator": "Appendix II, § 2 c",
       "term": "time-form",
       "status": "introduced",
@@ -41,7 +41,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
       "primary_locator": "Appendix II, § 2 c",
       "term": "retentional modification",
       "status": "presupposed",
@@ -50,7 +50,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
       "primary_locator": "Appendix II, § 2 c",
       "term": "sedimentation",
       "status": "introduced",
@@ -59,7 +59,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-a-the-retentional-as-the-first-in-itself-form-of-secondary-sensibility-the-livin",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-a-the-retentional-as-the-first-in-itself-form-of-secondary-sensibility-the-livin",
       "primary_locator": "Appendix II, § 3 a",
       "term": "secondary sensibility",
       "status": "introduced",
@@ -68,7 +68,7 @@
     },
     {
       "id": "zeitlichkeit/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-a-the-retentional-as-the-first-in-itself-form-of-secondary-sensibility-the-livin",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-a-the-retentional-as-the-first-in-itself-form-of-secondary-sensibility-the-livin",
       "primary_locator": "Appendix II, § 3 a",
       "term": "retention",
       "status": "presupposed",

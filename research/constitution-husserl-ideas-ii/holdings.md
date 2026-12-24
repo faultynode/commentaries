@@ -43,7 +43,7 @@ arrangement that contains it.
 | Hua XIV, intersubjectivity II (1921–1928) | `husserl/husserl-hua-14-…` | de | yes | dated individually | Contemporary with the 1924–28 revisions; refers to the F IV 3 convolute (`:657`) |
 | Hua XV (1929–1935) | `husserl/husserl-hua-15-…` | de | yes | 1929–35 (title) | After the study's span; see reading log |
 | Hua XVI, *Ding und Raum* | `husserl/husserl-hua-16-…` | de | yes | 1907 (title) | Antecedent of the thing-constitution in section 1 ("Stufen der Raumkonstitution", `:5195`) |
-| Hua IX, *Phänomenologische Psychologie* | `husserl/husserl-hua-9-phaanomenologische-…`; English `husserl-hua-9-phenomenological-psychology-lectures.md` | de / en | de yes | SS 1925 (title) | Same months as Landgrebe's typescript; Heidegger names it (GA 20 `:2560`ff.) |
+| Hua IX, *Phänomenologische Psychologie* | `husserl/husserl-hua-9-phanomenologische-…`; English `husserl-hua-9-phenomenological-psychology-lectures.md` | de / en | de yes | SS 1925 (title) | Same months as Landgrebe's typescript; Heidegger names it (GA 20 `:2560`ff.) |
 | Hua XXV, *Aufsätze und Vorträge 1911–1921*, incl. "Philosophie als strenge Wissenschaft" | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | de | check | Logos I (heading `:264`; SZ n. dates it 1910) | The personalistic tendency Heidegger traces |
 | Hua XI, passive synthesis | `husserl/husserl-hua-11-…` | de | yes | lectures 1920–26 (corpus map / transcendence note) | Motivation and association, genetic |
 | Hua I, *Cartesianische Meditationen* | `husserl/husserl-hua-1-…` | de | yes | 1929 lectures; 1931 French (unchecked here) | Static and genetic constitution (CM IV) |
@@ -55,13 +55,13 @@ arrangement that contains it.
 | Work | File | Read |
 | --- | --- | --- |
 | Mattens, "On the Introduction of the Concept of Phantom in *Ideas II*: A Case-Study in Husserl's Theory of Constitution" (2006) | `new-yearbook-for-phenomenology/The new yearbook … M Brainard; Burt C Hopkins; Steven Galt Crowell.md` `:1378` ff. | § 1 read (`:1384`–`:1420`) |
-| Bernet, Kern, Marbach, *An Introduction to Husserlian Phenomenology*, ch. "Static and Genetic Constitution" | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` `:2538`–`:2614` (file stops in this chapter) | opening read; corpus map: this chapter is not Bernet's |
+| Bernet, Kern, Marbach, *An Introduction to Husserlian Phenomenology*, ch. "Static and Genetic Constitution" | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` `:2538`–`:2614` (file stops in this chapter) | opening read; corpus map: this chapter is not Bernet's |
 | Moran & Cohen, *The Husserl Dictionary*, "Constitution" | `moran/moran-cohen-the-husserl-dictionary.md` `:622` | read |
 | Bernet, *La Vie du sujet*; *Edmund Husserl: Darstellung seines Denkens* (German BKM) | `bernet/…` | not read; scan-grade OCR (La Vie du sujet) |
 
 ## This repository's own material (maps, never evidence)
 
 - `commentaries/husserl/husserliana-4-ideas-ii-commentary.md` (503 KB, follows the printed order).
-- `commentaries/husserl/husserl-natur-und-geist-commentary.md` (SS 1919 lectures) and `husserliana-5-ideas-iii-commentary.md`, `husserliana-39-…`, `husserl-transzendentaler-idealismus-commentary.md`: commentaries on texts whose primary files are **not held** (Hua Mat IV, Hua XXXIX, Hua XXXVI). They can point to passages; they cannot supply quotations.
+- `commentaries/husserl/husserl-natur-und-geist-commentary.md` (SS 1919 lectures) and `husserliana-5-ideas-iii-commentary.md`, `husserliana-39-…`, `husserliana-36-transzendentaler-idealismus-commentary.md`: commentaries on texts whose primary files are **not held** (Hua Mat IV, Hua XXXIX, Hua XXXVI). They can point to passages; they cannot supply quotations.
 - `synthesis/ledgers/konstitution-ledger.md` (289 units, 40 recorded absences). Its standing caution: "constitution as causation or production" is the misreading.
 - Notes in `sources/notes/`: none indexes Hua IV by filename. `transcendence-husserl-heidegger.md` Open threads (12 Nov 2026) list Hua 4 `:886`, `:3178`–`:3270`.

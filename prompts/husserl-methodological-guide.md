@@ -33,9 +33,9 @@ All files are in `../sources/sources/husserl/`.
 | --- | --- | --- | --- | --- |
 | LI (vol. 1) | `husserl-logical-investigations-1.md` | English (Findlay) | *Logical Investigations*, Prolegomena and Investigations I–II; 1900/01, revised 1913 | both Forewords; Introduction to vol. II §§1–7 whole; Inv. I §1; Inv. II §14; Prolegomena §43; all headings |
 | LI (vol. 2) | `husserl-logical-investigations-2.md` | English (Findlay) | Investigations III–VI | Inv. V Introduction, §1, §44; all headings |
-| ID | `husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | English (W. R. Boyce Gibson) | *Ideas I*, 1913 | Introduction (end); §§3–4, 18, 24, 31–32, 63–75 whole, 84, 150 (opening); openings of §§35 and 41 |
+| ID | `husserl-ideas.md` | English (W. R. Boyce Gibson) | *Ideas I*, 1913 | Introduction (end); §§3–4, 18, 24, 31–32, 63–75 whole, 84, 150 (opening); openings of §§35 and 41 |
 | PP | `husserl-hua-9-phenomenological-psychology-lectures.md` | English | lectures of 1925 | §9 a–e |
-| TC | `husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | English; the file is damaged by scanning | time lectures, 1905 | opening of §1 |
+| TC | `husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md` | English; the file is damaged by scanning | time lectures, 1905 | opening of §1 |
 | IP | `husserl-hua-2-die-idee-der-phanomenologie-funf-vorlesungen.md` | German | *The Idea of Phenomenology*, 1907 | one passage |
 | PSW | `husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | German | "Philosophy as Rigorous Science", 1911 | two passages on word-analysis and on history |
 | CM | `husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` | German | *Cartesian Meditations*, 1929–31 | §§20–21; opening of §34 |

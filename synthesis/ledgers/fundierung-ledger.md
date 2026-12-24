@@ -1732,11 +1732,11 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserl-hua15-commentary` - 689 term hits, no record
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 639 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 563 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 689 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 639 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 563 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 419 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 358 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 358 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 315 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 314 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 264 term hits, no record
@@ -1745,10 +1745,10 @@
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 227 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 227 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 220 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 216 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 216 term hits, no record
 - `husserliana-7-erste-philosophie-i-commentary` - 216 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 211 term hits, no record
-- `husserl-formal-and-transcendental-logic-commentary` - 207 term hits, no record
+- `husserliana-17-formal-and-transcendental-logic-commentary` - 207 term hits, no record
 - `husserliana-5-ideas-iii-commentary` - 190 term hits, no record
 - `husserl-prolegomena-commentary` - 179 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 175 term hits, no record

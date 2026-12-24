@@ -12,7 +12,7 @@ Corpus: **72 commentaries**, 4,670,230 words, 4721 sections indexed in `synthesi
 
 Next candidates, by term density:
 
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 221 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 221 hits
 - [ ] `heidegger-sein-und-zeit-commentary` (1927) - 89 hits
 - [ ] `husserliana-19-1-fifth-logical-investigation-commentary` (1901) - 89 hits
 - [ ] `henry-phenomenologie-de-la-vie-1-commentary` (1965) - 81 hits
@@ -26,11 +26,11 @@ Next candidates, by term density:
 
 Next candidates, by term density:
 
-- [ ] `husserl-hua15-commentary` (undated) - 689 hits
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 639 hits
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` (undated) - 563 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 689 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 639 hits
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` (undated) - 563 hits
 - [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` (1933) - 419 hits
-- [ ] `husserl-transzendentaler-idealismus-commentary` (undated) - 358 hits
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary` (undated) - 358 hits
 - [ ] `lacan-seminar-3-the-psychoses-commentary` (undated) - 315 hits
 - ... 47 more; see `synthesis_query.py --theme fundierung`
 
@@ -41,11 +41,11 @@ Next candidates, by term density:
 Next candidates, by term density:
 
 - [ ] `henry-phenomenologie-de-la-vie-1-commentary` (1965) - 229 hits
-- [ ] `husserl-hua15-commentary` (undated) - 186 hits
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 138 hits
-- [ ] `husserl-transzendentaler-idealismus-commentary` (undated) - 121 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 186 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 138 hits
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary` (undated) - 121 hits
 - [ ] `husserliana-8-erste-philosophie-ii-commentary` (1923) - 116 hits
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` (undated) - 100 hits
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` (undated) - 100 hits
 - ... 22 more; see `synthesis_query.py --theme intentionalitaet`
 
 ### konstitution - constitution
@@ -54,11 +54,11 @@ Next candidates, by term density:
 
 Next candidates, by term density:
 
-- [ ] `husserl-hua15-commentary` (undated) - 970 hits
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 593 hits
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` (undated) - 468 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 970 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 593 hits
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` (undated) - 468 hits
 - [ ] `husserliana-10-inneres-zeitbewusstsein-commentary` (1905) - 267 hits
-- [ ] `husserl-transzendentaler-idealismus-commentary` (undated) - 167 hits
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary` (undated) - 167 hits
 - [ ] `henry-genealogie-de-la-psychanalyse-commentary` (1983) - 135 hits
 - ... 40 more; see `synthesis_query.py --theme konstitution`
 
@@ -68,12 +68,12 @@ Next candidates, by term density:
 
 Next candidates, by term density:
 
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 1096 hits
-- [ ] `husserl-hua15-commentary` (undated) - 895 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 1096 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 895 hits
 - [ ] `husserl-thing-and-space-commentary` (1907) - 535 hits
 - [ ] `henry-philosophie-et-phenomenologie-du-corps-commentary` (1965) - 411 hits
-- [ ] `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` (1928) - 374 hits
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` (undated) - 332 hits
+- [ ] `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` (1928) - 374 hits
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` (undated) - 332 hits
 - ... 61 more; see `synthesis_query.py --theme leib`
 
 ### reduktion - phenomenological reduction
@@ -83,7 +83,7 @@ Next candidates, by term density:
 Next candidates, by term density:
 
 - [ ] `husserliana-8-erste-philosophie-ii-commentary` (1923) - 409 hits
-- [ ] `husserl-hua15-commentary` (undated) - 306 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 306 hits
 - [ ] `henry-phenomenologie-de-la-vie-1-commentary` (1965) - 153 hits
 - [ ] `marion-reduction-et-donation-commentary` (1989) - 132 hits
 - [ ] `henry-phenomenologie-de-la-vie-2-commentary` (2003) - 115 hits
@@ -101,7 +101,7 @@ Next candidates, by term density:
 - [ ] `henry-the-essence-of-manifestation-commentary` (1963) - 229 hits
 - [ ] `bernet-la-vie-du-sujet-commentary` (1994) - 138 hits
 - [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` (1986) - 83 hits
-- [ ] `husserl-hua15-commentary` (undated) - 79 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 79 hits
 - ... 60 more; see `synthesis_query.py --theme sorge`
 
 ### transzendenz - transcendence
@@ -110,7 +110,7 @@ Next candidates, by term density:
 
 Next candidates, by term density:
 
-- [ ] `husserl-transzendentaler-idealismus-commentary` (undated) - 192 hits
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary` (undated) - 192 hits
 - [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` (1933) - 167 hits
 - [ ] `henry-genealogie-de-la-psychanalyse-commentary` (1983) - 123 hits
 - [ ] `franck-chair-et-corps-commentary` (1981) - 97 hits
@@ -128,7 +128,7 @@ Next candidates, by term density:
 - [ ] `heidegger-being-and-time-commentary` (1927) - 290 hits
 - [ ] `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` (1925) - 71 hits
 - [ ] `bernet-la-vie-du-sujet-commentary` (1994) - 60 hits
-- [ ] `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` (1928) - 54 hits
+- [ ] `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` (1928) - 54 hits
 - [ ] `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` (1927) - 51 hits
 - ... 31 more; see `synthesis_query.py --theme vorhandenheit`
 
@@ -139,11 +139,11 @@ Next candidates, by term density:
 Next candidates, by term density:
 
 - [ ] `henry-genealogie-de-la-psychanalyse-commentary` (1983) - 699 hits
-- [ ] `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` (1928) - 494 hits
+- [ ] `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` (1928) - 494 hits
 - [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` (1933) - 445 hits
-- [ ] `husserl-transzendentaler-idealismus-commentary` (undated) - 337 hits
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` (undated) - 232 hits
-- [ ] `husserl-hua15-commentary` (undated) - 228 hits
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary` (undated) - 337 hits
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` (undated) - 232 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 228 hits
 - ... 40 more; see `synthesis_query.py --theme wesen`
 
 ### zeitlichkeit - temporality
@@ -153,10 +153,10 @@ Next candidates, by term density:
 Next candidates, by term density:
 
 - [ ] `husserliana-10-inneres-zeitbewusstsein-commentary` (1905) - 660 hits
-- [ ] `husserl-hua15-commentary` (undated) - 294 hits
-- [ ] `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` (1928) - 223 hits
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` (undated) - 294 hits
+- [ ] `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` (1928) - 223 hits
 - [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` (1933) - 221 hits
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` (undated) - 143 hits
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` (undated) - 143 hits
 - [ ] `henry-phenomenologie-de-la-vie-1-commentary` (1965) - 79 hits
 - ... 39 more; see `synthesis_query.py --theme zeitlichkeit`
 
@@ -178,13 +178,13 @@ Next candidates, by term density:
 - `henry-philosophie-et-phenomenologie-du-corps-commentary` - 7 engagements (stale, partial)
 - `henry-the-essence-of-manifestation-commentary` - 74 engagements (stale, partial)
 - `husserl-erfahrung-und-urteil-commentary` - 8 engagements (stale, partial)
-- `husserl-formal-and-transcendental-logic-commentary` - 12 engagements (stale, partial)
+- `husserliana-17-formal-and-transcendental-logic-commentary` - 12 engagements (stale, partial)
 - `husserl-krisis-commentary` - 14 engagements (stale, partial)
 - `husserl-natur-und-geist-commentary` - 8 engagements (stale, partial)
 - `husserl-thing-and-space-commentary` - 0 engagements (stale, partial)
 - `husserliana-1-cartesianische-meditationen-commentary` - 8 engagements (stale, partial)
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 1 engagements (stale, partial)
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 9 engagements (stale)
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 9 engagements (stale)
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 6 engagements (stale, partial)
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 8 engagements (stale, partial)
 - `husserliana-3-ideas-i-commentary` - 3 engagements (stale, partial)
@@ -207,10 +207,10 @@ Next candidates, by term density:
 
 The commentary changed after the pass ran. Quotes are no longer guaranteed; re-extract and update `source_sha256`.
 
-- [ ] `synthesis/extractions/erfuellung/husserl-hua15-commentary.json`
+- [ ] `synthesis/extractions/erfuellung/husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.json`
-- [ ] `synthesis/extractions/erfuellung/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.json`
+- [ ] `synthesis/extractions/erfuellung/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-19-2-sixth-logical-investigation-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-3-ideas-i-parts-3-4-commentary.json`
 - [ ] `synthesis/extractions/erfuellung/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.json`
@@ -248,7 +248,7 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/intentionalitaet/henry-philosophie-et-phenomenologie-du-corps-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/henry-the-essence-of-manifestation-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserl-erfahrung-und-urteil-commentary.json`
-- [ ] `synthesis/extractions/intentionalitaet/husserl-formal-and-transcendental-logic-commentary.json`
+- [ ] `synthesis/extractions/intentionalitaet/husserliana-17-formal-and-transcendental-logic-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserl-krisis-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserl-natur-und-geist-commentary.json`
 - [ ] `synthesis/extractions/intentionalitaet/husserl-thing-and-space-commentary.json`
@@ -276,7 +276,7 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/konstitution/henry-philosophie-et-phenomenologie-du-corps-commentary.json`
 - [ ] `synthesis/extractions/konstitution/henry-the-essence-of-manifestation-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserl-erfahrung-und-urteil-commentary.json`
-- [ ] `synthesis/extractions/konstitution/husserl-formal-and-transcendental-logic-commentary.json`
+- [ ] `synthesis/extractions/konstitution/husserliana-17-formal-and-transcendental-logic-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserliana-1-cartesianische-meditationen-commentary.json`
 - [ ] `synthesis/extractions/konstitution/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.json`
@@ -303,14 +303,14 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/reduktion/heidegger-sein-und-zeit-commentary.json`
 - [ ] `synthesis/extractions/reduktion/henry-philosophie-et-phenomenologie-du-corps-commentary.json`
 - [ ] `synthesis/extractions/reduktion/henry-the-essence-of-manifestation-commentary.json`
-- [ ] `synthesis/extractions/reduktion/husserl-formal-and-transcendental-logic-commentary.json`
+- [ ] `synthesis/extractions/reduktion/husserliana-17-formal-and-transcendental-logic-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserl-krisis-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserl-natur-und-geist-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-1-cartesianische-meditationen-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-13-basic-problems-of-phenomenology-commentary.json`
-- [ ] `synthesis/extractions/reduktion/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.json`
+- [ ] `synthesis/extractions/reduktion/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-3-ideas-i-parts-3-4-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.json`
 - [ ] `synthesis/extractions/reduktion/husserliana-39-die-lebenswelt-commentary.json`
@@ -325,13 +325,13 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/sorge/heidegger-ga-19-platon-sophistes-commentary.json`
 - [ ] `synthesis/extractions/sorge/heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/bernet-la-vie-du-sujet-commentary.json`
-- [ ] `synthesis/extractions/transzendenz/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.json`
+- [ ] `synthesis/extractions/transzendenz/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/heidegger-ga-9-vom-wesen-des-grundes-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/henry-philosophie-et-phenomenologie-du-corps-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/henry-the-essence-of-manifestation-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/husserl-erfahrung-und-urteil-commentary.json`
-- [ ] `synthesis/extractions/transzendenz/husserl-formal-and-transcendental-logic-commentary.json`
+- [ ] `synthesis/extractions/transzendenz/husserliana-17-formal-and-transcendental-logic-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/husserl-krisis-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/husserl-natur-und-geist-commentary.json`
 - [ ] `synthesis/extractions/transzendenz/husserl-thing-and-space-commentary.json`
@@ -363,7 +363,7 @@ The commentary changed after the pass ran. Quotes are no longer guaranteed; re-e
 - [ ] `synthesis/extractions/wesen/henry-philosophie-et-phenomenologie-du-corps-commentary.json`
 - [ ] `synthesis/extractions/wesen/henry-the-essence-of-manifestation-commentary.json`
 - [ ] `synthesis/extractions/wesen/husserl-erfahrung-und-urteil-commentary.json`
-- [ ] `synthesis/extractions/wesen/husserl-formal-and-transcendental-logic-commentary.json`
+- [ ] `synthesis/extractions/wesen/husserliana-17-formal-and-transcendental-logic-commentary.json`
 - [ ] `synthesis/extractions/wesen/husserl-thing-and-space-commentary.json`
 - [ ] `synthesis/extractions/wesen/husserliana-13-basic-problems-of-phenomenology-commentary.json`
 - [ ] `synthesis/extractions/wesen/husserliana-19-1-fifth-logical-investigation-commentary.json`
@@ -411,7 +411,7 @@ These commentaries do not date their own text, so they sit off the ledger spine.
 
 - [ ] `aristotle-de-anima-commentary` - Checked 2026-10-18: no volume of it is in faultynode/sources (sources/ tree and origin/main), so the date cannot yet be taken from the source.
 - [ ] `husserl-erfahrung-und-urteil-commentary` - Stays unresolved for want of the volume, not for want of a pass: no edition of Erfahrung und Urteil is in faultynode/sources, so the Landgrebe compilation strata cannot be taken from the source the way GA 18 and Hua XVII were. Resolving it means bringing the volume into the sources repo first.
-- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - Kern's introduction is not dated in the commentary. The Hua XIII conversion in faultynode/sources opens directly at Text Nr. 1 and lacks the front matter, and no PDF of the volume is in pdf-input (checked 2026-10-18), so the date cannot be taken from the source until the front matter is converted.
+- [ ] `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - Kern's introduction is not dated in the commentary. The Hua XIII conversion in faultynode/sources opens directly at Text Nr. 1 and lacks the front matter, and no PDF of the volume is in pdf-input (checked 2026-10-18), so the date cannot be taken from the source until the front matter is converted.
 - [ ] `mohanty-philosophy-of-edmund-husserl-commentary` - Checked 2026-10-18: no volume of it is in faultynode/sources (sources/ tree and origin/main), so the date cannot yet be taken from the source.
 - [ ] `picht-de-anima-commentary` - Checked 2026-10-18: no volume of it is in faultynode/sources (sources/ tree and origin/main), so the date cannot yet be taken from the source.
 

@@ -50,7 +50,7 @@ title: "Husserl, Zur Phänomenologie der Intersubjektivität II (1921–1928): c
 - [Appendix XXVI, Hua XIV 211: seeing his eyes and looking him in the eyes](#appendix-xxvi-hua-xiv-211-seeing-his-eyes-and-looking-him-in-the-eyes)
 <!-- toc:end -->
 
-These readings take up the passages approved in the [key-passage list](../runs/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md) works through Iso Kern's introduction and the texts of Section I as far as Appendix XXVI, block by block. Each reading here follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds it, what the passage does between its neighbours, and where the understanding goes in the rest of the volume and in Husserl's other works.
+These readings take up the passages approved in the [key-passage list](../runs/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary-key-passages.md). The [main commentary](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md) works through Iso Kern's introduction and the texts of Section I as far as Appendix XXVI, block by block. Each reading here follows one understanding that a passage carries: what Husserl means by a term or a claim, how his wording builds it, what the passage does between its neighbours, and where the understanding goes in the rest of the volume and in Husserl's other works.
 
 The text is Husserliana XIV, *Zur Phänomenologie der Intersubjektivität*, second part, 1921–1928, edited by Iso Kern (Nijhoff, 1973). It is quoted from the converted German file in `faultynode/sources` (`sources/husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md`). Passages are cited by text number (No.) or appendix and by Hua XIV page, roman for Kern's introduction. Unit references such as "No. 3 §4.5" name the fifth paragraph of the commentary under § 4 of No. 3, as the key-passage list defines them. All English renderings of Husserl and of Kern are my working translations, kept close to the German so that its structure shows.
 
@@ -60,7 +60,7 @@ The file has limits that bear on more than one reading. Its page numbers come fr
 
 ## Introduction, Hua XIV XXII; No. 13, 260: monads with windows
 
-Reads [Intro I.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#i), fifth paragraph under heading I of the Editor's Introduction.
+Reads [Intro I.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#i), fifth paragraph under heading I of the Editor's Introduction.
 
 Husserl's monad is closed and open at once, in two different respects. It is closed in what it really contains (*reell*, as an inherent component of its stream): nothing of another subject's life can become a part of mine. It is open in what it experiences: through empathy the other subject is given to me, as my own past is given to me in recollection. The windows are not a breach in the closure. They are a mode of experience that leaves the closure intact. Kern sets the sentence at the head of the volume's horizon, but he quotes only its first half, and the half he cuts is the one that says what the windows are.
 
@@ -86,7 +86,7 @@ Within the commentary's range the window acquires its mechanics in No. 10 §5 (H
 
 ## No. 1, Hua XIV 6: the second birth of the foreign body
 
-Reads [No. 1.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), sixth paragraph under No. 1.
+Reads [No. 1.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), sixth paragraph under No. 1.
 
 The foreign lived body comes into being for me twice. It is first constituted as an external thing among things, and only then is it "translated" into a lived body that carries an inner life and an ego. The metaphor of two births fixes an order of founding, and it fixes it as the mirror image of my own case: my body is first given from within, and its constitution as a physical thing comes later. The other's body begins where mine ends. The passage states the first half of that chiasmus, and No. 3 later states the second.
 
@@ -108,7 +108,7 @@ The chiasmus is completed in No. 3, which reverses the order for my own body as 
 
 ## No. 1, Hua XIV 7: the only fully original bodily apperception
 
-Reads [No. 1.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), eighth paragraph under No. 1.
+Reads [No. 1.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), eighth paragraph under No. 1.
 
 "Original" in this passage is a word with degrees. My own lived body is given in a way that is "fully original", and it is the only body so given. The other is given "in a certain originality" too: his physical body is perceived, and empathy reaches the only givenness a human being can have in principle. And I am given to myself in the most original way of all, but not as a human being. The passage does not oppose original and derived givenness. It ranks kinds of originality, and it puts the human being, myself included, on the second rank.
 
@@ -134,7 +134,7 @@ The two halves of the paragraph go different ways in the volume. The first half 
 
 ## No. 1, Hua XIV 8–9: the first true transcendence
 
-Reads [No. 1.11](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), eleventh paragraph under No. 1.
+Reads [No. 1.11](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), eleventh paragraph under No. 1.
 
 A transcendence is "true" when what it reaches is not a unity of sense formed in my stream, however far that unity outruns my lived experiences, but something my sense-giving only indicates. The things of the solipsistic world transcend my experiences, yet they are my sense-formations, and Husserl calls that world "immanent" in quotation marks. The other's stream is the first thing given to me that my stream does not form. "True" adds to transcendence the difference between forming and indicating, and the parenthesis "transcendence, then, in a peculiar sense" admits that this is a new concept, not a higher degree of the old one.
 
@@ -166,7 +166,7 @@ The question returns in the lectures of 1926/27, now as a question. Appendix LII
 
 ## No. 1, Hua XIV 10: one world before two constitutions
 
-Reads [No. 1.17](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), seventeenth paragraph under No. 1.
+Reads [No. 1.17](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-1-the-apperception-of-ones-own-body-as-the-original-bodily-apperception-and-the-mediacy-of-the-apperception-of-the-others-body-the-constitution-of-the-first-true-transcendence-through-empathy-summer-semester-1921), seventeenth paragraph under No. 1.
 
 The world's identity for me and for the other is not the result of matching two worlds constituted apart. It comes with empathy itself: because the manifold of appearances that the other's body indicates is "not separated" from mine, my unit of sense is "eo ipso" his. The division of one world into two constitutive achievements comes later, when I reflect on the other as constituting for himself. The order of founding is kept; the order of identification is reversed. Husserl's own footnote, set at the word that carries the claim, says that the reversal is where the problem lies.
 
@@ -192,7 +192,7 @@ The problem has a name and a solution six years later. In the preparation for th
 
 ## No. 2, Hua XIV 12: compossibility prescribed by a fact
 
-Reads [No. 2.2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-2-the-personal-ego-and-individual-character-the-problem-of-genesis-and-of-determinacy-in-genesis-how-can-a-monadic-subject-be-univocally-determined-and-knowable-st-mrgen-1920-or-1921), second paragraph under No. 2.
+Reads [No. 2.2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-2-the-personal-ego-and-individual-character-the-problem-of-genesis-and-of-determinacy-in-genesis-how-can-a-monadic-subject-be-univocally-determined-and-knowable-st-mrgen-1920-or-1921), second paragraph under No. 2.
 
 Compossibility, in No. 2's opening principle, is not a relation among possibilities that holds before anything exists. It is a range that an existing thing sets. That something is "prescribes" what can be there with it and what cannot. Husserl takes Leibniz's term and ties it to a fact, and the consequence runs through the volume: possibility is measured from actuality, so a second world or a second ego that could not be given together with this one is not a further possibility but no possibility at all.
 
@@ -216,7 +216,7 @@ The *Cartesian Meditations* restate the principle in the other direction. § 36 
 
 ## No. 2, Hua XIV 28–29: the ego becomes there for itself
 
-Reads [No. 2 Elementary Account.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#an-elementary-account-of-object-pole-and-ego-pole-the-ego-as-functional-centre), fifth paragraph under "An Elementary Account of Object-Pole and Ego-Pole; the Ego as Functional Centre".
+Reads [No. 2 Elementary Account.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#an-elementary-account-of-object-pole-and-ego-pole-the-ego-as-functional-centre), fifth paragraph under "An Elementary Account of Object-Pole and Ego-Pole; the Ego as Functional Centre".
 
 The ego-pole's being there for itself is not a standing property of the pole. It is something the ego comes to by functioning: it becomes there for itself as everything else becomes there for it, by affecting and being made a theme. The manuscript said that the pole "is there for itself", and Husserl later changed it to "becomes there for itself too, by entering into function". The revision does not bring in a new doctrine from outside. It aligns the sentence with what the same text says a page later, where the ego is a "functional centre" that "can make itself thematic … and so is there for itself". The pole is the centre of functions before it is present to itself, and its self-presence is one of its functions, a later one.
 
@@ -242,7 +242,7 @@ A second revision on p. 29 extends the change to the definition. The sentence "T
 
 ## No. 2, Hua XIV 32–33: character as principle of individuation, struck
 
-Reads [No. 2 Elementary Account.16](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#an-elementary-account-of-object-pole-and-ego-pole-the-ego-as-functional-centre), sixteenth paragraph under "An Elementary Account of Object-Pole and Ego-Pole; the Ego as Functional Centre".
+Reads [No. 2 Elementary Account.16](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#an-elementary-account-of-object-pole-and-ego-pole-the-ego-as-functional-centre), sixteenth paragraph under "An Elementary Account of Object-Pole and Ego-Pole; the Ego as Functional Centre".
 
 The manuscript claims that an ego's closed individual character (*Eigenart*), its univocal and necessary way of deciding under given affections, is what makes a monad unique, and that this is seen in re-imagining myself, not asserted as metaphysics. Husserl's marginal notes reject the inference twice, from two sides. Logically, the coincidence in which I compare my ego with re-imagined ones shows only that two characters cannot be one ego, not that two egos cannot have one character. Phenomenally, intuition does not exclude two egos with one character, since the poets present the double. What survives is a weaker thesis: there is a genus ego with lowest differences, the differences of personality.
 
@@ -270,7 +270,7 @@ So the passage's thesis is restricted by its own apparatus to what the coinciden
 
 ## Appendix I, Hua XIV 38: static, typological, individual
 
-Reads [App. I.10](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-i-phenomenology-of-monadic-individuality-and-phenomenology-of-the-general-possibilities-and-compatibilities-of-experiences-static-and-genetic-phenomenology-june-1921), tenth paragraph under Appendix I.
+Reads [App. I.10](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-i-phenomenology-of-monadic-individuality-and-phenomenology-of-the-general-possibilities-and-compatibilities-of-experiences-static-and-genetic-phenomenology-june-1921), tenth paragraph under Appendix I.
 
 The division the passage draws is not, at bottom, between static and genetic phenomenology. It is between the general and the individual. Static analysis excludes genesis; a second kind of research treats genesis, but only as a typology of essential possibilities; and only the third, the phenomenology of monadic individuality, treats a genesis "in context", as the becoming of one monad. Genesis therefore appears on both sides of the line that matters. The appendix's title names that line: "phenomenology of monadic individuality and phenomenology of the general possibilities and compatibilities of experiences".
 
@@ -294,7 +294,7 @@ Kern notes that Husserl pursued the problem of genesis in 1921 in other texts of
 
 ## Appendix III, Hua XIV 48–50: the self against extended consciousness
 
-Reads [App. III.2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-iii-the-self-as-a-non-founded-unity-june-1921), second paragraph under Appendix III.
+Reads [App. III.2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-iii-the-self-as-a-non-founded-unity-june-1921), second paragraph under Appendix III.
 
 Husserl takes two things from the definition of the person he quotes, and he rejects a third. He takes the word "self" in its reflexive sense, the being that is for itself what it is, and he takes the self's identity across times and places. He rejects the measure the quotation gives that identity: that it "reaches as far as" consciousness extends over past actions. The appendix argues that the self's identity is not built up by the reach of consciousness at all. It comes "before" every content, and it is found even across intuitions that have no connection with one another. Husserl took the definition to be Leibniz's. Kern's note says the words are Locke's, as Philalethes speaks them, and the doctrine the appendix corrects is the one those words state.
 
@@ -322,7 +322,7 @@ So the question of whose doctrine Husserl corrects has a precise answer. He corr
 
 ## Appendix IV, Hua XIV 51: the objective as Gegenwurf
 
-Reads [App. IV.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-iv-the-monad-in-its-general-structure-june-1921), fifth paragraph under Appendix IV.
+Reads [App. IV.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-iv-the-monad-in-its-general-structure-june-1921), fifth paragraph under Appendix IV.
 
 *Gegenwurf* (literally "counter-throw", what is thrown over against) is Husserl's word in this appendix for what stands opposite the ego and everything subjective. It names objectivity as a direction of opposition, not as a kind of thing: the objective is what is thrown over against the subject and yet is conscious within the subject's consciousness. A marginal note then narrows the word. It "fits better" the external "substances" in whose constitution empathy has played a part. On the note's reading, the full sense of opposition belongs to what is opposite to more than one subject, and the word has moved from the general correlate of consciousness to the intersubjective thing.
 
@@ -348,7 +348,7 @@ The word had another referent in Husserl's earlier use. In *Philosophy as a Rigo
 
 ## No. 3 §4, Hua XIV 62–63: empathy is not insertion
 
-Reads [No. 3 §4.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-influence-of-the-experience-of-others-on-the-self-experience-of-the-body-the-primacy-of-somatological-perception-over-the-physical-perception-of-my-body), fifth paragraph under § 4 of No. 3.
+Reads [No. 3 §4.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-influence-of-the-experience-of-others-on-the-self-experience-of-the-body-the-primacy-of-somatological-perception-over-the-physical-perception-of-my-body), fifth paragraph under § 4 of No. 3.
 
 The formula rejects a model of empathy as assembly. On that model I would abstract from my own body the stratum that makes it a lived body, the somatological, and fit it into the foreign body as a part is fitted into a machine. Husserl's objection is that no such stratum can be lifted out, because in my own body the somatological is inseparable from what is constituted in it. What cannot be removed cannot be inserted, and so empathy cannot be the transfer of a detached part. The pair of words carries the argument: *Einfühlung* (empathy, literally "feeling-into") and *Einfügung* (insertion, literally "fitting-into") share their prefix and almost their sound, and the formula denies that the first is a case of the second.
 
@@ -374,7 +374,7 @@ The formula has a limit inside the volume, and Husserl himself draws it. In Appe
 
 ## No. 3 §5, Hua XIV 63–64: the detour through the other
 
-Reads [No. 3 §5.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-mediacy-of-the-experience-of-ones-own-body-as-a-physical-thing-the-constitution-of-all-nature-or-of-objective-subjectivity), first paragraph under § 5 of No. 3.
+Reads [No. 3 §5.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-mediacy-of-the-experience-of-ones-own-body-as-a-physical-thing-the-constitution-of-all-nature-or-of-objective-subjectivity), first paragraph under § 5 of No. 3.
 
 The physical truth of my body, on this account, is not anything I perceive. It is the unity of the perceptions that any other could have of it. I come to my body as a physical thing only "by the detour through the other and possible others", and my own perception of it is the exception that needs interpreting through theirs. The thesis inverts the order of No. 1 for the body: there my body was the only fully original one and the other's was mediate (Row 3); here my body as a thing is the mediate one, and the other's body is the first physical body I experience. The passage states the inversion in the subjunctive, as a consequence of § 4, and Appendix VI later withdraws its premise.
 
@@ -396,7 +396,7 @@ The passage closes the circle that No. 1 left open. There, I took myself as a hu
 
 ## No. 3 §8, Hua XIV 73: the intellectus agens as the limit of physiology
 
-Reads [No. 3 §8.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#physiological-psychology-and-its-limit-the-intellectus-agens), eighth paragraph under § 8 of No. 3.
+Reads [No. 3 §8.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#physiological-psychology-and-its-limit-the-intellectus-agens), eighth paragraph under § 8 of No. 3.
 
 Husserl's *intellectus agens* (active intellect) is the ego insofar as it acts. It is defined by a contrast with passivity, not by a contrast with the body. Physiological psychology studies the lawful passivity that all subjects share, and bodiliness is the condition of that passivity; the acting ego presupposes this underground and cannot itself be grasped physiologically. But it is not separate from nature. It "exists together with the natural body" and is "ordered into objective nature". The scholastic term marks a limit of method inside the world, and the passage ends by asking why what stands inside nature is still said to stand above it.
 
@@ -420,7 +420,7 @@ The closing question turns that refusal into a problem. "Why do we not call it n
 
 ## Appendix VI, Hua XIV 75–76: the body doubly constituted for itself
 
-Reads [App. VI.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-vi-the-problem-of-the-constitution-of-the-lived-body-as-a-physical-thing-in-solipsistic-experience-correction-to-pp-61ff-1921-or-somewhat-later), first paragraph under Appendix VI.
+Reads [App. VI.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-vi-the-problem-of-the-constitution-of-the-lived-body-as-a-physical-thing-in-solipsistic-experience-correction-to-pp-61ff-1921-or-somewhat-later), first paragraph under Appendix VI.
 
 The correction replaces one claim of No. 3 with its contrary. No. 3 had said that my body can be perceived as a physical thing "only by another" (Hua XIV 62, Row 12) and that I learn to experience it as one "only by the detour through the other" (Hua XIV 63, Row 13). Appendix VI holds that the body is "doubly constituted" for itself, as functioning body and as thing, before any function as an external body for others. What does the work is touch. One hand touching the other, and the double sensation that goes with it, gives me my body as touched thing and as touching organ at once. The detour through the other is replaced by a detour through my other hand.
 
@@ -442,7 +442,7 @@ The appendix does not end in certainty. It asks at once whether, staying in soli
 
 ## No. 4, Hua XIV 98: from experiencing another to another's existing
 
-Reads [No. 4.19](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-4-can-there-be-separate-subjects-related-to-separate-worlds-conditions-of-the-possibility-of-the-coexistence-of-subjects-deduction-that-there-can-be-only-one-world-only-one-time-one-space-st-mrgen-1-september-1921), nineteenth paragraph under No. 4.
+Reads [No. 4.19](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-4-can-there-be-separate-subjects-related-to-separate-worlds-conditions-of-the-possibility-of-the-coexistence-of-subjects-deduction-that-there-can-be-only-one-world-only-one-time-one-space-st-mrgen-1-september-1921), nineteenth paragraph under No. 4.
 
 An "a priori connection", in this passage, binds two things that are not of the same order: the experience of another subject and the bodily condition of the experiencer. A second subject can be experienced only by a subject that has a body and a nature around it in which a second body appears. Husserl then asks whether the same must be said of existence: whether another subject can exist at all unless the first is embodied in a nature in which the other's body coexists. The word that carries the passage from the first claim to the second is "correlatively". It is valid only on No. 4's own account of being, given five pages earlier, as an index of real possibilities of experience in actual subjects. And it is put as a question.
 
@@ -462,7 +462,7 @@ The "Recapitulation, or rather, better repetition" that follows at once restates
 
 ## No. 4, Hua XIV 102: no nature that is not animal nature
 
-Reads [No. 4 Result.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#result), first paragraph under "Result".
+Reads [No. 4 Result.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#result), first paragraph under "Result".
 
 "Animal" (*animalisch*) in No. 4's result means embodied in a nature and so there for other subjects as an object of possible empathy. The result binds world and animal beings in both directions: no subject that is not animal, and no nature that is not "animal nature", a nature with embodied subjects in it. The second direction is what No. 4 deduced. The first is not deduced in the paragraph that precedes the result, and the connective that joins the two halves, a bare "as" (*wie*), presents them as parallel. It holds only through the account of being that No. 4 set out at the start.
 
@@ -494,7 +494,7 @@ The result returns in Appendix XIV, where the principle of compossibility from N
 
 ## No. 5, Hua XIV 109: objectivity for everyone as categorial form
 
-Reads [No. 5.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-5-the-solipsistic-subjectivity-the-solipsistically-immanent-and-the-solipsistic-surrounding-world-and-the-stages-of-the-objectivation-of-the-solipsistic-the-constitution-of-a-communicative-subjectivity-which-is-called-objectivity-objective-being-etc-the-categorial-form-of-objective-experience-st-mrgen-september-1921), eighth paragraph under No. 5.
+Reads [No. 5.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-5-the-solipsistic-subjectivity-the-solipsistically-immanent-and-the-solipsistic-surrounding-world-and-the-stages-of-the-objectivation-of-the-solipsistic-the-constitution-of-a-communicative-subjectivity-which-is-called-objectivity-objective-being-etc-the-categorial-form-of-objective-experience-st-mrgen-september-1921), eighth paragraph under No. 5.
 
 When I experience a thing "objectively", as the same for everyone, I do not perceive a further stratum in it. I think it under a form, "identical, experienceable by everyone", which thought adds to the experience of the thing. That is what Husserl calls a "categorial apprehension", and it is the title thesis of No. 5. The passage adds two qualifications, and both point away from the categorial. This objectification is not the first, and it is imperfect. The first objectification, the next paragraph says, is the experience of another human being in empathy, which is given "without any 'thinking'". Objectivity for everyone is a form of thought founded on an experience of others that is not a form of thought.
 
@@ -522,7 +522,7 @@ The next paragraph redeems the promise of "not the first". The first objectifica
 
 ## No. 5, Hua XIV 111: two concepts of objectivity
 
-Reads [No. 5.11](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-5-the-solipsistic-subjectivity-the-solipsistically-immanent-and-the-solipsistic-surrounding-world-and-the-stages-of-the-objectivation-of-the-solipsistic-the-constitution-of-a-communicative-subjectivity-which-is-called-objectivity-objective-being-etc-the-categorial-form-of-objective-experience-st-mrgen-september-1921), eleventh paragraph under No. 5.
+Reads [No. 5.11](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-5-the-solipsistic-subjectivity-the-solipsistically-immanent-and-the-solipsistic-surrounding-world-and-the-stages-of-the-objectivation-of-the-solipsistic-the-constitution-of-a-communicative-subjectivity-which-is-called-objectivity-objective-being-etc-the-categorial-form-of-objective-experience-st-mrgen-september-1921), eleventh paragraph under No. 5.
 
 Objectivity is always objectivity for a universe of subjects, and it is as wide as that universe. The closing sentences of No. 5 name two widths. Objectivity as intersubjectivity holds for a universe that may be limited, such as a community of normal subjects. "Strict" objectivity holds for the unlimited universe. But even the unlimited universe is not the set of all possible subjects. It is the totality of actual knowing subjects that stand in connection with the knower. Strict objectivity is the widest intersubjectivity that can be reached from me, not a view from nowhere.
 
@@ -550,7 +550,7 @@ The strict concept changes its content on the way. Appendix XIV denies that ther
 
 ## No. 6, Hua XIV 118: "tout comme chez nous"
 
-Reads [No. 6.17](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-6-differences-in-the-ontological-structure-of-the-surrounding-worlds-of-different-subjects-empathy-with-children-and-animals-as-interpretation-by-dismantling-st-mrgen-1921), seventeenth paragraph under No. 6.
+Reads [No. 6.17](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-6-differences-in-the-ontological-structure-of-the-surrounding-worlds-of-different-subjects-empathy-with-children-and-animals-as-interpretation-by-dismantling-st-mrgen-1921), seventeenth paragraph under No. 6.
 
 Empathy starts from identity and reaches difference by subtraction. The other human being is first taken to be "just as with us" in every respect, and he becomes a particular other only as experience removes what does not fit. Husserl gives this default in a French phrase, and he grounds it in a definition: what I take as identical in the other is the type of a body that functions, and functions in public. The species *homo*, as experience has it, is the identity of that functional type.
 
@@ -578,7 +578,7 @@ Appendix XIII, from the same St. Märgen weeks, turns the default into a norm. A
 
 ## No. 6, Hua XIV 119: dismantling as construction
 
-Reads [No. 6.19](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-6-differences-in-the-ontological-structure-of-the-surrounding-worlds-of-different-subjects-empathy-with-children-and-animals-as-interpretation-by-dismantling-st-mrgen-1921), nineteenth paragraph under No. 6.
+Reads [No. 6.19](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-6-differences-in-the-ontological-structure-of-the-surrounding-worlds-of-different-subjects-empathy-with-children-and-animals-as-interpretation-by-dismantling-st-mrgen-1921), nineteenth paragraph under No. 6.
 
 "Dismantling" (*Abbau*) is the method by which I understand a life whose body differs from mine. I take my own apperception of body and surroundings, switch off the motivations that the animal's body gives no support for, and construct from what is left the shortened system that would belong to such a body. The result is a construction, not an experience grown in the animal's own genesis. Yet it is not a fiction, because what is left is still motivated by the body I see, and so still carries belief. No. 6 ends on this definition, and the word in its title (*Interpretation durch Abbau*, interpretation by dismantling) receives its sense here.
 
@@ -604,7 +604,7 @@ The key word of the method is the one *Ideas I* gives the epoché. There the "sw
 
 ## Appendix XIII, Hua XIV 126: the primal apperception as norm
 
-Reads [App. XIII "Animals".4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-apperception-of-animals-already-presupposes-my-own-apperception-as-i-human-as-primal-apperception), fourth paragraph under the sub-heading "The Apperception of 'Animals' Already Presupposes My Own Apperception as I-Human as Primal Apperception".
+Reads [App. XIII "Animals".4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-apperception-of-animals-already-presupposes-my-own-apperception-as-i-human-as-primal-apperception), fourth paragraph under the sub-heading "The Apperception of 'Animals' Already Presupposes My Own Apperception as I-Human as Primal Apperception".
 
 Normality, for living things, has an origin. My own body as I live it from within is the "primal apperception" (*Urapperzeption*), the first case in which a body is apprehended as a lived body, and it "gives the necessary norm". Every other living body is understood as a variation of it. A variation that recurs often enough becomes a type of its own, normal for its own variants, so that normality multiplies without losing its origin. Physical things have no such origin. No thing is the first thing, and so there are no normal or anomalous things.
 
@@ -630,7 +630,7 @@ Appendix XIV, written days later, finds the same structure in the experience of 
 
 ## Appendix XIV, Hua XIV 133: the universe of one-sided empathy
 
-Reads [App. XIV.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xiv-the-problem-of-the-identity-and-truth-of-the-world-in-the-experiences-of-different-kinds-of-subjects-st-mrgen-1-october-1921), sixth paragraph under Appendix XIV.
+Reads [App. XIV.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xiv-the-problem-of-the-identity-and-truth-of-the-world-in-the-experiences-of-different-kinds-of-subjects-st-mrgen-1-october-1921), sixth paragraph under Appendix XIV.
 
 Empathy can be one-sided. I can understand an animal as a subject that has appearances of things in my world without its being able to understand me, and without its assigning the same world to me and to all. Such subjects form a "universe of one-sided empathy" (*Universum einseitiger Einfühlung*), distinct from the universe of subjects who empathize reciprocally and know themselves to be related to one world. The one-sided universe is not private. It counts as constituted for everyone who belongs with me to the reciprocal universe. Animals are thereby placed in the one world as experiencers, but outside the community that constitutes it as common.
 
@@ -656,7 +656,7 @@ No. 10 later carries the pair into the social world, and with a different sense.
 
 ## No. 7, Hua XIV 141: first exhibit the achievement of empathy
 
-Reads [No. 7.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-7-as-introduction-to-the-theory-of-empathy-the-conceivability-of-other-egos-the-universe-of-possible-but-mutually-incompatible-ego-subjects-through-re-imagining-my-ego-probably-1921), eighth paragraph under No. 7.
+Reads [No. 7.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-7-as-introduction-to-the-theory-of-empathy-the-conceivability-of-other-egos-the-universe-of-possible-but-mutually-incompatible-ego-subjects-through-re-imagining-my-ego-probably-1921), eighth paragraph under No. 7.
 
 The theory of empathy has an order, and No. 7 breaks off when Husserl notices that he has reversed it. The question whether another ego is conceivable, and what form an experience of him could take, comes second. First comes the description of what empathy actually achieves. Only then can one ask whether that achievement is the only way another ego can be there for me, and whether a common nature must be constituted with it. Necessity is asked of a described achievement, not deduced in advance from conceivability.
 
@@ -684,7 +684,7 @@ The *Cartesian Meditations* carry out the first step and answer the question No.
 
 ## Appendix XVII, Hua XIV 143: coincidence without comparison
 
-Reads [App. XVII.3](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xvii-the-mode-of-givenness-of-several-egos-in-intuition-probably-19211922), third paragraph under Appendix XVII.
+Reads [App. XVII.3](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xvii-the-mode-of-givenness-of-several-egos-in-intuition-probably-19211922), third paragraph under Appendix XVII.
 
 Similar things can be given together as a sensuous group and then compared. A foreign subject cannot. He is given, if at all, only in "coincidence" (*Deckung*) with me, and coincidence is not the result of a comparison but its ground. Since I am always there, every givenness of another is already a givenness of two, the other and me, overlapping in a unity that is also a conflict. A plurality of others, then, is never a group seen at a glance. Each other is compared with every other only through his coincidence with me.
 
@@ -716,7 +716,7 @@ The commentary links the passage to the "pairing" (*Paarung*) of the *Cartesian 
 
 ## Appendix XX, Hua XIV 155: contingent in being-so, not in being
 
-Reads [App. XX.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-with-the-universe-of-the-possibilities-of-an-ego-in-general-the-ego-cannot-arise-or-perish-7-and-8-january-1922), fifth paragraph under Appendix XX.
+Reads [App. XX.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-with-the-universe-of-the-possibilities-of-an-ego-in-general-the-ego-cannot-arise-or-perish-7-and-8-january-1922), fifth paragraph under Appendix XX.
 
 Every ego can think that no other ego exists, and none can think that it does not exist itself. What it can think is only that it could be otherwise. My contingency therefore lies wholly in what I am, my "being-so" (*Sosein*), and not at all in that I am, my "being simply" (*Sein schlechthin*). My being-so is bound only by a frame of essence, and that frame is the same for me and for every possible ego, because every other ego I can conceive is conceived by analogy with me. The essence "ego in general" is the range of my own possible variations.
 
@@ -742,7 +742,7 @@ The order of origin did not survive. In Appendix XXII, written in the mid-1920s,
 
 ## Appendix XX, Hua XIV 157: the ego "always thinks"
 
-Reads [App. XX.10](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-with-the-universe-of-the-possibilities-of-an-ego-in-general-the-ego-cannot-arise-or-perish-7-and-8-january-1922), tenth paragraph under Appendix XX.
+Reads [App. XX.10](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-with-the-universe-of-the-possibilities-of-an-ego-in-general-the-ego-cannot-arise-or-perish-7-and-8-january-1922), tenth paragraph under Appendix XX.
 
 The pure ego cannot arise or perish, because its stream must fill a time infinite in both directions, and the ego-pole belongs to that infinity. What the ego always does, on this account, is "live through" (*erleben*): it always has a stream, even when nothing in the stream awakens it. Husserl glosses this with the old formula that the soul "always thinks", but in quotation marks, and the gloss is looser than it looks. His ego can be "dead", out of function, and still live through an undifferentiated stream. Birth and death are left to the human being as part of nature. The "immortality" of the pure ego is a thesis about the form of time, not about the survival of a person.
 
@@ -766,7 +766,7 @@ Husserl's own margin raises the objection the passage leaves aside. To the argum
 
 ## Appendix XXII, Hua XIV 160: re-imagining presupposes the factual other
 
-Reads [App. XXII.3](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xxii-on-the-re-imagining-of-my-ego-mid-1920s), third paragraph under Appendix XXII.
+Reads [App. XXII.3](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xxii-on-the-re-imagining-of-my-ego-mid-1920s), third paragraph under Appendix XXII.
 
 The possibility of other egos is had first in actual others. I do not reach other egos by re-imagining myself and then find one of my variants realized in empathy. I have others in fact, and with them their possibility, and only then can my re-imagining of myself yield what counts as another ego. The order of the texts of 1921 and 1922 is reversed: there, re-imagining came first and empathy was to fill one of its possibilities. The reversal has a price that the note states and does not pay. If the possibilities I gain by re-imagining are motivated by empathy, they are not "pure" possibilities, and the eidos ego rests on a fact.
 
@@ -794,7 +794,7 @@ It also gives No. 7's self-correction its ground. No. 7 had broken off by decidi
 
 ## No. 8, Hua XIV 162: the other as analogue, "an unclear word"
 
-Reads [No. 8.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#no-8-i-and-the-other-ego-in-conflict-and-in-coexistence-around-1922), fourth paragraph under No. 8.
+Reads [No. 8.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#no-8-i-and-the-other-ego-in-conflict-and-in-coexistence-around-1922), fourth paragraph under No. 8.
 
 The other is given to me as an "analogue" (*Analogon*): his sensations, intuitions and judgements are contents I only imagine, but I posit them as co-present with his body, not in coincidence with my life. The word "analogue" does one thing precisely. It moves the positing of an imagined life from my place to another body, and so lifts the conflict that arises whenever I posit an imagined ego as actual in my place. What it does not do is say how contents I imagine come to be his. Husserl flags the gap himself: the analogue is "admittedly an unclear word".
 
@@ -818,7 +818,7 @@ The *Cartesian Meditations* keep the word and fix its sense negatively. The appr
 
 ## No. 8, Hua XIV 163–164: apperceptive support, not "images for"
 
-Reads [No. 8 "Empathy Is Not…".2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#empathy-is-not-presentation-by-representation-not-depiction), second paragraph under the sub-heading "Empathy Is Not Presentation by Representation, Not Depiction".
+Reads [No. 8 "Empathy Is Not…".2](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#empathy-is-not-presentation-by-representation-not-depiction), second paragraph under the sub-heading "Empathy Is Not Presentation by Representation, Not Depiction".
 
 In empathy my own possible experiences mediate, but they do not represent. The experiences I would have if my body were there, imagined and posited hypothetically, are awakened by the sight of the foreign body. They serve as the "apperceptive support" (*apperzeptiver Anhalt*) for understanding that body as a lived body. They are not "images for" the other's experiences, and nothing of mine is thrown out into him. What the support motivates is the positing of a second ego, coexisting with mine and given only in presentification: "another like mine".
 
@@ -842,7 +842,7 @@ The *Cartesian Meditations* give the counterfactual its final form. The appearan
 
 ## No. 9 §2, Hua XIV 167: the I–Thou relation as relation of effect
 
-Reads [No. 9 §2.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#social-acts-and-relations-the-ithou-relation), fourth paragraph under § 2 of No. 9.
+Reads [No. 9 §2.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#social-acts-and-relations-the-ithou-relation), fourth paragraph under § 2 of No. 9.
 
 The I–Thou relation is the relation in which one person acts on another as a person, "the personal relation of effect in the pregnant sense" (*die personale Wirkungsbeziehung im prägnanten Sinne*). Effect (*Wirkung*) here does not mean causal influence. It means that I determine another's striving, willing or doing, and do so through his understanding that I mean to. The "pregnant sense" excludes the broad sense in which I can help, harm or be imitated by others without their grasping that I address them. An effect counts as personal only when my intention to have it is itself made noticeable to the other and belongs to the way the effect reaches him.
 
@@ -864,7 +864,7 @@ The definition returns in § 4 with the verb in quotation marks. In the distingu
 
 ## No. 9 §4, Hua XIV 170–172: self-consciousness gained in the I–Thou relation
 
-Reads [No. 9 §4.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-acquisition-of-personal-self-consciousness-in-the-ithou-relation), first paragraph under § 4 of No. 9.
+Reads [No. 9 §4.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-acquisition-of-personal-self-consciousness-in-the-ithou-relation), first paragraph under § 4 of No. 9.
 
 The pole of affections and actions that every subject has, even the subject imagined as solitary, is not yet a person. It "becomes an ego and thereby a personal subject", and gains personal "self-consciousness", only in the I–Thou relation, in the community of striving and willing that communication makes possible. The reason is practical. To move another to do what I ask, I must count on his grasping my request, and so I must include myself in what I am aiming at. I become an object to myself, not as a theme of knowledge, but as part of my practical theme. Personal self-consciousness begins as the self-objectification that acting on another requires.
 
@@ -890,7 +890,7 @@ The inference has a gap. That I must include myself in my practical theme when I
 
 ## No. 9 §9, Hua XIV 182: the personal whole as community of will
 
-Reads [No. 9 §9.7](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#sociality-and-ethics-function-in-the-community-and-duty-community-and-society), seventh paragraph under § 9 of No. 9.
+Reads [No. 9 §9.7](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#sociality-and-ethics-function-in-the-community-and-duty-community-and-society), seventh paragraph under § 9 of No. 9.
 
 A community in Husserl's strict sense, a personal whole, is a community of will: determinate persons who, as subjects of will, are in agreement with one another, directly or through intermediaries. Will here has the "pregnant sense" of § 3, in which one person's communicated wish or will moves another to act. The test cuts across the ordinary use of the word *Gemeinschaft* (community). A marriage and a state pass it. A linguistic community, although everyone calls it a community, does not. The note on Tönnies marks the point where Husserl's criterion parts from the received sociological concept.
 
@@ -914,7 +914,7 @@ No. 10 § 2 supplies it. There Husserl separates two ways in which I act "throug
 
 ## Appendix XXIV, Hua XIV 185: sympathy modelled on memory
 
-Reads [App. XXIV.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xxiv-empathy-and-sympathy-sympathy-and-the-performance-of-acts-concordant-with-empathized-remembered-etc-acts-empathy-and-putting-oneself-into-something-in-phantasy-and-in-art-around-1920-perhaps-summer-semester-1920), first to third paragraphs of Appendix XXIV.
+Reads [App. XXIV.1](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xxiv-empathy-and-sympathy-sympathy-and-the-performance-of-acts-concordant-with-empathized-remembered-etc-acts-empathy-and-putting-oneself-into-something-in-phantasy-and-in-art-around-1920-perhaps-summer-semester-1920), first to third paragraphs of Appendix XXIV.
 
 At the opening of Appendix XXIV, sympathy is the present position-taking with which I go along with a position-taking that is presentified to me, whether it is another's, given in empathy, or my own past one, given in memory. Feeling with another's grief and believing again what I once believed are then one phenomenon. Its general form is co-performance: I believe with, like with, will with. The thesis replaces Hume's theory with a structural kinship between empathy and memory. The appendix does not keep it. By its end, "sympathy" names something else, and the kinship has been questioned.
 
@@ -948,7 +948,7 @@ The main commentary gives Hume's theory from *Treatise* II.i.11, as the enliveni
 
 ## Appendix XXIV, Hua XIV 186: empathy itself is putting oneself into the other
 
-Reads [App. XXIV.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#appendix-xxiv-empathy-and-sympathy-sympathy-and-the-performance-of-acts-concordant-with-empathized-remembered-etc-acts-empathy-and-putting-oneself-into-something-in-phantasy-and-in-art-around-1920-perhaps-summer-semester-1920), sixth paragraph of Appendix XXIV.
+Reads [App. XXIV.6](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#appendix-xxiv-empathy-and-sympathy-sympathy-and-the-performance-of-acts-concordant-with-empathized-remembered-etc-acts-empathy-and-putting-oneself-into-something-in-phantasy-and-in-art-around-1920-perhaps-summer-semester-1920), sixth paragraph of Appendix XXIV.
 
 "Putting oneself into" another (*Hineinversetzen*) is not a second act performed on someone already given. It belongs to empathy itself, because the other is constituted only as a variation of me, and I am always present while I constitute him. Since I am there in every act of mine, I always coincide with the other in similarity, and what is commonly called putting oneself into him is only a deepening of a coincidence that already holds. The thesis answers the question the appendix has reached, how I come to go along or not go along with another's acts, and it answers it by moving the condition of sympathy into the structure of empathy.
 
@@ -972,7 +972,7 @@ The volume returns to *Hineinversetzen* in No. 12 (February 1922), whose title i
 
 ## No. 10 §5, Hua XIV 199: presentification as consciousness mirroring itself in consciousness
 
-Reads [No. 10 §5.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-constitution-of-the-common-personal-world-and-of-communal-achievements-one-sided-and-reciprocal-communicative-relations), fourth paragraph under § 5 of No. 10.
+Reads [No. 10 §5.4](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-constitution-of-the-common-personal-world-and-of-communal-achievements-one-sided-and-reciprocal-communicative-relations), fourth paragraph under § 5 of No. 10.
 
 Communication unites persons because consciousness, unlike a thing, can have something identical in common with another consciousness. It does so by presentification. When I understand another, my consciousness constitutes in itself the same content that his constituted, as in memory my present consciousness encloses my past one and has its content as the same. Husserl calls this "modification" and describes it with a figure: consciousness mirrors itself in consciousness, is aware of the mirroring, and "coincides" with the mirror image. The figure makes identity of content the result of presentification, not of a shared part, and so it says in what sense the monads have windows.
 
@@ -998,7 +998,7 @@ The figure also gives the windows of the monad their sense. In No. 13 "the windo
 
 ## No. 10 §5, Hua XIV 199–200: acts that reach over acts
 
-Reads [No. 10 §5.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-constitution-of-the-common-personal-world-and-of-communal-achievements-one-sided-and-reciprocal-communicative-relations), fifth paragraph under § 5 of No. 10.
+Reads [No. 10 §5.5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-constitution-of-the-common-personal-world-and-of-communal-achievements-one-sided-and-reciprocal-communicative-relations), fifth paragraph under § 5 of No. 10.
 
 Supra-personal consciousness has no stream of its own. It arises because an act can "reach over" (*übergreifen*) other acts, my own or another's, earlier, present or later, and include them as acts within itself. My thinking reaches over another's thinking, my willing over another's willing, and my deed includes his or is included in his. The unity that results is a unity of acts included in acts. It exists only in the persons whose acts they are, and it is no less real for that.
 
@@ -1030,7 +1030,7 @@ The § 6 paragraphs between draw the conclusion that the inclusion of acts allow
 
 ## No. 10 §6, Hua XIV 203: the communal person as truly personal
 
-Reads [No. 10 §6.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#the-communicative-plurality-of-persons-as-substrate-of-communal-acts-or-achievements-communal-spirit), eighth paragraph under § 6 of No. 10.
+Reads [No. 10 §6.8](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#the-communicative-plurality-of-persons-as-substrate-of-communal-acts-or-achievements-communal-spirit), eighth paragraph under § 6 of No. 10.
 
 The communal person is a person in the proper sense, not a figure of speech for a group. The individual person and the communal person fall under one higher essential concept, as two kinds of one genus. Husserl still calls their relation an analogy, but he gives the word a new sense: not a likeness between things of different kinds, which would make "communal person" an image, but the relation between members of one genus, as between a cell and an organism built of cells. The thesis gathers what Nos. 9 and 10 have built, the I–Thou relation, the community of will, acts that reach over acts, and states what kind of being their result has.
 
@@ -1054,7 +1054,7 @@ The main commentary reads the comparison as making "person" a genus with two spe
 
 ## Appendix XXVI, Hua XIV 211: self-determination as a practical act
 
-Reads [App. XXVI "Personal Life".5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#personal-life-in-community), fifth paragraph under "Personal Life in Community" in Appendix XXVI.
+Reads [App. XXVI "Personal Life".5](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#personal-life-in-community), fifth paragraph under "Personal Life in Community" in Appendix XXVI.
 
 When I determine myself, I do not establish what I am; I make myself what I am to be. The German word for both, *Bestimmung* (determination), means stating a property and also resolving or fixing. Husserl separates the two senses and gives self-determination wholly to the second. Self-evaluation, which judges the ego as it shows itself in its acts, is the ground; self-determination is the will directed at myself that rests on it. Its distinguished case is self-change: I cannot will to be someone else, but I can will to be otherwise, and in doing so "I become my work". The practical sense of the word then carries over to the I–Thou relation, where determining another means moving him, not describing him.
 
@@ -1090,7 +1090,7 @@ Husserl's essays on renewal (*Erneuerung*) state the same order of acts as a cap
 
 ## Appendix XXVI, Hua XIV 211: seeing his eyes and looking him in the eyes
 
-Reads [App. XXVI "Personal Life".9](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.md#personal-life-in-community), ninth paragraph under "Personal Life in Community" in Appendix XXVI.
+Reads [App. XXVI "Personal Life".9](../commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary.md#personal-life-in-community), ninth paragraph under "Personal Life in Community" in Appendix XXVI.
 
 To understand another is not yet to turn to him. I can perceive his body, understand part of his inner life from its expression, and be directed at him and his acts, and still not be "with him and in him" in the sense the I–Thou relation requires. Husserl marks the difference with an idiom. I can see his eyes without looking him in the eyes. The idiom names the turning-to that understanding lacks, an act addressed to the other as the one who is to understand it. A written utterance meant to be understood can still fail to be addressed to anyone in particular.
 

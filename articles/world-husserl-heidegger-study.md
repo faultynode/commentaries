@@ -341,7 +341,7 @@ Files are in the `sources` repository under `sources/husserl/` and `sources/heid
 
 **Husserl, *Erste Philosophie II* (Hua VIII, 1923/24).** `husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md`. Chapter title `:97`, `:878` (p. 44); `:1069`–`:1078` (pp. 53–55); `:1346`–`:1351` (p. 68). German only.
 
-**Husserl, *Phänomenologische Psychologie* (Hua IX, summer 1925).** `husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md`. § 6 `:1200`–`:1204` (p. 57). Heidegger's letter, Anlage I `:12031`–`:12046` (pp. 601–02). English of the lectures held (`husserl-hua-9-phenomenological-psychology-lectures.md`), not collated.
+**Husserl, *Phänomenologische Psychologie* (Hua IX, summer 1925).** `husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md`. § 6 `:1200`–`:1204` (p. 57). Heidegger's letter, Anlage I `:12031`–`:12046` (pp. 601–02). English of the lectures held (`husserl-hua-9-phenomenological-psychology-lectures.md`), not collated.
 
 **Husserl, *Cartesianische Meditationen* (Hua I).** `husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md`. Editor's introduction on dates `:337`, `:353`; § 7 `:1411`–`:1420` (pp. 57–58); § 28 `:2046`–`:2052` (pp. 96–97); § 60 `:3250`–`:3274` (pp. 166–67). German only.
 

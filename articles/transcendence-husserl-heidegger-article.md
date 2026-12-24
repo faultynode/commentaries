@@ -195,7 +195,7 @@ Line pointers are to the archive files as they stood on 2026-11-11. "MT" means m
 - § 44, Hua XI 203: `:2756` ("A self, an object"; "a realm of freedom"; "a constant possible telos").
 - § 45, Hua XI 204–5: `:2768` ("every self is transcendent"; first transcendent; "objective for its I"; "primal transcendence of recollection"; "second level"; "idea of a true self").
 
-**Husserl, *Phänomenologische Psychologie*, Beilage XVI, Hua IX 430–31.** File `husserl/husserl-hua-9-phaanomenologische-…-1925.md`, `:8046`–`:8070`. MT. The English file of Hua IX in the archive does not contain the supplement (searched).
+**Husserl, *Phänomenologische Psychologie*, Beilage XVI, Hua IX 430–31.** File `husserl/husserl-hua-9-phanomenologische-…-1925.md`, `:8046`–`:8070`. MT. The English file of Hua IX in the archive does not contain the supplement (searched).
 
 **Husserl, Pariser Vorträge and *Cartesianische Meditationen*, Hua I.** File `husserl/husserl-hua-1-….md`. MT; [English edition not in corpus].
 - Paris Lectures, Hua I 33: `:1028`.

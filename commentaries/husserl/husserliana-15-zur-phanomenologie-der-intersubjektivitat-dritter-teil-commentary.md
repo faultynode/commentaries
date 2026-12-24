@@ -1,5 +1,6 @@
 ---
 redirect_from:
+  - "/commentaries/husserl/husserl-hua15-commentary.html"
   - "/commentaries/husserl/Hua15 Commentary.html"
 ---
 

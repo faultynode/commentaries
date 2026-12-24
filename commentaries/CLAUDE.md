@@ -104,10 +104,10 @@ it.** Husserliana volumes are slugged
 volumes `heidegger-ga-<volume>-<title-slug>-commentary.md`. Per
 [filename-prompt.md](https://github.com/faultynode/prompts/blob/main/repo-maintenance/filename-prompt.md)
 §Process step 4, never supply a volume number from outside knowledge — only from the
-file's own text. Six Husserl commentaries therefore keep the plain
+file's own text. Five Husserl commentaries therefore keep the plain
 `husserl-<title>-commentary.md` form: `erfahrung-und-urteil` (not a
 Husserliana volume at all), and `krisis`, `natur-und-geist`,
-`prolegomena`, `formal-and-transcendental-logic`, `thing-and-space`,
+`prolegomena`, `thing-and-space`,
 which are Husserliana volumes that never cite their own volume
 number. That split is deliberate; if one of those files later gains
 an explicit volume citation, rename it then.

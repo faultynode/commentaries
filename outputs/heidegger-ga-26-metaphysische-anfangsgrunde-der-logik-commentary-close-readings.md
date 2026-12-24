@@ -50,7 +50,7 @@ title: "Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz
 - [§14, GA 26 284: the good "beyond being" rendered as the for-the-sake-of that swings over beings](#14-ga-26-284-the-good-beyond-being-rendered-as-the-for-the-sake-of-that-swings-over-beings)
 <!-- toc:end -->
 
-These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md) reconstructs the argument of the whole course at equal depth. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between its neighbours, and where the understanding leads in the rest of the course and in his other works.
+These readings take up the passages approved in the [key-passage list](../runs/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary-key-passages.md). The [main commentary](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md) reconstructs the argument of the whole course at equal depth. Each reading here follows one understanding that a passage carries: what Heidegger means by a term or a claim, how his wording builds that meaning, what work the passage does between its neighbours, and where the understanding leads in the rest of the course and in his other works.
 
 The text is the German of GA 26, the Marburg lecture course of summer 1928, edited by Klaus Held (Klostermann). Passages are cited by § (or by the commentary's heading for the unnumbered parts) and by the printed page, "GA 26 n". Unit references such as "§11c.23" name the twenty-third paragraph of the main commentary under that heading; "Prelim.", "Part I", "Part II" and "§10 App." abbreviate the Preliminary Remark, the openings of the two Main Parts and the appendix on fundamental ontology. All English renderings are my working translations, close enough to show the structure under discussion. No published English translation is held in the corpus. Other works are cited by Gesamtausgabe volume and page, *Sein und Zeit* by the Niemeyer page ("SZ n"), each from the corpus file named in the reading.
 
@@ -58,7 +58,7 @@ The German comes from a converted file that is not wholly reliable. Page numbers
 
 ## Preliminary Remark, GA 26 33: metaphysics as an order of "above"
 
-Reads [Prelim.1](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the paragraph under the Preliminary Remark.
+Reads [Prelim.1](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the paragraph under the Preliminary Remark.
 
 Metaphysics, in this remark, is the name of a "beyond" whose location is not yet known. A label for where some books stood, behind the books on physics, came to name what those books are about: what lies beyond beings. Heidegger keeps two things from the story. The beyond is double, being as such and beings as a whole. And the tradition never said where or how the beyond lies. The course will answer that question by placing the beyond in Dasein's surpassing of beings, its transcendence, and it will rebuild the double theme as the pair fundamental ontology and metontology.
 
@@ -82,7 +82,7 @@ Heidegger told the same story twice in the following year, and in both versions 
 
 ## Part I, GA 26 35–36: the postulate of thoroughgoing intelligibility
 
-Reads [Part I.3](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the third paragraph under the First Main Part, before §1.
+Reads [Part I.3](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the third paragraph under the First Main Part, before §1.
 
 The postulate of thoroughgoing intelligibility is the demand that beings be such that thinking can determine them without remainder. Under it, whatever thought requires for a statement to be true is taken as what a being requires in order to be. Heidegger calls this a postulate because it is a demand made in advance, not a result. Rationalism, on this reading, does not do without ontology. It decides ontology by fixing thinking as the measure before any being is asked about. The First Main Part takes this as its target, and Leibniz's marginal dictum is its emblem.
 
@@ -106,7 +106,7 @@ Heidegger came back to the dictum in *Der Satz vom Grund* (1955–56), and the c
 
 ## §2, GA 26 48–49: being-in as being-the-same
 
-Reads [§2.7](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the seventh paragraph under §2.
+Reads [§2.7](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the seventh paragraph under §2.
 
 For Leibniz as Heidegger reads him, a statement is true when its predicate is "in" its subject, and to be "in" is, in the end, to be the same. The little word of containment, *in*, is interpreted as identity, *idem*. The formula that says so, "being-true means being-identical; *inesse* means *idem esse*", is where the theory of judgment touches the theory of being. Identity has always been a determination of being, and once truth is defined as identity, logic is already making an ontological claim, whether it says so or not.
 
@@ -128,7 +128,7 @@ The third return is a verdict. Opening the analysis of propositional truth in §
 
 ## §2, GA 26 56: God's knowledge as having everything "vor-handen"
 
-Reads [§2.25](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-fifth paragraph under §2.
+Reads [§2.25](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-fifth paragraph under §2.
 
 The understanding here is that the ideal of knowledge the tradition hands to Leibniz is modelled on presence. God knows by a single look in which everything, past, present and future, lies before him at once. Heidegger's hyphenated *vor-handen* (present-at-hand, literally "before the hand") names that lying-before, and with it he identifies the divine look with the sense of being that *Sein und Zeit* calls presence-at-hand. Knowledge at its highest is the beholding of what is constantly present, and being is what can be so beheld.
 
@@ -152,7 +152,7 @@ The passage stands in Heidegger's survey of Thomas's question on God's knowledge
 
 ## §3, GA 26 66–67: the principle of reason as the disclosure of identity still to be demanded
 
-Reads [§3.7](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the seventh paragraph under §3.
+Reads [§3.7](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the seventh paragraph under §3.
 
 Heidegger's claim is that the principle of reason, for Leibniz, is not a second rule beside the principle of contradiction, to be ranked by how often it is used. It is the principle that every truth not evidently an identity owes a demonstration of the identity it contains. It states a demand: the hidden identity is to be disclosed. Since truth, for Leibniz, is identity, the principle of reason is the principle under which truth is made manifest, and that puts it, in Heidegger's reading, ahead of contradiction. The Second Main Part starts from this priority and reinterprets it.
 
@@ -176,7 +176,7 @@ The later Heidegger returned to the gerundive. In *Der Satz vom Grund* the princ
 
 ## §4, GA 26 81: the reality of the categories as transcendental, "finite horizonal-ecstatic"
 
-Reads [§4.26](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-sixth paragraph under §4.
+Reads [§4.26](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-sixth paragraph under §4.
 
 "Reality" (*Realität*) here means what it meant for Leibniz and the scholastics, the thinghood or material content of a thing (*realitas*, *Sachheit*), and not its existence. Kant's problem of the "objective reality of the categories" is then an ontological problem: how determinations of being can belong to what a thing is without being properties of it among others. Heidegger's answer is that they belong to it "transcendentally", and he glosses that word at once: "finite, horizonal-ecstatic". The categories belong to things because things are encountered within the temporal horizon that Dasein's transcendence holds open. The paragraph uses the Leibniz section to correct the reading of Kant, and it borrows the vocabulary of the Second Main Part to do it.
 
@@ -198,7 +198,7 @@ The promise is redeemed in the Second Main Part. §12 describes the ecstatic uni
 
 ## §4, GA 26 84–85: identity as the accord of the different
 
-Reads [§4.35](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the thirty-fifth paragraph under §4.
+Reads [§4.35](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the thirty-fifth paragraph under §4.
 
 Identity, in the sense in which Leibniz equates it with truth, is not the empty sameness of A with A. It is the unity of many determinations that belong together without conflict in one thing. Heidegger calls it "the accord of the different" and writes the noun with a hyphen, *Ein-stimmung*, so that it says both "being at one" and "being in tune". Identity so understood is a unity that holds a manifold, and that is what lets Heidegger reconcile Leibniz's two definitions of truth, *idem esse* and *adaequate perceptum esse*, and then ask what kind of being could be such a unity. The answer, in §5, is the monad.
 
@@ -226,7 +226,7 @@ Heidegger's later lectures on the principle of reason come back to the same dist
 
 ## §5a, GA 26 102: drive as being intent on oneself
 
-Reads [§5a.43](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the forty-third paragraph under §5a.
+Reads [§5a.43](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the forty-third paragraph under §5a.
 
 Drive (*Drang*) is Heidegger's word for Leibniz's *vis activa*, active force. It is neither a capacity waiting to be triggered nor a process already running, but something that is already under way toward its own acting and needs only the removal of a hindrance. Heidegger gives it the structure of a self-relation: drive is "being intent on oneself". The word chosen for Leibniz's force is thus built so that it already has the shape of Dasein's being, whose being is at issue for it. The interpretation of the monad as drive is the place where the First Main Part reads Leibniz through *Sein und Zeit*, and the coinages are how it does so.
 
@@ -246,7 +246,7 @@ The template for the coinages is the formal indication with which *Sein und Zeit
 
 ## §5b, GA 26 110: primal transcendence as the source of the idea of being
 
-Reads [§5b.14](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fourteenth paragraph under §5b.
+Reads [§5b.14](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fourteenth paragraph under §5b.
 
 The understanding is primal transcendence (*Urtranszendenz*): Dasein's surpassing of beings, as the condition under which anything is understood as being at all. Leibniz and Descartes said that we have the idea of being because we are beings and find being in ourselves. Heidegger accepts that "we ourselves" are the source, and changes what the source is. It is not the self as a being that reflection inspects but the self as transcending. The word appears here for the first time in the course, as a correction of Leibniz's guiding thread, and it names the problem the Second Main Part will take up.
 
@@ -270,7 +270,7 @@ Within the corpus, *Urtranszendenz* occurs only in this course, three times. *Vo
 
 ## §5c, GA 26 113: the monad's drive as ecstatic re-presenting
 
-Reads [§5c.8](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the eighth paragraph under §5c.
+Reads [§5c.8](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the eighth paragraph under §5c.
 
 Heidegger's claim is that Leibniz's representation (*perceptio*, *repraesentatio*) is not a faculty the monad has besides its force but the very structure of the drive. Because the drive must unify a manifold in a simple unity, it has to reach out over that manifold in advance; it is "ecstatic", standing out beyond itself, and that reaching-out is what "re-presenting" (*Vor-stellen*), setting-before, means. With the word *ekstatisch* the reading of the monad borrows the term with which *Sein und Zeit* defined temporality, and it does so a hundred and fifty pages before the course uses the term for time.
 
@@ -294,7 +294,7 @@ The source of the term is *Sein und Zeit*. Future, having-been and present "reve
 
 ## §5c, GA 26 121: the mirror as a letting-see
 
-Reads [§5c.28](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-eighth paragraph under §5c.
+Reads [§5c.28](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-eighth paragraph under §5c.
 
 Leibniz calls the monad a "living mirror" of the universe. Heidegger reads the image through its Latin word: *speculum* shares a stem with *spectare* (to look) and *species* (look, aspect), so a mirror is something that lets see. The monad does not copy a world outside it; in its drive, it lets the universe be seen from one point of view, and only in that doing "does the disclosure of world take place". With this etymology the monadology becomes a theory of disclosure, and the course has in Leibniz's own image what it will later call world and transcendence.
 
@@ -318,7 +318,7 @@ The phrase "letting-see" is the phenomenological formula. *Sein und Zeit* define
 
 ## Part II, GA 26 141: the "rather than" that Schopenhauer dropped
 
-Reads [Part II.14](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fourteenth paragraph under the Second Main Part, before the First Section.
+Reads [Part II.14](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fourteenth paragraph under the Second Main Part, before the First Section.
 
 The understanding is the *potius quam*, the "rather than", as the centre of the principle of reason. The principle does not only say that nothing is without a reason why it is. In the form Wolff took from Leibniz, it says that nothing is without a reason why it is *rather than* not. A ground answers a question of preference: why this rather than nothing, rather than that, rather than otherwise. Heidegger finds the point by catching Schopenhauer dropping it, and he holds it to the end of the course, where the "rather than" is traced to the surpassing character of world and the overswing of freedom.
 
@@ -342,7 +342,7 @@ The return is at the end of the course, and it redeems the paragraph's claim. "W
 
 ## Part II, GA 26 143: ground and pre-ferring, the first derivation of "ground and freedom"
 
-Reads [Part II.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the seventeenth paragraph under the Second Main Part, before the First Section.
+Reads [Part II.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the seventeenth paragraph under the Second Main Part, before the First Section.
 
 The understanding is the pair "ground and freedom" (*Grund und Freiheit*), as it first comes out of the principle of reason itself. If the principle is the principle of the "rather than" (see the previous reading), then a ground is always the ground of a priority, and a priority points back to a preferring: one possibility drawn forward over others. Preferring belongs to a being that chooses. So the principle of reason, read for its *potius*, leads from ground to freedom. The course announced the pair in its programme; here it derives it, by a hyphen, from Leibniz's formula.
 
@@ -364,7 +364,7 @@ The Second Section makes the pair its thesis. Freedom, in §11c, is not choice b
 
 ## Part II, GA 26 144: the good "still beyond being" as the clasp of being, ground and preference
 
-Reads [Part II.18](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the eighteenth paragraph under the Second Main Part, before the First Section.
+Reads [Part II.18](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the eighteenth paragraph under the Second Main Part, before the First Section.
 
 The understanding is the idea of the good as the place where being, ground and preference are clasped together. If the principle of reason is a principle of the "rather than", and the "rather than" points to preferring (see the two previous readings), then the question of ground leads to the question of what is most preferable, the good. Plato's *Republic* gives Heidegger a text in which the good grounds order, light, truth and everything, and lies "beyond being". The paragraph does not interpret that text. It lists six determinations, names their "clasping together" (*Verklammerung*), and defers the interpretation to §11b, where the good beyond being becomes the "for-the-sake-of" that characterizes world.
 
@@ -388,7 +388,7 @@ The closing question, "What is meant by the idea of the good?", is not answered.
 
 ## §9a, GA 26 155: accord grounded in agreement
 
-Reads [§9a.4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fourth paragraph under "a) The Essence of Propositional Truth" in §9.
+Reads [§9a.4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fourth paragraph under "a) The Essence of Propositional Truth" in §9.
 
 The understanding is agreement (*Übereinstimmung*) as the ground of accord (*Einstimmigkeit*). Leibniz's truth is identity: the predicate belongs together with the subject, the representations are consistent with one another, the judgment is "in accord". Heidegger's claim is that this inner accord has no legitimacy of its own. Whether representations rightly belong together is decided by whether their connection agrees with the thing judged about. Consistency is measured by correspondence, so the identity theory, which the First Main Part reconstructed from Leibniz, turns out to rest on the oldest definition of truth, *adaequatio*. The paragraph makes the step by a single verb, *stimmen* [to fit, to be right], and two prefixes.
 
@@ -414,7 +414,7 @@ When the word family returns three pages later, it has changed its subject. Hear
 
 ## §9a, GA 26 159–60: being-true as being-disclosive
 
-Reads [§9a.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the seventeenth paragraph under "a) The Essence of Propositional Truth" in §9, with the summary in §9a.19.
+Reads [§9a.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the seventeenth paragraph under "a) The Essence of Propositional Truth" in §9, with the summary in §9a.19.
 
 The understanding is truth as a way of being of Dasein: "being-true means being-disclosive" (*Wahrsein heißt Enthüllendsein*). Truth is first a character not of propositions but of existing, of the already-being-alongside beings (*Schon-sein-bei*) in which beings are let encounter. The assertion is true only because it draws on this prior disclosure. The passage also names, and postpones, what the formula leaves out: if being-true is disclosing, there is something that disclosure takes truth from, and the Greek word for truth says so in its first letter.
 
@@ -454,7 +454,7 @@ The promised problem is taken up at the very end of the course, and it is answer
 
 ## §9b, GA 26 167: intentionality as a structure of Dasein, and the concept of man it "must revolutionize"
 
-Reads [§9b.18](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the eighteenth paragraph under "b) Intentionality and Transcendence" in §9.
+Reads [§9b.18](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the eighteenth paragraph under "b) Intentionality and Transcendence" in §9.
 
 The understanding is the claim that intentionality, taken as "an essential structure of Dasein", "must revolutionize the whole concept of the human being". Intentionality is not a property of a region (the psychic), nor the essence of reason, nor a feature of a person's acts. It is a structure of the way the being we are exists, and to see it so is to change what that being is taken to be. The paragraph makes the claim by measuring two predecessors against it. Husserl freed intentionality from psychology but left consciousness unquestioned; Scheler tied it to the person but left the person unquestioned. Each step is credited for widening intentionality and limited by a concept of the intending being that it did not touch.
 
@@ -478,7 +478,7 @@ What happens to "the whole concept of the human being" is told two pages later. 
 
 ## §9b, GA 26 170: original transcendence and understanding of being as "one and the same"
 
-Reads [§9b.24](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-fourth paragraph under "b) Intentionality and Transcendence" in §9.
+Reads [§9b.24](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-fourth paragraph under "b) Intentionality and Transcendence" in §9.
 
 The understanding is the identity of original transcendence and understanding of being. Intentionality, the directedness of comportment to beings, is a transcendence of its own, an "ontic" one: Dasein passes over to the beings it deals with. It is possible only on the ground of a more original transcendence, being-in-the-world, which the passage calls *Urtranszendenz* [primal transcendence]. That ground is not a further relation to beings. It is the prior understanding of what it is for beings to be, which "carries the light ahead" in which beings show themselves. The passage ends by saying that original transcendence and understanding of being are "in the end one and the same". Everything the Second Section says about transcendence, world and freedom is therefore also a claim about understanding of being, and the reverse.
 
@@ -504,7 +504,7 @@ The image of light returns in §10, and there it is temporalized. "Being is alre
 
 ## §10, GA 26 171–72: neutrality as the potency of the origin
 
-Reads [§10.5](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fifth paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*", with the second thesis in §10.4.
+Reads [§10.5](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fifth paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*", with the second thesis in §10.4.
 
 The understanding is the neutrality of Dasein taken as a power rather than a lack. "Dasein" is neutral because the analytic interprets the being it names before any of its factical concretions: before it is man or woman, this or that individual, a body, a member of a people. The obvious reading of such a title is that it names what is left when every determination has been subtracted. Heidegger denies this. Neutrality is not the poverty of a remainder but the *Mächtigkeit* [potency, power, being-capable] of an origin, the source that carries within itself the possibility of every concrete humanity. The neutral is not less than the factical but what the factical draws on.
 
@@ -532,7 +532,7 @@ The next semester undoes the division. In the *Introduction to Philosophy* of wi
 
 ## §10, GA 26 173: dispersion as multiplication
 
-Reads [§10.8](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the eighth paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*".
+Reads [§10.8](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the eighth paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*".
 
 The understanding is dispersion (*Zerstreuung*) as an original multiplying that belongs to Dasein's essence. Factical Dasein is always split into a body and divided into a sex, always related to many beings at once, always stretched across its history and spread out in space. Heidegger asks the reader to hear none of this as loss. These are not the fragments of a unity that was whole before them, nor a plurality of things that Dasein happens to meet. They are the outcome of a multiplying that Dasein itself carries out, which he calls *Mannigfaltigung* [multiplication, a becoming-manifold] and expressly distinguishes from *Mannigfaltigkeit* [manifoldness]. Because the multiplying is Dasein's own, it comes first: there are many objects for Dasein because Dasein multiplies, not the other way round.
 
@@ -558,7 +558,7 @@ In *Sein und Zeit* the same words had another register. Being-in "has, with its 
 
 ## §10, GA 26 184–87: the "earlier" of being, and "Being and time" as the basic problem
 
-Reads [§10.33](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the thirty-third paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*", with the conclusion the course draws three pages later.
+Reads [§10.33](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the thirty-third paragraph under "§10. The Problem of Transcendence and the Problem of *Being and Time*", with the conclusion the course draws three pages later.
 
 The understanding is the a priori as a temporal title. Ancient ontology said that being is "prior" (πρότερον) to beings, and later ontology translated this as *a priori*, "from what is earlier". Heidegger takes the word at its word: "earlier" is a determination of time, so if being is earlier, being stands in an original connection with time. But the earlier of being is neither the earlier of knowing (we grasp beings first and being last) nor the earlier of things (being is not a being present before others). It is "ontologically" earlier, and what that means cannot be said with the ordinary concept of time. The passage turns a school term into the title of Heidegger's book: "Being and time, that is the basic problem!"
 
@@ -594,7 +594,7 @@ The argument had been given the year before, at the end of *The Basic Problems o
 
 ## §10 Appendix, GA 26 197: retrieval against the "history of problems"
 
-Reads [§10 App.4–5](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fourth and fifth paragraphs under "Appendix: Characterization of the Idea and Function of a Fundamental Ontology".
+Reads [§10 App.4–5](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fourth and fifth paragraphs under "Appendix: Characterization of the Idea and Function of a Fundamental Ontology".
 
 The understanding is retrieval (*Wiederholung*) as the way an early problem is handed down by being allowed to change. Fundamental ontology claims no new subject matter. It is "only a retrieval" of the problem that Western philosophy found at its beginning. But the old reaches us only if we give it "the possibility of transforming itself", and tradition, as the passing on of fixed propositions, refuses it exactly that. Heidegger's name for tradition in this deadening form is the current one, "the history of problems" (*Problemgeschichte*), and his name for the effort against it is destruction. The passage defines both, and defines destruction as a giving, not a clearing away.
 
@@ -622,7 +622,7 @@ The passage also sets the measure for what follows in the appendix. The next par
 
 ## §10 Appendix, GA 26 199–200: metontology as the overturning of ontology
 
-Reads [§10 App.10–13](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the tenth to thirteenth paragraphs under "Appendix: Characterization of the Idea and Function of a Fundamental Ontology".
+Reads [§10 App.10–13](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the tenth to thirteenth paragraphs under "Appendix: Characterization of the Idea and Function of a Fundamental Ontology".
 
 The understanding is metontology (*Metontologie*): the inquiry into beings as a whole that ontology itself turns into when it is carried through radically. The ground is a chain of presuppositions. There is being only in Dasein's understanding of being; that understanding presupposes that Dasein factically exists; factical existence presupposes that nature is factically there. So the most radical question about being leads back to beings, and to beings as a whole. Heidegger calls this turn an overturning (*Umschlag*), gives it its Greek name, μεταβολή, and coins the name of the new problematic from it. It is not a second discipline set beside fundamental ontology. It is fundamental ontology turned over, and only there, he adds, can the question of ethics be posed.
 
@@ -658,7 +658,7 @@ The word had been in the course before its coinage. In §10 the earlier of being
 
 ## §11a, GA 26 204: the word "transcendence" and its three moments
 
-Reads [§11a.4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the fourth paragraph under "a) On the Concept of Transcendence".
+Reads [§11a.4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the fourth paragraph under "a) On the Concept of Transcendence".
 
 The understanding is transcendence as the ordinary word gives it: a passing over (*Überschritt*), with three moments that the rest of §11a takes up one by one. The word means a doing; formally, a relation "to … from …"; and something that is passed over, "a limit, barrier, gap, something 'lying between'". Heidegger sets these out neutrally, as "only a general clarification" of what we understand when we hear the word. But the third moment is the one his own concept will refuse. Once transcendence is the crossing of something "between", the subject has an inside, the world an outside, and the problem of transcendence becomes the problem of a wall. The passage lays out the grammar of the word so that each of its parts can be corrected.
 
@@ -682,7 +682,7 @@ A year later Heidegger opened the discussion of transcendence in *On the Essence
 
 ## §11a, GA 26 211: "To be a subject means to transcend"
 
-Reads [§11a.25](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-fifth paragraph under "a) On the Concept of Transcendence".
+Reads [§11a.25](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-fifth paragraph under "a) On the Concept of Transcendence".
 
 The understanding is the identity of being a subject and transcending. Transcendence is not something a subject does, now and then, toward objects it finds outside itself. It is what being a subject consists in, so that a subject that did not transcend would not be a subject. Heidegger puts this as a definition ("to be a subject means to transcend"), restates it for Dasein ("existing means originally overstepping"), and then states it as an identity: "Dasein itself is the passing-over." The last formula removes the doer that the word "transcendence" seemed to require. There is not a Dasein that crosses; Dasein is the crossing. Every later step of the Second Section, world, freedom, temporality and ground, is built on this sentence.
 
@@ -708,7 +708,7 @@ The 1929 *On the Essence of Ground* states the thesis almost word for word, and 
 
 ## §11b, GA 26 220: κόσμος as a how, and the verb "to world"
 
-Reads [§11b.3–4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the third and fourth paragraphs under "b) The Phenomenon of World".
+Reads [§11b.3–4](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the third and fourth paragraphs under "b) The Phenomenon of World".
 
 The understanding is world as a way of being, not a collection of beings. Heidegger finds it at the Greek beginning, in the word κόσμος, which on Karl Reinhardt's authority means "state" or "condition" (*Zustand*): the how in which beings are as a whole. The same beings can stand in another κόσμος; what changes is not what is, but how it is as a whole. To say this how, Heidegger uses a verb of his own, *welten* [to world], and he uses it to translate the Presocratics. The world "worlds", beings "world" in a certain way, and a sleeper's beings world for him alone. The passage gives the course's transcendental concept of world its earliest historical support, and it does so by turning a noun into a verb.
 
@@ -732,7 +732,7 @@ The 1929 *On the Essence of Ground* repeats the argument, with the same fragment
 
 ## §11b, GA 26 234: the leap over oneself and the abyss of selfhood
 
-Reads [§11b.36](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the thirty-sixth paragraph under "b) The Phenomenon of World".
+Reads [§11b.36](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the thirty-sixth paragraph under "b) The Phenomenon of World".
 
 The understanding is self-transcendence: in leaping over beings to world, Dasein leaps over itself as a being, and only this leap makes it possible for Dasein to be a self at all. Selfhood is not a being that transcendence starts from. It is opened by the leap, and what the leap opens is an abyss (*Abgrund*), a self without a ground in any being it already is. Heidegger adds at once that the abyss can be covered over, and that it can be covered only because transcendence holds it open. In a course whose theme is the essence of ground, the self enters as the place where ground is lacking.
 
@@ -758,7 +758,7 @@ A year later *On the Essence of Ground* gives the abyss its definition and its n
 
 ## §11b, GA 26 238: transcendence and freedom "identical"
 
-Reads [§11b.47](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the forty-seventh paragraph under "b) The Phenomenon of World", with the end of the paragraph before it.
+Reads [§11b.47](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the forty-seventh paragraph under "b) The Phenomenon of World", with the end of the paragraph before it.
 
 The understanding is the identity of Dasein's transcendence and freedom. World, the whither of transcendence, has as its basic character the for-the-sake-of (*Umwillen*), which Heidegger has just found in Plato's idea of the good. A for-the-sake-of is possible only where there is a will; where there is will there is freedom; so world, and with it transcendence, exists only where there is freedom. The conclusion is stated with an exclamation mark: "the transcendence of Dasein and freedom are *identical*!" The argument is short, and it travels by one word. The German *Umwillen* contains *Willen* [will], and the passage reads the preposition's noun as a will.
 
@@ -782,7 +782,7 @@ The 1929 *On the Essence of Ground* keeps the identity and reworks the step thro
 
 ## §11c, GA 26 248–49: world as the free counter-hold of freedom
 
-Reads [§11c.23 and §11c.26](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-third and twenty-sixth paragraphs under "c) Freedom and World".
+Reads [§11c.23 and §11c.26](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-third and twenty-sixth paragraphs under "c) Freedom and World".
 
 The understanding is world as freedom's own counter-hold. Freedom does not find world before it, as it would find an object, and it does not invent world at will. It holds world over against itself, and is bound by what it holds. Heidegger names this with a coinage, *Widerhalt* [counter-hold], and two paragraphs later adds two more: world is *übertrifftig* [surpassing], and Dasein is marked by *Überschwung* [swinging-over]. The three words describe one structure from three sides: the hold that binds, the excess of what is held over every actual being, and the movement by which Dasein reaches that excess. Together they restate, in the vocabulary of freedom, what the Second Main Part opened with: Plato's good "beyond being".
 
@@ -816,7 +816,7 @@ The three words then return as the course's shorthand for transcendence. At the 
 
 ## §11c, GA 26 249: Dasein as the existing possibility of world-entry
 
-Reads [§11c.27](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-seventh paragraph under "c) Freedom and World".
+Reads [§11c.27](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-seventh paragraph under "c) Freedom and World".
 
 The understanding is world-entry (*Welteingang*): the event in which beings that were already there come to be manifest as beings, because a being exists that swings over toward the possible. Dasein does not make beings, and it does not change them. It is the "occasion" for their entry into world, and, seen metaphysically, it is "nothing other than" the existing possibility of that entry. The passage makes Dasein's whole being a function of what happens to other beings, and it marks what happens to them with a comparative: in Dasein's existence the being becomes "more in being" (*seiender*).
 
@@ -840,7 +840,7 @@ The understanding has a last turn in §14. World-entry there answers the negativ
 
 ## §12, GA 26 264: "what Husserl still calls time-consciousness … is time itself"
 
-Reads [§12.27](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-seventh paragraph under §12, "Transcendence and Temporality (*nihil originarium*)".
+Reads [§12.27](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-seventh paragraph under §12, "Transcendence and Temporality (*nihil originarium*)".
 
 The understanding is Heidegger's verdict on Husserl's lectures on inner time-consciousness, which he had just edited for the *Jahrbuch*: Husserl saw the phenomena of time through intentionality, and for that he gets credit, but he took time as something immanent, a flow of nows to which a knowing corresponds, and so on the problem of time "everything stays as it was". The verdict ends in an inversion that is the point of the paragraph. What Husserl calls consciousness of time is time itself. The inversion works by a reading of the word *Zeitbewußtsein* [time-consciousness], glossed as *Bewußtsein von Zeit* [consciousness of time], and by a description of Husserl's analysis in which every form of that consciousness is a kind of knowing (*Wissen*).
 
@@ -864,7 +864,7 @@ Rudolf Bernet's *Origine du temps et temps originaire chez Husserl et Heidegger*
 
 ## §12, GA 26 264: time "is" not, but temporalizes itself
 
-Reads [§12.28](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twenty-eighth paragraph under §12.
+Reads [§12.28](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twenty-eighth paragraph under §12.
 
 The understanding is a claim about the grammar of time. Time cannot be said to be, in the sense in which things are, and it is not a being that has, in addition, a temporal character. Its essence is itself temporal, and the only verb that fits it is its own: it temporalizes itself (*zeitigt sich*). The name "temporality" (*Zeitlichkeit*) is chosen to say this, and two consequences are drawn at once: no concept of being can hold time, and dialectic, which tries to master it, is an evasion.
 
@@ -890,7 +890,7 @@ The formula comes from *Being and Time*, where it is stated in almost the same w
 
 ## §12, GA 26 266–69: the unity of temporality as a free swing
 
-Reads [§12.31, §12.36–37 and §12.40](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), paragraphs under §12.
+Reads [§12.31, §12.36–37 and §12.40](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), paragraphs under §12.
 
 The understanding is the unity of temporality as a swing. The three ecstases, awaiting, retaining and presenting, do not converge on a centre that bears them, and they are not assembled from what they pass through. Their unity is itself ecstatic, and if one may speak of its "being" at all, that being "lies in the free ecstatic swing" (*Schwung*). Three pieces of wording carry the thesis through §12: the ecstasis as a *raptus* that has already cut an "open lane"; the swing, with its family *Schwingung*, *erschwingen*, *verschwingen*, and its derivation of throw and projection; and the coinage *Ekstema* for the horizon the swing gives itself. Each piece removes a bearer: the *raptus* removes the series of beings, the swing removes the substance, and the *Ekstema* removes the subject in whose sphere a horizon might lie.
 
@@ -926,7 +926,7 @@ The structure of ecstasis and horizon is in *Being and Time*: "The ecstases are 
 
 ## §12, GA 26 270–71: windowless, because there is neither inside nor outside
 
-Reads [§12.44](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the forty-fourth paragraph under §12, with the end of the paragraph before it.
+Reads [§12.44](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the forty-fourth paragraph under §12, with the end of the paragraph before it.
 
 The understanding is a reversal of Leibniz's formula for the monad. Leibniz said the monads have no windows because they need none: they already contain the whole universe, each from its point of view. Heidegger keeps the conclusion and replaces the reason. Dasein has no windows, "not because it has everything inside, but because there is neither an inside nor an outside": temporalizing is already the ecstatic happening of world-entry. The passage is also a confession. It admits that the course's reading of the monadology in §5 was "deliberately exaggerated", guided from the start by the interpretation of Dasein as temporality, and it ends by declaring an open question "still completely dark" to the lecturer.
 
@@ -950,7 +950,7 @@ The image returns the next winter in *Einleitung in die Philosophie* (GA 27), in
 
 ## §12, GA 26 271–72: world as *nihil originarium*
 
-Reads [§12.45](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the forty-fifth paragraph under §12.
+Reads [§12.45](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the forty-fifth paragraph under §12.
 
 The understanding is the title term of §12: world as the *nihil originarium* [original nothing]. World is nothing, in the precise sense that it is no being. It is not, for that reason, the empty negation of something, the *nihil negativum*. It is "something there is" (*etwas, was es gibt*), and the "it" that gives it is temporality temporalizing itself. World is the nothing that springs forth in and with that temporalizing, and so the nothing that is an origin. The paragraph answers a question the course had asked twenty pages earlier and left standing, and it answers by giving the impersonal *es gibt* [there is, literally "it gives"] a subject.
 
@@ -976,7 +976,7 @@ Two works in the corpus place a nothing at the same point and differ in its name
 
 ## §12, GA 26 273: Kant's imagination as the "first moment" of metaphysics freeing itself from logic
 
-Reads [§12.47](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the forty-seventh paragraph under §12.
+Reads [§12.47](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the forty-seventh paragraph under §12.
 
 The understanding is a claim about the history of philosophy, made in the vocabulary the course has just given to time. Kant's doctrine of the transcendental productive imagination was the first point at which metaphysics tried to free itself from logic, because it was the first discovery of the productivity of the "subject", a productivity whose product is a nothing, world. The discovery was lost, and the attempt passed. Heidegger calls it a "moment" (*Augenblick*), and he generalizes: perhaps what genuinely happens in the history of philosophy is only the temporalizing of such moments, "at wide intervals and in throws". The passage thus turns the structure of temporality on the history in which the course places itself.
 
@@ -1000,7 +1000,7 @@ The paragraph closes §12 with a promise that *Kant and the Problem of Metaphysi
 
 ## §13, GA 26 274–75: Dasein's "pre-dilection" for metaphysics
 
-Reads [§13.3](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the third paragraph under §13, "Transcendence Temporalizing Itself in Temporality, and the Essence of Ground".
+Reads [§13.3](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the third paragraph under §13, "Transcendence Temporalizing Itself in Temporality, and the Essence of Ground".
 
 The understanding is metaphysics as belonging to the essence of Dasein, stated in a hyphenated word: Dasein has a *Vor-liebe* [predilection, literally a fore-love] for metaphysics. The claim restates Kant's metaphysics as a "natural disposition" in the terms of the course. Because world-entry is the primal event and is in its essence temporalizing, Dasein from the start understands beings with regard to time, and so "sets itself the task" of understanding itself in its temporalizing. Metaphysics is that task. The hyphen makes the love a "fore-" love, a preference that comes before any choice, and so ties the claim to the "before" that the course has found in the future, in preference and in the principle of reason. The same paragraph adds the condition under which this love exists factically: "everything genuine needs, in order to exist, the semblance."
 
@@ -1024,7 +1024,7 @@ The next year's inaugural lecture repeats the first claim and drops the second. 
 
 ## §13, GA 26 280: the human being as the "why-asker"
 
-Reads [§13.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the seventeenth paragraph under §13.
+Reads [§13.17](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the seventeenth paragraph under §13.
 
 The understanding is a definition of the human being against Scheler's. Dasein, by its metaphysical essence, is "the one who asks why". It is not primarily the one who says No, as Scheler had it, nor the one who says Yes, but the one who asks for ground, and only because it asks can it say yes or no at all. The paragraph thus places the question before affirmation and negation, and from that order derives the oldest division in the logic of judgment, positive and negative judgment. It is the last step of §13 and the point at which the course's metaphysics of ground returns to the logic it set out to found.
 
@@ -1046,7 +1046,7 @@ The last sentence brings the course back to its beginning. "In this dimension th
 
 ## §14, GA 26 282–83: the principle of reason as the first principle of logic
 
-Reads [§14.6–7 and §14.10](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), paragraphs under §14, "The Essence of Ground and the Idea of Logic".
+Reads [§14.6–7 and §14.10](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), paragraphs under §14, "The Essence of Ground and the Idea of Logic".
 
 The understanding is the course's closing thesis: the first principle of logic is the principle of reason (*Satz vom Grunde*, the principle of ground). The thesis does not reorder the traditional laws of thought, putting reason ahead of identity and contradiction. It changes what a principle is. Logic, radicalized into metaphysics, has transcendence as its theme; the primal phenomenon of ground is the for-the-sake-of; ground therefore belongs to being; and the principle that says so is the first "ground-proposition" (*Grund-satz*) because it is the proposition about ground. All other principles are grounded in it, not by deduction, but by having to be interpreted from "the ground of ground": freedom, and so temporality. The hyphen in *Grund-satz* carries the claim that a principle is a principle by its relation to ground.
 
@@ -1078,7 +1078,7 @@ The thesis closes the arc the course opened with Leibniz. In §3 the principle o
 
 ## §14, GA 26 284: the good "beyond being" rendered as the for-the-sake-of that swings over beings
 
-Reads [§14.12](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md), the twelfth and last paragraph under §14.
+Reads [§14.12](../commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md), the twelfth and last paragraph under §14.
 
 The understanding is the course's last word on ground: Plato's good "beyond being", read as the for-the-sake-of, that is, as transcendence. Heidegger says that the insight that "ground belongs essentially to the essence of being" has only led his hearers back to where Plato stood, and he closes with *Republic* VI, 509b 6–10, in his own translation. The translation is not neutral. It renders Plato's verbs of presence as presence (*anwesend*), adds a parenthesis that makes the good the giver of world-entry, and replaces the last clause of the Greek, the good's being "beyond *ousia*, surpassing it in dignity and power", with a gloss in the course's own terms: the for-the-sake-of (transcendence) is "not being itself" and "swings over" beings. The reading turns on how the gloss takes over the place of the translation.
 

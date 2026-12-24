@@ -605,7 +605,7 @@ Two lines of argument were not pursued:
 - how the eidetic turn (§34) bears on the apodictic privilege of the factual ego. 6.2 names this as a tension the book does not discuss.
 - how Husserl's "regulative idea" relates to Kant's. 4.5 takes no position.
 
-A study of the Fifth Meditation's revisions, or of Fink's *Sixth Meditation* (`husserl-hua-dok-21-…` is held), would bear directly on 8.1.
+A study of the Fifth Meditation's revisions, or of Fink's *Sixth Meditation* (`husserl-hua-dok-2-1-…` is held), would bear directly on 8.1.
 
 **7. Word counts.** These are the study's own prose, excluding notes. Opening, about 800; Part 1, about 1,270 (mostly the table); Part 2, 1,430; Part 3, 3,130; Part 4, 2,910; Part 5, 2,090; Part 6, 2,770; Part 7, 3,810; Part 8, 1,660. The total is about 19,900, inside the prompt's range of 18,000–30,000 for a book. The 28 readings average about 600 words each, below the prompt's 1,000 per passage including bridges. The bridges are short because the commentary is a close paraphrase with little interpretive structure, so the bridges summarise rather than interpret.
 

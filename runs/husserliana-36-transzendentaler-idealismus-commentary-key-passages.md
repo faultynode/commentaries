@@ -1,8 +1,8 @@
 # Key passages: Husserl, *Transzendentaler Idealismus: Texte aus dem Nachlass (1908–1921)* (Hua XXXVI)
 
-Commentary: commentaries/husserl/husserl-transzendentaler-idealismus-commentary.md
+Commentary: commentaries/husserl/husserliana-36-transzendentaler-idealismus-commentary.md
 Source: sources/husserl/husserl-hua-36-transzendentaler-idealismus.md (faultynode/sources; German, Hua XXXVI ed. Robin D. Rollinger and Rochus Sowa, Kluwer 2003). Citation system: Hua XXXVI page.line, as the commentary uses it (roman pages for the editors' introduction, which has no line numbers). The file is not on the sources repo's "Unsafe to quote" list and has no entry in `conversion-history.md` (or in `docs/corpus-map.md`; see caveats). Checked against the printed volume (user-supplied PDF, 275 pp.) for this backfill.
-Close readings: outputs/husserl-transzendentaler-idealismus-commentary-close-readings.md (not yet written).
+Close readings: outputs/husserliana-36-transzendentaler-idealismus-commentary-close-readings.md (not yet written).
 
 **Backfill: complete, Editors' Introduction through No. 12 (2026-12-14).** The commentary covers the whole main text (ix–xxxvii, 3–194.14). It does not cover the *Textkritischer Anhang* [textual-critical appendix] (197 ff.), which the commentary prompt excludes from the main text.
 

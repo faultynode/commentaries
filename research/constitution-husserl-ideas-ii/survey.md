@@ -15,9 +15,9 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 983 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | de | 7631 | 94 | **no** |  |
 | 858 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | de | 12612 | 101 | **no** |  |
 | 738 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | de | 5429 | 88 | **no** |  |
-| 646 | `husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | en | 36625 | 1 | **no** | no page markers |
-| 571 | `bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md` | en | 13431 | 1 | **no** | no page markers |
-| 530 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | de | 10007 | 70 | **no** |  |
+| 646 | `husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md` | en | 36625 | 1 | **no** | no page markers |
+| 571 | `bernet/lohmar-yamaguchi-ed-on-time.md` | en | 13431 | 1 | **no** | no page markers |
+| 530 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | de | 10007 | 70 | **no** |  |
 | 515 | `husserl/husserl-hua-11-analysen-zur-passiven-synthesis.md` | de | 5580 | 77 | yes |  |
 | 507 | `heidegger/heidegger-being-and-time.md` | en | 6955 | 100 | **no** | no page markers |
 | 477 | `husserl/husserl-hua-16-ding-und-raum-vorlesungen-1907.md` | de | 6519 | 103 | **no** |  |
@@ -28,19 +28,19 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 327 | `heidegger/heidegger-etre-et-temps.md` | fr | 6335 | 94 | **no** | no page markers |
 | 314 | `heidegger/heidegger-ga-25-phenomenological-interpretation-of-kants-critique-of-pure-reason-b.md` | en | 5072 | 1 | **no** | no page markers; variant or recheck file |
 | 311 | `heidegger/heidegger-ga-25-phenomenological-interpretation-of-kants-critique-of-pure-reason.md` | en | 5063 | 1 | **no** | no page markers |
-| 289 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 12920 | 51 | yes |  |
-| 279 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | en | 2614 | 32 | **no** |  |
-| 278 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | de | 6104 | 41 | **no** |  |
+| 289 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 12920 | 51 | yes |  |
+| 279 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | en | 2614 | 32 | **no** |  |
+| 278 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | de | 6104 | 41 | **no** |  |
 | 268 | `husserl/husserl-hua-20-2-logische-untersuchungen-erganzungsband-zweiter-teil.md` | de | 8425 | 61 | **no** |  |
 | 264 | `husserl/husserl-hua-23-phantasie-bildbewusstsein-erinnerung-zur-phanomenologie-der-anschaulichen-vergegenwartigungen.md` | de | 10065 | 52 | **no** |  |
 | 250 | `husserl/husserl-hua-3-1-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie-recheck.md` | de | 9380 | 81 | yes | variant or recheck file |
-| 250 | `husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | en | 4168 | 91 | **no** | no page markers |
-| 249 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | en | 17575 | 1 | **no** | no page markers |
+| 250 | `husserl/husserl-ideas.md` | en | 4168 | 91 | **no** | no page markers |
+| 249 | `bernet/drummond-hoffe-ed-husserl.md` | en | 17575 | 1 | **no** | no page markers |
 | 247 | `bernet/bernet-edmund-husserl-darstellung-seines-denkens.md` | de | 9864 | 1 | **no** | no page markers |
 | 244 | `heidegger/heidegger-ga-20-history-of-the-concept-of-time.md` | en | 3319 | 84 | **no** | no page markers |
 | 220 | `heidegger/heidegger-sein-und-zeit.md` | de | 6966 | 66 | yes |  |
-| 214 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | en | 17038 | 1 | **no** | no page markers |
-| 214 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | en | 17851 | 1 | **no** | no page markers |
+| 214 | `bernet/bernet-force-drive-desire-b.md` | en | 17038 | 1 | **no** | no page markers |
+| 214 | `bernet/bernet-force-drive-desire.md` | en | 17851 | 1 | **no** | no page markers |
 | 213 | `husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md` | de | 10113 | 31 | yes |  |
 | 207 | `husserl/husserl-cw2-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-first-book.md` | en | 4695 | 1 | **no** | no page markers |
 | 180 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | de | 3459 | 43 | **no** |  |
@@ -65,29 +65,29 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | Hits | File | Lines | Section | Peak (hits) |
 | ---: | --- | --- | --- | --- |
 | 991 | `husserl/husserl-cw3-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-second-book.md` | 1–3703 | (before first heading) | :839 (39) |
-| 646 | `husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | 1–36625 | (before first heading) | :245 (14) |
-| 571 | `bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md` | 1–13431 | (before first heading) | :7844 (19) |
+| 646 | `husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md` | 1–36625 | (before first heading) | :245 (14) |
+| 571 | `bernet/lohmar-yamaguchi-ed-on-time.md` | 1–13431 | (before first heading) | :7844 (19) |
 | 314 | `heidegger/heidegger-ga-25-phenomenological-interpretation-of-kants-critique-of-pure-reason-b.md` | 1–5072 | (before first heading) | :765 (34) |
 | 311 | `heidegger/heidegger-ga-25-phenomenological-interpretation-of-kants-critique-of-pure-reason.md` | 1–5063 | (before first heading) | :761 (34) |
-| 249 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | 1–17575 | (before first heading) | :13145 (13) |
+| 249 | `bernet/drummond-hoffe-ed-husserl.md` | 1–17575 | (before first heading) | :13145 (13) |
 | 247 | `bernet/bernet-edmund-husserl-darstellung-seines-denkens.md` | 1–9864 | (before first heading) | :7456 (16) |
-| 214 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | 1–17038 | (before first heading) | :12044 (9) |
-| 214 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | 1–17851 | (before first heading) | :12620 (9) |
+| 214 | `bernet/bernet-force-drive-desire-b.md` | 1–17038 | (before first heading) | :12044 (9) |
+| 214 | `bernet/bernet-force-drive-desire.md` | 1–17851 | (before first heading) | :12620 (9) |
 | 207 | `husserl/husserl-cw2-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-first-book.md` | 1–4695 | (before first heading) | :4333 (47) |
-| 123 | `bernet/bernet-founding-psychoanalysis-phenomenologically.md` | 1–1 | (before first heading) | :1 (123) |
-| 123 | `bernet/bernet-la-vie-du-sujet-recherches-sur-linterprtation-de-husserl.md` | 1–12965 | (before first heading) | :438 (8) |
+| 123 | `bernet/lohmar-brudzinska-ed-founding-psychoanalysis-phenomenologically.md` | 1–1 | (before first heading) | :1 (123) |
+| 123 | `bernet/bernet-la-vie-du-sujet.md` | 1–12965 | (before first heading) | :438 (8) |
 | 86 | `heidegger/heidegger-ga-24-the-basic-problems-of-phenomenology-revised-edition.md` | 2645–4174 | Lexicon | :2931 (18) |
 | 82 | `heidegger/heidegger-ga-1-duns-scotuss-doctrine-of-categories-and-meaning-b.md` | 1–3844 | (before first heading) | :547 (18) |
 | 82 | `heidegger/heidegger-ga-1-duns-scotuss-doctrine-of-categories-and-meaning.md` | 1–3823 | (before first heading) | :537 (18) |
-| 77 | `bernet/bernet-derrida-and-phenomenology-rudolf-bernet-auth-william-r-mckenna-j-claude-evans.md` | 1–7806 | (before first heading) | :3070 (7) |
+| 77 | `bernet/mckenna-evans-ed-derrida-and-phenomenology.md` | 1–7806 | (before first heading) | :3070 (7) |
 | 72 | `heidegger/heidegger-ga-60-the-phenomenology-of-religious-life.md` | 1–4678 | (before first heading) | :4020 (12) |
 | 70 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 1321–1602 | § 17. Materialität und Substantialität. | :1545 (29) |
 | 68 | `heidegger/heidegger-ga-59-phenomenologie-de-lintuition-et-de-lexpression.md` | 661–1225 | PREMIÈRE SECTION | :904 (33) |
 | 67 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 3192–3382 | BEILAGE XVIII | :3298 (31) |
 | 67 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 6596–7523 | BEILAGE LVI | :6641 (16) |
 | 66 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 5584–5912 | <DAS EIGENE (PRIMORDIALE) UND DAS ALLGEMEINE. ALLE ORIGINALEN (PRIMORD | :5797 (34) |
-| 65 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 1420–1639 | § 2. Time-Consciousness | :1576 (37) |
-| 63 | `heidegger/heidegger-mulhall-the-routledge-guidebook-to-heideggers-being-and-time.md` | 1–2069 | (before first heading) | :349 (11) |
+| 65 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | 1420–1639 | § 2. Time-Consciousness | :1576 (37) |
+| 63 | `mulhall/mulhall-the-routledge-guidebook-to-heideggers-being-and-time.md` | 1–2069 | (before first heading) | :349 (11) |
 | 58 | `heidegger/heidegger-ga-17-introduction-to-phenomenological-research.md` | 843–4210 | \*\*\ | :2431 (9) |
 | 58 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 621–729 | <b> Transzendentale Abhängigkeit der Anderen, der Generation, der Welt | :650 (46) |
 | 57 | `bernet/bernet-husserls-early-time-analysis-in-historical-context.md` | 1–1950 | (before first heading) | :819 (11) |
@@ -96,31 +96,31 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 51 | `bernet/bernet-transcendental-phenomenology-2015.md` | 51–116 | 2. Husserl’s Transcendental Phenomenology and its Opponents | :53 (51) |
 | 51 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 1992–2385 | § 8. Die physiologische Psychologie und ihre Grenze: der *intellectus  | :2207 (12) |
 | 50 | `heidegger/heidegger-ga-44-nature-history-state.md` | 1–2603 | (before first heading) | :698 (9) |
-| 50 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 8257–8574 | DIE KONSTITUTION DER INTERSUBJEKTIV AN SICH | :8257 (14) |
-| 50 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 2718–2983 | <c) Bewußtsein als Stellungnahme, als Akt und Bewußtsein als attention | :2741 (19) |
+| 50 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 8257–8574 | DIE KONSTITUTION DER INTERSUBJEKTIV AN SICH | :8257 (14) |
+| 50 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 2718–2983 | <c) Bewußtsein als Stellungnahme, als Akt und Bewußtsein als attention | :2741 (19) |
 | 49 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 6223–6381 | BEILAGE XLVIII | :6333 (46) |
 | 48 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 1178–1308 | (Juni 1921) | :1233 (33) |
 | 47 | `heidegger/heidegger-ga-22-basic-concepts-of-ancient-philosophy.md` | 1–5473 | (before first heading) | :4477 (6) |
 | 47 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 2177–2428 | § 27. „Ich-Mensch“ als Umgebungsbestandteil des reinen Ich. | :2183 (24) |
 | 45 | `heidegger/heidegger-ga-64-the-concept-of-time-b.md` | 1–2883 | (before first heading) | :439 (4) |
 | 45 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | 4314–7663 | 3.2. SECONDARY LITERATURE IN ENGLISH | :6616 (4) |
-| 44 | `bernet/bernet-conscience-et-existence-perspectives-phenomenologiques-rudolf-bernet-cairn-info.md` | 1–10459 | (before first heading) | :6684 (4) |
+| 44 | `bernet/bernet-conscience-et-existence.md` | 1–10459 | (before first heading) | :6684 (4) |
 | 43 | `husserl/husserl-hua-10-vorlesungen-zur-phanomenologie-des-inneren-zeitbewusstseins.md` | 5858–6288 | Analogie für Raumdinge, räumliche Erscheinung und Raumbewußtsein.[^1] | :6144 (24) |
 | 43 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | 4196–4358 | § 2. 〈Die Zeitstelle in Wahrnehmung und reiner Phantasie. Die einheitl | :4207 (20) |
 | 42 | `heidegger/heidegger-ga-34-the-essence-of-truth.md` | 1–3758 | (before first heading) | :2112 (6) |
 | 40 | `heidegger/heidegger-ga-46-interpretation-of-nietzsches-second-untimely-meditation.md` | 1–5937 | (before first heading) | :5706 (4) |
 | 40 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 11888–12360 | Konstitution der Bewegung von Aussenkörpern und Leibkörper | :12239 (12) |
-| 40 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 9897–11188 | II. Nehmen wir nun ein gewissermaßen entgegengesetztes Problem, das su | :10214 (18) |
-| 39 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 4478–4701 | ⟨b) Farbengeometrie und Phänomenologie⟩ | :4502 (21) |
+| 40 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 9897–11188 | II. Nehmen wir nun ein gewissermaßen entgegengesetztes Problem, das su | :10214 (18) |
+| 39 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 4478–4701 | ⟨b) Farbengeometrie und Phänomenologie⟩ | :4502 (21) |
 | 38 | `heidegger/heidegger-ga-64-the-concept-of-time-a.md` | 1–1164 | (before first heading) | :445 (7) |
 | 38 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | 2673–2754 | BEILAGE V (zu §§ 5 und 6 von Text Nr. 10): | :2677 (36) |
 | 38 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 6248–6730 | BEILAGE XIX (zur 26. Vorlesung, b): *Hat Kant wirklich das Grundproble | :6596 (23) |
 | 37 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 3447–3517 | Widerstand | :3460 (36) |
-| 37 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 2984–3226 | $\langle\text{§ 45. Die Funktion der Identität}\rangle$ | :3024 (13) |
+| 37 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 2984–3226 | $\langle\text{§ 45. Die Funktion der Identität}\rangle$ | :3024 (13) |
 | 36 | `husserl/husserl-hua-17-formale-und-transzendentale-logik-versuch-einer-kritik-der-logischen-vernunft.md` | 5191–5333 | TRANZENDENTALE PHÄNOMENOLOGIE UND INTENTIONALE PSYCHOLOGIE. DAS PROBLE | :5276 (31) |
 | 36 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 2450–2708 | § 32. Grundunterschiede der materiellen und seelischen Realität[^1]. | :2462 (19) |
-| 35 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 1747–1877 | § 3. The Kinaesthetic Motivation in the Constitution of Thing and Spac | :1750 (23) |
-| 35 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 2538–2614 | Static and Genetic Constitution | :2538 (35) |
+| 35 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | 1747–1877 | § 3. The Kinaesthetic Motivation in the Constitution of Thing and Spac | :1750 (23) |
+| 35 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | 2538–2614 | Static and Genetic Constitution | :2538 (35) |
 | 35 | `husserl/husserl-hua-10-vorlesungen-zur-phanomenologie-des-inneren-zeitbewusstseins.md` | 4353–4890 | IV. | :4687 (12) |
 | 35 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 1712–1935 | Nr. 11 | :1730 (14) |
 | 35 | `husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1908-09-lectures.md` | 640–799 | § 8. Die Kritik der analytischen Vernunft als der allgemeinsinn der ve | :680 (23) |
@@ -139,8 +139,8 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 32 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 2445–2697 | KANN ES GETRENNTE SUBJEKTE BEZOGEN | :2475 (15) |
 | 32 | `husserl/husserl-hua-16-ding-und-raum-vorlesungen-1907.md` | 5195–5348 | <B. Stufen der Raumkonstitution>[^1] | :5211 (19) |
 | 32 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 1637–1899 | f) Übergang von der solipsistischen zur intersubjektiven Erfahrung | :1806 (20) |
-| 31 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 8911–9256 | Konstitution der naturalen Bewegung im leiblichen Ich-bewege | :9119 (13) |
-| 31 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 9890–10007 | <DER MENSCH ALS OBJEKT UND KONSTITUIRIERENDES SUBJEKT. DAS ABSOLUTE AL | :9954 (17) |
+| 31 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 8911–9256 | Konstitution der naturalen Bewegung im leiblichen Ich-bewege | :9119 (13) |
+| 31 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 9890–10007 | <DER MENSCH ALS OBJEKT UND KONSTITUIRIERENDES SUBJEKT. DAS ABSOLUTE AL | :9954 (17) |
 | 31 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | 3746–3916 | § 2. Das τόδε τι. (Das konkrete, zeitlich individuierte Wesen und sein | :3856 (27) |
 | 31 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3624–3774 | f) Naturkausalität und Motivation. | :3708 (16) |
 | 30 | `husserl/husserl-hua-23-phantasie-bildbewusstsein-erinnerung-zur-phanomenologie-der-anschaulichen-vergegenwartigungen.md` | 7856–8148 | <wohl 1917> | :7989 (10) |
@@ -189,15 +189,15 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 22–362, EDMUND HUSSERL: 26 hits, peak :253 (12); not in the notes
 - 3082–3208, BEILAGE X (zu Text Nr. 11):: 23 hits, peak :3109 (18); not in the notes
 
-**`husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md`** (646 hits)
+**`husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md`** (646 hits)
 
 - 1–36625, (before first heading): 646 hits, peak :245 (14); not in the notes
 
-**`bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md`** (571 hits)
+**`bernet/lohmar-yamaguchi-ed-on-time.md`** (571 hits)
 
 - 1–13431, (before first heading): 571 hits, peak :7844 (19); not in the notes
 
-**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md`** (530 hits)
+**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md`** (530 hits)
 
 - 8257–8574, DIE KONSTITUTION DER INTERSUBJEKTIV AN SICH: 50 hits, peak :8257 (14); not in the notes
 - 9890–10007, <DER MENSCH ALS OBJEKT UND KONSTITUIRIERENDES SUBJEKT. DAS ABSOLUTE AL: 31 hits, peak :9954 (17); not in the notes
@@ -286,7 +286,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 - 1–5063, (before first heading): 311 hits, peak :761 (34); not in the notes
 
-**`husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (289 hits)
+**`husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (289 hits)
 
 - 9897–11188, II. Nehmen wir nun ein gewissermaßen entgegengesetztes Problem, das su: 40 hits, peak :10214 (18); not in the notes
 - 8751–9612, Wendung zur transzendentalen Reduktion.: 25 hits, peak :8836 (7); not in the notes
@@ -295,7 +295,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 7786–8043, Analyse der Form der Intentionalität durch ,,Darstellung''.: 12 hits, peak :7789 (9); not in the notes
 - 7323–7603, BEILAGE XI (zu § 24): <Akt, Intention, Interesse, Habe.> [^1]: 12 hits, peak :7496 (8); not in the notes
 
-**`bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md`** (279 hits)
+**`bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md`** (279 hits)
 
 - 1420–1639, § 2. Time-Consciousness: 65 hits, peak :1576 (37); not in the notes
 - 2538–2614, Static and Genetic Constitution: 35 hits, peak :2538 (35); not in the notes
@@ -304,7 +304,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 187–328, Structure of the Presentation: 17 hits, peak :194 (10); not in the notes
 - 1878–2036, § 1. Phantasy, Picture-Consciousness, Memory: 14 hits, peak :1906 (10); not in the notes
 
-**`husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md`** (278 hits)
+**`husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md`** (278 hits)
 
 - 2718–2983, <c) Bewußtsein als Stellungnahme, als Akt und Bewußtsein als attention: 50 hits, peak :2741 (19); not in the notes
 - 4478–4701, ⟨b) Farbengeometrie und Phänomenologie⟩: 39 hits, peak :4502 (21); not in the notes
@@ -340,7 +340,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 7723–7820, P: 8 hits, peak :7734 (7); not in the notes
 - 5294–5321, § 118. Bewußtseinssynthesen. Syntaktische Formen.: 7 hits, peak :5302 (7); not in the notes
 
-**`husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md`** (250 hits)
+**`husserl/husserl-ideas.md`** (250 hits)
 
 - 2644–2667, § 153. THE FULL EXTENSION OF THE TRANSCENDENTAL PROBLEM THE INQUIRIES : 16 hits, peak :2648 (16); not in the notes
 - 2624–2633, § 151. STRATA OF THE TRANSCENDENTAL CONSTITUTION OF THE THING. SUPPLEM: 13 hits, peak :2624 (13); not in the notes
@@ -349,7 +349,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 391–438, AUTHOR’S PREFACE TO THE ENGLISH EDITION: 9 hits, peak :399 (9); not in the notes
 - 2088–2101, § 118. SYNTHESES OF CONSCIOUSNESS. SYNTACTIC FORMS: 7 hits, peak :2090 (7); not in the notes
 
-**`bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md`** (249 hits)
+**`bernet/drummond-hoffe-ed-husserl.md`** (249 hits)
 
 - 1–17575, (before first heading): 249 hits, peak :13145 (13); not in the notes
 
@@ -375,11 +375,11 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 5344–5516, b) Die Zeitlichkeit der Befindlichkeit[^1]: 8 hits, peak :5422 (5)
 - 5123–5261, § 65. Die Zeitlichkeit als der ontologische Sinn der Sorge: 8 hits, peak :5125 (5)
 
-**`bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md`** (214 hits)
+**`bernet/bernet-force-drive-desire-b.md`** (214 hits)
 
 - 1–17038, (before first heading): 214 hits, peak :12044 (9); not in the notes
 
-**`bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md`** (214 hits)
+**`bernet/bernet-force-drive-desire.md`** (214 hits)
 
 - 1–17851, (before first heading): 214 hits, peak :12620 (9); not in the notes
 

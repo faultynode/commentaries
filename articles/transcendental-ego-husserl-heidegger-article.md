@@ -131,7 +131,7 @@ All files are in the `sources` repository under `sources/husserl/` and `sources/
 
 **Husserl, *Krisis* (Hua VI, 1936).** `husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` § 54 a `:2582`–`:2630` (pp. 186–87); § 54 b `:2632`–`:2699` (pp. 187–90).
 
-**Heidegger, letter to Husserl of 22 October 1927, enclosures I and II (in Hua IX).** `husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` Anlage I `:12031`–`:12061` (pp. 601–02); Anlage II `:12063`–`:12082` (p. 602).
+**Heidegger, letter to Husserl of 22 October 1927, enclosures I and II (in Hua IX).** `husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` Anlage I `:12031`–`:12061` (pp. 601–02); Anlage II `:12063`–`:12082` (p. 602).
 
 **Heidegger, *Prolegomena zur Geschichte des Zeitbegriffs* (GA 20, summer 1925).** `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs.md` § 13 `:2595`–`:2604` (pp. 171–72).
 

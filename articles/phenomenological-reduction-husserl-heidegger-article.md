@@ -137,7 +137,7 @@ All files are in the `sources` repository under `sources/husserl/` and `sources/
 
 **Husserl, *Erste Philosophie II* (Hua VIII, 1923/24).** `husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md` lecture 40 `:1760`–`:1770` (pp. 89–90); lecture 41 `:1934` (pp. 96–97); lecture 42 `:1943` (p. 98); Beilage XX `:7248`–`:7270` (pp. 432–33), dated 1924 by the editor's note at `:7427`.
 
-**Husserl, *Britannica* article, second draft (Hua IX, 1927).** `husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` Heidegger's introduction `:4398`–`:4402` (p. 256), editor's note on his redaction `:4410` and `:11834`; reduction described `:4472` (p. 261); Husserl's pages `:4636`–`:4712` (pp. 273–76); Heidegger's notes `:4734`–`:4738`; letter and Anlage I `:11990`–`:12060` (pp. 600–602).
+**Husserl, *Britannica* article, second draft (Hua IX, 1927).** `husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` Heidegger's introduction `:4398`–`:4402` (p. 256), editor's note on his redaction `:4410` and `:11834`; reduction described `:4472` (p. 261); Husserl's pages `:4636`–`:4712` (pp. 273–76); Heidegger's notes `:4734`–`:4738`; letter and Anlage I `:11990`–`:12060` (pp. 600–602).
 
 **Husserl, *Cartesianische Meditationen* (Hua I, 1931).** `husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` § 11 `:1549`–`:1556` (p. 64); § 15 `:1783` (p. 73), `:1795` (p. 75).
 
