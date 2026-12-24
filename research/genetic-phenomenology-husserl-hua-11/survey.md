@@ -12,9 +12,9 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | ---: | --- | --- | ---: | ---: | --- | --- |
 | 771 | `begout/begout-la-genealogie-de-la-logique.md` | fr | 3808 | 37 | yes | no page markers |
 | 225 | `bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md` | en | 13431 | 1 | **no** | no page markers |
-| 187 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; Brainard, Marcus & R_.md` | en | 4023 | 30 | **no** | no page markers |
+| 187 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | en | 4023 | 30 | **no** | no page markers |
 | 170 | `bernet/bernet-edmund-husserl-darstellung-seines-denkens.md` | de | 9864 | 1 | **no** | no page markers |
-| 146 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Burt C_ Hopkins; Steven Galt Crowell; Marcus Brainard.md` | en | 3909 | 24 | **no** | no page markers |
+| 146 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | en | 3909 | 24 | **no** | no page markers |
 | 144 | `derrida/derrida-life-death.md` | en | 3408 | 11 | **no** | no page markers |
 | 141 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md` | en | 3779 | 20 | **no** | no page markers |
 | 133 | `derrida/derrida-la-vie-la-mort.md` | fr | 3284 | 12 | **no** | no page markers |
@@ -22,11 +22,11 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 118 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | de | 7523 | 29 | **no** |  |
 | 117 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | en | 2614 | 9 | **no** |  |
 | 112 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | de | 12612 | 27 | **no** |  |
-| 109 | `brentano/Brentano - Psychologie descriptive 1950 Editions Gallimard.md` | fr | 2640 | 20 | **no** | no page markers |
+| 109 | `brentano/brentano-psychologie-descriptive.md` | fr | 2640 | 20 | **no** | no page markers |
 | 104 | `sartre/sartre-letre-et-le-neant.md` | fr | 13979 | 18 | **no** | no page markers |
 | 100 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-editor-john-j-drummond-editor.md` | en | 6707 | 36 | **no** | no page markers |
 | 99 | `bernet/bernet-founding-psychoanalysis-phenomenologically.md` | en | 1 | 1 | **no** | no page markers |
-| 96 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Crowell, Steven, Hopkins, Burt & R_ Bruzina & A_ Mickunas &.md` | en | 3319 | 20 | **no** | no page markers |
+| 96 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-3-2003.md` | en | 3319 | 20 | **no** | no page markers |
 | 95 | `moran/moran-cohen-the-husserl-dictionary.md` | en | 4083 | 12 | **no** | no page markers |
 | 92 | `derrida/derrida-writing-and-difference.md` | en | 3662 | 14 | **no** | no page markers |
 | 85 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-marcus-brainard-john-j-drummond-burt-hopkins.md` | en | 6357 | 35 | **no** | no page markers |
@@ -35,11 +35,11 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 78 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-unknown.md` | en | 9829 | 39 | **no** | no page markers |
 | 75 | `husserl/husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` | de | 4347 | 17 | **no** |  |
 | 68 | `husserl/husserl-hua-17-formale-und-transzendentale-logik-versuch-einer-kritik-der-logischen-vernunft.md` | de | 10082 | 17 | **no** |  |
-| 67 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Kisiel, Theodore; Sheehan, Thomas; & R_ Bruzina & S_ Crowell.md` | en | 9478 | 38 | **no** | no page markers |
+| 67 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-9-2009.md` | en | 9478 | 38 | **no** | no page markers |
 | 62 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | en | 15668 | 10 | **no** |  |
-| 58 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Burt C Hopkins; John J Drummond.md` | en | 5293 | 28 | **no** | no page markers |
+| 58 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-12-2012.md` | en | 5293 | 28 | **no** | no page markers |
 | 58 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-m-brainard-r-bruzina-s-crowell-a-mickunas-t-1.md` | en | 6092 | 27 | **no** | no page markers |
-| 57 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; & R_ Bruzina & J_ Drummond &.md` | en | 4062 | 14 | **no** | no page markers |
+| 57 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-7-2007.md` | en | 4062 | 14 | **no** | no page markers |
 | 49 | `henry/henry-phenomenologie-de-la-vie-iii-de-lart-et-du-politique.md` | fr | 3100 | 9 | **no** |  |
 | 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-daniele-de-santis-emiliano-trizio.md` | en | 7451 | 1 | **no** | no page markers |
 | 47 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 12920 | 19 | **no** |  |
@@ -74,42 +74,42 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 60 | `derrida/derrida-writing-and-difference.md` | 1381–1461 | “Genesis and Structure” and Phenomenology | :1403 (44) |
 | 49 | `begout/begout-la-genealogie-de-la-logique.md` | 639–686 | L’analyse génétique de la passivité  : le commencement et l’abstractio | :639 (49) |
 | 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-daniele-de-santis-emiliano-trizio.md` | 1–7451 | (before first heading) | :4482 (11) |
-| 45 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Crowell, Steven, Hopkins, Burt & R_ Bruzina & A_ Mickunas &.md` | 3087–3132 | III | :3097 (45) |
+| 45 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-3-2003.md` | 3087–3132 | III | :3097 (45) |
 | 45 | `derrida/derrida-life-death.md` | 255–348 | Programs[1](chi-derrida-life-0026.xhtml#fn18) | :263 (44) |
 | 44 | `begout/begout-la-genealogie-de-la-logique.md` | 1653–1726 | Conclusion | :1657 (39) |
 | 44 | `bernet/bernet-derrida-and-phenomenology-rudolf-bernet-auth-william-r-mckenna-j-claude-evans.md` | 1–7806 | (before first heading) | :6172 (13) |
-| 40 | `brentano/Brentano - Psychologie descriptive 1950 Editions Gallimard.md` | 421–521 | Psychognosie et psychologie génétique1 | :440 (32) |
+| 40 | `brentano/brentano-psychologie-descriptive.md` | 421–521 | Psychognosie et psychologie génétique1 | :440 (32) |
 | 39 | `derrida/derrida-la-vie-la-mort.md` | 459–640 | Programmes[1](chap1.xhtml#ntb-018) | :469 (38) |
-| 38 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; Brainard, Marcus & R_.md` | 2287–2344 | § 2. Husserl and Natorp: Intuition versus Reconstruction, Or Intuition | :2321 (38) |
+| 38 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | 2287–2344 | § 2. Husserl and Natorp: Intuition versus Reconstruction, Or Intuition | :2321 (38) |
 | 37 | `derrida/derrida-life-death.md` | 655–732 | The Supplement of the Other, of Death, of Meaning, of Life | :657 (28) |
 | 35 | `derrida/derrida-la-vie-la-mort.md` | 1141–1278 | La logique du supplément Le supplément d’autrui, de mort, de sens, de  | :1183 (26) |
 | 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | 1–17038 | (before first heading) | :2454 (3) |
 | 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | 1–17851 | (before first heading) | :2590 (3) |
 | 33 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | 1–17575 | (before first heading) | :13908 (5) |
 | 33 | `zizek/zizek-less-than-nothing-hegel-and-the-shadow-of-dialectical-slavoj-zizek.md` | 1–14695 | (before first heading) | :4408 (5) |
-| 32 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Burt C_ Hopkins; Steven Galt Crowell; Marcus Brainard.md` | 3824–3879 | II. The Transcendental Problematic of Generativity and the Problem of  | :3830 (32) |
+| 32 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | 3824–3879 | II. The Transcendental Problematic of Generativity and the Problem of  | :3830 (32) |
 | 31 | `derrida/derrida-of-grammatology-40th.md` | 1–5292 | (before first heading) | :2489 (7) |
 | 30 | `zizek/zizek-interrogating-the-real-slavoj-zizek.md` | 1–2538 | (before first heading) | :709 (17) |
 | 29 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 1178–1308 | (Juni 1921) | :1261 (26) |
 | 29 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 6044–6222 | MONADOLOGIE | :6101 (24) |
 | 26 | `begout/begout-la-genealogie-de-la-logique.md` | 1250–1287 | Le démantèlement des idéalisations et le fondement originaire de l’évi | :1254 (26) |
 | 26 | `moran/moran-cohen-the-husserl-dictionary.md` | 336–483 | — A — | :372 (22) |
-| 25 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; & R_ Bruzina & J_ Drummond &.md` | 3787–3979 | [Review of Walter Brogan’s Heidegger and Aristotle: The Twofoldness of | :3818 (23) |
+| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-7-2007.md` | 3787–3979 | [Review of Walter Brogan’s Heidegger and Aristotle: The Twofoldness of | :3818 (23) |
 | 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-john-j-drummond-1.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
 | 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-drummond-john-jhopkins-burt.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
 | 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md` | 2026–2061 | § 2. Validity Foundation and Genetic Foundation in the Ego’s Self-Cons | :2026 (25) |
 | 25 | `zizek/zizek-in-defense-of-lost-causes-slavoj-zizek.md` | 1–5826 | (before first heading) | :1775 (6) |
 | 24 | `begout/begout-la-genealogie-de-la-logique.md` | 1194–1217 | Genèse de la logique et logique de la genèse | :1194 (24) |
 | 24 | `begout/begout-la-genealogie-de-la-logique.md` | 1399–1498 | Syntaxe et catégories antéprédicative de la perception | :1433 (21) |
-| 23 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Burt C_ Hopkins; Steven Galt Crowell; Marcus Brainard.md` | 3736–3796 | [Limitations: On Steinbock's "Generative Phenomenology"](contents.xhtm | :3743 (23) |
-| 23 | `new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Burt C_ Hopkins; Steven Galt Crowell; Marcus Brainard.md` | 3802–3823 | I. The Case for a Generative Phenomenology | :3808 (23) |
+| 23 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | 3736–3796 | [Limitations: On Steinbock's "Generative Phenomenology"](contents.xhtm | :3743 (23) |
+| 23 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | 3802–3823 | I. The Case for a Generative Phenomenology | :3808 (23) |
 | 22 | `derrida/derrida-le-parjure-et-le-pardon-volume-i.md` | 1740–2145 | Le 14 janvier 1998 | :2081 (15) |
 | 22 | `moran/moran-cohen-the-husserl-dictionary.md` | 948–997 | — G — | :970 (22) |
 | 20 | `brentano/brentano-psychologie-vom-empirischen-standpunkt-erster-band.md` | 1–14593 | (before first heading) | :494 (3) |
 | 20 | `derrida/derrida-la-vie-la-mort.md` | 1421–1586 | Le modèle « boite » Histoire de *Colosse | :1483 (13) |
 | 20 | `sartre/sartre-letre-et-le-neant.md` | 2642–3525 | D E S T R O I S D I M E N S I O N S T E M P O R E L L E S | :3132 (5) |
-| 19 | `brentano/Brentano - Psychologie descriptive 1950 Editions Gallimard.md` | 75–102 | Psychologie descriptive *vs.* psychologie génétique | :75 (19) |
-| 19 | `new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; Brainard, Marcus & R_.md` | 2405–2574 | Notes | :2471 (17) |
+| 19 | `brentano/brentano-psychologie-descriptive.md` | 75–102 | Psychologie descriptive *vs.* psychologie génétique | :75 (19) |
+| 19 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | 2405–2574 | Notes | :2471 (17) |
 | 19 | `derrida/derrida-life-death.md` | 837–937 | The Story of the Colossus | :896 (13) |
 | 18 | `begout/begout-la-genealogie-de-la-logique.md` | 589–638 | La passivité dans l’horizon de la logique transcendantale | :591 (18) |
 | 18 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 187–328 | Structure of the Presentation | :268 (18) |
@@ -142,7 +142,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 - 1–13431, (before first heading): 225 hits, peak :7903 (19); not in the notes
 
-**`new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; Brainard, Marcus & R_.md`** (187 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md`** (187 hits)
 
 - 2287–2344, § 2. Husserl and Natorp: Intuition versus Reconstruction, Or Intuition: 38 hits, peak :2321 (38); not in the notes
 - 2405–2574, Notes: 19 hits, peak :2471 (17); not in the notes
@@ -155,7 +155,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 - 1–9864, (before first heading): 170 hits, peak :7597 (28); not in the notes
 
-**`new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Burt C_ Hopkins; Steven Galt Crowell; Marcus Brainard.md`** (146 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md`** (146 hits)
 
 - 3824–3879, II. The Transcendental Problematic of Generativity and the Problem of : 32 hits, peak :3830 (32); not in the notes
 - 3802–3823, I. The Case for a Generative Phenomenology: 23 hits, peak :3808 (23); not in the notes
@@ -227,7 +227,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 831–909, DAS PERSONALE ICH UND DIE INDIVIDUELLE EIGENART. PROBLEM DER GENESIS U: 7 hits, peak :831 (6); not in the notes
 - 12564–12579, Nr. 2 (S. 11-34): 6 hits, peak :12576 (6); not in the notes
 
-**`brentano/Brentano - Psychologie descriptive 1950 Editions Gallimard.md`** (109 hits)
+**`brentano/brentano-psychologie-descriptive.md`** (109 hits)
 
 - 421–521, Psychognosie et psychologie génétique1: 40 hits, peak :440 (32); not in the notes
 - 75–102, Psychologie descriptive *vs.* psychologie génétique: 19 hits, peak :75 (19); not in the notes
@@ -258,7 +258,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 - 1–1, (before first heading): 99 hits, peak :1 (99); not in the notes
 
-**`new-yearbook-for-phenomenology/The new yearbook for phenomenology and phenomenological - Crowell, Steven, Hopkins, Burt & R_ Bruzina & A_ Mickunas &.md`** (96 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-3-2003.md`** (96 hits)
 
 - 3087–3132, III: 45 hits, peak :3097 (45); not in the notes
 - 2957–3067, [Aristotle (I)](contents.xhtml#bck_ht0081)[\*](Ch018.xhtml#fn0458): 9 hits, peak :3002 (9); not in the notes
@@ -339,7 +339,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 408–448, BEILAGE II: 5 hits, peak :418 (5); not in the notes
 - 6845–6926, b) Die passive Wiedererinnerung und deren konstitutive Leistung für da: 4 hits, peak :6848 (4); not in the notes
 
-**`new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Kisiel, Theodore; Sheehan, Thomas; & R_ Bruzina & S_ Crowell.md`** (67 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-9-2009.md`** (67 hits)
 
 - 6395–7228, [Bibliography](contents.xhtml#bck_ht0242): 4 hits, peak :6745 (3); not in the notes
 - 6093–6324, [Annotated Glossary](contents.xhtml#bck_ht0240): 4 hits, peak :6103 (2); not in the notes
@@ -357,7 +357,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 11863–12124, INDEX OF KEYWORDS: 4 hits, peak :12032 (4); not in the notes
 - 148–215, GENERAL INTRODUCTION: 3 hits, peak :162 (3); not in the notes
 
-**`new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Burt C Hopkins; John J Drummond.md`** (58 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-12-2012.md`** (58 hits)
 
 - 2196–2285, Notes: 8 hits, peak :2210 (8); not in the notes
 - 3107–3124, [Chapter 5. Dialectic](#bck_sec9_6): 5 hits, peak :3117 (5); not in the notes
@@ -375,7 +375,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1798–1873, II. The Spatio-temporal Individuation of the Correlates of Experience: 3 hits, peak :1806 (3); not in the notes
 - 501–531, III. Historical Life in Early Christianity and Paul: 3 hits, peak :505 (3); not in the notes
 
-**`new-yearbook-for-phenomenology/The New Yearbook for Phenomenology and Phenomenological - Hopkins, Burt; Crowell, Steven; & R_ Bruzina & J_ Drummond &.md`** (57 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-7-2007.md`** (57 hits)
 
 - 3787–3979, [Review of Walter Brogan’s Heidegger and Aristotle: The Twofoldness of: 25 hits, peak :3818 (23); not in the notes
 - 453–592, 2. Husserl's potential contribution: passive syntheses: 15 hits, peak :457 (12); not in the notes

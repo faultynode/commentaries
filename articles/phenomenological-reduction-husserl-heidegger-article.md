@@ -141,7 +141,7 @@ All files are in the `sources` repository under `sources/husserl/` and `sources/
 
 **Husserl, *Cartesianische Meditationen* (Hua I, 1931).** `husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` § 11 `:1549`–`:1556` (p. 64); § 15 `:1783` (p. 73), `:1795` (p. 75).
 
-**Husserl, "Phänomenologie und Anthropologie" (Hua XXVII, 1931).** `Hua 27 - Aufsätze und Vorträge (1922-1937).md` `:1524`–`:1526` (p. 164), `:1594`–`:1600` (pp. 171–72), `:1606` (p. 173), `:1659` (p. 179).
+**Husserl, "Phänomenologie und Anthropologie" (Hua XXVII, 1931).** `husserl-hua-27-aufsatze-und-vortrage-1922-1937.md` `:1524`–`:1526` (p. 164), `:1594`–`:1600` (pp. 171–72), `:1606` (p. 173), `:1659` (p. 179).
 
 **Husserl, *Krisis* (Hua VI, 1936).** `husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` § 35 `:1987`–`:1996` (p. 140); § 39 `:2077`–`:2085` (p. 151); § 43 `:2163`–`:2174` (pp. 157–58); § 53 `:2559`–`:2563` (p. 183); § 54 `:2575`–`:2712` (pp. 186–90).
 

@@ -32,7 +32,7 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 279 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | en | 2614 | 32 | **no** |  |
 | 278 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | de | 6104 | 41 | **no** |  |
 | 268 | `husserl/husserl-hua-20-2-logische-untersuchungen-erganzungsband-zweiter-teil.md` | de | 8425 | 61 | **no** |  |
-| 264 | `husserl/Hua 23 - Phantasie, Bildbewusstsein, Erinnerung Zur Phänomenologie der anschaulichen Vergegenwärtigungen.md` | de | 10065 | 52 | **no** |  |
+| 264 | `husserl/husserl-hua-23-phantasie-bildbewusstsein-erinnerung-zur-phanomenologie-der-anschaulichen-vergegenwartigungen.md` | de | 10065 | 52 | **no** |  |
 | 250 | `husserl/husserl-hua-3-1-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie-recheck.md` | de | 9380 | 81 | yes | variant or recheck file |
 | 250 | `husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | en | 4168 | 91 | **no** | no page markers |
 | 249 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | en | 17575 | 1 | **no** | no page markers |
@@ -43,7 +43,7 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 214 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | en | 17851 | 1 | **no** | no page markers |
 | 213 | `husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md` | de | 10113 | 31 | yes |  |
 | 207 | `husserl/husserl-cw2-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-first-book.md` | en | 4695 | 1 | **no** | no page markers |
-| 180 | `husserl/Hua 25 - Aufsätze und Vorträge (1911-1921).md` | de | 3459 | 43 | **no** |  |
+| 180 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | de | 3459 | 43 | **no** |  |
 | 159 | `husserl/husserl-logical-investigations-1.md` | en | 3866 | 73 | yes | no page markers |
 | 154 | `heidegger/heidegger-ga-18-basic-concepts-of-aristotelian-philosophy.md` | en | 5049 | 71 | **no** | no page markers |
 | 152 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | de | 7713 | 28 | yes |  |
@@ -143,7 +143,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 31 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 9890–10007 | <DER MENSCH ALS OBJEKT UND KONSTITUIRIERENDES SUBJEKT. DAS ABSOLUTE AL | :9954 (17) |
 | 31 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | 3746–3916 | § 2. Das τόδε τι. (Das konkrete, zeitlich individuierte Wesen und sein | :3856 (27) |
 | 31 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3624–3774 | f) Naturkausalität und Motivation. | :3708 (16) |
-| 30 | `husserl/Hua 23 - Phantasie, Bildbewusstsein, Erinnerung Zur Phänomenologie der anschaulichen Vergegenwärtigungen.md` | 7856–8148 | <wohl 1917> | :7989 (10) |
+| 30 | `husserl/husserl-hua-23-phantasie-bildbewusstsein-erinnerung-zur-phanomenologie-der-anschaulichen-vergegenwartigungen.md` | 7856–8148 | <wohl 1917> | :7989 (10) |
 
 443 further sections are not shown; raise `--top-sections`.
 
@@ -322,7 +322,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2154–2328, Beilage XIV:: 11 hits, peak :2220 (6); not in the notes
 - 2041–2153, Beilage XII:: 11 hits, peak :2079 (11); not in the notes
 
-**`husserl/Hua 23 - Phantasie, Bildbewusstsein, Erinnerung Zur Phänomenologie der anschaulichen Vergegenwärtigungen.md`** (264 hits)
+**`husserl/husserl-hua-23-phantasie-bildbewusstsein-erinnerung-zur-phanomenologie-der-anschaulichen-vergegenwartigungen.md`** (264 hits)
 
 - 7856–8148, <wohl 1917>: 30 hits, peak :7989 (10); not in the notes
 - 8149–8921, BEILAGE LXIII: 21 hits, peak :8163 (10); not in the notes
@@ -396,7 +396,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 - 1–4695, (before first heading): 207 hits, peak :4333 (47); not in the notes
 
-**`husserl/Hua 25 - Aufsätze und Vorträge (1911-1921).md`** (180 hits)
+**`husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md`** (180 hits)
 
 - 2718–2797, Phänomenologie und Erkenntnistheorie: 20 hits, peak :2746 (20); not in the notes
 - 1616–1729, BEILAGE IV (zu S. 164): Gegensatz von natürlicher: 17 hits, peak :1658 (16); not in the notes
