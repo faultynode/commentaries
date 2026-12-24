@@ -22,23 +22,21 @@ rests on it.
 **Which works.** The summarized articles cite 3,883 works. I nominate from the
 primary texts that the sources repository holds and that I could read at the
 place, not from all of them, and not from the secondary literature. A work's
-absence here does not mean that all its key passages are cited. Notably
-missing although held: Heidegger's *Nietzsche*, *Beiträge* (GA 65) and "Brief
-über den 'Humanismus'", and Husserl's *Ursprung der Geometrie*. The works that
-are not held are listed near the end.
+absence here does not mean that all its key passages are cited. Heavily cited
+works that are not held are listed near the end.
 
 **How to read an entry.** Place in the work, then the line in the source file
 named under the heading (current files, contents block included). "List *n*"
 is the row of the work's nomination list in `runs/*-key-passages.md` that
 covers the same page or section; an entry without it is my own nomination.
 Quotations are working translations of mine, except where the source file is
-English (GA 27, GA 61, *The Transcendence of the Ego*, *Specters of
+English (GA 27, GA 61, GA 65, *The Transcendence of the Ego*, *Specters of
 Marx*, Descartes). The original was read at the line given, in a converted
 file, not in the print. "Bears on" names the article or theme the passage
 would serve. Inside an entry, "the articles" and "the
 study" are among the 15; a summarized article is named by its author.
 
-The list has 163 entries: 88 fall on an existing nomination, 75 are mine.
+The list has 182 entries: 88 fall on an existing nomination, 94 are mine.
 
 ## Where I would start
 
@@ -51,6 +49,9 @@ The list has 163 entries: 88 fall on an existing nomination, 75 are mine.
 - **GA 17, §6 b, 59.** “In itself it is a monstrosity to designate love as consciousness-of-something.”
 - **GA 26, §14, 282.** “Our thesis is: the first principle of logic is the principle of reason.”
 - **GA 29/30, 255–256.** “We must first call again for the one who is able to strike terror into our Dasein.” What does it say of our Dasein that an event like the World War has passed over us, in essentials, without a trace?
+- **Hua VI, Beilage III, 376.** Without the capacity to reactivate its founding activities, geometry would be “a tradition emptied of sense”, and we could not even know whether it had, or ever had, a genuine sense. “Unfortunately, however, this is our situation, and that of the whole modern age.”
+- **GA 9, “Brief über den ‘Humanismus’”, 336.** “If philosophy attends to its essence, it does not progress at all. It marks time in one place, in order always to think the same.” Progress is an error that follows thinking “as the shadow that thinking itself casts”.
+- **GA 65, §259.** “To make itself understandable is suicide for philosophy.” No thinking of being can be verified by facts, and those who idolize facts do not see that their idols “shine only in a borrowed light”.
 - **Henry, *L’essence de la manifestation*, §34.** “The not-being-in-the-world of being-in-the-world constitutes its ownmost possibility.”
 - **Sartre, *L’être et le néant*, III, ch. 2.** Touching and being touched are “two orders of reality essentially different”. One tries in vain to unite them under the name “double sensation”.
 - **Derrida, *De la grammatologie*, On the trace (part I, ch. 2).** Why “trace” and not protention? To favour anticipation would risk effacing “the irreducibility of the always-already-there and the fundamental passivity that is called time”.
@@ -62,11 +63,10 @@ The list has 163 entries: 88 fall on an existing nomination, 75 are mine.
 
 ### Hua I, *Cartesianische Meditationen*
 
-The 15 articles use every row of this work's nomination list. These two come from sections that no summary cites either (§§4, 5, 12, 23, 29, 30 and 57 are the others).
+The 15 articles use every row of this work's nomination list. This one comes from a section that no summary cites either (§§4, 5, 12, 23, 30 and 57 are the others; the *Cartesian Meditations* study discusses §12).
 
 Source: `husserl/husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md`
 
-- **§12, 66** · `:1668`. The being of the transcendental ego precedes all objective being for me, but this precedence does not yet mean that it is the *ground of knowledge* for objective knowledge. Husserl separates two senses of “first” that are often run together. No summary cites §12. Bears on *Cartesian Meditations*, *transcendental ego*.
 - **§29, 97–98** · `:2133`. An object that really is “indicates”, within the manifold of cogitationes, a special system: “the system of the evidences related to it”. Being is an index of a rule for evidence. To produce the complete evidence is “a senseless goal”; to clarify its essential structure is the task. No summary cites §29. Bears on *constitution*, *world*.
 
 ### Hua II, *Die Idee der Phänomenologie*
@@ -115,6 +115,17 @@ Source: `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-di
 - **§18, 81** · `:1462` · list 12. “The ego is not a residuum of the world” but the absolutely apodictic positing made possible only by the epochē. Withdraws in effect the title of *Ideen I* §49. Bears on *reduction*, *transcendental ego*. *Section cited by Cairns, Hopkins; passage not found there.*
 - **§36, 144** · `:2093` · list 18. The supposedly self-sufficient logic of the modern logicians “is nothing but a naivety”; its evidence lacks grounding in the universal a priori of the life-world. Bears on *world*, *genetic phenomenology*. *Section cited by Mohanty 1959, Moran, Waldenfels; passage not found there.*
 - **§49, 171** · `:2489` · list 21. “Intentionality is the title for the only real and genuine explaining, making intelligible.” A strong claim for the concept. Bears on *intentionality*.
+
+### Hua VI, Beilage III, *Ursprung der Geometrie*
+
+Twenty-nine summarized articles cite this text, mostly as a whole. Its best-known pages (on writing, sedimentation, the seduction of language and history as living movement) are therefore left out. The file loses text at several seams between 367 and 377 and carries margin line numbers inside sentences.
+
+Source: `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md`
+
+- **370** · `:4253`. Human beings, fellow humanity and world on the one side, and “language on the other, are inseparably interwoven”, and we are always already certain of their inseparable unity, “though usually only implicitly, as a horizon”. The premise of the argument about writing: language is made neither prior to world nor later than it. Bears on *world*, *constitution*.
+- **c. 373** · `:4275`. What of the researcher's “pauses for work and for sleep”? Must he, on resuming, “run through the whole immense chain of foundations back to the primal premises and actually reactivate the whole”? Then “a science like our modern geometry would not be possible at all”. Husserl's own objection to reactivation, from the finitude of the one who thinks. The file breaks off at 375, before his answer is complete, so read on in the print. Bears on *genetic phenomenology*, *transcendental ego*.
+- **376** · `:4284`. Without the capacity to reactivate its founding activities, geometry would be “a tradition emptied of sense”, and we could not even know whether it had, or ever had, a genuine sense. “Unfortunately, however, this is our situation, and that of the whole modern age.” The diagnosis of the *Krisis* in one paragraph. Hopkins discusses the emptying of meaning, but from *Krisis* §9. Bears on *world*, *nature*.
+- **379–380** · `:4309`. “The ruling dogma of the separation in principle” of epistemological from historical elucidation, of epistemological from genetic origin, is “fundamentally wrong”, unless the concepts of history and genesis are restricted in the usual, inadmissible way. Genesis is claimed as the element of the theory of knowledge itself. It answers the objection that no one need look for “a Thales of geometry”. Bears on *genetic phenomenology*.
 
 ### Hua VII, *Erste Philosophie I*
 
@@ -326,6 +337,18 @@ Source: `heidegger/heidegger-sein-und-zeit.md`
 - **§36, 171** · `:2890` · list 46. “It was above all Augustine who noticed the remarkable priority of ‘seeing’.” The genealogy of intuition as the measure of knowledge. Bears on *GA 3*, *intentionality*. *Section cited by Dahlstrom 2009, Moran 2000; passage not found there.*
 - **§77, 399–403** · `:6418` · list 85. Yorck: “Ranke is a great ocular, for whom what has vanished cannot become *actualities*.” The chapter Heidegger builds from the Dilthey–Yorck letters, absent from the study. *Section cited by Dastur 1994, Pöggeler 1970; passage not found there.*
 
+### GA 6.2, *Nietzsche II*
+
+The file is unreviewed. *Nietzsche I* is not held in its published form: the 1939 course it prints is covered by GA 47 below, and the courses on art and on the eternal recurrence could not be checked. The summarized articles cite Heidegger on Nietzsche heavily, so his themes (value, will to power, justice, chaos, the single thought) are left out.
+
+Source: `heidegger/heidegger-ga-6-2-nietzsche-ii.md`
+
+- **“Der europäische Nihilismus”, 164–165** · `:1371`. “In these days we ourselves are witnesses to a mysterious law of history: that one day a people is no longer equal to the metaphysics that has sprung from its own history”, and this at the very moment when that metaphysics has turned into the unconditional. From the 1940 lectures, in the account of Descartes. What follows says that armoured cars and aircraft are not enough: a humanity is needed that lets itself be wholly ruled by the essence of technology. Bears on *world*, *nature*.
+- **“Der europäische Nihilismus”, 250–252** · `:1949`. Being is “the emptiest and at the same time the wealth” from which every being is endowed with its way of being. It is at once the most universal and the most singular, the most forgotten and what most calls to remembrance. Heidegger then asks whether these are oppositions in being or only in our relation to it. Bears on *transcendence*, *Kantbuch*.
+- **“Die seinsgeschichtliche Bestimmung des Nihilismus”, 342** · `:2574`. “Metaphysics as metaphysics is nihilism proper.” Plato's metaphysics “is no less nihilistic than Nietzsche's”; in the one the essence of nihilism stays hidden, in the other it appears in full. The thesis the volume works toward. Bears on *transcendence*.
+- **“Die seinsgeschichtliche Bestimmung des Nihilismus”, 369** · `:2723`. “The essence of metaphysics consists in its being the history of the secret of the promise of being itself.” The counterpart of the last entry: the same history that is nihilism is also a promise kept back. Caputo cites other pages of the essay. Bears on *transcendence*.
+- **“Die Erinnerung in die Metaphysik”, 480** · `:3660`. What is inceptual happens in advance of all that is to come. “It never passes away, is never something past”, and so is found not by turning back historically but only in remembrance. Haar cites the essay, not this sentence. Bears on *genetic phenomenology* (primal institution and beginning).
+
 ### GA 7, *Vorträge und Aufsätze*
 
 Source: `heidegger/heidegger-ga-7-vortrage-und-aufsatze.md`
@@ -339,6 +362,17 @@ Source: `heidegger/heidegger-ga-9-vom-wesen-des-grundes.md`
 - **Preface, 123** · `:18` · list 1. “The nothing is the not of beings … The ontological difference is the not between beings and being.” Heidegger's own later (1949) reading of the essay. Bears on *transcendence*.
 - **II, 144–45** · `:159` · list 14. Augustine: “For by loving we dwell with the heart.” World as a way of dwelling; the *world* study names Augustine but does not quote him.
 - **III, 172–73** · `:352` · list 31. “The ‘why’ expresses itself as ‘why rather than’.” Leibniz's principle brought back to freedom and the possible. Bears on *Leibniz*, *transcendence*.
+
+### GA 9, “Brief über den ‘Humanismus’”
+
+Many summarized articles cite the letter, several as a whole. Page numbers are those of the file's markers. Left out because an article quotes them: learning to exist in the nameless (Derrida), the reversal of a metaphysical proposition (Dastur), being as the relation (Caputo), the bodily kinship with the animal and the furrows in language (Krell).
+
+Source: `heidegger/heidegger-ga-9-wegmarken.md`
+
+- **315** · `:3517`. To judge thinking by a technical measure is like judging “the essence and powers of a fish” by how long it can live on dry land. “For a long time now, all too long, thinking has been sitting on dry land.” Against the charge of irrationalism: thinking has been taken out of its element. Bears on *transcendence*.
+- **336** · `:3662`. “If philosophy attends to its essence, it does not progress at all. It marks time in one place, in order always to think the same.” Progress is an error that follows thinking “as the shadow that thinking itself casts”. Set against Husserl's infinite task of a science that advances from generation to generation. Bears on *Cartesian Meditations*, *transcendental ego*.
+- **341** · `:3690`. The essence of materialism is not the claim that everything is matter, but a metaphysical determination “by which every being appears as the material of labour”. Hegel's *Phenomenology* is named as its forerunner, and technology as its hidden essence. Bears on *nature*, *constitution*.
+- **358** · `:3823`. “This thinking is neither theoretical nor practical. It comes to pass before this distinction.” It has no result and no effect: “it satisfies its essence in that it is”. Bears on *Sein und Zeit*, and on Husserl's idea of philosophy as responsible practice.
 
 ### GA 10, *Der Satz vom Grund*
 
@@ -433,6 +467,15 @@ Source: `heidegger/heidegger-die-frage-nach-dem-ding-zu-kants-lehre-von-den-mart
 
 - **§1, 3** · `:287`. “Philosophy is that thinking with which one can essentially do nothing and about which maidservants necessarily laugh.” A definition offered “for reflection”. Taminiaux alludes to Plato's Thracian maid, but does not cite this place.
 
+### GA 47, *Nietzsches Lehre vom Willen zur Macht als Erkenntnis*
+
+The 1939 course printed, in revised form, as the third part of *Nietzsche I*.
+
+Source: `heidegger/heidegger-nietzsches-lehre-vom-willen-zur-macht-als-erkenntnis-martin-heidegger-hrsg-von-friedrich-wilhelm-von-herrmann.md`
+
+- **78** · `:1191`. Radio and gramophone do not destroy the living relation of listener and performer. The reverse: “because these relations no longer exist” and are no longer borne by an essential rule of art, “gramophone record and radio can play their present part without resistance”. Technology as consequence of a loss, not its cause, seen in one small case. Bears on *world*.
+- **§13, 163** · `:1991`. “Praxis is in itself, as the securing of permanence, a need for schemata.” To the essence of the living belongs a *horizon*, which is no limit imposed on it from outside. The schema of the Kant book returns as a condition of life. Bears on *schematism-image*, *Kantbuch*.
+
 ### GA 54, *Parmenides*
 
 Source: `heidegger/heidegger-gesamtausgabe-bd-54-abt-2-vorlesungen-1923-1944-martin-heidegger-manfred-s-frings.md`
@@ -455,6 +498,18 @@ Source: `heidegger/heidegger-ga-61-phenomenological-interpretations-of-aristotle
 - **90** · `:1527` · list 17. Privation is “both the relational and the intrinsic basic mode and sense of the Being of life”. Caring read as lack; compare Henry on need and Husserl on empty intention. Bears on *intentionality*.
 - **172–74** · `:2249` · list 32. The question of factical life is to be grasped, by formal indication, “as the question of the sense of the ‘I am’”. The first step to *sum cogito* (GA 20, above). Bears on *transcendental ego*.
 - **197** · `:2613` · list 34. “Questionability is not religious, although it alone might lead to a situation of religious decision.” Philosophy as a-theistic in principle.
+
+### GA 65, *Beiträge zur Philosophie*
+
+The English of Rojcewicz and Vallega-Neu, quoted as it stands; the German is not held and the file has no page markers, so entries go by section.
+
+Source: `heidegger/heidegger-ga-65-contributions-to-philosophy-of-the-event.md`
+
+- **§54** · `:2479`. “Is there a stricter proof of the abandonment by being than the fact that the human masses, who revel in the gigantic and its contrivances, are not even deemed worthy of finding annihilation by the shortest route?” Written 1936–38. The sentence needs its context (being's abandonment, the gods' flight) and cannot be cited without comment. Bears on *world*.
+- **§70** · `:2719`. “Grasped historically, the gigantic as such is primarily the incalculable”, and the incalculable announces being itself, though only as “the plight of the lack of a sense of plight”. The section adds that this is no changeover of quantity into quality but a change in the history of being itself. Bears on *nature*, *world*.
+- **§76, proposition 2** · `:2782`. “‘Science’ itself is *not knowledge*” in the sense of grounding and preserving an essential truth. It is “a derived *instituting* of knowledge”, within a region that it does not find worthy of question. A harder form of the later saying that science does not think. Bears on *nature*, *constitution*. *Section cited by Pöggeler 1993; passage not found there.*
+- **§161** · `:4401`. If being-toward-death is not thought from fundamental ontology, “the worst and most absurd misinterpretations” will spread, and “a ‘philosophy of death’ will then naturally be devised”. Heidegger's own later defence of the death analysis of *Sein und Zeit*. Bears on the *Sein und Zeit* key passages.
+- **§259** · `:6338`. “To make itself understandable is suicide for philosophy.” No thinking of being can be verified by facts, and those who idolize facts do not see that their idols “shine only in a borrowed light”. Quoted alone it sounds like a defence of obscurity; in place it is a claim about verification by beings. Bears on *Sein und Zeit*, *transcendence*.
 
 ## French phenomenology and after
 
@@ -643,6 +698,9 @@ entries fell when the 419 were added:
 - GA 24, *Grundprobleme*: §1, 1 n.
 - GA 26, *Metaphysische Anfangsgründe der Logik*: §10, Anhang, 199; §10, Anhang, 201–02
 - Kant, *Kritik der reinen Vernunft*: B xvi
+
+One more, *Cartesianische Meditationen* §12 (Hua I, 66), fell because the study of
+that work in `articles/` discusses the passage.
 
 ## Heavily cited works that are not held
 
