@@ -156,7 +156,7 @@ Source: `husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologisch
 
 Footnotes and body text are spliced in places; some page markers are false.
 
-Source: `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md`
+Source: `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md`
 
 - **§11, 95** · `:2117` · list 7. “Now Kant insistently teaches that the world is no object of possible experience … I cannot acknowledge the Kantian proposition.” Husserl's flat contradiction of Kant on world, and so of the tradition *Vom Wesen des Grundes* takes up. Bears on *world*, *transcendence*.
 - **§16, 117** · `:2441` · list 8. “The sense is thus a peculiar irreal layer on a corporeal reality.” Culture as a layer on the thing: the model Heidegger's equipment analysis rejects. Bears on *world*, *nature*. *Section cited by Moran 2013c, Sokolowski 1974; passage not found there.*
@@ -191,7 +191,7 @@ Source: `husserl/husserl-hua-12-philosophie-der-arithmetik.md`
 
 Body and note text are spliced around Nr. 6 §10. Rows given for Nr. 6 are in the *Basic Problems* list, the others in the list for the whole volume.
 
-Source: `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md`
+Source: `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md`
 
 - **Beilage III, 6** · `:113` · list 2. “Your consciousness is for my consciousness absolute being-outside, and my consciousness for you.” The absolute in the plural. Bears on *Leibniz*, *transcendence*.
 - **Nr. 6 §18, 154** · `:3623` · list 14. Is phenomenological research solipsistic? “Nothing less than that … as phenomenologist I exclude myself just as much as the whole world.” The answer of 1910/11 to the objection CM V takes up. Bears on *reduction*, *Cartesian Meditations*.
@@ -376,7 +376,7 @@ Source: `heidegger/heidegger-ga-9-wegmarken.md`
 
 ### GA 10, *Der Satz vom Grund*
 
-Source: `heidegger/heidegger-der-satz-vom-grund-1955-1956-martin-heidegger.md`
+Source: `heidegger/heidegger-ga-10-der-satz-vom-grund.md`
 
 - **Lecture 6, 72** · `:742`. “The metaphorical exists only within metaphysics.” With the split of sensible and non-sensible, the idea of metaphor falls too. A short sentence with a long reception, yet no summarized article cites it. Bears on *schematism-image*.
 
@@ -463,7 +463,7 @@ Source: `heidegger/heidegger-ga-40-einfuhrung-in-die-metaphysik.md`
 
 ### GA 41, *Die Frage nach dem Ding*
 
-Source: `heidegger/heidegger-die-frage-nach-dem-ding-zu-kants-lehre-von-den-martin-heidegger.md`
+Source: `heidegger/heidegger-ga-41-die-frage-nach-dem-ding.md`
 
 - **§1, 3** · `:287`. “Philosophy is that thinking with which one can essentially do nothing and about which maidservants necessarily laugh.” A definition offered “for reflection”. Taminiaux alludes to Plato's Thracian maid, but does not cite this place.
 
@@ -471,14 +471,14 @@ Source: `heidegger/heidegger-die-frage-nach-dem-ding-zu-kants-lehre-von-den-mart
 
 The 1939 course printed, in revised form, as the third part of *Nietzsche I*.
 
-Source: `heidegger/heidegger-nietzsches-lehre-vom-willen-zur-macht-als-erkenntnis-martin-heidegger-hrsg-von-friedrich-wilhelm-von-herrmann.md`
+Source: `heidegger/heidegger-ga-47-nietzsches-lehre-vom-willen-zur-macht-als-erkenntnis.md`
 
 - **78** · `:1191`. Radio and gramophone do not destroy the living relation of listener and performer. The reverse: “because these relations no longer exist” and are no longer borne by an essential rule of art, “gramophone record and radio can play their present part without resistance”. Technology as consequence of a loss, not its cause, seen in one small case. Bears on *world*.
 - **§13, 163** · `:1991`. “Praxis is in itself, as the securing of permanence, a need for schemata.” To the essence of the living belongs a *horizon*, which is no limit imposed on it from outside. The schema of the Kant book returns as a condition of life. Bears on *schematism-image*, *Kantbuch*.
 
 ### GA 54, *Parmenides*
 
-Source: `heidegger/heidegger-gesamtausgabe-bd-54-abt-2-vorlesungen-1923-1944-martin-heidegger-manfred-s-frings.md`
+Source: `heidegger/heidegger-ga-54-parmenides.md`
 
 - **§5, 118** · `:1196`. “Through the hand there happen at once prayer and murder, greeting and thanks, oath and sign.” Only a being that has the word can and must have the hand. Bears on *body*, *world*.
 
@@ -602,7 +602,7 @@ Source: `derrida/derrida-specters-of-marx.md`
 
 ### Marion, *Réduction et donation*
 
-Source: `marion/marion-reduction-et-donation-recherches-sur-husserl-heidegger.md`
+Source: `marion/marion-reduction-et-donation.md`
 
 - **Ch. 6, §7** · `:1482`. The *interloqué*, in admitting that the claim has reached it, has “from the start and definitively renounced the autistic autarky of an absolute subjectivity”. The claim comes before every intentionality and being-in-the-world, and even “disqualifies” them. Henry's article cites the book for its fourth principle. Bears on *transcendental ego*, *reduction*.
 
@@ -636,7 +636,7 @@ Taken from the archive's paragraph commentary, the only form in which the text i
 
 ### Descartes, *Meditations*
 
-Source: `descartes/descartes-cottingham-vol2.md`
+Source: `descartes/descartes-the-philosophical-writings-of-descartes-volume-ii.md`
 
 - **II (AT VII 32)** · `:1111`. From the window I say that I see men crossing the square. “Yet do I see any more than hats and coats which could conceal automatons? I *judge* that they are men.” The view that others are inferred, which Husserl's texts on intersubjectivity contest. Bears on *intersubjectivity*.
 - **III (AT VII 51)** · `:1554`. The idea of God is in me as “the mark of the craftsman stamped on his work”; and the mark need not be anything distinct from the work itself. Bears on *Cartesian Meditations*, *transcendental ego*.
