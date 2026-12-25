@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "wesen",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
   "source_sha256": "04e5753e083caeb49e03ab9548070ef879b6571320ae58ffdca2c89992f8f95b",
   "extracted_at": "2026-09-14",
   "extractor": {
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "wesen/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "essential requirements",
       "status": "presupposed",
@@ -23,7 +23,7 @@
     },
     {
       "id": "wesen/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "essence of genuine science",
       "status": "introduced",
@@ -32,7 +32,7 @@
     },
     {
       "id": "wesen/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "essential norms",
       "status": "criticized",
@@ -41,7 +41,7 @@
     },
     {
       "id": "wesen/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "essential conditions",
       "status": "presupposed",
@@ -50,7 +50,7 @@
     },
     {
       "id": "wesen/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-concluding-word",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word",
       "primary_locator": "FTL, Concluding Word",
       "term": "eidetic variation",
       "status": "introduced",
@@ -59,7 +59,7 @@
     },
     {
       "id": "wesen/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-concluding-word",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word",
       "primary_locator": "FTL, Concluding Word",
       "term": "eidetic description",
       "status": "introduced",
@@ -69,13 +69,13 @@
   ],
   "absences": [
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "expected_because": "The Introduction runs the whole Cartesian theme - the Discourse on Method, the Meditations as first philosophy, the failure of Descartes' own radical grounding - and so is where Descartes' doctrine of essences would be taken up if this commentary took it up; it engages only his method.",
       "absent_terms": ["true and immutable", "immutable", "innate", "innate idea", "simple nature", "residuum", "Wesensschau", "eidetic", "eidos"],
       "note": "Bears on gap-007. Descartes is named repeatedly in this section, which is why the absence is informative: the engagement is with the Meditations as a programme of radical grounding, never with vera et immutabilis natura."
     },
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-concluding-word",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word",
       "expected_because": "This is the only place in the commentary where eidos and eidetic variation appear, and it projects a transcendental aesthetic as eidetic description of the world-a-priori - the natural place to say what an essence so obtained is, in residuum or immutability terms.",
       "absent_terms": ["true and immutable", "immutable", "innate", "simple nature", "residuum", "Wesensschau"],
       "note": "The eidos here is obtained by variation from the factually given world; nothing is said of innateness, immutability, or a residuum."

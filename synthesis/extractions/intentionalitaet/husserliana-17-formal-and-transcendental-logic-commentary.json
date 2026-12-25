@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "theme": "intentionalitaet",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
-  "source_sha256": "88248537466009c3622b18a734bb7f532cea47d42935216a28a02a8a97d81c1c",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
+  "source_sha256": "7ac4f3a4a4af679b2f0d9665d30047d2d7034ba577814944a9e769e84e1031bd",
   "extracted_at": "2026-12-11",
   "extractor": {
     "agent": "claude-code",
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "intentionalitaet/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "Besinnung / sense-explication",
       "status": "introduced",
@@ -23,7 +23,7 @@
     },
     {
       "id": "intentionalitaet/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "intentional explication of the sense of logic",
       "status": "introduced",
@@ -32,7 +32,7 @@
     },
     {
       "id": "intentionalitaet/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "unthematic constituting intentionality",
       "status": "introduced",
@@ -41,7 +41,7 @@
     },
     {
       "id": "intentionalitaet/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "term": "the domain as consciousness-achievement",
       "status": "introduced",
@@ -50,7 +50,7 @@
     },
     {
       "id": "intentionalitaet/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its",
       "primary_locator": "FTL, Preparatory Considerations § 8",
       "term": "two-sidedness / constitutive correlate",
       "status": "introduced",
@@ -59,7 +59,7 @@
     },
     {
       "id": "intentionalitaet/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its",
       "primary_locator": "FTL, Preparatory Considerations § 8",
       "term": "anonymity of functioning intentionality",
       "status": "introduced",
@@ -68,7 +68,7 @@
     },
     {
       "id": "intentionalitaet/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality",
       "primary_locator": "FTL Part I § 42 (a)",
       "term": "objectual direction of judging",
       "status": "introduced",
@@ -77,7 +77,7 @@
     },
     {
       "id": "intentionalitaet/ftl/008",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something",
       "primary_locator": "FTL Part I § 42 (c)",
       "term": "categorial form as positional correlate",
       "status": "introduced",
@@ -86,7 +86,7 @@
     },
     {
       "id": "intentionalitaet/ftl/009",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality",
       "primary_locator": "FTL Part I § 42 (g)",
       "term": "constitutive idealism (nature)",
       "status": "introduced",
@@ -95,7 +95,7 @@
     },
     {
       "id": "intentionalitaet/ftl/010",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
       "primary_locator": "FTL Part II § 59",
       "term": "evidence as self-giving",
       "status": "introduced",
@@ -104,7 +104,7 @@
     },
     {
       "id": "intentionalitaet/ftl/011",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving",
       "primary_locator": "FTL Part II § 59",
       "term": "evidence as original institution of sense and being",
       "status": "introduced",
@@ -113,7 +113,7 @@
     },
     {
       "id": "intentionalitaet/ftl/012",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e",
       "primary_locator": "FTL Part II § 60",
       "term": "the fundamental lawfulness of intentionality",
       "status": "introduced",
@@ -122,7 +122,7 @@
     },
     {
       "id": "intentionalitaet/ftl/013",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e",
       "primary_locator": "FTL Part II § 60",
       "term": "correlation of object-category and evidence-category",
       "status": "introduced",
@@ -131,7 +131,7 @@
     },
     {
       "id": "intentionalitaet/ftl/014",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
       "primary_locator": "FTL Part II § 61",
       "term": "object as identity-pole",
       "status": "introduced",
@@ -140,7 +140,7 @@
     },
     {
       "id": "intentionalitaet/ftl/015",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet",
       "primary_locator": "FTL Part II § 61",
       "term": "experience as original institution of being",
       "status": "introduced",
@@ -149,7 +149,7 @@
     },
     {
       "id": "intentionalitaet/ftl/016",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious",
       "primary_locator": "FTL Part II § 62",
       "term": "ideality / transcendence of intentional unities",
       "status": "introduced",
@@ -158,7 +158,7 @@
     },
     {
       "id": "intentionalitaet/ftl/017",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s63-originally-producing-activity-as-the-self-giving-of-the-logical-formations-a",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s63-originally-producing-activity-as-the-self-giving-of-the-logical-formations-a",
       "primary_locator": "FTL Part II § 63",
       "term": "producing activity as self-giving of logical formations",
       "status": "introduced",
@@ -167,7 +167,7 @@
     },
     {
       "id": "intentionalitaet/ftl/018",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-a-shifting-of-intentional-aimings-and-equivocation",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-a-shifting-of-intentional-aimings-and-equivocation",
       "primary_locator": "FTL Part II § 70 (a)",
       "term": "shifting of intentional aimings",
       "status": "introduced",
@@ -176,7 +176,7 @@
     },
     {
       "id": "intentionalitaet/ftl/019",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s85-the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judg",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s85-the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judg",
       "primary_locator": "FTL Part II § 85",
       "term": "intentional analysis as uncovering of implications",
       "status": "introduced",
@@ -185,7 +185,7 @@
     },
     {
       "id": "intentionalitaet/ftl/020",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s86-the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-t",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s86-the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-t",
       "primary_locator": "FTL Part II § 86",
       "term": "the intentionality of experience",
       "status": "introduced",
@@ -194,7 +194,7 @@
     },
     {
       "id": "intentionalitaet/ftl/021",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica",
       "primary_locator": "FTL, Appendix II § 2 (a)",
       "term": "intentional modification",
       "status": "introduced",
@@ -203,7 +203,7 @@
     },
     {
       "id": "intentionalitaet/ftl/022",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica",
       "primary_locator": "FTL, Appendix II § 2 (a)",
       "term": "double intentionality in categorial activity",
       "status": "introduced",
@@ -212,7 +212,7 @@
     },
     {
       "id": "intentionalitaet/ftl/023",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th",
       "primary_locator": "FTL, Appendix II § 2 (b)",
       "term": "Urstiftung of apperception",
       "status": "introduced",
@@ -221,7 +221,7 @@
     },
     {
       "id": "intentionalitaet/ftl/024",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica",
       "primary_locator": "FTL, Appendix II § 2 (c)",
       "term": "retentional sedimentation / the 'unconscious'",
       "status": "introduced",

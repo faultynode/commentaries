@@ -12,15 +12,15 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | ---: | --- | --- | ---: | ---: | --- | --- |
 | 1236 | `husserl/husserl-cw3-ideas-pertaining-to-a-pure-phenomenology-and-to-a-phenomenological-philosophy-second-book.md` | en | 3703 | 1 | **no** | no page markers |
 | 1108 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | de | 7746 | 78 | yes |  |
-| 991 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 13017 | 58 | **no** |  |
+| 991 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 13017 | 58 | **no** |  |
 | 980 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | de | 3540 | 62 | **no** |  |
 | 835 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | de | 12804 | 83 | **no** |  |
 | 737 | `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` | de | 6404 | 49 | **no** |  |
-| 730 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | de | 10182 | 69 | **no** |  |
+| 730 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | de | 10182 | 69 | **no** |  |
 | 663 | `husserl/husserl-cw15-logic-and-general-theory-of-science.md` | en | 5495 | 115 | **no** |  |
 | 658 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | de | 7782 | 35 | **no** |  |
-| 651 | `husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | en | 4397 | 145 | **no** |  |
-| 603 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | de | 6163 | 36 | **no** |  |
+| 651 | `husserl/husserl-ideas.md` | en | 4397 | 145 | **no** |  |
+| 603 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | de | 6163 | 36 | **no** |  |
 | 518 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | de | 7643 | 61 | **no** |  |
 | 506 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | de | 2140 | 13 | **no** |  |
 | 470 | `husserl/husserl-hua-9-phenomenological-psychology-lectures.md` | en | 1845 | 43 | **no** |  |
@@ -35,12 +35,12 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | 185 | `husserl/husserl-hua-17-formale-und-transzendentale-logik-versuch-einer-kritik-der-logischen-vernunft.md` | de | 10297 | 53 | **no** |  |
 | 168 | `husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1908-09-lectures.md` | de | 2308 | 11 | **no** |  |
 | 167 | `husserl/husserl-hua-3-2-ideen-i-allgemeine-einfuhrung-in-die-reine-phanomenologie.md` | de | 4446 | 38 | **no** |  |
-| 146 | `husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | en | 36625 | 1 | **no** | no page markers |
+| 146 | `husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md` | en | 36625 | 1 | **no** | no page markers |
 | 144 | `husserl/husserl-hua-19-2-logische-untersuchungen-zweiter-band-zweiter-teil.md` | de | 6765 | 26 | **no** |  |
 | 143 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | en | 15717 | 11 | **no** |  |
 | 140 | `husserl/husserl-hua-19-1-logische-untersuchungen-zweiter-band-erster-teil.md` | de | 9537 | 50 | **no** |  |
 | 132 | `husserl/husserl-hua-21-studien-zur-arithmetik-und-geometrie-texte-aus-dem-nachlass-1886-1901.md` | de | 7087 | 27 | **no** |  |
-| 128 | `husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1911-lecutres.md` | de | 1040 | 8 | **no** |  |
+| 128 | `husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1911-lectures.md` | de | 1040 | 8 | **no** |  |
 | 125 | `husserl/husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` | de | 4419 | 32 | **no** |  |
 | 112 | `husserl/husserl-hua-18-logische-untersuchungen-erster-band-prolegomena-zur-reinen-logik.md` | de | 4520 | 37 | **no** |  |
 | 106 | `husserl/husserl-hua-12-philosophie-der-arithmetik.md` | de | 9261 | 43 | **no** |  |
@@ -65,58 +65,58 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 163 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 6317–6799 | BEILAGE XIX (zur 26. Vorlesung, b): *Hat Kant wirklich das Grundproble | :6665 (79) |
 | 156 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | 405–609 | Vorgegebenheit der natürlichen Erkenntnis | :407 (60) |
 | 146 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | 395–651 | NATURALISTISCHE PHILOSOPHIE | :398 (66) |
-| 146 | `husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md` | 1–36625 | (before first heading) | :31379 (9) |
+| 146 | `husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md` | 1–36625 | (before first heading) | :31379 (9) |
 | 143 | `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` | 3443–3800 | A. ABHANDLUNGEN | :3673 (48) |
 | 125 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | 610–806 | ERKENNTNISPROBLEME | :627 (73) |
-| 112 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 9881–11285 | BEILAGE XXVI (zu § 43): <Über die Monade.> [^2] | :10488 (25) |
+| 112 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 9881–11285 | BEILAGE XXVI (zu § 43): <Über die Monade.> [^2] | :10488 (25) |
 | 90 | `husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md` | 3338–3602 | 5. Wissenschaftliche Aussagen. | :3441 (37) |
-| 84 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 6192–7135 | BEILAGE IV (*zu* § 3): <*Die radikale Logik als Wissenschaftslehre.*>  | :6690 (22) |
+| 84 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 6192–7135 | BEILAGE IV (*zu* § 3): <*Die radikale Logik als Wissenschaftslehre.*>  | :6690 (22) |
 | 80 | `husserl/husserl-hua-27-aufsatze-und-vortrage-1922-1937.md` | 1765–2098 | <ÜBER DIE GEGENWÄRTIGE AUFGABE DER PHILOSOPHIE>[^16] | :1925 (53) |
 | 77 | `husserl/husserl-erfahrung-und-urteil.md` | 1–18646 | (before first heading) | :12296 (8) |
-| 76 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 4909–5402 | DIE INTERSUBJEKTIVITÄT DER ERKENNTNIS, DIE WIR NATURWISSENSCHAFT NENNE | :4909 (43) |
+| 76 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 4909–5402 | DIE INTERSUBJEKTIVITÄT DER ERKENNTNIS, DIE WIR NATURWISSENSCHAFT NENNE | :4909 (43) |
 | 75 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 2184–2577 | § 8. Die physiologische Psychologie und ihre Grenze: der *intellectus  | :2500 (37) |
 | 75 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 8789–9254 | TEXTE AUS DEM ZUSAMMENHANG DES ZWEITEN TEILS DER VORLESUNGEN „EINFÜHRU | :8981 (31) |
 | 75 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 2793–3236 | Humes Positivismus — die Vollendung des Skeptizismus und zugleich der  | :2921 (26) |
 | 72 | `husserl/husserl-hua-9-phenomenological-psychology-lectures.md` | 1665–1845 | 45\. RETROSPECTIVE SENSE--INVESTIGATION | :1681 (65) |
-| 69 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 4271–4416 | BEILAGE XVI (zu § 50a): $\langle$ Die Objektivität der Erkenntnis. Die | :4347 (59) |
+| 69 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 4271–4416 | BEILAGE XVI (zu § 50a): $\langle$ Die Objektivität der Erkenntnis. Die | :4347 (59) |
 | 67 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 4379–4569 | § 61. Das geistige Ich und sein Untergrund[^1]. | :4460 (35) |
 | 65 | `husserl/husserl-cw15-logic-and-general-theory-of-science.md` | 3367–3428 | Appendix XVII (Original Version of §§60–62): <The Problems That Make a | :3373 (65) |
-| 65 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 2279–2758 | <b) Die Welt der Phänomene als Sphäre absolut zweifelloser Gegebenheit | :2299 (30) |
-| 63 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 4447–4536 | BEILAGE III Phänomenologie | :4451 (56) |
+| 65 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 2279–2758 | <b) Die Welt der Phänomene als Sphäre absolut zweifelloser Gegebenheit | :2299 (30) |
+| 63 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 4447–4536 | BEILAGE III Phänomenologie | :4451 (56) |
 | 63 | `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` | 4034–4555 | B. BEILAGEN | :4350 (38) |
 | 62 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | 2799–2878 | Phänomenologie und Erkenntnistheorie | :2835 (62) |
-| 60 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 3855–4147 | § 45. <Rückblickende Selbstbesinnung.> [^1] | :4026 (26) |
+| 60 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 3855–4147 | § 45. <Rückblickende Selbstbesinnung.> [^1] | :4026 (26) |
 | 60 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | 4363–7712 | 3.2. SECONDARY LITERATURE IN ENGLISH | :6708 (7) |
-| 59 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 2558–2824 | § 19. Die wahre Welt an sich eine notwendige Präsumtion. | :2578 (25) |
+| 59 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 2558–2824 | § 19. Die wahre Welt an sich eine notwendige Präsumtion. | :2578 (25) |
 | 57 | `husserl/husserl-hua-27-aufsatze-und-vortrage-1922-1937.md` | 1289–1348 | ÜBER URSPRUNG | :1304 (57) |
 | 55 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | 2419–2621 | BEILAGE X: ⟨Empfehlung des Buches *Der Wille zur Ewigkeit* von Dietric | :2546 (46) |
-| 55 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 2509–2687 | BEILAGE XVII | :2513 (30) |
+| 55 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 2509–2687 | BEILAGE XVII | :2513 (30) |
 | 53 | `husserl/husserl-hua-10-vorlesungen-zur-phanomenologie-des-inneren-zeitbewusstseins.md` | 5416–5857 | <Nr. 50.> Die primäre Erinnerungsmodifikation.[^1] | :5605 (31) |
-| 52 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 11517–11882 | TEXTKRITISCHE ANMERKUNGEN | :11690 (23) |
+| 52 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 11517–11882 | TEXTKRITISCHE ANMERKUNGEN | :11690 (23) |
 | 51 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3216–3313 | § 47. Einfühlung und Naturkonstitution. | :3253 (45) |
 | 49 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 1878–2345 | <ZWEITES KAPITEL | :2093 (16) |
-| 49 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 2825–3051 | § 26. *Das Subjektive in der Welt als objektives Thema. | :2923 (31) |
+| 49 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 2825–3051 | § 26. *Das Subjektive in der Welt als objektives Thema. | :2923 (31) |
 | 48 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 5677–5762 | § 3. Entwicklung des Ich. — Ichaktion und Ichaffektion. | :5679 (38) |
 | 48 | `husserl/husserl-hua-6-die-krisis-der-europaischen-wissenschaften-und-die-transzendentale-phanomenologie.md` | 5343–5711 | Natürliche Einstellung und Epoché. ,,Vollzug“ der Weltgeltung, was für | :5432 (36) |
 | 48 | `husserl/husserl-hua-8-erste-philosophie-ii-theorie-der-phanomenologischen-reduktion.md` | 8952–9044 | BEILAGE XXXII (zur 54. Vorlesung): *Phänomenologische Reduktion und ab | :8976 (43) |
 | 48 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | 915–1063 | Rekapitulation des bisherigen Ganges der Vorlesungen | :930 (32) |
 | 47 | `husserl/husserl-hua-27-aufsatze-und-vortrage-1922-1937.md` | 2547–2666 | Beilage XIII (S. 143–163) | :2559 (32) |
 | 47 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | 807–914 | Rekapitulation | :847 (29) |
-| 46 | `husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | 496–619 | FOREWORD TO THE ROUTLEDGE CLASSICS EDITION DERMOT MORAN | :534 (31) |
+| 46 | `husserl/husserl-ideas.md` | 496–619 | FOREWORD TO THE ROUTLEDGE CLASSICS EDITION DERMOT MORAN | :534 (31) |
 | 45 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 5704–6032 | <DAS EIGENE (PRIMORDIALE) UND DAS ALLGEMEINE. ALLE ORIGINALEN (PRIMORD | :5802 (34) |
 | 45 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 2631–2792 | Von Locke zu Berkeleys radikaler Konsequenz einer rein immanenten Phil | :2725 (38) |
 | 44 | `husserl/husserl-cw15-logic-and-general-theory-of-science.md` | 2771–2784 | <§ 61. The Science-Theoretical Nature of the Synthetic-Formal Ontology | :2771 (44) |
 | 44 | `husserl/husserl-hua-19-2-logische-untersuchungen-zweiter-band-zweiter-teil.md` | 4282–5901 | Unterschied des Selbständigen und Unselbständigen. | :4702 (17) |
-| 44 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 4537–4760 | ⟨b) Farbengeometrie und Phänomenologie⟩ | :4561 (22) |
+| 44 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 4537–4760 | ⟨b) Farbengeometrie und Phänomenologie⟩ | :4561 (22) |
 | 44 | `husserl/husserl-hua-mat-7-einfuhrung-in-die-phanomenologie-der-erkenntnis-vorlesung-1909.md` | 370–404 | „Phänomene“ *der Phänomenologie | :372 (44) |
-| 43 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | 3174–3305 | § 9. Empirische oder natürliche Einstellung und apriorische Einstellun | :3242 (33) |
+| 43 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | 3174–3305 | § 9. Empirische oder natürliche Einstellung und apriorische Einstellun | :3242 (33) |
 | 43 | `husserl/husserl-hua-7-erste-philosophie-i-kritische-ideengeschichte.md` | 1353–1877 | 10. Vorlesung: <*Die Cartesianischen Meditationen.*> | :1703 (15) |
 | 42 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 9958–10075 | DIE INNENLEIBLICHKEIT. <DAS „PSYCHOPHYSISCHE” IN DER ORIGINALEN ERFAHR | :10007 (38) |
 | 42 | `husserl/husserl-hua-4-ideen-ii-phanomenologische-untersuchungen-zur-konstitution.md` | 3739–3889 | f) Naturkausalität und Motivation. | :3739 (26) |
 | 42 | `husserl/husserl-hua-5-ideen-iii-die-phanomenologie-und-die-fundamente-der-wissenschaften.md` | 1024–1188 | § 11. Unterschiede der Beziehungen von Physik und Psychologie zu ihren | :1132 (21) |
 | 41 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | 841–991 | DIE REINE PHÄNOMENOLOGIE, | :895 (25) |
-| 41 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md` | 5448–5664 | Beilage II | :5470 (31) |
-| 41 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 3384–3854 | < *§ 39. Die Analyse der Wahrnehmung in Hinsicht auf den Wahrnehmenden | :3755 (17) |
+| 41 | `husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md` | 5448–5664 | Beilage II | :5470 (31) |
+| 41 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | 3384–3854 | < *§ 39. Die Analyse der Wahrnehmung in Hinsicht auf den Wahrnehmenden | :3755 (17) |
 | 40 | `husserl/husserl-hua-25-aufsatze-und-vortrage-1911-1921.md` | 1368–1384 | § 16. Die Reflexion als natürliche (psychologische) Reflexion | :1373 (40) |
 | 40 | `husserl/husserl-hua-27-aufsatze-und-vortrage-1922-1937.md` | 1475–1579 | Exkurs. Über mathematische Evidenz und Evidenz idealer Gegenständlichk | :1495 (37) |
 
@@ -137,7 +137,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 7508–7646, II. TEXTKRITISCHE ANMERKUNGEN: 42 hits, peak :7512 (24)
 - 3739–3889, f) Naturkausalität und Motivation.: 42 hits, peak :3739 (26); not in the notes
 
-**`husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (991 hits)
+**`husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (991 hits)
 
 - 9881–11285, BEILAGE XXVI (zu § 43): <Über die Monade.> [^2]: 112 hits, peak :10488 (25); not in the notes
 - 6192–7135, BEILAGE IV (*zu* § 3): <*Die radikale Logik als Wissenschaftslehre.*> : 84 hits, peak :6690 (22); not in the notes
@@ -173,7 +173,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1214–1305, § 11. Der Dualismus als Grund für die Unfaßbarkeit der Vernunftproblem: 32 hits, peak :1214 (26); not in the notes
 - 992–1154, h) Die Lebenswelt als vergessenes Sinnesfundament der Naturwissenschaf: 31 hits, peak :1102 (26); not in the notes
 
-**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md`** (730 hits)
+**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md`** (730 hits)
 
 - 4909–5402, DIE INTERSUBJEKTIVITÄT DER ERKENNTNIS, DIE WIR NATURWISSENSCHAFT NENNE: 76 hits, peak :4909 (43); not in the notes
 - 2509–2687, BEILAGE XVII: 55 hits, peak :2513 (30); not in the notes
@@ -200,7 +200,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1353–1877, 10. Vorlesung: <*Die Cartesianischen Meditationen.*>: 43 hits, peak :1703 (15); not in the notes
 - 5157–5961, III: 35 hits, peak :5227 (12); not in the notes
 
-**`husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md`** (651 hits)
+**`husserl/husserl-ideas.md`** (651 hits)
 
 - 496–619, FOREWORD TO THE ROUTLEDGE CLASSICS EDITION DERMOT MORAN: 46 hits, peak :534 (31); not in the notes
 - 620–667, AUTHOR’S PREFACE TO THE ENGLISH EDITION: 32 hits, peak :624 (32); not in the notes
@@ -209,7 +209,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1300–1311, § 53. ANIMALIA AND PSYCHOLOGICAL CONSCIOUSNESS: 13 hits, peak :1302 (13); not in the notes
 - 1266–1299, § 52. SUPPLEMENTARY REMARKS. THE PHYSICAL THING AND THE “UNKNOWN CAUSE: 13 hits, peak :1272 (13); not in the notes
 
-**`husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-190607.md`** (603 hits)
+**`husserl/husserl-hua-24-einleitung-in-die-logik-und-erkenntnistheorie-vorlesungen-1906-07.md`** (603 hits)
 
 - 4271–4416, BEILAGE XVI (zu § 50a): $\langle$ Die Objektivität der Erkenntnis. Die: 69 hits, peak :4347 (59); not in the notes
 - 2279–2758, <b) Die Welt der Phänomene als Sphäre absolut zweifelloser Gegebenheit: 65 hits, peak :2299 (30); not in the notes
@@ -334,7 +334,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1546–1625, SELBSTVERSTÄNDIGUNG ÜBER MEINEN GANG IN DEN *IDEEN*[^1]: 11 hits, peak :1557 (11); not in the notes
 - 2506–2536, BEILAGE 35: 10 hits, peak :2519 (10); not in the notes
 
-**`husserl/husserl-cw4-on-the-phenomenlogy-of-the-consciousness-of-internal-time.md`** (146 hits)
+**`husserl/husserl-cw4-on-the-phenomenology-of-the-consciousness-of-internal-time.md`** (146 hits)
 
 - 1–36625, (before first heading): 146 hits, peak :31379 (9); not in the notes
 
@@ -374,7 +374,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 3415–3483, PSYCHOLOGISCHE ANALYSE DER RAUMVORSTELLUNG: 6 hits, peak :3428 (6); not in the notes
 - 3073–3263, ⟨Der Begriff der Zahl⟩: 6 hits, peak :3084 (4); not in the notes
 
-**`husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1911-lecutres.md`** (128 hits)
+**`husserl/husserl-hua-28-vorlesungen-uber-ethik-und-wertlehre-1911-lectures.md`** (128 hits)
 
 - 576–883, § 6. Die Bedeutung der Prinzipienlehren für die Erkenntniskritik: 37 hits, peak :595 (27); not in the notes
 - 109–297, § 2. Die Rechtsfrage nach Vernunft und Unvernunft der erkennenden und : 34 hits, peak :156 (25); not in the notes

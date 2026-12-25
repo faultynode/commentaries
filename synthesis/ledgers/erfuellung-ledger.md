@@ -666,7 +666,7 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 221 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 221 term hits, no record
 - `heidegger-sein-und-zeit-commentary` - 89 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 89 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 81 term hits, no record
@@ -674,9 +674,9 @@
 - `husserliana-8-erste-philosophie-ii-commentary` - 77 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 76 term hits, no record
 - `husserliana-39-die-lebenswelt-commentary` - 76 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 65 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 65 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 61 term hits, no record
-- `husserl-formal-and-transcendental-logic-commentary` - 59 term hits, no record
+- `husserliana-17-formal-and-transcendental-logic-commentary` - 59 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 59 term hits, no record
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 59 term hits, no record
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 55 term hits, no record
@@ -710,7 +710,7 @@
 - `descartes-discours-de-la-methode-commentary` - 8 term hits, no record
 - `fichte-science-of-knowing-commentary` - 7 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 6 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 6 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 6 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 6 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 5 term hits, no record
 - `descartes-passions-de-lame-commentary` - 4 term hits, no record

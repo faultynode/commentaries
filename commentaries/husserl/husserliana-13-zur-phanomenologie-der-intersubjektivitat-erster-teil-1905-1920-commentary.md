@@ -2,6 +2,7 @@
 layout: default
 title: "Commentary on Husserl, Zur Phänomenologie der Intersubjektivität. Erster Teil: 1905–1920 (Hua XIII)"
 redirect_from:
+  - "/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html"
   - "/commentaries/husserl/husserliana-13-editors-introduction-commentary.html"
 ---
 

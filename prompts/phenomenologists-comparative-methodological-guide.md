@@ -18,9 +18,9 @@ All files are in `../sources/sources/`. Dates are those the files themselves giv
 
 | Short name | File | Language; translator | Work | How far read |
 | --- | --- | --- | --- | --- |
-| PES | `brentano/brentano-psychology-from-an-empirical-standpoint-2014-routledge.md` | English; Rancurello, Terrell and McAlister | Brentano, *Psychology from an Empirical Standpoint*, foreword of 1874 | Foreword; opening of Book I, ch. 2 |
+| PES | `brentano/brentano-psychology-from-an-empirical-standpoint.md` | English; Rancurello, Terrell and McAlister | Brentano, *Psychology from an Empirical Standpoint*, foreword of 1874 | Foreword; opening of Book I, ch. 2 |
 | LI | `husserl/husserl-logical-investigations-1.md` | English; Findlay | Husserl, *Logical Investigations*, Introduction to vol. II | §§2 and 6 |
-| ID | `husserl/husserl-ideas-general-introduction-to-pure-phenomenology-routledge-husserl-edmund.md` | English; Boyce Gibson | Husserl, *Ideas I* (1913) | Introduction (one passage); §§24, 31–32, 65, 70, 75 |
+| ID | `husserl/husserl-ideas.md` | English; Boyce Gibson | Husserl, *Ideas I* (1913) | Introduction (one passage); §§24, 31–32, 65, 70, 75 |
 | BT | `heidegger/heidegger-being-and-time.md` | English; Cyril Welch | Heidegger, *Being and Time* | §2 (one passage); §§6–7 |
 | BP | `heidegger/heidegger-ga-24-the-basic-problems-of-phenomenology-revised-edition.md` | English; Hofstadter | Heidegger, lecture course | §5 |
 | HCT | `heidegger/heidegger-ga-20-history-of-the-concept-of-time.md` | English; Kisiel | Heidegger, lecture course | §8 (close); §12 (opening) |
@@ -31,7 +31,7 @@ All files are in `../sources/sources/`. Dates are those the files themselves giv
 | QP | `henry/henry-phenomenologie-de-la-vie-i-de-la-phenomenologie.md` | French | Henry, "Quatre principes de la phénoménologie" (first version 1991) | whole essay as far as the second of the "three remarks" |
 | PNI | same file | French | Henry, "Phénoménologie non intentionnelle" (written for a 1992 colloquium) | opening pages |
 | PV | same file | French | Henry, "Phénoménologie de la vie" and "Le concept d'âme a-t-il un sens ?" | single passages |
-| RD | `marion/marion-reduction-et-donation-recherches-sur-husserl-heidegger.md` | French | Marion, *Réduction et donation* (foreword dated 1989) | opening chapter; conclusion; one passage of ch. VI §6 |
+| RD | `marion/marion-reduction-et-donation.md` | French | Marion, *Réduction et donation* (foreword dated 1989) | opening chapter; conclusion; one passage of ch. VI §6 |
 | OG | `derrida/derrida-of-grammatology.md` | English; Spivak | Derrida, *Of Grammatology* (1967) | Preface; passages of Part I, chs. 1–3; "The Exorbitant. Question of Method" |
 | WD | `derrida/derrida-writing-and-difference.md` | English; Alan Bass | Derrida, *Writing and Difference* | passages of "'Genesis and Structure' and Phenomenology" and "Violence and Metaphysics" |
 

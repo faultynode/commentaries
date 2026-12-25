@@ -2,6 +2,8 @@
 layout: default
 title: Husserl formal and transcendental logic
 wordpress_id: 201
+redirect_from:
+  - "/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html"
 ---
 
 # Husserl, *Formal and Transcendental Logic* — Introduction and Part I: Paragraph-by-Paragraph Analysis

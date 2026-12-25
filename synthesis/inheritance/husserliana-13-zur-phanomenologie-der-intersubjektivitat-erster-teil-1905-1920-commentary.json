@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "commentary": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary",
+  "commentary": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary",
   "source_sha256": "977937c46151d7bf4ad90837b73a5916a68580d269068d4929a5658fe69c8ec6",
   "extracted_at": "2026-10-18",
   "extractor": {
@@ -14,7 +14,7 @@
   "engagements": [
     {
       "id": "inh/hua13-ei/001",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXV-XXVI",
       "predecessor": { "author": "Theodor Lipps" },
       "mode": "terminological-borrowing",
@@ -23,7 +23,7 @@
     },
     {
       "id": "inh/hua13-ei/002",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXVI-XXVII",
       "predecessor": { "author": "Alexius Meinong", "text": "Über Annahmen" },
       "mode": "terminological-borrowing",
@@ -32,7 +32,7 @@
     },
     {
       "id": "inh/hua13-ei/003",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXVIII-XXIX",
       "predecessor": { "author": "Theodor Lipps" },
       "mode": "polemical-rejection",
@@ -41,7 +41,7 @@
     },
     {
       "id": "inh/hua13-ei/004",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXVIII-XXIX",
       "predecessor": { "author": "Theodor Lipps" },
       "mode": "polemical-rejection",
@@ -50,7 +50,7 @@
     },
     {
       "id": "inh/hua13-ei/005",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXIX-XXX",
       "predecessor": { "author": "Theodor Lipps" },
       "mode": "polemical-rejection",
@@ -59,7 +59,7 @@
     },
     {
       "id": "inh/hua13-ei/006",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXIX-XXX",
       "predecessor": { "author": "Theodor Lipps" },
       "mode": "acknowledged-debt",
@@ -68,7 +68,7 @@
     },
     {
       "id": "inh/hua13-ei/007",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXXII-XXXIII",
       "predecessor": { "author": "Wilhelm Dilthey" },
       "mode": "acknowledged-debt",
@@ -77,7 +77,7 @@
     },
     {
       "id": "inh/hua13-ei/008",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXXIV-XXXVI",
       "predecessor": { "author": "René Descartes" },
       "mode": "polemical-rejection",
@@ -86,7 +86,7 @@
     },
     {
       "id": "inh/hua13-ei/009",
-      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern",
+      "locator": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern",
       "primary_locator": "Hua XIII, Einleitung des Herausgebers, XXXVI-XXXVIII",
       "predecessor": { "author": "Richard Avenarius", "text": "Der menschliche Weltbegriff" },
       "mode": "acknowledged-debt",

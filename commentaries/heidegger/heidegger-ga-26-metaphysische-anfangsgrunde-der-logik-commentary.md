@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - "/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html"
+---
+
 # Heidegger, *Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz* (GA 26): A Commentary
 
 <!-- toc:start -->

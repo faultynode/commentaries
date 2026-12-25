@@ -11,48 +11,48 @@ A hit count is a count of words, not of doctrine. Use it to decide what to open,
 | Hits | File | Lang | Lines | Sections with hits | In the notes | Flags |
 | ---: | --- | --- | ---: | ---: | --- | --- |
 | 771 | `begout/begout-la-genealogie-de-la-logique.md` | fr | 3808 | 37 | yes | no page markers |
-| 225 | `bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md` | en | 13431 | 1 | **no** | no page markers |
+| 225 | `bernet/lohmar-yamaguchi-ed-on-time.md` | en | 13431 | 1 | **no** | no page markers |
 | 187 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | en | 4023 | 30 | **no** | no page markers |
 | 170 | `bernet/bernet-edmund-husserl-darstellung-seines-denkens.md` | de | 9864 | 1 | **no** | no page markers |
 | 146 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | en | 3909 | 24 | **no** | no page markers |
 | 144 | `derrida/derrida-life-death.md` | en | 3408 | 11 | **no** | no page markers |
-| 141 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md` | en | 3779 | 20 | **no** | no page markers |
+| 141 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-10-2010.md` | en | 3779 | 20 | **no** | no page markers |
 | 133 | `derrida/derrida-la-vie-la-mort.md` | fr | 3284 | 12 | **no** | no page markers |
 | 120 | `husserl/husserl-hua-11-analysen-zur-passiven-synthesis.md` | de | 5580 | 25 | **no** |  |
 | 118 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | de | 7523 | 29 | **no** |  |
-| 117 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | en | 2614 | 9 | **no** |  |
+| 117 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | en | 2614 | 9 | **no** |  |
 | 112 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | de | 12612 | 27 | **no** |  |
 | 109 | `brentano/brentano-psychologie-descriptive.md` | fr | 2640 | 20 | **no** | no page markers |
 | 104 | `sartre/sartre-letre-et-le-neant.md` | fr | 13979 | 18 | **no** | no page markers |
-| 100 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-editor-john-j-drummond-editor.md` | en | 6707 | 36 | **no** | no page markers |
-| 99 | `bernet/bernet-founding-psychoanalysis-phenomenologically.md` | en | 1 | 1 | **no** | no page markers |
+| 100 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-20.md` | en | 6707 | 36 | **no** | no page markers |
+| 99 | `bernet/lohmar-brudzinska-ed-founding-psychoanalysis-phenomenologically.md` | en | 1 | 1 | **no** | no page markers |
 | 96 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-3-2003.md` | en | 3319 | 20 | **no** | no page markers |
 | 95 | `moran/moran-cohen-the-husserl-dictionary.md` | en | 4083 | 12 | **no** | no page markers |
 | 92 | `derrida/derrida-writing-and-difference.md` | en | 3662 | 14 | **no** | no page markers |
-| 85 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-marcus-brainard-john-j-drummond-burt-hopkins.md` | en | 6357 | 35 | **no** | no page markers |
-| 79 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-john-j-drummond-1.md` | en | 3664 | 21 | **no** | no page markers |
-| 79 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-drummond-john-jhopkins-burt.md` | en | 3664 | 21 | **no** | no page markers |
-| 78 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-unknown.md` | en | 9829 | 39 | **no** | no page markers |
+| 85 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-13-2013.md` | en | 6357 | 35 | **no** | no page markers |
+| 79 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011-b.md` | en | 3664 | 21 | **no** | no page markers |
+| 79 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011.md` | en | 3664 | 21 | **no** | no page markers |
+| 78 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-21-2023.md` | en | 9829 | 39 | **no** | no page markers |
 | 75 | `husserl/husserl-hua-1-cartesianische-meditationen-und-pariser-vortrage.md` | de | 4347 | 17 | **no** |  |
 | 68 | `husserl/husserl-hua-17-formale-und-transzendentale-logik-versuch-einer-kritik-der-logischen-vernunft.md` | de | 10082 | 17 | **no** |  |
 | 67 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-9-2009.md` | en | 9478 | 38 | **no** | no page markers |
 | 62 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | en | 15668 | 10 | **no** |  |
 | 58 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-12-2012.md` | en | 5293 | 28 | **no** | no page markers |
-| 58 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-m-brainard-r-bruzina-s-crowell-a-mickunas-t-1.md` | en | 6092 | 27 | **no** | no page markers |
+| 58 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-12-2012-b.md` | en | 6092 | 27 | **no** | no page markers |
 | 57 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-7-2007.md` | en | 4062 | 14 | **no** | no page markers |
 | 49 | `henry/henry-phenomenologie-de-la-vie-iii-de-lart-et-du-politique.md` | fr | 3100 | 9 | **no** |  |
-| 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-daniele-de-santis-emiliano-trizio.md` | en | 7451 | 1 | **no** | no page markers |
-| 47 | `husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 12920 | 19 | **no** |  |
-| 47 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-unknown-1.md` | en | 7370 | 24 | **no** | no page markers |
-| 44 | `bernet/bernet-derrida-and-phenomenology-rudolf-bernet-auth-william-r-mckenna-j-claude-evans.md` | en | 7806 | 1 | **no** | no page markers |
+| 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-15-2017.md` | en | 7451 | 1 | **no** | no page markers |
+| 47 | `husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md` | de | 12920 | 19 | **no** |  |
+| 47 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-23.md` | en | 7370 | 24 | **no** | no page markers |
+| 44 | `bernet/mckenna-evans-ed-derrida-and-phenomenology.md` | en | 7806 | 1 | **no** | no page markers |
 | 43 | `heidegger/heidegger-ga-19-platon-sophistes.md` | de | 8961 | 24 | **no** |  |
 | 41 | `derrida/derrida-the-animal-that-therefore-i-am.md` | en | 3005 | 4 | **no** | no page markers |
 | 40 | `husserl/husserl-hua-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-1917-18.md` | de | 5429 | 18 | **no** |  |
 | 38 | `husserl/husserl-hua-19-1-logische-untersuchungen-zweiter-band-erster-teil.md` | de | 9388 | 14 | **no** |  |
-| 35 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md` | de | 10007 | 13 | **no** |  |
-| 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | en | 17038 | 1 | **no** | no page markers |
-| 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | en | 17851 | 1 | **no** | no page markers |
-| 33 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | en | 17575 | 1 | **no** | no page markers |
+| 35 | `husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md` | de | 10007 | 13 | **no** |  |
+| 33 | `bernet/bernet-force-drive-desire-b.md` | en | 17038 | 1 | **no** | no page markers |
+| 33 | `bernet/bernet-force-drive-desire.md` | en | 17851 | 1 | **no** | no page markers |
+| 33 | `bernet/drummond-hoffe-ed-husserl.md` | en | 17575 | 1 | **no** | no page markers |
 | 33 | `derrida/derrida-hospitalite.md` | fr | 4757 | 6 | **no** | no page markers |
 | 33 | `derrida/derrida-le-parjure-et-le-pardon-volume-i.md` | fr | 6190 | 8 | **no** | no page markers |
 
@@ -64,41 +64,41 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 
 | Hits | File | Lines | Section | Peak (hits) |
 | ---: | --- | --- | --- | --- |
-| 225 | `bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md` | 1–13431 | (before first heading) | :7903 (19) |
+| 225 | `bernet/lohmar-yamaguchi-ed-on-time.md` | 1–13431 | (before first heading) | :7903 (19) |
 | 206 | `begout/begout-la-genealogie-de-la-logique.md` | 354–471 | Phénoménologie statique et phénoménologie génétique  : la révolution g | :382 (141) |
 | 170 | `bernet/bernet-edmund-husserl-darstellung-seines-denkens.md` | 1–9864 | (before first heading) | :7597 (28) |
-| 99 | `bernet/bernet-founding-psychoanalysis-phenomenologically.md` | 1–1 | (before first heading) | :1 (99) |
-| 89 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 2538–2614 | Static and Genetic Constitution | :2538 (89) |
+| 99 | `bernet/lohmar-brudzinska-ed-founding-psychoanalysis-phenomenologically.md` | 1–1 | (before first heading) | :1 (99) |
+| 89 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | 2538–2614 | Static and Genetic Constitution | :2538 (89) |
 | 66 | `begout/begout-la-genealogie-de-la-logique.md` | 687–774 | réhabilitation et transfiguration du principe d’association dans la ph | :687 (50) |
 | 62 | `husserl/husserl-hua-11-analysen-zur-passiven-synthesis.md` | 4427–4523 | STATISCHE UND GENETISCHE PHÄNOMENOLOGISCHE METHODE [^1] | :4452 (55) |
 | 60 | `derrida/derrida-writing-and-difference.md` | 1381–1461 | “Genesis and Structure” and Phenomenology | :1403 (44) |
 | 49 | `begout/begout-la-genealogie-de-la-logique.md` | 639–686 | L’analyse génétique de la passivité  : le commencement et l’abstractio | :639 (49) |
-| 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-daniele-de-santis-emiliano-trizio.md` | 1–7451 | (before first heading) | :4482 (11) |
+| 49 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-15-2017.md` | 1–7451 | (before first heading) | :4482 (11) |
 | 45 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-3-2003.md` | 3087–3132 | III | :3097 (45) |
 | 45 | `derrida/derrida-life-death.md` | 255–348 | Programs[1](chi-derrida-life-0026.xhtml#fn18) | :263 (44) |
 | 44 | `begout/begout-la-genealogie-de-la-logique.md` | 1653–1726 | Conclusion | :1657 (39) |
-| 44 | `bernet/bernet-derrida-and-phenomenology-rudolf-bernet-auth-william-r-mckenna-j-claude-evans.md` | 1–7806 | (before first heading) | :6172 (13) |
+| 44 | `bernet/mckenna-evans-ed-derrida-and-phenomenology.md` | 1–7806 | (before first heading) | :6172 (13) |
 | 40 | `brentano/brentano-psychologie-descriptive.md` | 421–521 | Psychognosie et psychologie génétique1 | :440 (32) |
 | 39 | `derrida/derrida-la-vie-la-mort.md` | 459–640 | Programmes[1](chap1.xhtml#ntb-018) | :469 (38) |
 | 38 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | 2287–2344 | § 2. Husserl and Natorp: Intuition versus Reconstruction, Or Intuition | :2321 (38) |
 | 37 | `derrida/derrida-life-death.md` | 655–732 | The Supplement of the Other, of Death, of Meaning, of Life | :657 (28) |
 | 35 | `derrida/derrida-la-vie-la-mort.md` | 1141–1278 | La logique du supplément Le supplément d’autrui, de mort, de sens, de  | :1183 (26) |
-| 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md` | 1–17038 | (before first heading) | :2454 (3) |
-| 33 | `bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md` | 1–17851 | (before first heading) | :2590 (3) |
-| 33 | `bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md` | 1–17575 | (before first heading) | :13908 (5) |
-| 33 | `zizek/zizek-less-than-nothing-hegel-and-the-shadow-of-dialectical-slavoj-zizek.md` | 1–14695 | (before first heading) | :4408 (5) |
+| 33 | `bernet/bernet-force-drive-desire-b.md` | 1–17038 | (before first heading) | :2454 (3) |
+| 33 | `bernet/bernet-force-drive-desire.md` | 1–17851 | (before first heading) | :2590 (3) |
+| 33 | `bernet/drummond-hoffe-ed-husserl.md` | 1–17575 | (before first heading) | :13908 (5) |
+| 33 | `zizek/zizek-less-than-nothing.md` | 1–14695 | (before first heading) | :4408 (5) |
 | 32 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | 3824–3879 | II. The Transcendental Problematic of Generativity and the Problem of  | :3830 (32) |
 | 31 | `derrida/derrida-of-grammatology-40th.md` | 1–5292 | (before first heading) | :2489 (7) |
-| 30 | `zizek/zizek-interrogating-the-real-slavoj-zizek.md` | 1–2538 | (before first heading) | :709 (17) |
+| 30 | `zizek/zizek-interrogating-the-real.md` | 1–2538 | (before first heading) | :709 (17) |
 | 29 | `husserl/husserl-hua-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil.md` | 1178–1308 | (Juni 1921) | :1261 (26) |
 | 29 | `husserl/husserl-hua-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-1929-1935.md` | 6044–6222 | MONADOLOGIE | :6101 (24) |
 | 26 | `begout/begout-la-genealogie-de-la-logique.md` | 1250–1287 | Le démantèlement des idéalisations et le fondement originaire de l’évi | :1254 (26) |
 | 26 | `moran/moran-cohen-the-husserl-dictionary.md` | 336–483 | — A — | :372 (22) |
 | 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-7-2007.md` | 3787–3979 | [Review of Walter Brogan’s Heidegger and Aristotle: The Twofoldness of | :3818 (23) |
-| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-john-j-drummond-1.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
-| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-drummond-john-jhopkins-burt.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
-| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md` | 2026–2061 | § 2. Validity Foundation and Genetic Foundation in the Ego’s Self-Cons | :2026 (25) |
-| 25 | `zizek/zizek-in-defense-of-lost-causes-slavoj-zizek.md` | 1–5826 | (before first heading) | :1775 (6) |
+| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011-b.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
+| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011.md` | 1437–1568 | 7  The Co-essentiality of Consciousness and Being | :1439 (14) |
+| 25 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-10-2010.md` | 2026–2061 | § 2. Validity Foundation and Genetic Foundation in the Ego’s Self-Cons | :2026 (25) |
+| 25 | `zizek/zizek-in-defense-of-lost-causes.md` | 1–5826 | (before first heading) | :1775 (6) |
 | 24 | `begout/begout-la-genealogie-de-la-logique.md` | 1194–1217 | Genèse de la logique et logique de la genèse | :1194 (24) |
 | 24 | `begout/begout-la-genealogie-de-la-logique.md` | 1399–1498 | Syntaxe et catégories antéprédicative de la perception | :1433 (21) |
 | 23 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-1-2001.md` | 3736–3796 | [Limitations: On Steinbock's "Generative Phenomenology"](contents.xhtm | :3743 (23) |
@@ -112,15 +112,15 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 | 19 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-4-2004.md` | 2405–2574 | Notes | :2471 (17) |
 | 19 | `derrida/derrida-life-death.md` | 837–937 | The Story of the Colossus | :896 (13) |
 | 18 | `begout/begout-la-genealogie-de-la-logique.md` | 589–638 | La passivité dans l’horizon de la logique transcendantale | :591 (18) |
-| 18 | `bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md` | 187–328 | Structure of the Presentation | :268 (18) |
+| 18 | `bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md` | 187–328 | Structure of the Presentation | :268 (18) |
 | 18 | `derrida/derrida-life-death.md` | 735–832 | [The Indefatigable](chi-derrida-life-0006.xhtml#toc) | :767 (16) |
 | 18 | `derrida/derrida-the-animal-that-therefore-i-am.md` | 246–967 | (More to Follow) | :638 (8) |
 | 18 | `derrida/derrida-the-gift-of-death.md` | 1–1154 | (before first heading) | :951 (6) |
 | 18 | `husserl/husserl-hua-17-formale-und-transzendentale-logik-versuch-einer-kritik-der-logischen-vernunft.md` | 6653–6766 | § 2. Aus der allgemeinen Theorie der Intentionalität | :6695 (13) |
 | 18 | `husserl/husserl-hua-dok-4-edmund-husserl-bibliography.md` | 4314–7663 | 3.2. SECONDARY LITERATURE IN ENGLISH | :5885 (5) |
-| 18 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md` | 1665–1713 | § 6. Interpretive proposals | :1667 (18) |
-| 17 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-john-j-drummond-1.md` | 1423–1436 | 6  Essences and Transcendental Genesis | :1423 (17) |
-| 17 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-drummond-john-jhopkins-burt.md` | 1423–1436 | 6  Essences and Transcendental Genesis | :1423 (17) |
+| 18 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-10-2010.md` | 1665–1713 | § 6. Interpretive proposals | :1667 (18) |
+| 17 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011-b.md` | 1423–1436 | 6  Essences and Transcendental Genesis | :1423 (17) |
+| 17 | `new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011.md` | 1423–1436 | 6  Essences and Transcendental Genesis | :1423 (17) |
 | 17 | `sartre/sartre-critique-de-la-raison-dialectique-tome-1.md` | 1–75561 | (before first heading) | :1879 (1) |
 | 17 | `sartre/sartre-letre-et-le-neant.md` | 4634–4919 | I V | :4814 (6) |
 | 16 | `derrida/derrida-dissemination.md` | 1–31563 | (before first heading) | :6355 (3) |
@@ -138,7 +138,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1653–1726, Conclusion: 44 hits, peak :1657 (39); not in the notes
 - 1250–1287, Le démantèlement des idéalisations et le fondement originaire de l’évi: 26 hits, peak :1254 (26); not in the notes
 
-**`bernet/bernet-on-time-new-contributions-to-the-husserlian-phenomenology.md`** (225 hits)
+**`bernet/lohmar-yamaguchi-ed-on-time.md`** (225 hits)
 
 - 1–13431, (before first heading): 225 hits, peak :7903 (19); not in the notes
 
@@ -173,7 +173,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 479–650, Transition (Oedipus’s Faux Pas): 10 hits, peak :597 (6); not in the notes
 - 1679–1796, Thesis, Hypothesis, Prosthesis: 4 hits, peak :1725 (4); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-hopkins-burt-drummond-john-r-bruzina-s-crowell.md`** (141 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-10-2010.md`** (141 hits)
 
 - 2026–2061, § 2. Validity Foundation and Genetic Foundation in the Ego’s Self-Cons: 25 hits, peak :2026 (25); not in the notes
 - 1665–1713, § 6. Interpretive proposals: 18 hits, peak :1667 (18); not in the notes
@@ -209,7 +209,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 4387–4573, Wir, die Anderen. Die Reflexion in der Einfühlung: 8 hits, peak :4484 (7); not in the notes
 - 1712–1935, Nr. 11: 5 hits, peak :1730 (4); not in the notes
 
-**`bernet/bernet-an-introduction-to-husserlian-phenomenology-bernet-kern-marbach.md`** (117 hits)
+**`bernet/bernet-kern-marbach-an-introduction-to-husserlian-phenomenology.md`** (117 hits)
 
 - 2538–2614, Static and Genetic Constitution: 89 hits, peak :2538 (89); not in the notes
 - 187–328, Structure of the Presentation: 18 hits, peak :268 (18); not in the notes
@@ -245,7 +245,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 4000–4231, LA C O N N A I S S A N C E C O M M E TY P E D E R E L AT I O N: 9 hits, peak :4178 (6); not in the notes
 - 9248–11627, C H A P IT R E P R E M I E R: 5 hits, peak :9848 (3); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-editor-john-j-drummond-editor.md`** (100 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-20.md`** (100 hits)
 
 - 5442–6707, Index: 9 hits, peak :5843 (3); not in the notes
 - 1356–1389, From Psychologism to Transcendental Philosophy: 9 hits, peak :1368 (9); not in the notes
@@ -254,7 +254,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 1104–1160, Fourth Period. The Younger Generations: 6 hits, peak :1116 (6); not in the notes
 - 1016–1070, Second Period: Teaching and Influence: 6 hits, peak :1062 (6); not in the notes
 
-**`bernet/bernet-founding-psychoanalysis-phenomenologically.md`** (99 hits)
+**`bernet/lohmar-brudzinska-ed-founding-psychoanalysis-phenomenologically.md`** (99 hits)
 
 - 1–1, (before first heading): 99 hits, peak :1 (99); not in the notes
 
@@ -285,7 +285,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 3632–3662, Eleven Ellipsis: 2 hits, peak :3655 (2); not in the notes
 - 1597–1905, Freud and the Scene of Writing: 2 hits, peak :1731 (2); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-marcus-brainard-john-j-drummond-burt-hopkins.md`** (85 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-13-2013.md`** (85 hits)
 
 - 1036–1055, 1.1 Phenomenology in the 1920s: 12 hits, peak :1040 (12); not in the notes
 - 3027–3137, Husserl: 8 hits, peak :3029 (6); not in the notes
@@ -294,7 +294,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2371–2391, 1.1 The Science of the Life-World and Its Methodological Assumptions: 5 hits, peak :2377 (5); not in the notes
 - 5938–6357, [Index](content.xhtml#bck_index1): 3 hits, peak :6094 (2); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-burt-c-hopkins-john-j-drummond-1.md`** (79 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011-b.md`** (79 hits)
 
 - 1437–1568, 7  The Co-essentiality of Consciousness and Being: 25 hits, peak :1439 (14); not in the notes
 - 1423–1436, 6  Essences and Transcendental Genesis: 17 hits, peak :1423 (17); not in the notes
@@ -303,7 +303,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2061–2082, 6  Concluding Remarks: 4 hits, peak :2067 (4); not in the notes
 - 905–918, 7  Conclusion: 3 hits, peak :907 (3); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-drummond-john-jhopkins-burt.md`** (79 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-11-2011.md`** (79 hits)
 
 - 1437–1568, 7  The Co-essentiality of Consciousness and Being: 25 hits, peak :1439 (14); not in the notes
 - 1423–1436, 6  Essences and Transcendental Genesis: 17 hits, peak :1423 (17); not in the notes
@@ -312,7 +312,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2061–2082, 6  Concluding Remarks: 4 hits, peak :2067 (4); not in the notes
 - 905–918, 7  Conclusion: 3 hits, peak :907 (3); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-unknown.md`** (78 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-21-2023.md`** (78 hits)
 
 - 2419–2469, 6 An alternative mirror theory: kinematics and an a posteriori reconst: 15 hits, peak :2423 (15); not in the notes
 - 6408–6505, 3.2 Gestalttheorie and thematic activity: 8 hits, peak :6419 (7); not in the notes
@@ -366,7 +366,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2949–2962, [The Logical and Historical Element in Hegel’s Philosophy](content.xht: 3 hits, peak :2959 (3); not in the notes
 - 4372–4412, 1. On Giving “Flesh and Bones” to Husserl’s “allgemeine Operationsform: 2 hits, peak :4401 (2); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-m-brainard-r-bruzina-s-crowell-a-mickunas-t-1.md`** (58 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-12-2012-b.md`** (58 hits)
 
 - 2256–2448, II: 10 hits, peak :2258 (10); not in the notes
 - 3797–3910, Chapter 5. Dialectic: 5 hits, peak :3875 (5); not in the notes
@@ -393,11 +393,11 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 821–937, DISCUSSION: 3 hits, peak :848 (3); not in the notes
 - 2714–3100, PHÉNOMÉNOLOGIE MATÉRIELLE: 2 hits, peak :3020 (2); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-daniele-de-santis-emiliano-trizio.md`** (49 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-15-2017.md`** (49 hits)
 
 - 1–7451, (before first heading): 49 hits, peak :4482 (11); not in the notes
 
-**`husserl/husserl-hua-9-phaanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (47 hits)
+**`husserl/husserl-hua-9-phanomenologische-psychologie-vorlesungen-sommersemester-1925.md`** (47 hits)
 
 - 4884–4935, 5. Die prinzipielle Funktion der rein phänomenologischen Psychologie f: 9 hits, peak :4905 (9); not in the notes
 - 9897–11188, II. Nehmen wir nun ein gewissermaßen entgegengesetztes Problem, das su: 6 hits, peak :11068 (4); not in the notes
@@ -406,7 +406,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 9784–9896, BEILAGE XXVI (zu § 43): <Über die Monade.> [^2]: 4 hits, peak :9877 (3); not in the notes
 - 11786–11823, TEXTKRITISCHE ANMERKUNGEN: 2 hits, peak :11788 (2); not in the notes
 
-**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-and-phenomenological-unknown-1.md`** (47 hits)
+**`new-yearbook-for-phenomenology/new-yearbook-for-phenomenology-23.md`** (47 hits)
 
 - 2461–2565, 3 Recognition or empathy? Between Honneth and Husserl: 5 hits, peak :2468 (4); not in the notes
 - 5051–7370, Index: 4 hits, peak :5824 (2); not in the notes
@@ -415,7 +415,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 2302–2356, 1.1 Honneth on Reification and Affective Attunement: 3 hits, peak :2341 (3); not in the notes
 - 2298–2301, 1 Affect, attention, and evaluative perception: Honneth and Husserl: 3 hits, peak :2300 (3); not in the notes
 
-**`bernet/bernet-derrida-and-phenomenology-rudolf-bernet-auth-william-r-mckenna-j-claude-evans.md`** (44 hits)
+**`bernet/mckenna-evans-ed-derrida-and-phenomenology.md`** (44 hits)
 
 - 1–7806, (before first heading): 44 hits, peak :6172 (13); not in the notes
 
@@ -453,7 +453,7 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 4065–4100, § 34. Rückbeziehung der Humeschen Untersuchung auf zwei Fragen: 3 hits, peak :4074 (3); not in the notes
 - 1341–1563, LOGISCHE UNTERSUCHUNGEN: 3 hits, peak :1384 (2); not in the notes
 
-**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-ersterteil-1905-1920.md`** (35 hits)
+**`husserl/husserl-hua-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920.md`** (35 hits)
 
 - 7600–7704, Zusammenhänge zwischen psychologischem Ursprung und phänomenologischem: 14 hits, peak :7648 (12); not in the notes
 - 7535–7599, a) Psychologischer und phänomenologischer Ursprung: 6 hits, peak :7561 (6); not in the notes
@@ -462,15 +462,15 @@ Sections with at least 8 hits in which none of the compared notes has a pointer.
 - 7707–7750, PROBLEM DER APPERZEPTION: 2 hits, peak :7717 (2); not in the notes
 - 9583–9771, <§ 12.> Ergänzungen: <Meine Leiblichkeit als erste psychophysische Geg: 1 hits, peak :9660 (1); not in the notes
 
-**`bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis-rudolf-bernet-authorsarah-allen-translator.md`** (33 hits)
+**`bernet/bernet-force-drive-desire-b.md`** (33 hits)
 
 - 1–17038, (before first heading): 33 hits, peak :2454 (3); not in the notes
 
-**`bernet/bernet-force-drive-desire-a-philosophy-of-psychoanalysis.md`** (33 hits)
+**`bernet/bernet-force-drive-desire.md`** (33 hits)
 
 - 1–17851, (before first heading): 33 hits, peak :2590 (3); not in the notes
 
-**`bernet/bernet-husserl-german-perspectives-bernet-rudolf-erhard-christopher-held-klaus-landgrebe.md`** (33 hits)
+**`bernet/drummond-hoffe-ed-husserl.md`** (33 hits)
 
 - 1–17575, (before first heading): 33 hits, peak :13908 (5); not in the notes
 

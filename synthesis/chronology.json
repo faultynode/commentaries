@@ -157,7 +157,7 @@
           "evidence": "\"a Dutch translation appeared in 1684, and the first Latin edition in Amsterdam in 1701\""
         }
       ],
-      "note": "The date was written into the commentary's opening on 2026-10-18 from Cottingham's translator's preface (The Philosophical Writings of Descartes, vol. I, p. 7; faultynode/sources sources/descartes/descartes-cottingham-vol1.md). 1628 stands for 'probably 1628 or a few years earlier'. The commentary itself follows Heffernan's 1998 edition. The work was unpublished until 1684/1701, which bounds what readers before then could know of it."
+      "note": "The date was written into the commentary's opening on 2026-10-18 from Cottingham's translator's preface (The Philosophical Writings of Descartes, vol. I, p. 7; faultynode/sources sources/descartes/descartes-the-philosophical-writings-of-descartes-volume-i.md). 1628 stands for 'probably 1628 or a few years earlier'. The commentary itself follows Heffernan's 1998 edition. The work was unpublished until 1684/1701, which bounds what readers before then could know of it."
     },
     {
       "commentary": "fichte-science-of-knowing-commentary",
@@ -327,7 +327,7 @@
       ]
     },
     {
-      "commentary": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary",
+      "commentary": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary",
       "role": "primary",
       "status": "resolved",
       "strata": [
@@ -544,7 +544,7 @@
       "note": "Stays unresolved for want of the volume, not for want of a pass: no edition of Erfahrung und Urteil is in faultynode/sources, so the Landgrebe compilation strata cannot be taken from the source the way GA 18 and Hua XVII were. Resolving it means bringing the volume into the sources repo first."
     },
     {
-      "commentary": "husserl-formal-and-transcendental-logic-commentary",
+      "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
       "role": "primary",
       "status": "resolved",
       "note": "The 1937 annotations sit in an apparatus beneath the 1929 text, not in it. A unit takes the 1937 stratum only where the commentary reads an annotation; the running text is 1929 throughout.",
@@ -748,7 +748,7 @@
       ]
     },
     {
-      "commentary": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary",
+      "commentary": "husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary",
       "role": "reception",
       "status": "unresolved",
       "strata": [

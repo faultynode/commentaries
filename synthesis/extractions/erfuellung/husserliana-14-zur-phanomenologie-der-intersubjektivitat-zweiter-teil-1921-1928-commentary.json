@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "erfuellung",
-  "commentary": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary",
+  "commentary": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary",
   "source_sha256": "da58cc3ebb605bd83e1ad7d0c316c73dcb1ae9f125ec6d99734f4e5cc544e1da",
   "extracted_at": "2026-11-02",
   "extractor": {
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "erfuellung/hua-14/001",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-iii",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-iii",
       "primary_locator": "Hua XIV XXXIII-XXXV",
       "term": "fulfilment",
       "status": "presupposed",
@@ -23,7 +23,7 @@
     },
     {
       "id": "erfuellung/hua-14/002",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-no-1-the-apperception-of-one-s-own-body-as-the-original-bodily-apperception-and",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-no-1-the-apperception-of-one-s-own-body-as-the-original-bodily-apperception-and",
       "primary_locator": "Hua XIV 3-4",
       "term": "fulfilment",
       "status": "criticized",
@@ -32,7 +32,7 @@
     },
     {
       "id": "erfuellung/hua-14/003",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-no-1-the-apperception-of-one-s-own-body-as-the-original-bodily-apperception-and",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-no-1-the-apperception-of-one-s-own-body-as-the-original-bodily-apperception-and",
       "primary_locator": "Hua XIV 3-4",
       "term": "fulfilment",
       "status": "revised",
@@ -41,7 +41,7 @@
     },
     {
       "id": "erfuellung/hua-14/004",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h4-normal-and-anomalous-empathy-here-as-purely-somatological-experience",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h4-normal-and-anomalous-empathy-here-as-purely-somatological-experience",
       "primary_locator": "Hua XIV 124-125",
       "term": "disappointment",
       "status": "introduced",
@@ -50,7 +50,7 @@
     },
     {
       "id": "erfuellung/hua-14/005",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-appendix-xvi-on-the-theory-of-empathy-i-and-other-egos-may-1919",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-appendix-xvi-on-the-theory-of-empathy-i-and-other-egos-may-1919",
       "primary_locator": "Hua XIV 141-142",
       "term": "coincidence",
       "status": "introduced",
@@ -59,7 +59,7 @@
     },
     {
       "id": "erfuellung/hua-14/006",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-appendix-xviii-the-re-imagining-of-my-stream-of-consciousness-and-the-possibilit",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-appendix-xviii-the-re-imagining-of-my-stream-of-consciousness-and-the-possibilit",
       "primary_locator": "Hua XIV 147",
       "term": "empty re-imagining",
       "status": "introduced",
@@ -68,7 +68,7 @@
     },
     {
       "id": "erfuellung/hua-14/007",
-      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary#h3-appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-wi",
+      "locator": "husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary#h3-appendix-xx-the-universe-of-the-possibilities-of-my-being-otherwise-coincides-wi",
       "primary_locator": "Hua XIV 156",
       "term": "disappointment",
       "status": "presupposed",

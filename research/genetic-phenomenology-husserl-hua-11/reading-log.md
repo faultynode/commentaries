@@ -420,7 +420,7 @@ accounted for here or above.
 - `henry/henry-phenomenologie-de-la-vie-iii-…`: "genèse" in essays on Marx
   and art; off the question.
 - `zizek/*` (three files): off the question.
-- `bernet/bernet-founding-psychoanalysis-phenomenologically.md`: a single
+- `bernet/lohmar-brudzinska-ed-founding-psychoanalysis-phenomenologically.md`: a single
   line (corpus map), so no line reference is possible; psychoanalysis.
 - `bernet/bernet-force-drive-desire-…` (two files, duplicates): 33 scattered
   hits; psychoanalysis; not Hua XI's method.

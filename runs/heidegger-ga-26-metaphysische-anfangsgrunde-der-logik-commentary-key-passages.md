@@ -1,6 +1,6 @@
 # Key passages: Heidegger, *Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz* (GA 26)
 
-Commentary: commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.md
+Commentary: commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.md
 Source: sources/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik.md  (German, Klostermann pagination "GA 26 n"; not on the "Unsafe to quote" list, but the corpus map warns that the conversion inserts fake `###` headings at line breaks, and this backfill found column-interleaving, a truncated paragraph and OCR slips that reverse or blur key terms: see the caveats below)
 Close readings: none yet.
 

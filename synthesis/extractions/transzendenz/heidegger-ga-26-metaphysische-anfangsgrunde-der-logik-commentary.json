@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "transzendenz",
-  "commentary": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary",
+  "commentary": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary",
   "source_sha256": "5e19fd1e79c89e9f869ca484270345e7d65e3ee11f7948f5abadc97e3b56ea4f",
   "extracted_at": "2026-10-05",
   "extractor": {
@@ -14,7 +14,7 @@
   "units": [
     {
       "id": "transzendenz/ga26/001",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h1-heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-c",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h1-heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-c",
       "term": "transcendence",
       "status": "criticized",
       "claim": "The commentary guards against taking transcendence as the epistemological subject-object relation or as a synonym for intentionality; it is Dasein's surpassing of beings toward world and makes intentional comportment possible.",
@@ -22,7 +22,7 @@
     },
     {
       "id": "transzendenz/ga26/002",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being",
       "primary_locator": "GA 26 § 5b",
       "stratum": "ga26-1928",
       "term": "Urtranszendenz",
@@ -32,7 +32,7 @@
     },
     {
       "id": "transzendenz/ga26/003",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h3-second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h3-second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem",
       "primary_locator": "GA 26, Second Main Part, introduction",
       "stratum": "ga26-1928",
       "term": "epekeina tēs ousias",
@@ -42,7 +42,7 @@
     },
     {
       "id": "transzendenz/ga26/004",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b",
       "stratum": "ga26-1928",
       "term": "ontic transcendence",
@@ -52,7 +52,7 @@
     },
     {
       "id": "transzendenz/ga26/005",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b",
       "stratum": "ga26-1928",
       "term": "intentionality",
@@ -62,7 +62,7 @@
     },
     {
       "id": "transzendenz/ga26/006",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b",
       "stratum": "ga26-1928",
       "term": "transcendence (vulgar concept)",
@@ -72,7 +72,7 @@
     },
     {
       "id": "transzendenz/ga26/007",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b",
       "stratum": "ga26-1928",
       "term": "original transcendence",
@@ -82,7 +82,7 @@
     },
     {
       "id": "transzendenz/ga26/008",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b, p. 170",
       "stratum": "ga26-1928",
       "term": "primal transcendence",
@@ -92,7 +92,7 @@
     },
     {
       "id": "transzendenz/ga26/009",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b, p. 170",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -102,7 +102,7 @@
     },
     {
       "id": "transzendenz/ga26/010",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence",
       "primary_locator": "GA 26 § 9b",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -112,7 +112,7 @@
     },
     {
       "id": "transzendenz/ga26/011",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
       "primary_locator": "GA 26 § 10",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -122,7 +122,7 @@
     },
     {
       "id": "transzendenz/ga26/012",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
       "primary_locator": "GA 26 § 10",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -132,7 +132,7 @@
     },
     {
       "id": "transzendenz/ga26/013",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time",
       "primary_locator": "GA 26 § 10",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -142,7 +142,7 @@
     },
     {
       "id": "transzendenz/ga26/014",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "transcendere",
@@ -152,7 +152,7 @@
     },
     {
       "id": "transzendenz/ga26/015",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "the transcendent",
@@ -162,7 +162,7 @@
     },
     {
       "id": "transzendenz/ga26/016",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "immanence",
@@ -172,7 +172,7 @@
     },
     {
       "id": "transzendenz/ga26/017",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "epistemological concept of transcendence",
@@ -182,7 +182,7 @@
     },
     {
       "id": "transzendenz/ga26/018",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "theological concept of transcendence",
@@ -192,7 +192,7 @@
     },
     {
       "id": "transzendenz/ga26/019",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "the transcendent",
@@ -202,7 +202,7 @@
     },
     {
       "id": "transzendenz/ga26/020",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, A 373",
       "stratum": "ga26-1928",
       "term": "finite ecstatic transcendence",
@@ -212,7 +212,7 @@
     },
     {
       "id": "transzendenz/ga26/021",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, p. 210",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -222,7 +222,7 @@
     },
     {
       "id": "transzendenz/ga26/022",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -232,7 +232,7 @@
     },
     {
       "id": "transzendenz/ga26/023",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, p. 211",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -242,7 +242,7 @@
     },
     {
       "id": "transzendenz/ga26/024",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, note",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -252,7 +252,7 @@
     },
     {
       "id": "transzendenz/ga26/025",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "what is surpassed",
@@ -262,7 +262,7 @@
     },
     {
       "id": "transzendenz/ga26/026",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, p. 212",
       "stratum": "ga26-1928",
       "term": "transcending",
@@ -272,7 +272,7 @@
     },
     {
       "id": "transzendenz/ga26/027",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, p. 212",
       "stratum": "ga26-1928",
       "term": "world",
@@ -282,7 +282,7 @@
     },
     {
       "id": "transzendenz/ga26/028",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "being-in-the-world",
@@ -292,7 +292,7 @@
     },
     {
       "id": "transzendenz/ga26/029",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -302,7 +302,7 @@
     },
     {
       "id": "transzendenz/ga26/030",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -312,7 +312,7 @@
     },
     {
       "id": "transzendenz/ga26/031",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -322,7 +322,7 @@
     },
     {
       "id": "transzendenz/ga26/032",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence",
       "primary_locator": "GA 26 § 11a, p. 217",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -332,7 +332,7 @@
     },
     {
       "id": "transzendenz/ga26/033",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "world",
@@ -342,7 +342,7 @@
     },
     {
       "id": "transzendenz/ga26/034",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "transcendental concept of world",
@@ -352,7 +352,7 @@
     },
     {
       "id": "transzendenz/ga26/035",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "self-transcendence",
@@ -362,7 +362,7 @@
     },
     {
       "id": "transzendenz/ga26/036",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -372,7 +372,7 @@
     },
     {
       "id": "transzendenz/ga26/037",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -382,7 +382,7 @@
     },
     {
       "id": "transzendenz/ga26/038",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b",
       "stratum": "ga26-1928",
       "term": "epekeina tēs ousias",
@@ -392,7 +392,7 @@
     },
     {
       "id": "transzendenz/ga26/039",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b, p. 238",
       "stratum": "ga26-1928",
       "term": "for-the-sake-of",
@@ -402,7 +402,7 @@
     },
     {
       "id": "transzendenz/ga26/040",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world",
       "primary_locator": "GA 26 § 11b, p. 238",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -412,7 +412,7 @@
     },
     {
       "id": "transzendenz/ga26/041",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "transcending",
@@ -422,7 +422,7 @@
     },
     {
       "id": "transzendenz/ga26/042",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -432,7 +432,7 @@
     },
     {
       "id": "transzendenz/ga26/043",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c, p. 248",
       "stratum": "ga26-1928",
       "term": "Widerhalt",
@@ -442,7 +442,7 @@
     },
     {
       "id": "transzendenz/ga26/044",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "transcending",
@@ -452,7 +452,7 @@
     },
     {
       "id": "transzendenz/ga26/045",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -462,7 +462,7 @@
     },
     {
       "id": "transzendenz/ga26/046",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "Überschwung",
@@ -472,7 +472,7 @@
     },
     {
       "id": "transzendenz/ga26/047",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c, p. 249",
       "stratum": "ga26-1928",
       "term": "world-entry",
@@ -482,7 +482,7 @@
     },
     {
       "id": "transzendenz/ga26/048",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "world-entry",
@@ -492,7 +492,7 @@
     },
     {
       "id": "transzendenz/ga26/049",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c",
       "stratum": "ga26-1928",
       "term": "world-entry",
@@ -502,7 +502,7 @@
     },
     {
       "id": "transzendenz/ga26/050",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world",
       "primary_locator": "GA 26 § 11c, p. 252",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -512,7 +512,7 @@
     },
     {
       "id": "transzendenz/ga26/051",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -522,7 +522,7 @@
     },
     {
       "id": "transzendenz/ga26/052",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -532,7 +532,7 @@
     },
     {
       "id": "transzendenz/ga26/053",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "Entrückung",
@@ -542,7 +542,7 @@
     },
     {
       "id": "transzendenz/ga26/054",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -552,7 +552,7 @@
     },
     {
       "id": "transzendenz/ga26/055",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12, p. 271",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -562,7 +562,7 @@
     },
     {
       "id": "transzendenz/ga26/056",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -572,7 +572,7 @@
     },
     {
       "id": "transzendenz/ga26/057",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium",
       "primary_locator": "GA 26 § 12",
       "stratum": "ga26-1928",
       "term": "swinging-over",
@@ -582,7 +582,7 @@
     },
     {
       "id": "transzendenz/ga26/058",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
       "primary_locator": "GA 26 § 13",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -592,7 +592,7 @@
     },
     {
       "id": "transzendenz/ga26/059",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
       "primary_locator": "GA 26 § 13, p. 276",
       "stratum": "ga26-1928",
       "term": "for-the-sake-of",
@@ -602,7 +602,7 @@
     },
     {
       "id": "transzendenz/ga26/060",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
       "primary_locator": "GA 26 § 13, p. 276",
       "stratum": "ga26-1928",
       "term": "transcendental freedom",
@@ -612,7 +612,7 @@
     },
     {
       "id": "transzendenz/ga26/061",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground",
       "primary_locator": "GA 26 § 13, p. 279",
       "stratum": "ga26-1928",
       "term": "swinging-over",
@@ -622,7 +622,7 @@
     },
     {
       "id": "transzendenz/ga26/062",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
       "primary_locator": "GA 26 § 14",
       "stratum": "ga26-1928",
       "term": "veritas transcendentalis",
@@ -632,7 +632,7 @@
     },
     {
       "id": "transzendenz/ga26/063",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
       "primary_locator": "GA 26 § 14",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -642,7 +642,7 @@
     },
     {
       "id": "transzendenz/ga26/064",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
       "primary_locator": "GA 26 § 14",
       "stratum": "ga26-1928",
       "term": "surpassing",
@@ -652,7 +652,7 @@
     },
     {
       "id": "transzendenz/ga26/065",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic",
       "primary_locator": "GA 26 § 14, p. 284",
       "stratum": "ga26-1928",
       "term": "transcendence",
@@ -662,7 +662,7 @@
     },
     {
       "id": "transzendenz/ga26/066",
-      "locator": "heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h3-appendix-distance-and-nearness",
+      "locator": "heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h3-appendix-distance-and-nearness",
       "primary_locator": "GA 26, appendix",
       "stratum": "ga26-1928",
       "term": "transcendence",

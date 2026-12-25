@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "konstitution",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
   "source_sha256": "04e5753e083caeb49e03ab9548070ef879b6571320ae58ffdca2c89992f8f95b",
   "extracted_at": "2026-09-14",
   "extractor": {
@@ -13,7 +13,7 @@
   "units": [
     {
       "id": "konstitution/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "Formale und transzendentale Logik, Introduction",
       "stratum": "ftl-1929",
       "term": "consciousness constituting objective sense",
@@ -23,7 +23,7 @@
     },
     {
       "id": "konstitution/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "Formale und transzendentale Logik, Introduction",
       "stratum": "ftl-1929",
       "term": "constitutional insight",
@@ -33,7 +33,7 @@
     },
     {
       "id": "konstitution/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "Formale und transzendentale Logik, Introduction",
       "stratum": "ftl-1929",
       "term": "constituted",
@@ -43,7 +43,7 @@
     },
     {
       "id": "konstitution/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
       "primary_locator": "Formale und transzendentale Logik S 66",
       "stratum": "ftl-1929",
       "term": "constituting subjectivity",
@@ -53,7 +53,7 @@
     },
     {
       "id": "konstitution/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
       "primary_locator": "Formale und transzendentale Logik S 66",
       "stratum": "ftl-1929",
       "term": "constitutive origin-sources",
@@ -63,7 +63,7 @@
     },
     {
       "id": "konstitution/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-phil",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-a-the-first-constitutive-investigations-of-categorial-objectualities-in-the-phil",
       "primary_locator": "Formale und transzendentale Logik, Appendix a)",
       "stratum": "ftl-1929",
       "term": "constitutive investigations",
@@ -73,7 +73,7 @@
     },
     {
       "id": "konstitution/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h",
       "primary_locator": "Formale und transzendentale Logik, Appendix b)",
       "stratum": "ftl-1929",
       "term": "constitutive research",
@@ -83,7 +83,7 @@
     },
     {
       "id": "konstitution/ftl/008",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-clarification-of-the-basic-concepts-to-be-distinguished-as-uncovering-of-the-h",
       "primary_locator": "Formale und transzendentale Logik, Appendix b)",
       "stratum": "ftl-1929",
       "term": "creative constitution",
@@ -93,7 +93,7 @@
     },
     {
       "id": "konstitution/ftl/009",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
       "primary_locator": "Formale und transzendentale Logik, Appendix f)",
       "stratum": "ftl-1929",
       "term": "constituting activity",
@@ -103,7 +103,7 @@
     },
     {
       "id": "konstitution/ftl/010",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti",
       "primary_locator": "Formale und transzendentale Logik, Appendix f)",
       "stratum": "ftl-1929",
       "term": "constituted in the judging community",
@@ -114,7 +114,7 @@
   ],
   "absences": [
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-correlative-double-sense-of-formal-logic",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-correlative-double-sense-of-formal-logic",
       "expected_because": "The correlative double sense of formal logic is the doctrine that apophantics and formal ontology are two directions on one and the same categorial formations, which the neighbouring appendix section a) states as their constitutive investigation. The section works out the correlation with no term of the family."
     }
   ]

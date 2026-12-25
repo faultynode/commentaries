@@ -758,66 +758,66 @@
 
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
-`husserl-formal-and-transcendental-logic-commentary`
+`husserliana-17-formal-and-transcendental-logic-commentary`
 
 - **presupposed** · `reduktion/ftl/001` · *Cartesian Meditations*
   Because the scientific situation has become similar to the one Descartes found, a universal reflection can attempt the bold path of the Cartesian Meditations.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > A universal reflection can, since the scientific situation has in fact become similar to what Descartes found in his youth, attempt the bold path of the Cartesian Meditations.
 
 - **criticized** · `reduktion/ftl/002` · *Cartesian Meditations*
   Unnoticed prejudices direct Descartes' meditations, so that as a whole they already lacked the power of conviction for his contemporaries.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > Unnoticed prejudices direct his meditations, so that, taken as a whole, they already lacked the power of conviction for his contemporaries.
 
 - **presupposed** · `reduktion/ftl/003` · *the style of these meditations*
   The style of grounding the sciences from the absolute knowing subjectivity was never taken up again down to transcendental phenomenology.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > the style of these meditations — from the absolute knowing subjectivity to undertake an absolute grounding of the sciences in their totality, or what for him was the same, an absolute grounding of philosophy — has never again been taken up, down to transcendental phenomenology.
 
 - **revised** · `reduktion/ftl/004` · *paths of radically directed reflections*
   The present work blazes another path of radically directed reflection than the Cartesian one, suggested by the reference of the idea of genuine science back to logic as its norm.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > Other paths of radically directed reflections are possible, and the present work attempts to blaze one — a path suggested precisely by the historical reference of the idea of genuine science back to logic as its norm
 
 - **introduced** · `reduktion/ftl/005` · *suspension of the naive presupposition of the world*
   The naive presupposition of the world is to be suspended and all objective cognition grounded on the sole apodictic givenness of the ego cogito.
-  `husserl-formal-and-transcendental-logic-commentary#h5-a-the-naive-presupposition-of-the-validity-of-objective-logic` · FTL § 93 a · [a) The Naive Presupposition of the Validity of Objective Logic](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#a-the-naive-presupposition-of-the-validity-of-objective-logic)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-the-naive-presupposition-of-the-validity-of-objective-logic` · FTL § 93 a · [a) The Naive Presupposition of the Validity of Objective Logic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-the-naive-presupposition-of-the-validity-of-objective-logic)
   > The naive presupposition of the world is to be suspended and all objective cognition grounded on the sole apodictic givenness: the ego cogito.
 
 - **criticized** · `reduktion/ftl/006` · *Cartesian reduction to the Ego*
   Descartes treats the transcendental thematic with a naive a priori heritage of ontological and logical evidences and misses the properly transcendental sense of the Ego he discovered.
-  `husserl-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego` · FTL § 93 b · [b) The Missing of the Transcendental Sense of the Cartesian Reduction to the Ego](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego` · FTL § 93 b · [b) The Missing of the Transcendental Sense of the Cartesian Reduction to the Ego](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego)
   > Descartes operates with a naive a priori heritage, with the naive presupposition of ontological and logical evidences for the treatment of the transcendental thematic. He misses the properly transcendental sense of the Ego he discovered.
 
 - **presupposed** · `reduktion/ftl/007` · *transcendental reflection*
   The beginning must be made from one's own subjectivity, the ego taking itself as the starting-point of transcendental reflection.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s95-necessity-of-beginning-from-one-s-own-subjectivity` · FTL § 95 · [§95. Necessity of Beginning from One's Own Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#necessity-of-beginning-from-ones-own-subjectivity)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s95-necessity-of-beginning-from-one-s-own-subjectivity` · FTL § 95 · [§95. Necessity of Beginning from One's Own Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#necessity-of-beginning-from-ones-own-subjectivity)
   > The beginning must be from one's own subjectivity: the ego must take itself as the starting-point of transcendental reflection.
 
 - **introduced** · `reduktion/ftl/008` · *suspension of the world-thesis*
   Pure psychology of intentionality and transcendental phenomenology are parallel in content but differ in sense, the one taking the human being as part of the world and the other suspending the world-thesis.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s99-psychological-and-transcendental-subjectivity-the-problem-of-transcendental` · FTL § 99 · [§99. Psychological and Transcendental Subjectivity. The Problem of Transcendental Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#psychological-and-transcendental-subjectivity-the-problem-of-transcendental-psychologism)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s99-psychological-and-transcendental-subjectivity-the-problem-of-transcendental` · FTL § 99 · [§99. Psychological and Transcendental Subjectivity. The Problem of Transcendental Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#psychological-and-transcendental-subjectivity-the-problem-of-transcendental-psychologism)
   > A pure psychology of intentionality and a transcendental phenomenology are parallel in content but fundamentally different in sense: the one takes the human being as part of the world, the other suspends the world-thesis.
 
 - **presupposed** · `reduktion/ftl/009` · *phenomenological method*
   Transcendental logic is not a second logic but the radical and concrete logic itself, growing in phenomenological method.
-  `husserl-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#concluding-word)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#concluding-word)
   > to the transcendental, which is not a second logic but only the radical and concrete logic itself, growing in phenomenological method
 
 #### Recorded absences
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h5-b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences`
   Expected because: The section states that formal logic ranks among the positive sciences because for all of them the world is an in-advance unquestioned fact - the presupposition § 93 a says is to be suspended - and names nothing that would suspend it.
-  [b) The Naive Presupposition of a World Ranks Logic Among the Positive Sciences](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences)
+  [b) The Naive Presupposition of a World Ranks Logic Among the Positive Sciences](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences)
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri`
   Expected because: This is where phenomenological idealism is marked off from psychologism and the transcendental critique of cognition is distinguished from the analytic, the point at which the reduction would separate the constituting subjectivity from the psychological one.
-  [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
+  [§66. Psychologistic and Phenomenological Idealism. Analytic and Transcendental Critique of Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#psychologistic-and-phenomenological-idealism-analytic-and-transcendental-critique-of-cognition)
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h4-s104-transcendental-phenomenology-as-the-self-explication-of-transcendental-subj`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h4-s104-transcendental-phenomenology-as-the-self-explication-of-transcendental-subj`
   Expected because: The section defines transcendental phenomenology as the self-explication of transcendental subjectivity, which is where the method giving access to that subjectivity would be named.
-  [§104. Transcendental Phenomenology as the Self-Explication of Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#transcendental-phenomenology-as-the-self-explication-of-transcendental-subjectivity)
+  [§104. Transcendental Phenomenology as the Self-Explication of Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#transcendental-phenomenology-as-the-self-explication-of-transcendental-subjectivity)
 
 *Partial pass: Covers the Introduction, §§ 66-68, and Part II chapters 5-7 (§§ 92-106) together with the Concluding Word, read in full. Part I (§§ 1-54) and Part II chapters 1-4 (§§ 55-91) were checked for the theme's terms and read only where they occur; the appendices were not read in full.*
 
@@ -1421,46 +1421,46 @@
 
 ### undated - Commentary on Husserl, Zur Phänomenologie der Intersubjektivität. Erster Teil: 1905–1920 (Hua XIII)
 
-`husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary`
+`husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary`
 
 - **presupposed** · `reduktion/hua13-intro/001` · *phenomenological reduction*
   Kern dates the working-out of the idea of the phenomenological reduction as the most fundamental of all methods to the years 1905 to 1909.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Einleitung des Herausgebers, XXIV-XXV · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Einleitung des Herausgebers, XXIV-XXV · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > 1905 to 1909, the years in which he worked out the idea of phenomenological reduction as the most fundamental of all methods
 
 - **presupposed** · `reduktion/hua13-intro/002` · *phenomenological reduction (first occurrence)*
   By Husserl's own judgement the concept and correct use of the phenomenological reduction are first found in the manuscript complex of summer 1905, and the method was developed in the courses of 1906/07 and 1907.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > By Husserl's own judgement the concept and the correct use of "phenomenological reduction" are first found in the manuscript complex
 
 - **revised** · `reduktion/hua13-intro/003` · *reduction (and intersubjectivity)*
   The position of the reduction forced Husserl into the problem of how a plurality of mutually separate absolute consciousnesses can be reached on a method that goes back to pure and absolute consciousness.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > how, on a method that goes back to pure and absolute consciousness, can a plurality and mutual separateness of absolute consciousnesses be reached and grounded?
 
 - **criticized** · `reduktion/hua13-intro/004` · *reduction (its solipsistic reading)*
   The picture on which the reduction first isolates a solipsistic sphere that intersubjectivity is later called in to repair is inverted by the documents.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > The point deserves emphasis because it inverts a common picture: the reduction did not first isolate a solipsistic sphere that intersubjectivity was later called in to repair
 
 - **revised** · `reduktion/hua13-intro/005` · *universal intersubjective reduction*
   Husserl refers to the 1910/11 course by working titles naming the extension of the reduction to empathy and to a universal intersubjective reduction.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Einleitung des Herausgebers, XXXV-XXXVI · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Einleitung des Herausgebers, XXXV-XXXVI · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > "lecture on empathy and extended reduction," "lecture on phenomenological reduction as universal intersubjective reduction,"
 
 - **criticized** · `reduktion/hua13-intro/006` · *phenomenological reduction (Husserl's retrospect)*
   Husserl confesses that his first cognition of the phenomenological reduction was restricted and that for years he saw no possibility of shaping it intersubjectively.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · Erste Philosophie, 1923/24 · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · Erste Philosophie, 1923/24 · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > for Husserl himself, as he confesses, the first cognition of phenomenological reduction was a restricted one; for years he saw no possibility of shaping it intersubjectively
 
 - **introduced** · `reduktion/hua13-intro/007` · *double reduction of re-presentation*
   The achievement consists above all in the double reduction of re-presentation, in which the re-presented experiences contained in a re-presenting act are also grasped as phenomenologically pure consciousness.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > in re-presenting, not only the re-presenting (actual) experience but also the re-presented experiences intentionally contained in it are reflectively grasped as phenomenologically pure consciousness
 
 - **revised** · `reduktion/hua13-intro/008` · *reduction to intersubjectivity*
   Although the 'Preparation' projects the reduction to intersubjectivity under the idea of a pure psychology, in the lectures it is grasped as a transcendental method excluding all apperceptions of the natural attitude.
-  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Text No. 5 ('Preparation', October 1910) · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary.html#editors-introduction-iso-kern)
+  `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary#h2-editor-s-introduction-iso-kern` · Hua XIII, Text No. 5 ('Preparation', October 1910) · [Editor's Introduction (Iso Kern)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary.html#editors-introduction-iso-kern)
   > in the lectures Husserl grasps it as a transcendental method excluding all apperceptions of the natural attitude or experience
 
 *Partial pass: Covers the paragraphs of the Editor's Introduction (Iso Kern) that date the working-out of the reduction and describe its intersubjective extension and the double reduction of re-presentation. The remainder of the introduction is not covered.*
@@ -1470,14 +1470,14 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `husserliana-8-erste-philosophie-ii-commentary` - 409 term hits, no record
-- `husserl-hua15-commentary` - 306 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 306 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 153 term hits, no record
 - `marion-reduction-et-donation-commentary` - 132 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 115 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 102 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 90 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 40 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 38 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 90 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 40 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 38 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 37 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 21 term hits, no record

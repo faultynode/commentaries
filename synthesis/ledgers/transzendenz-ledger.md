@@ -1410,338 +1410,338 @@
 
 ### 1928 - Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz (GA 26): A Commentary
 
-`heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary`
+`heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary`
 
 - **introduced** · `transzendenz/ga26/002` · *Urtranszendenz*
   The source of the idea of being is the primal transcendence of Dasein: understanding of being belongs to the subject only insofar as it is transcending.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being` · GA 26 § 5b · [b) Interim Reflection on the Guiding Thread of the Interpretation of Being](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being` · GA 26 § 5b · [b) Interim Reflection on the Guiding Thread of the Interpretation of Being](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-interim-reflection-on-the-guiding-thread-of-the-interpretation-of-being)
   > We ourselves are the source of the idea of being, but this source must be understood as the "primal transcendence" (*Urtranszendenz*) of Dasein. That is what it means to draw the idea of being from the "subject": understanding of being belongs to the subject only insofar as it is transcending.
 
 - **introduced** · `transzendenz/ga26/003` · *epekeina tēs ousias*
   Among six determinations of Plato's idea of the good, the sixth is that it is still beyond being, which the commentary reads as 'beyond' in the sense of transcending.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h3-second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem` · GA 26, Second Main Part, introduction · [Second Main Part: The Metaphysics of the Principle of Reason as the Basic Problem of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem-of-logic)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h3-second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem` · GA 26, Second Main Part, introduction · [Second Main Part: The Metaphysics of the Principle of Reason as the Basic Problem of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#second-main-part-the-metaphysics-of-the-principle-of-reason-as-the-basic-problem-of-logic)
   > Heidegger reads the good as the Greek name for what makes being, truth, and order possible, and as "beyond" in the sense of transcending.
 
 - **introduced** · `transzendenz/ga26/004` · *ontic transcendence*
   Intentionality is an ontically transcending comportment related to beings themselves, but it does not originally constitute this relation, which is founded in being-with beings and ultimately in existence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > It is related to beings themselves and in this sense is an ontically transcending comportment, but it does not originally constitute this relation-to, which is founded in being-with beings.
 
 - **criticized** · `transzendenz/ga26/005` · *intentionality*
   The previous concept of intentionality is only an ontic transcendence, restricted in scope and conceived theoretically as noesis.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > Heidegger fixes three points about the previous concept of intentionality: it is only an ontic transcendence; it concerns existing comportment toward beings only in a certain restriction; and it comes into view only in a narrowing theoretical conception, as *noēsis*.
 
 - **introduced** · `transzendenz/ga26/006` · *transcendence (vulgar concept)*
   Underlying the subject-object problem is, undiscussed, the problem of transcendence, taken first in its vulgar sense: Dasein passing over to another being, which is thereby disclosed to it.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > Underlying the whole problem of the "relation" of "subject" to "object" is, undiscussed, the problem of transcendence, the term first taken quite vulgarly: a being (Dasein) passes over to another being (Dasein or something present at hand)
 
 - **introduced** · `transzendenz/ga26/007` · *original transcendence*
   The original phenomenon of transcendence is not identical with the subject-object relation, is more original in scope and kind, and is immediately connected with the problem of being.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > For a radical posing of the problem, it is essential to lay free the original phenomenon of transcendence. This problem is not identical with that of the subject–object relation but is more original in scope and kind, and it is immediately connected with the problem of being as such
 
 - **revised** · `transzendenz/ga26/008` · *primal transcendence*
   Intentionality as ontic transcendence is possible only on the basis of original transcendence, being-in-the-world, which makes every intentional relation to beings possible.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b, p. 170 · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b, p. 170 · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > Intentionality, as ontic transcendence, is itself possible only on the basis of original transcendence, being-in-the-world. This primal transcendence makes possible every intentional relation to beings.
 
 - **introduced** · `transzendenz/ga26/009` · *transcendence*
   Original transcendence and the understanding of being stand in an inner kinship and in the end are one and the same.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b, p. 170 · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b, p. 170 · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > then there must be an inner kinship between original transcendence and understanding of being as such; "indeed, in the end they are one and the same."
 
 - **presupposed** · `transzendenz/ga26/010` · *transcendence*
   Because being-true as being-disclosive belongs to being-with what is present at hand, the essence of truth as a whole can be clarified only as the problem of transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-intentionality-and-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-intentionality-and-transcendence` · GA 26 § 9b · [b) Intentionality and Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-intentionality-and-transcendence)
   > The essence of truth as a whole can therefore be clarified only as the problem of transcendence as such.
 
 - **presupposed** · `transzendenz/ga26/011` · *transcendence*
   The basic aim of the analytic of Dasein is to exhibit the inner possibility of the understanding of being, which is at the same time the inner possibility of transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
   > Its basic aim is to exhibit the inner possibility of the understanding of being, which means at the same time the inner possibility of transcendence.
 
 - **revised** · `transzendenz/ga26/012` · *transcendence*
   The problem of transcendence must be posed as universally and radically as the problem of being, not restricted to the subject's relation to independent things or to a region of beings.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
   > The problem of transcendence must be posed as universally and radically as the problem of being. It is not a problem restricted to the relation of the subject to the things independent of it, nor a question about a particular region of beings.
 
 - **introduced** · `transzendenz/ga26/013` · *transcendence*
   In the second of three theses, transcendence lies in the essence of existence as the giving of world before all being toward intraworldly beings.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s10-the-problem-of-transcendence-and-the-problem-of-being-and-time` · GA 26 § 10 · [§10. The Problem of Transcendence and the Problem of Being and Time](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-problem-of-transcendence-and-the-problem-of-being-and-time)
   > Transcendence lies in the essence of existence, that is, the giving of world before all being toward and with intraworldly beings.
 
 - **introduced** · `transzendenz/ga26/014` · *transcendere*
   From transcendere, transcendence means passing over or surpassing; the verbal sense includes an action, a relation from something to something, and something passed over.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > The word comes from *transcendere*: to climb over, step over, pass over to. Transcendence therefore means the passing over, the surpassing; the transcendent designates that to which the passage is made
 
 - **introduced** · `transzendenz/ga26/015` · *the transcendent*
   The philosophical term has two main meanings: the transcendent as opposed to the immanent, and the transcendent as opposed to the contingent.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > the term means the transcendent in distinction from the immanent, and the transcendent in distinction from the contingent.
 
 - **criticized** · `transzendenz/ga26/016` · *immanence*
   Wherever transcendence is posed against the counterconcept of immanence, the capsule representation of the subject underlies it in principle.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > But however and wherever the problem of transcendence is posed, in explicit or implicit orientation on the counterconcept of immanence, the capsule representation of the subject, of Dasein, underlies it in principle.
 
 - **criticized** · `transzendenz/ga26/017` · *epistemological concept of transcendence*
   Transcendence with immanence as counterconcept first makes epistemology possible, and if that concept falls, epistemology as such falls with it.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > This concept of transcendence, with immanence as its counterconcept, first makes possible what is called epistemology, so Heidegger calls it the epistemological concept of transcendence.
 
 - **introduced** · `transzendenz/ga26/018` · *theological concept of transcendence*
   The transcendent as opposed to the contingent means the unconditioned and inaccessible, predominantly the divine, which yields a theological concept of transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > Insofar as the transcendent in this second concept always somehow means the unconditioned, the absolute, and this is predominantly called the divine, one can speak of a theological concept of transcendence.
 
 - **criticized** · `transzendenz/ga26/019` · *the transcendent*
   The epistemological and theological concepts are coupled, so that the problem of the external world becomes entwined with the knowledge of God and the proof of his existence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > The question of the possible grasping of the transcendent in the epistemological sense becomes entwined with the question of the possibility of knowing the transcendent object in the theological sense.
 
 - **presupposed** · `transzendenz/ga26/020` · *finite ecstatic transcendence*
   Kant's 'outside us' means either what we are not, accessible within the ecstatic transcendence of thrown Dasein, or what lies outside any access by finite ecstatic transcendence, appearances considered in themselves.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, A 373 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, A 373 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > But "outside us" can also mean what we not only are not, but what lies outside accessibility by finite ecstatic transcendence, namely appearances insofar as they are considered in themselves.
 
 - **revised** · `transzendenz/ga26/021` · *transcendence*
   Kant's Critique as a whole circles around the problem of transcendence, which in the original sense is not epistemological but the problem of freedom.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 210 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 210 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > Kant's *Critique of Pure Reason* as a whole circles around the problem of transcendence, "which in the original sense is precisely not an epistemological problem but the problem of freedom" (p. 210)
 
 - **criticized** · `transzendenz/ga26/022` · *transcendence*
   Against both concepts, transcendence is neither a relation between inner and outer spheres, nor primarily the knowing relation of subject to object, nor the title for what is inaccessible to finite knowledge.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > transcendence is neither a relation between an inner and an outer sphere, such that what is surpassed in it would be a barrier belonging to the subject that separated it from the outer sphere, nor primarily the knowing relation of a subject to an object
 
 - **revised** · `transzendenz/ga26/023` · *transcendence*
   Transcendence is the original constitution of the subjectivity of a subject: to be a subject means to transcend, and Dasein itself is the passage.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 211 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 211 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > "To be a subject means to transcend" (p. 211). Dasein does not exist and then occasionally carry out a passage; existing means originally surpassing. "Dasein itself is the passage."
 
 - **introduced** · `transzendenz/ga26/024` · *transcendence*
   A note holds that the understanding of being as the overpowering, as holiness, must be clarified from Dasein's transcendence rather than by proving the divine ontically.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, note · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, note · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > the problem of transcendence must be taken back into the question of temporality and freedom, and only from there can it be shown how far the understanding of being as the overpowering, as holiness, belongs to transcendence itself
 
 - **introduced** · `transzendenz/ga26/025` · *what is surpassed*
   Transcendence is not crossing a barrier around an inner space; what is surpassed is beings themselves, which can become manifest precisely on the basis of transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > Second, transcendence does not mean the crossing of a barrier that first shut the subject into an inner space. What is surpassed is beings themselves, which can become manifest to the subject precisely on the basis of its transcendence.
 
 - **introduced** · `transzendenz/ga26/026` · *transcending*
   As transcending, Dasein is beyond nature though as factical it remains embraced by it, and as transcending, that is as free, it is alien to nature.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 212 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 212 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > In other words, as transcending, Dasein is beyond nature, although as factical it remains embraced by it. "As transcending, that is, as free, Dasein is something alien to nature" (p. 212).
 
 - **introduced** · `transzendenz/ga26/027` · *world*
   What the subject transcends toward is not an object or any being but world.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 212 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 212 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > "What the subject transcends toward is what we call world" (p. 212).
 
 - **introduced** · `transzendenz/ga26/028` · *being-in-the-world*
   Because transcendence is Dasein's basic constitution and surpasses toward a world, the basic phenomenon of Dasein's transcendence is called being-in-the-world.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > the basic phenomenon of Dasein's transcendence is called being-in-the-world.
 
 - **revised** · `transzendenz/ga26/029` · *transcendence*
   Even saying that Dasein is always already outside with beings is skewed, since it presupposes that Dasein was once inside.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > Insofar as Dasein, as being-in-the-world, exists, it is always already outside with beings; indeed this way of speaking is still skewed, since "already outside" presupposes that it was once inside.
 
 - **presupposed** · `transzendenz/ga26/030` · *transcendence*
   In Being and Time the analyses of anxiety, worldhood, conscience and death serve the progressive working out of transcendence until it becomes explicitly a problem in § 69.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > until it becomes a problem again explicitly in §69: "The Temporality of Being-in-the-World and the Problem of the Transcendence of the World." Transcendence is still, indeed only now, a problem there.
 
 - **criticized** · `transzendenz/ga26/031` · *transcendence*
   Transcendence, being-in-the-world, is nowhere identified with intentionality, and whoever does so shows how far they are from understanding the phenomenon.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > Transcendence, being-in-the-world, is nowhere equated or identified with intentionality; whoever does so, as repeatedly happens, only shows how far they are from understanding the phenomenon
 
 - **presupposed** · `transzendenz/ga26/032` · *transcendence*
   The thesis of transcendence is an essential statement about what Dasein is, not a factual statement that it exists.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 217 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#a-on-the-concept-of-transcendence)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-a-on-the-concept-of-transcendence` · GA 26 § 11a, p. 217 · [a) On the Concept of Transcendence](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#a-on-the-concept-of-transcendence)
   > The statement of transcendence about existence is "an existential (ontological) statement, not an existentiell (ontic) one" (p. 217).
 
 - **introduced** · `transzendenz/ga26/033` · *world*
   Because world belongs to transcendence as such, it is a transcendental concept in the strict sense, here equivalent to fundamental-ontological.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > Because world belongs to transcendence as such, it is a transcendental concept in the strict sense.
 
 - **introduced** · `transzendenz/ga26/034` · *transcendental concept of world*
   Of four concepts of world, the fourth is ontological and means the metaphysical essence of Dasein with regard to its basic constitution, transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > fourth, an ontological concept of world that does not mean human society ontically but ontologically the metaphysical essence of Dasein as such, with regard to its basic metaphysical constitution: transcendence.
 
 - **introduced** · `transzendenz/ga26/035` · *self-transcendence*
   In transcendence Dasein leaps over itself as a being, and this leap-over makes selfhood possible and opens the abyss Dasein is for itself.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > in transcendence Dasein leaps over precisely itself as a being, more precisely, this leap-over makes it possible for Dasein to be something like itself.
 
 - **criticized** · `transzendenz/ga26/036` · *transcendence*
   The doctrine of ideas, motivated by transcendence, could not reach world because it took the relation to the ideas as an intensified intuition of beings.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > the doctrine of ideas could not reach the concept of world, because the ideas and the comportment toward them counted only as an intensification of a certain grasping of beings, namely intuition.
 
 - **criticized** · `transzendenz/ga26/037` · *transcendence*
   Transcendence cannot be housed in theoretical, aesthetic or practical comportment; it lies before every mode of comportment, before noesis and before orexis.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > Transcendence lies before every possible mode of comportment, before *noēsis*, but also before *orexis*.
 
 - **introduced** · `transzendenz/ga26/038` · *epekeina tēs ousias*
   In Plato the idea of the good lies beyond the ideas, and since the ideas are already transcendent relative to changing beings, this transcendence must be the most original.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > Here a transcendence appears which, since the ideas are already transcendent relative to changing beings, must be claimed as the most original.
 
 - **introduced** · `transzendenz/ga26/039` · *for-the-sake-of*
   The idea of the good is read as the for-the-sake-of, and the for-the-sake-of is the basic character of world that gives its wholeness transcendental organization.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b, p. 238 · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b, p. 238 · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > "the basic character of world, by which the wholeness receives its specifically transcendental form of organization, is the for-the-sake-of" (p. 238).
 
 - **introduced** · `transzendenz/ga26/040` · *transcendence*
   Since a for-the-sake-of is possible only where there is a will, the transcendence of Dasein and freedom are identical.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b, p. 238 · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#b-the-phenomenon-of-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-b-the-phenomenon-of-world` · GA 26 § 11b, p. 238 · [b) The Phenomenon of World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#b-the-phenomenon-of-world)
   > "Only where there is freedom is there a for-the-sake-of, and only there is there world. In short: the transcendence of Dasein and freedom are identical!" (p. 238).
 
 - **presupposed** · `transzendenz/ga26/041` · *transcending*
   In transcending, Dasein transcends every being, itself, co-Dasein and beings not of its character, so that choosing itself is choosing its being-with others and with things.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > In transcending, Dasein transcends every being: itself, every being of its kind (co-Dasein), and beings not of Dasein's character.
 
 - **revised** · `transzendenz/ga26/042` · *transcendence*
   Spontaneity's 'of itself' is undetermined without selfhood, so transcendence must be taken back into freedom and its basic essence sought in freedom itself.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > But this "of itself" remains undetermined without selfhood, which means one must take transcendence back into freedom, indeed seek the basic essence of transcendence in freedom itself.
 
 - **introduced** · `transzendenz/ga26/043` · *Widerhalt*
   World is the free counter-hold of Dasein's for-the-sake-of, and being-in-the-world is therefore nothing other than freedom.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 248 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 248 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > "World is the free counter-hold (*Widerhalt*) of the for-the-sake-of of Dasein" (p. 248). Being-in-the-world is therefore nothing other than freedom
 
 - **presupposed** · `transzendenz/ga26/044` · *transcending*
   World, as the whole of Dasein's inner possibilities as transcending, surpasses everything actual, so that actual beings show themselves as a restriction of an excess of possibilities.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > World, as the whole of the essential inner possibilities of Dasein as transcending, surpasses everything actual.
 
 - **presupposed** · `transzendenz/ga26/045` · *transcendence*
   Despair, as complete factical unfreedom, is an elementary testimony to transcendence because the despairing person sees the impossibility of the possible.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > Even this complete factical unfreedom is an elementary testimony to transcendence, for despair consists precisely in the despairing person's seeing the impossibility of the possible.
 
 - **introduced** · `transzendenz/ga26/046` · *Überschwung*
   The surpassing of the factically existent that lies in world, transcendence and freedom corresponds to the epekeina, and Dasein is distinguished by a swinging over.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > World itself is surpassing (*übertrifftig*); a being of Dasein's character is distinguished by a "swinging over" (*Überschwung*); world is the free, surpassing counter-hold of the for-the-sake-of.
 
 - **introduced** · `transzendenz/ga26/047` · *world-entry*
   Seen from being-in-the-world, factically existing Dasein is the existing possibility of the world-entry of beings.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 249 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 249 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > Seen metaphysically from being-in-the-world, Dasein as factically existing is nothing other than "the existing possibility of the world-entry of beings" (p. 249).
 
 - **presupposed** · `transzendenz/ga26/048` · *world-entry*
   World-entry is not a process in present things but something that happens with them when transcendence happens, that is, when historical Dasein exists.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > World-entry happens when transcendence happens, that is, when historical Dasein exists; only then is a being-in-the-world of Dasein existent.
 
 - **presupposed** · `transzendenz/ga26/049` · *world-entry*
   World-entry is the presupposition not for a present thing's being present but for its manifesting itself as not needing world-entry for its own being.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > World-entry and its happening are the presupposition not for the present thing first becoming present and coming into what reveals itself to us as its presence, but only for its manifesting itself precisely in its not needing world-entry for its own being.
 
 - **introduced** · `transzendenz/ga26/050` · *transcendence*
   The inner possibility of transcendence, being-in-the-world as swinging-over toward the counter-hold, is time as original temporality.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 252 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#c-freedom-and-world)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h6-c-freedom-and-world` · GA 26 § 11c, p. 252 · [c) Freedom and World](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#c-freedom-and-world)
   > "The inner possibility of transcendence, I assert, is time as original temporality!" (p. 252).
 
 - **revised** · `transzendenz/ga26/051` · *transcendence*
   Freedom itself transcends, and intentional relation is only the factical way of appropriating what has already been leapt over and disclosed on the basis of transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > the intentional relation is only the particular factical way of appropriating what has already been leapt over, that is, disclosed, on the basis of transcendence.
 
 - **introduced** · `transzendenz/ga26/052` · *transcendence*
   The then is found neither in objects nor in subjects but 'underway from subject to object', which is the passage, transcendence.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > Neither in objects nor in subjects (in the traditional sense), neither here nor there, but, as it were, "underway from subject to object!" We already know this underway: as the passage, transcendence.
 
 - **introduced** · `transzendenz/ga26/053` · *Entrückung*
   Awaiting is the rapture into the then-like that underlies hope, fear and expectation, having leapt ahead beyond all possible beings.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > What was called awaiting is nothing other than the "rapture" (*Entrückung*) into the then-like that underlies those comportments, which has already leapt ahead beyond all possible beings of which we can and must say they are "then."
 
 - **introduced** · `transzendenz/ga26/054` · *transcendence*
   The ecstematic unity of the horizon of temporality is the temporal condition of the possibility of world, and transcendence has its possibility in the unity of ecstatic oscillation.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > This ecstematic unity of the horizon of temporality is nothing other than the temporal condition of the possibility of world and its essential belonging to transcendence. Transcendence has its possibility in the unity of ecstatic oscillation.
 
 - **criticized** · `transzendenz/ga26/055` · *transcendence*
   Against Leibniz, monads have no windows not because they contain everything but because there is no inside or outside, temporalizing being the ecstatic happening of world-entry.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12, p. 271 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12, p. 271 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > "We would say, conversely: they have no windows, not because they have everything inside, but because there is neither an inside nor an outside, because temporalizing (the drive) means in itself the ecstatic happening of world-entry
 
 - **presupposed** · `transzendenz/ga26/056` · *transcendence*
   The origin of transcendence is temporality itself, so that with temporalizing, transcendence and world-entry already happen.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > The origin (*origo*) of transcendence is temporality itself, such that with temporalizing, transcendence, and that is, world-entry, already happens.
 
 - **presupposed** · `transzendenz/ga26/057` · *swinging-over*
   Heraclitus' self-increasing logos is read as Dasein enriching itself, with the character of being-richer-than, of swinging-over.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s12-transcendence-and-temporality-nihil-originarium` · GA 26 § 12 · [§12. Transcendence and Temporality (nihil originarium)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-and-temporality-nihil-originarium)
   > The original inner possibility of enrichment lies essentially in Dasein; it always has the character of being-richer-than, of swinging-over.
 
 - **presupposed** · `transzendenz/ga26/058` · *transcendence*
   The surpassing of beings in all dimensions in transcendence is grounded in the ecstatic constitution of temporality, whose horizon is temporalized primarily from the future, the for-the-sake-of.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
   > The surpassing of beings in all dimensions in transcendence is grounded in the ecstatic constitution of temporality.
 
 - **introduced** · `transzendenz/ga26/059` · *for-the-sake-of*
   We ask why because transcendence temporalizes itself, and the for-the-sake-of, as the primary character of world and of transcendence, is the primal phenomenon of ground.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 276 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 276 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
   > "The for-the-sake-of, as the primary character of world, that is, of transcendence, is the primal phenomenon of ground as such" (p. 276).
 
 - **introduced** · `transzendenz/ga26/060` · *transcendental freedom*
   The metaphysical essence of transcendingly existing Dasein is freedom, and transcendental freedom is freedom toward ground.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 276 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 276 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
   > "We can say quite lapidarily: the metaphysical essence of Dasein existing transcendingly is freedom. But freedom, as transcendental freedom, is freedom toward ground" (p. 276).
 
 - **revised** · `transzendenz/ga26/061` · *swinging-over*
   On the basis of its swinging-over Dasein is above beings, but precisely so that it experiences beings in resistance as that against which it is powerless.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 279 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s13-transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground` · GA 26 § 13, p. 279 · [§13. Transcendence Temporalizing Itself in Temporality and the Essence of Ground](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#transcendence-temporalizing-itself-in-temporality-and-the-essence-of-ground)
   > On the basis of this swinging-over, Dasein is always above beings, as we say, but precisely so that it first experiences beings in resistance as that against which transcending Dasein is powerless.
 
 - **introduced** · `transzendenz/ga26/062` · *veritas transcendentalis*
   The disclosing that lies in the ecstatic unity of temporality is original being-true, the truth that transcendence itself is, and the condition of every ontic-intentional truth.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
   > This disclosing is metaphysically original being-true, the truth that transcendence itself is: *veritas transcendentalis*.
 
 - **presupposed** · `transzendenz/ga26/063` · *transcendence*
   Truth lies in the essence of transcendence, and logic is metaphysics if transcendence is the fundamental theme of metaphysics.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
   > Truth lies in the essence of transcendence; it is originally transcendental truth. If the basic theme of logic is truth, logic itself is metaphysics, if the problem of transcendence is, as Heidegger tried to show, the fundamental theme of metaphysics.
 
 - **presupposed** · `transzendenz/ga26/064` · *surpassing*
   The 'rather than' in the principle of reason expresses the surpassing character of world, the swinging-over of freedom into possibility.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
   > For this "rather" is only the expression of the surpassing character of world, of the swinging-over of freedom into possibility.
 
 - **revised** · `transzendenz/ga26/065` · *transcendence*
   Glossing Republic 509b, the for-the-sake-of, transcendence, is not being itself but what surpasses it, swinging over beings in dignity and power.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14, p. 284 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h5-s14-the-essence-of-ground-and-the-idea-of-logic` · GA 26 § 14, p. 284 · [§14. The Essence of Ground and the Idea of Logic](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#the-essence-of-ground-and-the-idea-of-logic)
   > "The for-the-sake-of, however (transcendence), is not being itself, but what surpasses it, and does so by swinging over beings in dignity and power" (p. 284).
 
 - **presupposed** · `transzendenz/ga26/066` · *transcendence*
   The human being is a being of distance, and only through the original distance formed in transcendence toward all beings does true nearness to things arise.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h3-appendix-distance-and-nearness` · GA 26, appendix · [Appendix: Distance and Nearness](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#appendix-distance-and-nearness)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h3-appendix-distance-and-nearness` · GA 26, appendix · [Appendix: Distance and Nearness](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#appendix-distance-and-nearness)
   > "The human being is a being of distance!" And only through genuine, original distance, which he forms in his transcendence toward all beings, does true nearness to things begin to rise in him.
 
 #### Stratum not assigned by the commentary
 
 - **criticized** · `transzendenz/ga26/001` · *transcendence*
   The commentary guards against taking transcendence as the epistemological subject-object relation or as a synonym for intentionality; it is Dasein's surpassing of beings toward world and makes intentional comportment possible.
-  `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary#h1-heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-c` · [Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz (GA 26): A Commentary](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html#heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-commentary)
+  `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary#h1-heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-c` · [Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz (GA 26): A Commentary](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary.html#heidegger-metaphysische-anfangsgrunde-der-logik-im-ausgang-von-leibniz-ga-26-a-commentary)
   > Transcendence is not the subject–object relation of epistemology and is not a synonym for intentionality; it is Dasein's surpassing of beings toward world, and it is what makes intentional comportment possible.
 
 *Partial pass: Read lines 565-1338 in full: the Second Main Part (introduction, §§ 8-14) and the appendix on distance and nearness. Lines 1-564 (the opening note, the Introduction and the First Main Part on Leibniz, §§ 1-7) were checked only at the theme's term hits, which are forward pointers to the Second Main Part except in the opening note and § 5b; those two places are recorded. No absences are claimed for the unread stretch.*
@@ -2253,53 +2253,53 @@
 
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
-`husserl-formal-and-transcendental-logic-commentary`
+`husserliana-17-formal-and-transcendental-logic-commentary`
 
 - **presupposed** · `transzendenz/ftl/001` · *"transcendent" objects*
   The forming in judgment from which mathematical concepts arise takes place not at the transcendent objects but at the objects as presented in the judgment.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations` · FTL § 38 · [§38. Judgment-Objects as Such and Syntactic Formations](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#judgment-objects-as-such-and-syntactic-formations)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations` · FTL § 38 · [§38. Judgment-Objects as Such and Syntactic Formations](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgment-objects-as-such-and-syntactic-formations)
   > takes place not at the "transcendent" objects but at the objects as presented in the judgment itself
 
 - **introduced** · `transzendenz/ftl/002` · *transcendence*
   Categorial formations are not objectualities only while judging takes place; transcendence lies in their own being-sense, as enduring acquisitions.
-  `husserl-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
   > The categorial formations are not merely objectualities during and while the judging action takes place. In their own being-sense lies transcendence.
 
 - **presupposed** · `transzendenz/ftl/003` · *"transcendent"*
   Senses, as objects, are just as transcendent to their acts and subjects as objects that are not senses.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c` · FTL § 48 · [§48. Judgments as Mere Meanings Belong to the Region of Senses. Phenomenological Characterization of the Orientation Toward Senses](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-characterization-of-the-orientation-toward-senses)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c` · FTL § 48 · [§48. Judgments as Mere Meanings Belong to the Region of Senses. Phenomenological Characterization of the Orientation Toward Senses](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-characterization-of-the-orientation-toward-senses)
   > The senses are, as objects, just as "transcendent" relative to their acts and subjects as objects that are not senses.
 
 - **introduced** · `transzendenz/ftl/004` · *transcendent object*
   The transcendent object consists within synthetic experience as the identity-pole immanent to the individual experiences and transcendent in the identity surpassing them.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
   > make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself — as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them
 
 - **revised** · `transzendenz/ftl/005` · *"transcendence"*
   Every experienceable object, even a physical one, has a general ideality over against its constituting manifolds, and therein consists the transcendence of all objectualities over against consciousness.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
   > This is the general ideality of all intentional unities over against the manifolds constituting them. Therein consists the "transcendence" of all kinds of objectualities over against the consciousness of them.
 
 - **criticized** · `transzendenz/ftl/006` · *immanent temporality*
   Objectualities are psychologized when their objectual sense is negated in favour of subjective experiences, data in immanent or psychological temporality.
-  `husserl-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism` · FTL § 65 · [§65. A More General Concept of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#a-more-general-concept-of-psychologism)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism` · FTL § 65 · [§65. A More General Concept of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-more-general-concept-of-psychologism)
   > their objectual sense, their sense as a kind of objects of peculiar essence, is negated in favor of the subjective experiences, the data in immanent or psychological temporality
 
 - **criticized** · `transzendenz/ftl/007` · *immanent perception*
   Even immanent perception gives only a starting-point; full objectification of a psychic datum requires retention, protention and recollection.
-  `husserl-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience` · [b) The Evidence of "Inner" Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#b-the-evidence-of-inner-experience)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience` · [b) The Evidence of "Inner" Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-evidence-of-inner-experience)
   > Even the so-called immanent perception gives only a starting-point; the full objectification of a psychic datum requires the synthetic accomplishments of retention, protention, and recollection.
 
 - **presupposed** · `transzendenz/ftl/008` · *immanent temporality*
   The universal essential form of intentional genesis is the constitution of immanent temporality, in which every experience receives and retains its identical time-position.
-  `husserl-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
   > The universal essential form of intentional genesis is the constitution of immanent temporality
 
 #### Recorded absences
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving`
   Expected because: Evidence as self-giving is introduced here, and §61 states how the transcendent object consists within synthetic experience as an identity-pole.
-  [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
+  [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
 
 *Partial pass: Term-led pass over the whole file (lines 1-1057): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
 
@@ -3345,7 +3345,7 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserl-transzendentaler-idealismus-commentary` - 192 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 192 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 167 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 123 term hits, no record
 - `franck-chair-et-corps-commentary` - 97 term hits, no record
@@ -3353,11 +3353,11 @@
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 84 term hits, no record
 - `marion-reduction-et-donation-commentary` - 80 term hits, no record
 - `heidegger-sein-und-zeit-commentary` - 62 term hits, no record
-- `husserl-hua15-commentary` - 59 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 59 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 56 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 46 term hits, no record
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 41 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 38 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 41 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 38 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 25 term hits, no record
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 20 term hits, no record
 - `heidegger-being-and-time-commentary` - 15 term hits, no record

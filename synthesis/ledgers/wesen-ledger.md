@@ -750,49 +750,49 @@
 
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
-`husserl-formal-and-transcendental-logic-commentary`
+`husserliana-17-formal-and-transcendental-logic-commentary`
 
 - **presupposed** · `wesen/ftl/001` · *essential requirements*
   Logic in the genuine sense is traced to the Platonic founding, as a site for investigating the essential requirements of genuine knowing and genuine science.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > logic conceived as a site for investigating the essential requirements of "genuine" knowing and "genuine" science
 
 - **introduced** · `wesen/ftl/002` · *essence of genuine science*
   Logic's great function is said to be investigating in essential generality the paths to ultimate principles, and so unfolding the essence of genuine science as such, its pure possibility.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > through unfolding the essence of genuine science as such (its pure possibility), to give actual science norm and guidance
 
 - **criticized** · `wesen/ftl/003` · *essential norms*
   Logic is charged with going astray from its own sense by failing to pursue the pure essential norms of science according to all its essential formations.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > Instead of pursuing the pure essential norms of science according to all its essential formations
 
 - **presupposed** · `wesen/ftl/004` · *essential conditions*
   Formal logic is called the first historical attempt at a universal science-theory, a theory related to the essential conditions of possible science as such.
-  `husserl-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
   > a theory related to the essential conditions of possible science as such
 
 - **introduced** · `wesen/ftl/005` · *eidetic variation*
   A purely possible world in general is said to arise as eidos concretely through the method of eidetic variation from the factually given world.
-  `husserl-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL, Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#concluding-word)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL, Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#concluding-word)
   > which as eidos must concretely arise through the method of eidetic variation from the factually given world
 
 - **introduced** · `wesen/ftl/006` · *eidetic description*
   A transcendental aesthetic in a new sense is projected as the eidetic description of the universal a priori without which objects could not unitarily appear before the categorial actions.
-  `husserl-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL, Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#concluding-word)
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word` · FTL, Concluding Word · [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#concluding-word)
   > the eidetic description of the universal a priori without which in mere experience and before the categorial actions, objects could not unitarily appear
 
 #### Recorded absences
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h2-introduction`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction`
   Expected because: The Introduction runs the whole Cartesian theme - the Discourse on Method, the Meditations as first philosophy, the failure of Descartes' own radical grounding - and so is where Descartes' doctrine of essences would be taken up if this commentary took it up; it engages only his method.
   Bears on gap-007. Descartes is named repeatedly in this section, which is why the absence is informative: the engagement is with the Meditations as a programme of radical grounding, never with vera et immutabilis natura.
-  [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#introduction)
+  [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
 
-- **absent** · `husserl-formal-and-transcendental-logic-commentary#h2-concluding-word`
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word`
   Expected because: This is the only place in the commentary where eidos and eidetic variation appear, and it projects a transcendental aesthetic as eidetic description of the world-a-priori - the natural place to say what an essence so obtained is, in residuum or immutability terms.
   The eidos here is obtained by variation from the factually given world; nothing is said of innateness, immutability, or a residuum.
-  [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-formal-and-transcendental-logic-commentary.html#concluding-word)
+  [Concluding Word](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#concluding-word)
 
 *Partial pass: Covers the Introduction and the Concluding Word. Parts I and II, the Appendices, and § 93 (whose heading names Descartes but whose body is empty in this commentary) were keyword-scanned only. The theme's 61 sections of hits in this file are overwhelmingly 'essential' used adverbially or in the phrases 'essential necessity' and 'essential generality'; the eidetic vocabulary proper appears only at the very end.*
 
@@ -1307,12 +1307,12 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `henry-genealogie-de-la-psychanalyse-commentary` - 699 term hits, no record
-- `heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary` - 494 term hits, no record
+- `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 494 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 445 term hits, no record
-- `husserl-transzendentaler-idealismus-commentary` - 337 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary` - 232 term hits, no record
-- `husserl-hua15-commentary` - 228 term hits, no record
-- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-19051920-commentary` - 223 term hits, no record
+- `husserliana-36-transzendentaler-idealismus-commentary` - 337 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 232 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 228 term hits, no record
+- `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 223 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 196 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 172 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 165 term hits, no record

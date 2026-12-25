@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "theme": "reduktion",
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
   "source_sha256": "420fa4fc5a2515a86e1abd413a8003659f5fe4e917f7e6fb57088970b2866590",
   "extracted_at": "2026-09-17",
   "extractor": {
@@ -15,7 +15,7 @@
   "units": [
     {
       "id": "reduktion/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL Introduction",
       "term": "Cartesian Meditations",
       "status": "presupposed",
@@ -24,7 +24,7 @@
     },
     {
       "id": "reduktion/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL Introduction",
       "term": "Cartesian Meditations",
       "status": "criticized",
@@ -33,7 +33,7 @@
     },
     {
       "id": "reduktion/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL Introduction",
       "term": "the style of these meditations",
       "status": "presupposed",
@@ -42,7 +42,7 @@
     },
     {
       "id": "reduktion/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL Introduction",
       "term": "paths of radically directed reflections",
       "status": "revised",
@@ -51,7 +51,7 @@
     },
     {
       "id": "reduktion/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-a-the-naive-presupposition-of-the-validity-of-objective-logic",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-a-the-naive-presupposition-of-the-validity-of-objective-logic",
       "primary_locator": "FTL § 93 a",
       "term": "suspension of the naive presupposition of the world",
       "status": "introduced",
@@ -60,7 +60,7 @@
     },
     {
       "id": "reduktion/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego",
       "primary_locator": "FTL § 93 b",
       "term": "Cartesian reduction to the Ego",
       "status": "criticized",
@@ -69,7 +69,7 @@
     },
     {
       "id": "reduktion/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s95-necessity-of-beginning-from-one-s-own-subjectivity",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s95-necessity-of-beginning-from-one-s-own-subjectivity",
       "primary_locator": "FTL § 95",
       "term": "transcendental reflection",
       "status": "presupposed",
@@ -78,7 +78,7 @@
     },
     {
       "id": "reduktion/ftl/008",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s99-psychological-and-transcendental-subjectivity-the-problem-of-transcendental",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s99-psychological-and-transcendental-subjectivity-the-problem-of-transcendental",
       "primary_locator": "FTL § 99",
       "term": "suspension of the world-thesis",
       "status": "introduced",
@@ -87,7 +87,7 @@
     },
     {
       "id": "reduktion/ftl/009",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-concluding-word",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-concluding-word",
       "primary_locator": "FTL Concluding Word",
       "term": "phenomenological method",
       "status": "presupposed",
@@ -97,17 +97,17 @@
   ],
   "absences": [
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-naive-presupposition-of-a-world-ranks-logic-among-the-positive-sciences",
       "expected_because": "The section states that formal logic ranks among the positive sciences because for all of them the world is an in-advance unquestioned fact - the presupposition § 93 a says is to be suspended - and names nothing that would suspend it.",
       "absent_terms": ["Reduktion", "reduction", "phenomenological reduction", "transcendental reduction", "eidetic reduction", "Epoché", "epoché", "bracketing", "suspension", "putting out of play"]
     },
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s66-psychologistic-and-phenomenological-idealism-analytic-and-transcendental-cri",
       "expected_because": "This is where phenomenological idealism is marked off from psychologism and the transcendental critique of cognition is distinguished from the analytic, the point at which the reduction would separate the constituting subjectivity from the psychological one.",
       "absent_terms": ["Reduktion", "reduction", "phenomenological reduction", "transcendental reduction", "eidetic reduction", "Epoché", "epoché", "bracketing", "suspension", "transcendental attitude", "transcendental reflection"]
     },
     {
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s104-transcendental-phenomenology-as-the-self-explication-of-transcendental-subj",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s104-transcendental-phenomenology-as-the-self-explication-of-transcendental-subj",
       "expected_because": "The section defines transcendental phenomenology as the self-explication of transcendental subjectivity, which is where the method giving access to that subjectivity would be named.",
       "absent_terms": ["Reduktion", "reduction", "phenomenological reduction", "transcendental reduction", "eidetic reduction", "Epoché", "epoché", "bracketing", "suspension", "phenomenological method", "transcendental attitude"]
     }

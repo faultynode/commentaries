@@ -28,9 +28,9 @@ Reception commentaries are reading texts by definition. Each needs a Stage 3 pas
 With no entry, a commentary's role (primary or reception) is unrecorded, so it cannot be told apart as R or P, and a pair with it cannot be dated.
 
 - [ ] `bergson-essai-sur-les-donnees-immediates-commentary`
-- [ ] `husserl-hua15-commentary`
-- [ ] `husserl-transzendentaler-idealismus-commentary`
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary`
+- [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary`
+- [ ] `husserliana-36-transzendentaler-idealismus-commentary`
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary`
 - [ ] `lacan-seminar-3-the-psychoses-commentary`
 
 ## What the records name
@@ -45,7 +45,7 @@ Named texts that no commentary's title matches: the P side of a pair that cannot
 - Hegel, *Phenomenology of Spirit* - 3 engagements, in `henry-the-essence-of-manifestation-commentary`, `kojeve-introduction-a-la-lecture-de-hegel-commentary`
 - Aristotle, *Metaphysics* - 2 engagements, in `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
 - Aristotle, *Physics IV 10-14* - 2 engagements, in `heidegger-sein-und-zeit-commentary`, `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
-- Bolzano, *Wissenschaftslehre* - 2 engagements, in `husserl-formal-and-transcendental-logic-commentary`, `husserliana-5-ideas-iii-commentary`
+- Bolzano, *Wissenschaftslehre* - 2 engagements, in `husserliana-17-formal-and-transcendental-logic-commentary`, `husserliana-5-ideas-iii-commentary`
 - Descartes, *Meditations* - 2 engagements, in `franck-chair-et-corps-commentary`, `henry-the-essence-of-manifestation-commentary`
 - Heidegger, *Nietzsche* - 2 engagements, in `franck-heidegger-and-the-problem-of-space-commentary`, `henry-genealogie-de-la-psychanalyse-commentary`
 - Plato, *Sophist* - 2 engagements, in `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary`
@@ -63,7 +63,7 @@ Corpus authors each partial record could engage, by date, but has neither engage
 - [ ] `marion-reduction-et-donation-commentary` - every corpus author searched or engaged
 - [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - bergson, derrida, fichte, franck, freud, kern, kojeve, lacan, mohanty, picht
 
-27 partial records do not record which names they searched, so what they owe cannot be told: `derrida-introduction-a-lorigine-de-la-geometrie-commentary`, `franck-chair-et-corps-commentary`, `heidegger-ga-19-platon-sophistes-commentary`, `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary`, `heidegger-sein-und-zeit-commentary`, `henry-philosophie-et-phenomenologie-du-corps-commentary`, `husserl-erfahrung-und-urteil-commentary`, `husserl-formal-and-transcendental-logic-commentary`, `husserl-krisis-commentary`, `husserl-natur-und-geist-commentary`, `husserl-thing-and-space-commentary`, `husserliana-1-cartesianische-meditationen-commentary`, `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary`, `husserliana-19-2-sixth-logical-investigation-commentary`, `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary`, `husserliana-3-ideas-i-commentary`, `husserliana-3-ideas-i-parts-3-4-commentary`, `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary`, `husserliana-39-die-lebenswelt-commentary`, `husserliana-4-ideas-ii-commentary`, `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary`, `husserliana-5-ideas-iii-commentary`, `husserliana-7-erste-philosophie-i-commentary`, `husserliana-9-phenomenological-psychology-commentary`, `kern-husserl-and-kant-commentary`, `picht-de-anima-commentary`.
+27 partial records do not record which names they searched, so what they owe cannot be told: `derrida-introduction-a-lorigine-de-la-geometrie-commentary`, `franck-chair-et-corps-commentary`, `heidegger-ga-19-platon-sophistes-commentary`, `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary`, `heidegger-sein-und-zeit-commentary`, `henry-philosophie-et-phenomenologie-du-corps-commentary`, `husserl-erfahrung-und-urteil-commentary`, `husserliana-17-formal-and-transcendental-logic-commentary`, `husserl-krisis-commentary`, `husserl-natur-und-geist-commentary`, `husserl-thing-and-space-commentary`, `husserliana-1-cartesianische-meditationen-commentary`, `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary`, `husserliana-19-2-sixth-logical-investigation-commentary`, `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary`, `husserliana-3-ideas-i-commentary`, `husserliana-3-ideas-i-parts-3-4-commentary`, `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary`, `husserliana-39-die-lebenswelt-commentary`, `husserliana-4-ideas-ii-commentary`, `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary`, `husserliana-5-ideas-iii-commentary`, `husserliana-7-erste-philosophie-i-commentary`, `husserliana-9-phenomenological-psychology-commentary`, `kern-husserl-and-kant-commentary`, `picht-de-anima-commentary`.
 
 ## Candidate pairs
 

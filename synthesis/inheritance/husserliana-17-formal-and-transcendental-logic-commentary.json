@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "commentary": "husserl-formal-and-transcendental-logic-commentary",
+  "commentary": "husserliana-17-formal-and-transcendental-logic-commentary",
   "source_sha256": "420fa4fc5a2515a86e1abd413a8003659f5fe4e917f7e6fb57088970b2866590",
   "extracted_at": "2026-09-09",
   "extractor": {
@@ -13,7 +13,7 @@
   "engagements": [
     {
       "id": "inh/ftl/001",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "Plato"
@@ -24,7 +24,7 @@
     },
     {
       "id": "inh/ftl/002",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "René Descartes",
@@ -36,7 +36,7 @@
     },
     {
       "id": "inh/ftl/003",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "René Descartes"
@@ -47,7 +47,7 @@
     },
     {
       "id": "inh/ftl/004",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-missing-of-the-transcendental-sense-of-the-cartesian-reduction-to-the-ego",
       "primary_locator": "FTL § 93(b)",
       "predecessor": {
         "author": "René Descartes"
@@ -58,7 +58,7 @@
     },
     {
       "id": "inh/ftl/005",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "Immanuel Kant"
@@ -69,7 +69,7 @@
     },
     {
       "id": "inh/ftl/006",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s100-historical-critical-remarks-on-the-development-of-transcendental-philosophy",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s100-historical-critical-remarks-on-the-development-of-transcendental-philosophy",
       "primary_locator": "FTL § 100",
       "predecessor": {
         "author": "Immanuel Kant"
@@ -80,7 +80,7 @@
     },
     {
       "id": "inh/ftl/007",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s100-historical-critical-remarks-on-the-development-of-transcendental-philosophy",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s100-historical-critical-remarks-on-the-development-of-transcendental-philosophy",
       "primary_locator": "FTL § 100",
       "predecessor": {
         "author": "David Hume"
@@ -91,7 +91,7 @@
     },
     {
       "id": "inh/ftl/008",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "John Locke"
@@ -102,7 +102,7 @@
     },
     {
       "id": "inh/ftl/009",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h2-introduction",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction",
       "primary_locator": "FTL, Introduction",
       "predecessor": {
         "author": "Hermann Lotze"
@@ -113,7 +113,7 @@
     },
     {
       "id": "inh/ftl/010",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-b-the-emergence-of-the-idea-of-an-extended-analytics-leibniz-s-mathesis-universa",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-emergence-of-the-idea-of-an-extended-analytics-leibniz-s-mathesis-universa",
       "primary_locator": "FTL § 23(b)",
       "predecessor": {
         "author": "Gottfried Wilhelm Leibniz"
@@ -124,7 +124,7 @@
     },
     {
       "id": "inh/ftl/011",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h5-d-remark-on-bolzano-s-position-regarding-formal-ontology",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h5-d-remark-on-bolzano-s-position-regarding-formal-ontology",
       "primary_locator": "FTL § 26(d)",
       "predecessor": {
         "author": "Bernard Bolzano",
@@ -136,7 +136,7 @@
     },
     {
       "id": "inh/ftl/012",
-      "locator": "husserl-formal-and-transcendental-logic-commentary#h4-s30-the-manifold-theory-since-riemann",
+      "locator": "husserliana-17-formal-and-transcendental-logic-commentary#h4-s30-the-manifold-theory-since-riemann",
       "primary_locator": "FTL § 30",
       "predecessor": {
         "author": "Bernhard Riemann"
