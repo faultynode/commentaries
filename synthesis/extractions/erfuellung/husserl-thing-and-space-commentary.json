@@ -2,16 +2,16 @@
   "schema_version": 1,
   "theme": "erfuellung",
   "commentary": "husserl-thing-and-space-commentary",
-  "source_sha256": "cfd987771c5cb67bdeee7fb02195da78e3e2ccbfeede47283908f01d430e2318",
-  "extracted_at": "2026-11-25",
+  "source_sha256": "d0605c62973a98bb63d8fb78806db27be8af27e42d554ff03d5564a4aa626987",
+  "extracted_at": "2026-12-18",
   "extractor": {
     "agent": "claude-code",
     "model": "claude-opus-5-5",
     "prompt": "synthesis/prompts/extraction-prompt.md",
-    "note": "2026-11-25: P6 refresh (digest and date updated; all ten earlier quotes still resolved) with units 011-012 added in a later session. Model of that session not recorded."
+    "note": "2026-11-25: P6 refresh (digest and date updated; all ten earlier quotes still resolved) with units 011-012 added in a later session. Model of that session not recorded. 2026-12-18: P6 refresh (digest updated; all twelve earlier quotes still resolved) and extension to Chapter 2, §§ 8-13, by a scheduled Stage 1 run; model of this run: claude-opus-5-5."
   },
   "coverage": "partial",
-  "coverage_note": "Read in full: §§ 4, 5, 32 and 33. § 18: only the paragraphs containing 'fulfil', 'empty' or 'leer'. Units 011-012 (added 2026-11-25) come from § 30 (anticipatory-intention paragraph) and § 54 (i-component paragraph) only. Not read: §§ 8-9, 31, 36-37, 51, 62 (9-17 term hits each), § 84 and the further sections with hits.",
+  "coverage_note": "Read in full: §§ 4, 5, 32 and 33; Chapter 2, §§ 8-13 (units 013-024 and the § 11 absence, added 2026-12-18). § 18: only the paragraphs containing 'fulfil', 'empty' or 'leer'. Units 011-012 (added 2026-11-25) come from § 30 (anticipatory-intention paragraph) and § 54 (i-component paragraph) only. Not read: §§ 31, 36-37, 51, 62 (9-17 term hits each), § 84 and the further sections with hits.",
   "units": [
     {
       "id": "erfuellung/thing-and-space/001",
@@ -120,6 +120,114 @@
       "status": "presupposed",
       "claim": "The i-component of each phase intends toward the next, fulfils itself in it and is fulfilled again, so that every i is at once fulfillment and fulfilling.",
       "quote": "the i-component fulfills itself, penetrates the next phase, is again fulfilled, and so on. Every i is both fulfillment and fulfilling, through its apprehensional function."
+    },
+    {
+      "id": "erfuellung/thing-and-space/013",
+      "locator": "husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin",
+      "primary_locator": "Thing and Space § 8",
+      "term": "absolutely giving consciousness",
+      "status": "introduced",
+      "claim": "As an absolutely giving consciousness, reflective perception of the reduced lived experience possesses its object so that disbelief and doubt are precluded; belief in the ordinary sense is a mere aiming at Being whose goal is not yet given, whereas absolutely giving perception seizes what is self-given.",
+      "quote": "In a certain sense, it even precludes belief — for belief in the ordinary sense is a mere *aiming at* Being. In aiming, the goal is not yet given; it must still be attained. In absolutely giving perception, by contrast, the perceptual grasp is a *seizing* of what is self-given."
+    },
+    {
+      "id": "erfuellung/thing-and-space/014",
+      "locator": "husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin",
+      "primary_locator": "Thing and Space § 8",
+      "term": "presenting and seizing perception",
+      "status": "introduced",
+      "claim": "Two kinds of perception are distinguished: one that merely presents its object in the flesh (outer perception, where doubt and disbelief remain possible) and one that also seizes its object in the flesh (reflective perception of the reduced lived experience, where doubt is in principle precluded).",
+      "quote": "Second, the perception whose essence it is not only to present but also to **seize** the object itself in the flesh — reflective phenomenological perception, where the lived experience is possessed absolutely, where no gap remains between the consciousness and its object, where doubt is in principle precluded."
+    },
+    {
+      "id": "erfuellung/thing-and-space/015",
+      "locator": "husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin",
+      "primary_locator": "Thing and Space § 8",
+      "term": "absolute givenness",
+      "status": "introduced",
+      "claim": "The presenting/seizing distinction is extended to essences: an essence clarified from intuitions of houses merely presents itself, while the essence of a type of lived experience, grasped in the reduction and in immanent abstraction, is an absolute givenness.",
+      "quote": "On the other hand, an essence can be given absolutely and indubitably: the essence of a type of lived experience, grasped in the phenomenological reduction and in intuitive abstraction, does not merely present itself but is an **absolute givenness** in rigorous \"immanent\" abstraction."
+    },
+    {
+      "id": "erfuellung/thing-and-space/016",
+      "locator": "husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc",
+      "primary_locator": "Thing and Space § 9",
+      "term": "having and positing",
+      "status": "introduced",
+      "claim": "The self-possession of evident perception consists in a having and a positing that analysis cannot separate; the having is a real (reell) having in which the object is genuinely possessed.",
+      "quote": "The self-possession of evident perception consists in a **having and positing** that analysis cannot separate. The having is a real (*reell*) having — the object is genuinely possessed in the perception."
+    },
+    {
+      "id": "erfuellung/thing-and-space/017",
+      "locator": "husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc",
+      "primary_locator": "Thing and Space § 9",
+      "term": "self-posing",
+      "status": "introduced",
+      "claim": "Self-posing is excluded for the thing: although the thing presents itself in the flesh in every individual perception, there is a necessary transcendence of thinghood.",
+      "quote": "On the contrary, there is a **necessary transcendence of thinghood**: although the thing presents itself in the flesh in every individual perception, self-posing is excluded for it."
+    },
+    {
+      "id": "erfuellung/thing-and-space/018",
+      "locator": "husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc",
+      "primary_locator": "Thing and Space § 9",
+      "term": "perfection of the presentation",
+      "status": "introduced",
+      "claim": "The perceptual nexus, the continuous manifold of perceptions in which the thing is progressively given, exhibits degrees of increase toward the perfection of the presentation, in which something akin to self-posing is carried out.",
+      "quote": "On the other hand, the perceptual *nexus* — the continuous manifold of perceptions through which the thing is progressively given — exhibits \"degrees of increase toward the 'perfection' of the presentation, in which something akin to self-posing is carried out.\""
+    },
+    {
+      "id": "erfuellung/thing-and-space/019",
+      "locator": "husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep",
+      "primary_locator": "Thing and Space § 10",
+      "term": "identity-consciousness",
+      "status": "introduced",
+      "claim": "Perceptions differing in real content are perceptions of the same object through an identity-consciousness, itself given in a self-posing, which binds perception to perception; it is not itself a thing-perception but is in a certain sense a giving consciousness.",
+      "quote": "An **identity-consciousness** — a peculiar phenomenon, itself given in a self-posing — binds perception together with perception. This consciousness is not a perception in the manner of the examples at hand (it is not itself a thing-perception), but it is in a certain sense a giving consciousness"
+    },
+    {
+      "id": "erfuellung/thing-and-space/020",
+      "locator": "husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep",
+      "primary_locator": "Thing and Space § 10",
+      "term": "identity-consciousness",
+      "status": "revised",
+      "claim": "The identity-consciousness remains a merely representational identity-consciousness, a mere intending of identity compatible with disbelief and doubt.",
+      "quote": "And the identity-consciousness, although it constitutes the consciousness of identity, remains in a certain sense a merely representational identity-consciousness — a mere intending of identity. It is compatible with disbelief and doubt as to the actuality of the identity."
+    },
+    {
+      "id": "erfuellung/thing-and-space/021",
+      "locator": "husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep",
+      "primary_locator": "Thing and Space § 10",
+      "term": "conflict",
+      "status": "introduced",
+      "claim": "Difference-consciousness arises characteristically when an identity-consciousness is disrupted: an intention toward identity grasps two perceptions of different objects as one, and this intention conflicts with them as given in the intuition that takes them together.",
+      "quote": "This arises characteristically when an identity-consciousness is disrupted: if we had an identity-consciousness connecting P₁ and P₂, and then substituted for P₂ a P₁' belonging to another object, the non-identity would \"leap out.\" An intention toward identity grasps P₁ and P₁' as one, but this intention \"conflicts\" with P₁ and P₁' as given in the intuition that takes them together."
+    },
+    {
+      "id": "erfuellung/thing-and-space/022",
+      "locator": "husserl-thing-and-space-commentary#h3-s12-the-relation-of-part-and-whole-in-presentational-perception-partial-and-tota",
+      "primary_locator": "Thing and Space § 12",
+      "term": "empty or full intention",
+      "status": "presupposed",
+      "claim": "Identity-consciousness has modes and levels: it can be an empty or a full intention, identity being intended in merely symbolic thinking or properly identified on the basis of full intuitions, in which case the synthetic act acquires the character of intuition.",
+      "quote": "It can be an empty or full intention — one can intend identity in merely symbolic thinking without \"properly\" having it before one's eyes. Proper identification can be carried out on the basis of empty intentions of the members of the conjunction, or on the basis of full intuitions. The synthetic act itself then acquires the character of intuition."
+    },
+    {
+      "id": "erfuellung/thing-and-space/023",
+      "locator": "husserl-thing-and-space-commentary#h3-s12-the-relation-of-part-and-whole-in-presentational-perception-partial-and-tota",
+      "primary_locator": "Thing and Space § 12",
+      "term": "self-giving consciousness",
+      "status": "introduced",
+      "claim": "Where two absolutely self-giving acts are joined through a proper identity-consciousness, that identity-consciousness is necessarily self-giving; the intuition of the relation of an immanent whole to its real parts is likewise absolutely giving.",
+      "quote": "Husserl formulates the proposition: where two absolutely self-giving acts are joined through a proper identity-consciousness, the latter is necessarily a self-giving consciousness. In the phenomenological analysis, when we synthesize an immanent whole and its real parts in a self-posing, the intuition of the part-relation is also absolutely giving."
+    },
+    {
+      "id": "erfuellung/thing-and-space/024",
+      "locator": "husserl-thing-and-space-commentary#h3-s13-rejection-of-a-misunderstanding-articulation-of-the-giving-consciousness-not",
+      "primary_locator": "Thing and Space § 13",
+      "term": "absolute evidence",
+      "status": "presupposed",
+      "claim": "Against the objection that analysis falsifies its object, the synthesis of the perception of the whole with the perception of the part in self-posing identification is absolute evidence that the whole has the part.",
+      "quote": "Considered directly: in the self-posing identification, the perception of the whole and the perception of the part are brought into synthesis. This synthesis is **absolute evidence** — the absolutely giving consciousness that the whole has the part."
     }
   ],
   "absences": [
@@ -134,6 +242,20 @@
         "Erfüllung",
         "conflict",
         "Widerstreit"
+      ]
+    },
+    {
+      "locator": "husserl-thing-and-space-commentary#h3-s11-resolution-of-a-difficulty-even-intentional-components-of-perception-given-i",
+      "expected_because": "The section answers how evident assertions about a transcendent object not really immanent in perception are possible, the point where intuitive fulfilment of the intention would be the expected answer; it answers through fittingness for identity-consciousness instead.",
+      "absent_terms": [
+        "fulfil",
+        "fulfill",
+        "Erfüllung",
+        "intuition",
+        "intuitive",
+        "empty",
+        "fullness",
+        "confirm"
       ]
     }
   ]
