@@ -28,10 +28,14 @@ Reception commentaries are reading texts by definition. Each needs a Stage 3 pas
 With no entry, a commentary's role (primary or reception) is unrecorded, so it cannot be told apart as R or P, and a pair with it cannot be dated.
 
 - [ ] `bergson-essai-sur-les-donnees-immediates-commentary`
+- [ ] `derrida-writing-and-difference-commentary`
+- [ ] `franck-nietzsche-et-lombre-de-dieu-commentary`
+- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary`
 - [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary`
 - [ ] `husserliana-36-transzendentaler-idealismus-commentary`
-- [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary`
 - [ ] `lacan-seminar-3-the-psychoses-commentary`
+- [ ] `wittgenstein-tractatus-logico-philosophicus-commentary`
+- [ ] `wittgenstein-tractatus-logico-philosophicus-nl-commentary`
 
 ## What the records name
 
@@ -55,15 +59,15 @@ Named texts that no commentary's title matches: the P side of a pair that cannot
 
 Corpus authors each partial record could engage, by date, but has neither engaged nor listed in `predecessors_queried`. A name searched without result is not listed: that absence is already a finding.
 
-- [ ] `bernet-la-vie-du-sujet-commentary` - aristotle, bergson, fichte, franck, freud, kern, kojeve, leibniz, mohanty, picht
-- [ ] `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - freud, mohanty, picht
-- [ ] `henry-genealogie-de-la-psychanalyse-commentary` - aristotle, bergson, derrida, franck, kern, kojeve, mohanty, picht
-- [ ] `henry-the-essence-of-manifestation-commentary` - aristotle, bergson, derrida, freud, kojeve, lacan, leibniz, mohanty, picht
-- [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` - bergson, freud, mohanty, picht
-- [ ] `marion-reduction-et-donation-commentary` - every corpus author searched or engaged
-- [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - bergson, derrida, fichte, franck, freud, kern, kojeve, lacan, mohanty, picht
+- [ ] `bernet-la-vie-du-sujet-commentary` - aristotle, bergson, fichte, franck, freud, kern, kojeve, leibniz, mohanty, picht, wittgenstein
+- [ ] `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - freud, mohanty, picht, wittgenstein
+- [ ] `henry-genealogie-de-la-psychanalyse-commentary` - aristotle, bergson, derrida, franck, kern, kojeve, mohanty, picht, wittgenstein
+- [ ] `henry-the-essence-of-manifestation-commentary` - aristotle, bergson, derrida, freud, kojeve, lacan, leibniz, mohanty, picht, wittgenstein
+- [ ] `kojeve-introduction-a-la-lecture-de-hegel-commentary` - bergson, freud, mohanty, picht, wittgenstein
+- [ ] `marion-reduction-et-donation-commentary` - wittgenstein
+- [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - bergson, derrida, fichte, franck, freud, kern, kojeve, lacan, mohanty, picht, wittgenstein
 
-27 partial records do not record which names they searched, so what they owe cannot be told: `derrida-introduction-a-lorigine-de-la-geometrie-commentary`, `franck-chair-et-corps-commentary`, `heidegger-ga-19-platon-sophistes-commentary`, `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary`, `heidegger-sein-und-zeit-commentary`, `henry-philosophie-et-phenomenologie-du-corps-commentary`, `husserl-erfahrung-und-urteil-commentary`, `husserliana-17-formal-and-transcendental-logic-commentary`, `husserl-krisis-commentary`, `husserl-natur-und-geist-commentary`, `husserl-thing-and-space-commentary`, `husserliana-1-cartesianische-meditationen-commentary`, `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary`, `husserliana-19-2-sixth-logical-investigation-commentary`, `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary`, `husserliana-3-ideas-i-commentary`, `husserliana-3-ideas-i-parts-3-4-commentary`, `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary`, `husserliana-39-die-lebenswelt-commentary`, `husserliana-4-ideas-ii-commentary`, `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary`, `husserliana-5-ideas-iii-commentary`, `husserliana-7-erste-philosophie-i-commentary`, `husserliana-9-phenomenological-psychology-commentary`, `kern-husserl-and-kant-commentary`, `picht-de-anima-commentary`.
+27 partial records do not record which names they searched, so what they owe cannot be told: `derrida-introduction-a-lorigine-de-la-geometrie-commentary`, `franck-chair-et-corps-commentary`, `heidegger-ga-19-platon-sophistes-commentary`, `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`, `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary`, `heidegger-sein-und-zeit-commentary`, `henry-philosophie-et-phenomenologie-du-corps-commentary`, `husserl-erfahrung-und-urteil-commentary`, `husserl-krisis-commentary`, `husserl-natur-und-geist-commentary`, `husserl-thing-and-space-commentary`, `husserliana-1-cartesianische-meditationen-commentary`, `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary`, `husserliana-17-formal-and-transcendental-logic-commentary`, `husserliana-19-2-sixth-logical-investigation-commentary`, `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary`, `husserliana-3-ideas-i-commentary`, `husserliana-3-ideas-i-parts-3-4-commentary`, `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary`, `husserliana-39-die-lebenswelt-commentary`, `husserliana-4-ideas-ii-commentary`, `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary`, `husserliana-5-ideas-iii-commentary`, `husserliana-7-erste-philosophie-i-commentary`, `husserliana-9-phenomenological-psychology-commentary`, `kern-husserl-and-kant-commentary`, `picht-de-anima-commentary`.
 
 ## Candidate pairs
 
@@ -79,4 +83,4 @@ Ranked by `scripts/comparative_candidates.py`: engagements weighted by mode (des
 - [ ] `kern-husserl-and-kant-commentary` reads `kant-kritik-der-reinen-vernunft-commentary` - score 18.0 · 7 engagements (2 acknowledged-debt, 2 polemical-rejection, 2 terminological-borrowing, 1 destructive-appropriation) · names *Kritik der reinen Vernunft*
 - [ ] `husserliana-1-cartesianische-meditationen-commentary` reads `descartes-meditationes-de-prima-philosophia-commentary` - score 16.5 · 5 engagements (2 acknowledged-debt, 2 destructive-appropriation, 1 polemical-rejection) · names *Meditationes de prima philosophia*
 - [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` reads `heidegger-sein-und-zeit-commentary` - score 16.5 · 6 engagements (3 polemical-rejection, 2 acknowledged-debt, 1 terminological-borrowing) · names *Sein und Zeit*
-- ... 478 more; see `comparative_candidates.py --all`
+- ... 480 more; see `comparative_candidates.py --all`
