@@ -205,6 +205,21 @@
       ]
     },
     {
+      "commentary": "franck-heidegger-et-le-christianisme-commentary",
+      "role": "reception",
+      "status": "resolved",
+      "strata": [
+        {
+          "evidence": "\"Didier Franck, *Heidegger et le christianisme: L'explication silencieuse* (2004)\"",
+          "id": "franck-christianisme-2004",
+          "label": "Heidegger et le christianisme: L'explication silencieuse (2004)",
+          "stated_in_commentary": true,
+          "year_end": 2004,
+          "year_start": 2004
+        }
+      ]
+    },
+    {
       "commentary": "freud-das-unbewusste-commentary",
       "role": "primary",
       "status": "resolved",
