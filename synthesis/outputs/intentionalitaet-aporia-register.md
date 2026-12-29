@@ -1,6 +1,6 @@
 # Intentionality: an aporia register
 
-Stage 4 output type 3, an aporia register, written over `synthesis/ledgers/intentionalitaet-ledger.md`, rebuilt on 2026-09-16 with `scripts/synthesis_ledger.py --theme intentionalitaet`. The pass read the whole ledger in consecutive line ranges, all twenty-seven records in `synthesis/inheritance/`, `synthesis/chronology.json` for dates only, and `synthesis/gaps.json` for what was already open. It did not open `commentaries/`, `articles/`, the development narrative in `synthesis/outputs/`, `synthesis/lexicon.json`, or the extraction JSON, and it uses nothing known about Husserl or Heidegger from outside those files. The ledger's header line reads "627 units and 16 recorded absences from 33 commentaries." Written 2026-09-16.
+Stage 4 output type 3, an aporia register, written over `synthesis/ledgers/intentionalitaet-ledger.md`, rebuilt on 2026-09-16 with `scripts/synthesis_ledger.py --theme intentionalitaet`. The pass read the whole ledger in consecutive line ranges, all twenty-seven records in `synthesis/inheritance/`, `synthesis/chronology.json` for dates only, and `synthesis/gaps.json` for what was already open. It did not open `commentaries/`, `articles/`, the development narrative in `synthesis/outputs/`, `synthesis/lexicon.json`, or the extraction JSON, and it uses nothing known about Husserl or Heidegger from outside those files. As rebuilt on that date, the ledger held 627 units and 16 recorded absences from 33 commentaries. Written 2026-09-16.
 
 ## How to read the citations
 
