@@ -318,10 +318,11 @@
 
 - `heidegger-sein-und-zeit-commentary` - 915 term hits, no record
 - `heidegger-being-and-time-commentary` - 273 term hits, no record
-- `henry-the-essence-of-manifestation-commentary` - 229 term hits, no record
+- `henry-the-essence-of-manifestation-commentary` - 260 term hits, no record
 - `bernet-la-vie-du-sujet-commentary` - 138 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 128 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 95 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 83 term hits, no record
-- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 79 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 75 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 74 term hits, no record
 - `husserl-thing-and-space-commentary` - 65 term hits, no record
@@ -330,8 +331,8 @@
 - `husserliana-7-erste-philosophie-i-commentary` - 60 term hits, no record
 - `marion-reduction-et-donation-commentary` - 60 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 59 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 59 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 58 term hits, no record
+- `derrida-writing-and-difference-commentary` - 57 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 52 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 51 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 50 term hits, no record
@@ -349,6 +350,7 @@
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 36 term hits, no record
 - `husserliana-17-formal-and-transcendental-logic-commentary` - 34 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 30 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 29 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 27 term hits, no record
 - `aristotle-de-anima-commentary` - 26 term hits, no record
 - `descartes-passions-de-lame-commentary` - 26 term hits, no record
@@ -360,6 +362,7 @@
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 19 term hits, no record
 - `husserl-krisis-commentary` - 19 term hits, no record
 - `picht-de-anima-commentary` - 18 term hits, no record
+- `wittgenstein-tractatus-logico-philosophicus-commentary` - 18 term hits, no record
 - `husserliana-39-die-lebenswelt-commentary` - 17 term hits, no record
 - `franck-chair-et-corps-commentary` - 16 term hits, no record
 - `husserl-prolegomena-commentary` - 16 term hits, no record

@@ -832,6 +832,37 @@
 
 *Partial pass: §§ 33-34 (the time-character of the transcendental imagination and time as pure self-affection) and § 44 (the goal of fundamental ontology). The other nine sections with term hits, § 35 among them, are not extracted.*
 
+### 1929 to 1931 - Husserl Cartesian Meditations Analysis
+
+`husserliana-1-cartesianische-meditationen-commentary`
+
+- **introduced** · `zeitlichkeit/hua1/001` · *inner time-consciousness*
+  Identification is met first as an all-pervasive passively proceeding synthesis in the form of continuous inner time-consciousness, every experience having its experience-temporality.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
+  > It confronts us first as an all-pervasive, passively proceeding synthesis in the form of the continuous inner time-consciousness. Every experience has its experience-temporality.
+
+- **introduced** · `zeitlichkeit/hua1/002` · *objective and inner temporality*
+  The objective temporality that appears is to be distinguished from the inner temporality of the appearing, which streams along in phases that are changing appearances of the same object.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
+  > we must distinguish the objective temporality that appears — e.g., that of this cube — from the inner temporality of the appearing (e.g., of the cube-perceiving)
+
+- **introduced** · `zeitlichkeit/hua1/003` · *immanent temporality*
+  All-encompassing inner time-consciousness is called the fundamental form of the universal synthesis that makes all other syntheses possible, its correlate being immanent temporality itself.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
+  > The fundamental form of this universal synthesis, which makes all other syntheses of consciousness possible, is the all-encompassing inner time-consciousness. Its correlate is immanent temporality itself
+
+- **presupposed** · `zeitlichkeit/hua1/004` · *horizon of immanent time*
+  All experiences of the ego found in reflection must present themselves as temporally ordered within the constant infinite horizon of immanent time.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
+  > according to which all experiences of the ego, reflectively found, must present themselves as temporally ordered — as temporally beginning and ending, as simultaneous and successive — within the constant infinite horizon of immanent time
+
+- **introduced** · `zeitlichkeit/hua1/005` · *universal temporality*
+  Essential laws of egological-temporal coexistence and succession are said to govern compossibility, everything emerging in the ego having its temporality and partaking in the form-system of universal temporality.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-36-the-transcendental-ego-as-the-universe-of-possible-forms-of-experience-esse` · § 36 · [§ 36. The Transcendental Ego as the Universe of Possible Forms of Experience. Essential-Lawful Regulation of the Compossibility of Experiences in Coexistence and Succession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-transcendental-ego-as-the-universe-of-possible-forms-of-experience-essential-lawful-regulation-of-the-compossibility-of-experiences-in-coexistence-and-succession)
+  > Essential laws of egological-temporal coexistence and succession govern. Whatever emerges in my ego — in intentional experiences, in constituted unities, in ego-habitualities — has its temporality and partakes in the form-system of universal temporality.
+
+*Partial pass: § 18 (the universal synthesis of transcendental time) and § 36 (egological-temporal coexistence and succession). §§ 12 and 15 and the four other sections with term hits are not extracted.*
+
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
 `husserliana-17-formal-and-transcendental-logic-commentary`
@@ -872,37 +903,6 @@
   > This kind of retention alone makes possible progressive judgment-processes as living further-formation and connection of categorial meanings to the unity of ever-new and higher-level judgments.
 
 *Partial pass: Appendix II §§ 2 b-c and § 3 a, where the time-form of intentional genesis and the retentional modification are set out. The nine other sections with term hits are not extracted.*
-
-### 1929 to 1931 - Husserl Cartesian Meditations Analysis
-
-`husserliana-1-cartesianische-meditationen-commentary`
-
-- **introduced** · `zeitlichkeit/hua1/001` · *inner time-consciousness*
-  Identification is met first as an all-pervasive passively proceeding synthesis in the form of continuous inner time-consciousness, every experience having its experience-temporality.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
-  > It confronts us first as an all-pervasive, passively proceeding synthesis in the form of the continuous inner time-consciousness. Every experience has its experience-temporality.
-
-- **introduced** · `zeitlichkeit/hua1/002` · *objective and inner temporality*
-  The objective temporality that appears is to be distinguished from the inner temporality of the appearing, which streams along in phases that are changing appearances of the same object.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
-  > we must distinguish the objective temporality that appears — e.g., that of this cube — from the inner temporality of the appearing (e.g., of the cube-perceiving)
-
-- **introduced** · `zeitlichkeit/hua1/003` · *immanent temporality*
-  All-encompassing inner time-consciousness is called the fundamental form of the universal synthesis that makes all other syntheses possible, its correlate being immanent temporality itself.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
-  > The fundamental form of this universal synthesis, which makes all other syntheses of consciousness possible, is the all-encompassing inner time-consciousness. Its correlate is immanent temporality itself
-
-- **presupposed** · `zeitlichkeit/hua1/004` · *horizon of immanent time*
-  All experiences of the ego found in reflection must present themselves as temporally ordered within the constant infinite horizon of immanent time.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-18-identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-tr` · § 18 · [§ 18. Identification as a Fundamental Form of Synthesis. Universal Synthesis of Transcendental Time](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#identification-as-a-fundamental-form-of-synthesis-universal-synthesis-of-transcendental-time)
-  > according to which all experiences of the ego, reflectively found, must present themselves as temporally ordered — as temporally beginning and ending, as simultaneous and successive — within the constant infinite horizon of immanent time
-
-- **introduced** · `zeitlichkeit/hua1/005` · *universal temporality*
-  Essential laws of egological-temporal coexistence and succession are said to govern compossibility, everything emerging in the ego having its temporality and partaking in the form-system of universal temporality.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-36-the-transcendental-ego-as-the-universe-of-possible-forms-of-experience-esse` · § 36 · [§ 36. The Transcendental Ego as the Universe of Possible Forms of Experience. Essential-Lawful Regulation of the Compossibility of Experiences in Coexistence and Succession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-transcendental-ego-as-the-universe-of-possible-forms-of-experience-essential-lawful-regulation-of-the-compossibility-of-experiences-in-coexistence-and-succession)
-  > Essential laws of egological-temporal coexistence and succession govern. Whatever emerges in my ego — in intentional experiences, in constituted unities, in ego-habitualities — has its temporality and partakes in the form-system of universal temporality.
-
-*Partial pass: § 18 (the universal synthesis of transcendental time) and § 36 (egological-temporal coexistence and succession). §§ 12 and 15 and the four other sections with term hits are not extracted.*
 
 ## Reception layer
 
@@ -1370,12 +1370,12 @@
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 660 term hits, no record
-- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 294 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 599 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 223 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 221 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 147 term hits, no record
 - `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 143 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 79 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 68 term hits, no record
 - `husserliana-36-transzendentaler-idealismus-commentary` - 59 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 50 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 38 term hits, no record
@@ -1388,6 +1388,7 @@
 - `marion-reduction-et-donation-commentary` - 16 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 15 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 15 term hits, no record
+- `derrida-writing-and-difference-commentary` - 14 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 14 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 14 term hits, no record
 - `mohanty-philosophy-of-edmund-husserl-commentary` - 14 term hits, no record
@@ -1396,6 +1397,7 @@
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 12 term hits, no record
 - `husserl-natur-und-geist-commentary` - 11 term hits, no record
 - `husserliana-5-ideas-iii-commentary` - 11 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 10 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 8 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 8 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 7 term hits, no record
@@ -1409,6 +1411,7 @@
 - `husserliana-26-theory-of-meaning-commentary` - 3 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 2 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 2 term hits, no record
+- `wittgenstein-tractatus-logico-philosophicus-commentary` - 2 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 1 term hit, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 1 term hit, no record
 - `fichte-science-of-knowing-commentary` - 1 term hit, no record

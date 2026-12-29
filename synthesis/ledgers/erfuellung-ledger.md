@@ -4,7 +4,7 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-133 units and 1 recorded absences from 12 commentaries.
+145 units and 1 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -692,18 +692,22 @@
 - `husserl-natur-und-geist-commentary` - 31 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 29 term hits, no record
 - `husserliana-9-phenomenological-psychology-commentary` - 29 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 28 term hits, no record
 - `husserl-krisis-commentary` - 28 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 26 term hits, no record
+- `derrida-writing-and-difference-commentary` - 24 term hits, no record
 - `heidegger-being-and-time-commentary` - 22 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 20 term hits, no record
 - `husserliana-5-ideas-iii-commentary` - 18 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 14 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 14 term hits, no record
+- `heidegger-ga-19-platon-sophistes-commentary` - 13 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 12 term hits, no record
 - `henry-philosophie-et-phenomenologie-du-corps-commentary` - 11 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 11 term hits, no record
 - `picht-de-anima-commentary` - 11 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 10 term hits, no record
+- `wittgenstein-tractatus-logico-philosophicus-commentary` - 10 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 9 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 8 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 8 term hits, no record
@@ -717,9 +721,9 @@
 - `freud-das-unbewusste-commentary` - 3 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 3 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 2 term hits, no record
-- `heidegger-ga-19-platon-sophistes-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 1 term hit, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 1 term hit, no record
 - `kern-husserl-and-kant-commentary` - 1 term hit, no record
 - `leibniz-monadology-commentary` - 1 term hit, no record
+- `wittgenstein-tractatus-logico-philosophicus-nl-commentary` - 1 term hit, no record
