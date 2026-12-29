@@ -4,11 +4,12 @@ Commentary: commentaries/derrida/derrida-marges-de-la-philosophie-commentary.md
 Source: sources/derrida/derrida-marges-de-la-philosophie.md (faultynode/sources; French, Minuit 1972, electronic ed. 2018)
 Close readings: none yet.
 
-**Progress.** Done: "Tympan" (52 units), "La différance" (83 units), "Ousia et grammè" (99 units), "Le puits et la pyramide" (120 units), "Les fins de l'homme" (56 units), "Le cercle linguistique de Genève" (36 units), "La forme et le vouloir-dire" (47 units). Next: "Le supplément de copule" (src L9192). Then "La mythologie blanche" (L10598), "Qual Quelle" (L13532), "Signature événement contexte" (L15085).
+**Progress.** All eleven texts done: "Tympan" (52 units), "La différance" (83), "Ousia et grammè" (99), "Le puits et la pyramide" (120), "Les fins de l'homme" (56), "Le cercle linguistique de Genève" (36), "La forme et le vouloir-dire" (47), "Le supplément de copule" (78), "La mythologie blanche" (133), "Qual Quelle" (101), "Signature événement contexte" (68). Nominations 26–41 approved by the user; the rest await a decision.
 
 ## Conventions
 
 - **Unit.** The typographic paragraph, numbered afresh in each essay and shown in the commentary as (¶n). A block quotation counts with the paragraph that introduces it. In "Tympan" the three epigraphs are ¶¶1–3, the opening line ¶4 and the Leiris column ¶5. Titles repeated by the conversion are not counted. In "Le puits et la pyramide" the two epigraphs and Derrida's glosses on them are ¶¶1–4, and an enumerated list counts with the paragraph that introduces it. Numbered paragraphs that carry their own argument count separately (the two conditions in "Le cercle linguistique", ¶¶5–6; the two strategies in "Les fins de l'homme", ¶¶51–52). In "Le cercle linguistique" the paired Saussure and Rousseau quotations count with the paragraph that introduces them.
+- **Unit, last four essays.** Each epigraph is a separate unit. In "Le supplément de copule" the paired Heidegger and Benveniste quotations count with the paragraph that introduces them (¶75). In "Signature événement contexte" the epigraph is ¶1, the numbered paragraphs with their own argument count separately, Austin's points *a* and *b* count with ¶58, and the closing remark, signature image and printed name are ¶68.
 - **Citation.** The source has no page numbers. Cite essay, ¶ and `src L<n>`. Do not supply Minuit page numbers from memory.
 - **Notes.** Meaning-bearing notes are folded into the unit that calls them (the *Ereignis* note and its 1972 addition are in "Différance" ¶76).
 - **Translations** are working renderings.
@@ -23,6 +24,8 @@ Close readings: none yet.
 - L6743: the source calls the First Section of the *Encyclopaedia*'s third part "La philosophie de l'esprit"; Hegel's title for that section is "Subjective Spirit". Slip or conversion error, not verified against print; the commentary does not repeat it.
 - L6498, L7326, L6342: "Les fins de l'homme" says its text dates from April 1968, is signed 12 May 1968, and was delivered in October 1968. The commentary reports all three.
 - L8767: Derrida cites Ricœur's "en couleurs originales" for Husserl's "in eigener Farbengebung" (*Ideas I*, § 124; Hua III/1 file L5838, itself unreviewed). The phrase can refer to the medium's own colouring, and Boyce Gibson takes it so (`husserl-ideas.md` L2423). The commentary says so in "Form and Meaning" ¶¶26–27.
+- "La mythologie blanche": OCR slips in the German quotations ("ertste", "Stüsse"). "Qual Quelle": "peu fort bien" (L13644), "concluera" (L14420), "concluerai" (L14724), "Temp perdu" (L14540). None is quoted in the commentary.
+- L16057: the signature closing "Signature événement contexte" is an image (`chap011_img005.jpg`) that is not in the repository. "Signature Event Context" ¶68 calls it a facsimile of the handwritten signature on the strength of the text around it.
 - The 2018 file has not been compared with the 1972 printing.
 
 ## Passages
@@ -54,19 +57,38 @@ Close readings: none yet.
 | 23 | Puits, src L5251 | P ¶70 | "The process of the sign is an *Aufhebung*…" | a, d | where the translation *relève* is explained | nominated |
 | 24 | Puits, src L5497 | P ¶91 | "Beyond the *fact* of alphabetic writing…" | b, c | no purely phonetic writing; Hegel's parenthesis on Leibniz | nominated |
 | 25 | Puits, src L5912, 5934 | P ¶¶114, 116 | "What would a "negative" be that did not let itself be relieved?" | b, c | pure loss, and the machine Hegel could not think | nominated |
-| 26 | Fins, src L6498 | F ¶11 | "And yet there would be some naivety…" | b, d | authorized opposition "doesn't bother" (*ne gêne pas*); the *form* of democracy | nominated |
-| 27 | Fins, src L6547 | F ¶16 | "After the war, under the name of existentialism…" | c, d | "human reality" as a "monstrous" translation of Dasein | nominated |
-| 28 | Fins, src L6743 | F ¶28 | "Let us first reconsider, in the order of Hegelian discourse…" | a, b | the *relève* of man; the two ends; the *we* | nominated |
-| 29 | Fins, src L6800 | F ¶29 | "We have just perceived the necessity…" | b, c | transcendental humanism in Husserl; man between two ends | nominated |
-| 30 | Fins, src L6929, 6967 | F ¶¶35–36 | "By what will the answer to this question be dictated?" | b, c | self-nearness decides the exemplary being; Dasein not man, yet nothing other than man; compare Bernet, *La vie du sujet*, Introduction | nominated |
-| 31 | Fins, src L7177 | F ¶46 | "If therefore being is farther than any being and yet nearer…" | a, d | *proche* / *propre*; *eignet* | nominated |
-| 32 | Fins, src L7265–7282 | F ¶¶51–53 | "To attempt the exit and the deconstruction without changing terrain…" | b | the two strategies and the plural style | nominated |
-| 33 | Fins, src L7317, 7323 | F ¶¶55–56 | "Must one read Nietzsche, with Heidegger, as the last…" | c, d | the two senses of *veille*; "But who, we?" | nominated |
-| 34 | Cercle, src L7728 | C ¶6 | "On the condition and in the sense of what Chomsky calls…" | a, b | closure of concepts against the idea of the precursor | nominated |
-| 35 | Cercle, src L7919 | C ¶20 | "The three difficulties have the same form…" | b, d | the vicious circle as epistemological circle | nominated |
-| 36 | Forme, src L8411 | FV ¶3 | "The concept of *form* could serve as guiding thread…" | a, b | "form is presence itself" | nominated |
-| 37 | Forme, src L8545 | FV ¶10 | "The interweaving (*Verwebung*) of language…" | a, d | from layer to text; *ordiri*, warp and woof | nominated |
-| 38 | Forme, src L8713, 8738 | FV ¶¶23–24 | "Thus the pre-expressive noema, the pre-linguistic sense…" | b, c | sense as blank writing; the uncritical gesture that opens phenomenology | nominated |
-| 39 | Forme, src L8767, 8777 | FV ¶¶26–27 | "The medium that receives the imprint would be neutral…" | c, d, e | *Abbildung* / *Einbildung*; *in eigener Farbengebung* against Ricœur's "en couleurs originales" | nominated |
-| 40 | Forme, src L8885, 8898 | FV ¶36 | "Now, at the risk of compromising an axiom…" | b | essential incompleteness of expression; no reduplication | nominated |
-| 41 | Forme, src L9027, 9172 | FV ¶46 | "One may then think that the *sense of being* has been limited…" | b | form and being as one limit; form as trace (note 14, Plotinus) | nominated |
+| 26 | Fins, src L6498 | F ¶11 | "And yet there would be some naivety…" | b, d | authorized opposition "doesn't bother" (*ne gêne pas*); the *form* of democracy | approved |
+| 27 | Fins, src L6547 | F ¶16 | "After the war, under the name of existentialism…" | c, d | "human reality" as a "monstrous" translation of Dasein | approved |
+| 28 | Fins, src L6743 | F ¶28 | "Let us first reconsider, in the order of Hegelian discourse…" | a, b | the *relève* of man; the two ends; the *we* | approved |
+| 29 | Fins, src L6800 | F ¶29 | "We have just perceived the necessity…" | b, c | transcendental humanism in Husserl; man between two ends | approved |
+| 30 | Fins, src L6929, 6967 | F ¶¶35–36 | "By what will the answer to this question be dictated?" | b, c | self-nearness decides the exemplary being; Dasein not man, yet nothing other than man; compare Bernet, *La vie du sujet*, Introduction | approved |
+| 31 | Fins, src L7177 | F ¶46 | "If therefore being is farther than any being and yet nearer…" | a, d | *proche* / *propre*; *eignet* | approved |
+| 32 | Fins, src L7265–7282 | F ¶¶51–53 | "To attempt the exit and the deconstruction without changing terrain…" | b | the two strategies and the plural style | approved |
+| 33 | Fins, src L7317, 7323 | F ¶¶55–56 | "Must one read Nietzsche, with Heidegger, as the last…" | c, d | the two senses of *veille*; "But who, we?" | approved |
+| 34 | Cercle, src L7728 | C ¶6 | "On the condition and in the sense of what Chomsky calls…" | a, b | closure of concepts against the idea of the precursor | approved |
+| 35 | Cercle, src L7919 | C ¶20 | "The three difficulties have the same form…" | b, d | the vicious circle as epistemological circle | approved |
+| 36 | Forme, src L8411 | FV ¶3 | "The concept of *form* could serve as guiding thread…" | a, b | "form is presence itself" | approved |
+| 37 | Forme, src L8545 | FV ¶10 | "The interweaving (*Verwebung*) of language…" | a, d | from layer to text; *ordiri*, warp and woof | approved |
+| 38 | Forme, src L8713, 8738 | FV ¶¶23–24 | "Thus the pre-expressive noema, the pre-linguistic sense…" | b, c | sense as blank writing; the uncritical gesture that opens phenomenology | approved |
+| 39 | Forme, src L8767, 8777 | FV ¶¶26–27 | "The medium that receives the imprint would be neutral…" | c, d, e | *Abbildung* / *Einbildung*; *in eigener Farbengebung* against Ricœur's "en couleurs originales" | approved |
+| 40 | Forme, src L8885, 8898 | FV ¶36 | "Now, at the risk of compromising an axiom…" | b | essential incompleteness of expression; no reduplication | approved |
+| 41 | Forme, src L9027, 9172 | FV ¶46 | "One may then think that the *sense of being* has been limited…" | b | form and being as one limit; form as trace (note 14, Plotinus) | approved |
+| 42 | Copule, src L9442 | C ¶15 | "In the second paragraph quoted, it is therefore a question of…" | a, b | the category of category: the concept the linguist uses without examining it | nominated |
+| 43 | Copule, src L9972 | C ¶44 | "What Benveniste thus discovers, by this 'extension'…" | b, c | the transcendental reached from within linguistics | nominated |
+| 44 | Copule, src L10215, 10244 | C ¶¶65–67 | "In all languages a certain function comes to supply…" | a, d | supplement, lexical absence, and the pause as copula | nominated |
+| 45 | Copule, src L10330 | C ¶¶74–75 | "The temptation is strong, scarcely repressible in truth…" | b, c | fall and restitution shared by Heidegger and Benveniste | nominated |
+| 46 | Mythologie, src L10798 | M ¶13 | "Metaphysics, the white mythology that gathers and reflects…" | a, d | the title thesis; white ink | nominated |
+| 47 | Mythologie, src L11199 | M ¶33 | "To the value of wear (*Abnutzung*)…" | a, c | metaphorization and *Aufhebung*/*relève* in Hegel | nominated |
+| 48 | Mythologie, src L11281 | M ¶39 | "The consequence is double and contradictory." | b | why philosophical metaphor can be dominated neither from outside nor from inside | nominated |
+| 49 | Mythologie, src L11968 | M ¶82 | "A name is proper when it has only one sense." | a, c | univocity as *telos*; polysemy against dissemination | nominated |
+| 50 | Mythologie, src L12271 | M ¶100 | "But can one still call metaphors these defining tropes…" | a, c | catachresis in Fontanier; proper sense of second origin | nominated |
+| 51 | Mythologie, src L12802, 12833 | M ¶¶130–133 | "The *other* self-destruction of metaphor…" | b, d | the two deaths of metaphor; heliotrope as flower and stone | nominated |
+| 52 | Qual Quelle, src L13748 | Q ¶20 | "The proper sense derives from derivation." | a, b | the proper separated from the primitive | nominated |
+| 53 | Qual Quelle, src L14060 | Q ¶44 | "But, like the lucid source, the sonorous source…" | a, b | source as *effect*; bears on hearing-oneself-speak in Husserl | nominated |
+| 54 | Qual Quelle, src L14423 | Q ¶74 | "*Point*. And this is why *I* loses itself there…" | b, d | timbre, style, and the event that cannot present itself | nominated |
+| 55 | Qual Quelle, src L14672 | Q ¶90 | "This limit is precisely the one that seems to pass…" | a, c | implex against the Freudian unconscious | nominated |
+| 56 | Signature, src L15376 | S ¶20 | "A written sign comes forward in the absence of the addressee." | a, b | iterability defined; absence as break, not modified presence | nominated |
+| 57 | Signature, src L15588 | S ¶35 | "Let us take up again the case of agrammatical *Sinnlosigkeit*." | c, d | "le vert est ou": citation against Husserl's logical grammar | nominated |
+| 58 | Signature, src L15811, 15829 | S ¶¶51–52 | "I therefore ask the following question…" | b, c | Austin's parasite as condition of the successful performative | nominated |
+| 59 | Signature, src L15866 | S ¶55 | "Could a performative utterance succeed if…" | b | the place kept for intention | nominated |
+| 60 | Signature, src L16013 | S ¶66 | "Despite the general displacement of the classical concept…" | a, b | paleonymy; reversal and displacement | nominated |
