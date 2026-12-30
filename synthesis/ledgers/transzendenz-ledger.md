@@ -2251,58 +2251,6 @@
   The preface pairs the treatise with 'What Is Metaphysics?' as naming the ontological difference; the word transcendence does not occur in it.
   [Preface to the Third Edition (1949)](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-9-vom-wesen-des-grundes-commentary.html#preface-to-the-third-edition-1949)
 
-### 1929 to 1937 - Husserl formal and transcendental logic
-
-`husserliana-17-formal-and-transcendental-logic-commentary`
-
-- **presupposed** · `transzendenz/ftl/001` · *"transcendent" objects*
-  The forming in judgment from which mathematical concepts arise takes place not at the transcendent objects but at the objects as presented in the judgment.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations` · FTL § 38 · [§38. Judgment-Objects as Such and Syntactic Formations](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgment-objects-as-such-and-syntactic-formations)
-  > takes place not at the "transcendent" objects but at the objects as presented in the judgment itself
-
-- **introduced** · `transzendenz/ftl/002` · *transcendence*
-  Categorial formations are not objectualities only while judging takes place; transcendence lies in their own being-sense, as enduring acquisitions.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
-  > The categorial formations are not merely objectualities during and while the judging action takes place. In their own being-sense lies transcendence.
-
-- **presupposed** · `transzendenz/ftl/003` · *"transcendent"*
-  Senses, as objects, are just as transcendent to their acts and subjects as objects that are not senses.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c` · FTL § 48 · [§48. Judgments as Mere Meanings Belong to the Region of Senses. Phenomenological Characterization of the Orientation Toward Senses](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-characterization-of-the-orientation-toward-senses)
-  > The senses are, as objects, just as "transcendent" relative to their acts and subjects as objects that are not senses.
-
-- **introduced** · `transzendenz/ftl/004` · *transcendent object*
-  The transcendent object consists within synthetic experience as the identity-pole immanent to the individual experiences and transcendent in the identity surpassing them.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
-  > make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself — as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them
-
-- **revised** · `transzendenz/ftl/005` · *"transcendence"*
-  Every experienceable object, even a physical one, has a general ideality over against its constituting manifolds, and therein consists the transcendence of all objectualities over against consciousness.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
-  > This is the general ideality of all intentional unities over against the manifolds constituting them. Therein consists the "transcendence" of all kinds of objectualities over against the consciousness of them.
-
-- **criticized** · `transzendenz/ftl/006` · *immanent temporality*
-  Objectualities are psychologized when their objectual sense is negated in favour of subjective experiences, data in immanent or psychological temporality.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism` · FTL § 65 · [§65. A More General Concept of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-more-general-concept-of-psychologism)
-  > their objectual sense, their sense as a kind of objects of peculiar essence, is negated in favor of the subjective experiences, the data in immanent or psychological temporality
-
-- **criticized** · `transzendenz/ftl/007` · *immanent perception*
-  Even immanent perception gives only a starting-point; full objectification of a psychic datum requires retention, protention and recollection.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience` · [b) The Evidence of "Inner" Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-evidence-of-inner-experience)
-  > Even the so-called immanent perception gives only a starting-point; the full objectification of a psychic datum requires the synthetic accomplishments of retention, protention, and recollection.
-
-- **presupposed** · `transzendenz/ftl/008` · *immanent temporality*
-  The universal essential form of intentional genesis is the constitution of immanent temporality, in which every experience receives and retains its identical time-position.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
-  > The universal essential form of intentional genesis is the constitution of immanent temporality
-
-#### Recorded absences
-
-- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving`
-  Expected because: Evidence as self-giving is introduced here, and §61 states how the transcendent object consists within synthetic experience as an identity-pole.
-  [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
-
-*Partial pass: Term-led pass over the whole file (lines 1-1057): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
-
 ### 1929 to 1931 - Husserl Cartesian Meditations Analysis
 
 `husserliana-1-cartesianische-meditationen-commentary`
@@ -2364,6 +2312,58 @@
   [§ 13. The Necessity of Initially Excluding Problems of the Range of Transcendental Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-necessity-of-initially-excluding-problems-of-the-range-of-transcendental-cognition)
 
 *Partial pass: Term-led pass over the whole file (lines 1-438): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
+
+### 1929 to 1937 - Husserl formal and transcendental logic
+
+`husserliana-17-formal-and-transcendental-logic-commentary`
+
+- **presupposed** · `transzendenz/ftl/001` · *"transcendent" objects*
+  The forming in judgment from which mathematical concepts arise takes place not at the transcendent objects but at the objects as presented in the judgment.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s38-judgment-objects-as-such-and-syntactic-formations` · FTL § 38 · [§38. Judgment-Objects as Such and Syntactic Formations](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgment-objects-as-such-and-syntactic-formations)
+  > takes place not at the "transcendent" objects but at the objects as presented in the judgment itself
+
+- **introduced** · `transzendenz/ftl/002` · *transcendence*
+  Categorial formations are not objectualities only while judging takes place; transcendence lies in their own being-sense, as enduring acquisitions.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjecti` · [f) The Categorial Formations Arising in Determining as Habitual and Intersubjective Possession](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#f-the-categorial-formations-arising-in-determining-as-habitual-and-intersubjective-possession)
+  > The categorial formations are not merely objectualities during and while the judging action takes place. In their own being-sense lies transcendence.
+
+- **presupposed** · `transzendenz/ftl/003` · *"transcendent"*
+  Senses, as objects, are just as transcendent to their acts and subjects as objects that are not senses.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s48-judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-c` · FTL § 48 · [§48. Judgments as Mere Meanings Belong to the Region of Senses. Phenomenological Characterization of the Orientation Toward Senses](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#judgments-as-mere-meanings-belong-to-the-region-of-senses-phenomenological-characterization-of-the-orientation-toward-senses)
+  > The senses are, as objects, just as "transcendent" relative to their acts and subjects as objects that are not senses.
+
+- **introduced** · `transzendenz/ftl/004` · *transcendent object*
+  The transcendent object consists within synthetic experience as the identity-pole immanent to the individual experiences and transcendent in the identity surpassing them.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
+  > make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself — as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them
+
+- **revised** · `transzendenz/ftl/005` · *"transcendence"*
+  Every experienceable object, even a physical one, has a general ideality over against its constituting manifolds, and therein consists the transcendence of all objectualities over against consciousness.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
+  > This is the general ideality of all intentional unities over against the manifolds constituting them. Therein consists the "transcendence" of all kinds of objectualities over against the consciousness of them.
+
+- **criticized** · `transzendenz/ftl/006` · *immanent temporality*
+  Objectualities are psychologized when their objectual sense is negated in favour of subjective experiences, data in immanent or psychological temporality.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s65-a-more-general-concept-of-psychologism` · FTL § 65 · [§65. A More General Concept of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-more-general-concept-of-psychologism)
+  > their objectual sense, their sense as a kind of objects of peculiar essence, is negated in favor of the subjective experiences, the data in immanent or psychological temporality
+
+- **criticized** · `transzendenz/ftl/007` · *immanent perception*
+  Even immanent perception gives only a starting-point; full objectification of a psychic datum requires retention, protention and recollection.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-b-the-evidence-of-inner-experience` · [b) The Evidence of "Inner" Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-the-evidence-of-inner-experience)
+  > Even the so-called immanent perception gives only a starting-point; the full objectification of a psychic datum requires the synthetic accomplishments of retention, protention, and recollection.
+
+- **presupposed** · `transzendenz/ftl/008` · *immanent temporality*
+  The universal essential form of intentional genesis is the constitution of immanent temporality, in which every experience receives and retains its identical time-position.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
+  > The universal essential form of intentional genesis is the constitution of immanent temporality
+
+#### Recorded absences
+
+- **absent** · `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving`
+  Expected because: Evidence as self-giving is introduced here, and §61 states how the transcendent object consists within synthetic experience as an identity-pole.
+  [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
+
+*Partial pass: Term-led pass over the whole file (lines 1-1057): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
 
 ### 1935 - Krisis Commentary
 
@@ -3347,21 +3347,24 @@
 
 - `husserliana-36-transzendentaler-idealismus-commentary` - 192 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 167 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 159 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 123 term hits, no record
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 98 term hits, no record
 - `franck-chair-et-corps-commentary` - 97 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 84 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 84 term hits, no record
 - `marion-reduction-et-donation-commentary` - 80 term hits, no record
 - `heidegger-sein-und-zeit-commentary` - 62 term hits, no record
-- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 59 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 56 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 46 term hits, no record
 - `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 41 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 38 term hits, no record
+- `derrida-writing-and-difference-commentary` - 30 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 25 term hits, no record
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 20 term hits, no record
 - `heidegger-being-and-time-commentary` - 15 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 13 term hits, no record
 - `kern-husserl-and-kant-commentary` - 11 term hits, no record
+- `heidegger-ga-19-platon-sophistes-commentary` - 10 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 10 term hits, no record
 - `picht-de-anima-commentary` - 9 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 6 term hits, no record
@@ -3375,7 +3378,6 @@
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 3 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 2 term hits, no record
 - `descartes-passions-de-lame-commentary` - 2 term hits, no record
-- `heidegger-ga-19-platon-sophistes-commentary` - 2 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 2 term hits, no record
 - `leibniz-monadology-commentary` - 2 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 1 term hit, no record
