@@ -2,7 +2,7 @@
 
 Commentary: commentaries/derrida/derrida-la-dissemination-commentary.md
 Source: sources/derrida/derrida-la-dissemination.md (French, converted from the Seuil ebook; no page numbers)
-Close readings: none yet.
+Close readings: outputs/derrida-la-dissemination-commentary-close-readings.md. Rows 1–15 (all of "Prefaces") done 2026-12-30; rows 16–81 still to do.
 
 All 81 rows approved by the user on 2026-12-30.
 
@@ -12,25 +12,27 @@ All 81 rows approved by the user on 2026-12-30.
 - **Citation.** Division, section number and ¶, because the ebook has no page numbers.
 - **Opening.** The first words of the commentary's block for the unit, not a translation of the source's first words.
 - **Criterion.** a term, b turn, c target, d wording, e edition.
+- **Line pointers.** A done row gives the source line of the passage as `:n` in the citation column.
+- **To check against the print.** "du moins sur le mode finalement de la déclaration" (:805), "sont ici *homogène* et *continus*" (:863), "la *forme* et l'a-posteriori et de l'empirisme" (:923), "à qui ne va nom mieux donné" (:1057). Quoted as the file has them and flagged in the readings.
 - **Missing figures.** The images the source file refers to are not in the sources repository. Passages that depend on them need the print.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
 |---|---|---|---|---|---|---|
-| 1 | Outwork (Hors livre) / Prefaces | ¶8 | The answer is the structure of the double mark. A… | a, b | the double mark of deconstructed concepts is defined | approved |
-| 2 | Outwork (Hors livre) / Prefaces | ¶10 | To put old names back into circulation risks a relapse… | b | why the phase of reversal cannot be skipped | approved |
-| 3 | Outwork (Hors livre) / Prefaces | ¶12 | There is no such thing as a metaphysical concept or… | b | no concept is metaphysical in itself; later units depend on it | approved |
-| 4 | Outwork (Hors livre) / Prefaces | ¶17 | The questions will not be answered in the mode of… | a, d | the word "protocol" and the writing pad | approved |
-| 5 | Outwork (Hors livre) / Prefaces | ¶39 | The constraint seems accidental, since Hegel is meeting confused contemporaries… | a | signifying precipitation and semantic after-effect; the case for dissemination rests on their mismatch | approved |
-| 6 | Outwork (Hors livre) / Prefaces | ¶41 | If prefaces seem inadmissible today, the reason is the reverse… | a, b | dissemination distinguished from polysemy | approved |
-| 7 | Outwork (Hors livre) / Prefaces | ¶48 | Dissemination, "another practice of *numbers*," restages a pharmacy in which… | b | the three opened by the four | approved |
-| 8 | Outwork (Hors livre) / Prefaces | ¶49 | This opening of the square is related to castration, and… | c | the target is Lacan | approved |
-| 9 | Outwork (Hors livre) / Prefaces | ¶58 | Why dwell on "textual" indices rather than enter the classical… | b, c | the tain of the mirror, against speculative reflection | approved |
-| 10 | Outwork (Hors livre) / Prefaces | ¶64 | On one side the preface is excluded but must be… | b | the thesis on the outside-the-text | approved |
-| 11 | Outwork (Hors livre) / Prefaces | ¶76 | The five Cantos can be called outside the text of… | d | the argument turns on *plus*, "more" and "no more" | approved |
-| 12 | Outwork (Hors livre) / Prefaces | ¶81 | The preface is next considered as *seed*. Following the figure… | a | the preface as seed | approved |
-| 13 | Outwork (Hors livre) / Prefaces | ¶93 | Novalis stresses the last word of his sentence: the book… | d | the play of *est* and *et* | approved |
-| 14 | Outwork (Hors livre) / Prefaces | ¶104 | This accomplishment shifts the encyclopedic complement of Novalis. Literature too… | d | the grammar of *exception de tout* | approved |
-| 15 | Outwork (Hors livre) / Prefaces | ¶107 | It gives rhythm to both pleasure and repetition through a… | d | the word *coupe*; read with the units through ¶112 | approved |
+| 1 | Outwork (Hors livre) / Prefaces (:787) | ¶8 | The answer is the structure of the double mark. A… | a, b | the double mark of deconstructed concepts is defined | done |
+| 2 | Outwork (Hors livre) / Prefaces (:791) | ¶10 | To put old names back into circulation risks a relapse… | b | why the phase of reversal cannot be skipped | done |
+| 3 | Outwork (Hors livre) / Prefaces (:795) | ¶12 | There is no such thing as a metaphysical concept or… | b | no concept is metaphysical in itself; later units depend on it | done |
+| 4 | Outwork (Hors livre) / Prefaces (:805) | ¶17 | The questions will not be answered in the mode of… | a, d | the word "protocol" and the writing pad | done |
+| 5 | Outwork (Hors livre) / Prefaces (:863) | ¶39 | The constraint seems accidental, since Hegel is meeting confused contemporaries… | a | signifying precipitation and semantic after-effect; the case for dissemination rests on their mismatch | done |
+| 6 | Outwork (Hors livre) / Prefaces (:867) | ¶41 | If prefaces seem inadmissible today, the reason is the reverse… | a, b | dissemination distinguished from polysemy | done |
+| 7 | Outwork (Hors livre) / Prefaces (:891) | ¶48 | Dissemination, "another practice of *numbers*," restages a pharmacy in which… | b | the three opened by the four | done |
+| 8 | Outwork (Hors livre) / Prefaces (:893) | ¶49 | This opening of the square is related to castration, and… | c | the target is Lacan | done |
+| 9 | Outwork (Hors livre) / Prefaces (:923) | ¶58 | Why dwell on "textual" indices rather than enter the classical… | b, c | the tain of the mirror, against speculative reflection | done |
+| 10 | Outwork (Hors livre) / Prefaces (:939) | ¶64 | On one side the preface is excluded but must be… | b | the thesis on the outside-the-text | done |
+| 11 | Outwork (Hors livre) / Prefaces (:971) | ¶76 | The five Cantos can be called outside the text of… | d | the argument turns on *plus*, "more" and "no more" | done |
+| 12 | Outwork (Hors livre) / Prefaces (:981) | ¶81 | The preface is next considered as *seed*. Following the figure… | a | the preface as seed | done |
+| 13 | Outwork (Hors livre) / Prefaces (:1031–:1033) | ¶93 | Novalis stresses the last word of his sentence: the book… | d | the play of *est* and *et* | done |
+| 14 | Outwork (Hors livre) / Prefaces (:1057–:1059) | ¶104 | This accomplishment shifts the encyclopedic complement of Novalis. Literature too… | d | the grammar of *exception de tout* | done |
+| 15 | Outwork (Hors livre) / Prefaces (:1065–:1099) | ¶107 | It gives rhythm to both pleasure and repetition through a… | d | the word *coupe*; read with the units through ¶112 | done |
 | 16 | Plato's Pharmacy | ¶2 | "A text is a text only if it hides from… | b | a text hides the law of its composition | approved |
 | 17 | Plato's Pharmacy | ¶5 | One must read and write in a single, doubled gesture,… | b | the supplement of reading must be prescribed | approved |
 | 18 | Plato's Pharmacy / 1 | ¶14 | Shortly afterwards Socrates compares the written speech Phaedrus carries to… | a | *pharmakon* enters | approved |
