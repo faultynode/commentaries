@@ -9,7 +9,7 @@ Close readings: none yet.
 - **Unit.** The paragraph's ordinal under its lowest heading, as in the commentary (¶). A block quotation counts with the paragraph that introduces it; each item of a numbered list is a unit; an epigraph is a unit.
 - **Pointers.** `:n` is the line where the unit begins in the source file as of 2026-12-29 (the contents block is counted).
 - **Source caveat.** The e-book text loses Derrida's crossed-out words. "est" in the heading "Le dehors est le dedans" (`:2022`) and "est" and "chose" in "L'être écrit" ¶ 1 (`:895`) are crossed out; the 40th-anniversary English file keeps them as images. Absence of a crossing-out in this file is no evidence.
-- **Scope.** Nominated during drafting: foreword to the end of Part Two, chapter 1 (359 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Not yet covered: Part Two, chapters 2–4.
+- **Scope.** Nominated during drafting: foreword to the end of Part Two, chapter 3, section I (519 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Third run, 160: chapter 2, 8 + 28 + 13 + 16; chapter 3, section I, 13 + 10 + 65 + 7. Not yet covered: Part Two, chapter 3, sections II–III, and chapter 4.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
 |---|---|---|---|---|---|---|
@@ -41,6 +41,22 @@ Close readings: none yet.
 | 26 | Part Two, ch. 1, Exploitation ¶ 41, `:6270` | 41 | "infinite *différance*, God or death" | b, d | political *différance*; deferral as condition of life | nominated |
 | 27 | Part Two, ch. 1, Exploitation ¶ 47, `:6361` | 47 | "the constitution of a free subject in the violent movement of its own effacement" | b | freedom and bondage in one inscription; left unelaborated in the text | nominated |
 | 28 | Part Two, ch. 1, Exploitation ¶¶ 64–65, `:6668`, `:6684` | 64–65 | "the non-ethical opening of ethics" | a, b, c, d | *leurre*; the other and absence; Nietzsche's title; Levinas in the background | nominated |
+| 29 | Part Two, ch. 2, opening ¶ 7, `:7027` | 7 | "*différance* produces what it forbids" | b, d | *entamer* used of alienation and of reappropriation; possibility and impossibility from one source | nominated |
+| 30 | Part Two, ch. 2, opening ¶ 8, `:7037` | 8 | "says *nothing other* than metaphysics, even if it exceeds" it | b, c | *différance* set before the thought of being; Nietzsche against Heidegger | nominated |
+| 31 | Part Two, ch. 2, Blindness ¶¶ 4–5, `:7086`, `:7101` | 4–5 | "But the supplement supplements" | a, d | the two senses of *suppléer*; *comble*/*combler* | nominated |
+| 32 | Part Two, ch. 2, Blindness ¶ 19, `:7280` | 19 | "We say its reserve" | b, d | the double genitive of *aveuglement au supplément*; the supplement given to no intuition | nominated |
+| 33 | Part Two, ch. 2, Chain ¶ 5, `:7498` | 5 | "The thing itself does not appear outside the symbolic system" | b, d | immediacy as symbolic; *se passe de passer par le monde* | nominated |
+| 34 | Part Two, ch. 2, Chain ¶ 13, `:7655` | 13 | "Immediacy is derived. Everything begins with the intermediary" | b, c | the chain produces its first term; originary perception and Husserl | nominated |
+| 35 | Part Two, ch. 2, Exorbitant ¶ 5, `:7711` | 5 | "There is no outside-text" | a, b, d | *hors-texte* and its scope; compare *rien hors du texte* at `:7901` | nominated |
+| 36 | Part Two, ch. 2, Exorbitant ¶ 6, `:7738` | 6 | "anything but psychoanalytic" | b, d, e | *rien moins que*: the published English gives the opposite sense, as in key passage 17 | nominated |
+| 37 | Part Two, ch. 2, Exorbitant ¶¶ 13–14, `:7858`, `:7881` | 13–14 | "The exit is radically empiricist" | b, d | *orbis*/*orbita*; empiricism undone by the opposition that defines it; the starting point | nominated |
+| 38 | Part Two, ch. 2, Exorbitant ¶ 16, `:7925` | 16 | "around their own blind spot" | a, b | reading as production, and the limit it shares with what it reads | nominated |
+| 39 | Part Two, ch. 3, I ¶¶ 9–10, `:8148`, `:8159` | 9–10 | "*Auto*-affection constitutes the same (*auto*)" | b, c | the self as result; sexuality not to be dissolved in the touching-touched structure | nominated |
+| 40 | Part Two, ch. 3, Pity ¶ 8, `:8462` | 8 | "The authority of the non-maternal law" | b, c | gentle voice, instituted law and writing of the heart as mutual substitutes | nominated |
+| 41 | Part Two, ch. 3, Pity ¶ 26, `:8764` | 26 | "a supplementary ration" | b, d | *raison*/*ration*, *prime*/*praemium*; the supplement inside nature | nominated |
+| 42 | Part Two, ch. 3, Pity ¶¶ 39–40, `:8954`, `:8969` | 39–40 | "The image is death" | a, b, c | imagination as representative expropriation; "structure of presence" and Heidegger's being-toward-death | nominated |
+| 43 | Part Two, ch. 3, Pity ¶ 48, `:9082` | 48 | "The relation to the other and the relation to death are one and the same opening" | b, c | against the non-relational death of *Being and Time*, which is not named | nominated |
+| 44 | Part Two, ch. 3, Pity ¶ 49, `:9098` | 49 | "a soldering for a rupture" | b, c | virtuality defended for Rousseau's coherence, then criticized as a metaphysical concept | nominated |
 
 ## Corrections to the commentary
 
