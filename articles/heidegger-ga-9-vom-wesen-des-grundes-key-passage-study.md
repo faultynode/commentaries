@@ -5,6 +5,47 @@ title: 'Is Freedom the Ground of Ground? The Argument of Heidegger''s On the Ess
 
 # Is Freedom the Ground of Ground?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Heidegger's "On the Essence of Ground" in Its Key Passages](#the-argument-of-heideggers-on-the-essence-of-ground-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. From the principle of reason to transcendence (Introduction and Part I)](#2-from-the-principle-of-reason-to-transcendence-introduction-and-part-i)
+  - [2.1 I, GA 9 126–127: the principle presupposes ground twice](#21-i-ga-9-126127-the-principle-presupposes-ground-twice)
+  - [2.2 I, GA 9 128–130: Leibniz's derivation and the nearness of truth to ground](#22-i-ga-9-128130-leibnizs-derivation-and-the-nearness-of-truth-to-ground)
+  - [2.3 I, GA 9 130–133: ontic and ontological truth](#23-i-ga-9-130133-ontic-and-ontological-truth)
+  - [2.4 I, GA 9 133–135: transcendence as the ground of the ontological difference](#24-i-ga-9-133135-transcendence-as-the-ground-of-the-ontological-difference)
+- [3. Transcendence and the concept of world (Part II, GA 9 137–156)](#3-transcendence-and-the-concept-of-world-part-ii-ga-9-137156)
+  - [3.1 II, GA 9 137–139: the surpassing and selfhood](#31-ii-ga-9-137139-the-surpassing-and-selfhood)
+  - [3.2 II, GA 9 139–141: world and the three sentences](#32-ii-ga-9-139141-world-and-the-three-sentences)
+  - [3.3 II, GA 9 142–146: kosmos as a how of beings as a whole](#33-ii-ga-9-142146-kosmos-as-a-how-of-beings-as-a-whole)
+  - [3.4 II, GA 9 152–154: world as the totality of human finitude](#34-ii-ga-9-152154-world-as-the-totality-of-human-finitude)
+- [4. World as the for-the-sake-of (Part II, GA 9 156–162)](#4-world-as-the-for-the-sake-of-part-ii-ga-9-156162)
+  - [4.1 II, GA 9 157: world as the for-the-sake-of](#41-ii-ga-9-157-world-as-the-for-the-sake-of)
+  - [4.2 II, GA 9 158–159: projection, casting-over and world-forming](#42-ii-ga-9-158159-projection-casting-over-and-world-forming)
+  - [4.3 II, GA 9 160–162: Plato's "beyond being" and the history that obscured it](#43-ii-ga-9-160162-platos-beyond-being-and-the-history-that-obscured-it)
+- [5. Freedom and the first two ways of grounding (Part III, GA 9 163–167)](#5-freedom-and-the-first-two-ways-of-grounding-part-iii-ga-9-163167)
+  - [5.1 III, GA 9 163–164: the surpassing to world is freedom itself](#51-iii-ga-9-163164-the-surpassing-to-world-is-freedom-itself)
+  - [5.2 III, GA 9 164–165: freedom for ground](#52-iii-ga-9-164165-freedom-for-ground)
+  - [5.3 III, GA 9 165–167: grounding strewn into three ways](#53-iii-ga-9-165167-grounding-strewn-into-three-ways)
+  - [5.4 III, GA 9 167: excess and withdrawal](#54-iii-ga-9-167-excess-and-withdrawal)
+- [6. Justifying, the essence of ground and the abyss (Part III, GA 9 167–175)](#6-justifying-the-essence-of-ground-and-the-abyss-part-iii-ga-9-167175)
+  - [6.1 III, GA 9 167–169: justifying and the why](#61-iii-ga-9-167169-justifying-and-the-why)
+  - [6.2 III, GA 9 169–171: the essence of ground as threefold strewing](#62-iii-ga-9-169171-the-essence-of-ground-as-threefold-strewing)
+  - [6.3 III, GA 9 172–173: why the principle holds, and its "rather than"](#63-iii-ga-9-172173-why-the-principle-holds-and-its-rather-than)
+  - [6.4 III, GA 9 173–174: freedom as the ground of ground and the abyss](#64-iii-ga-9-173174-freedom-as-the-ground-of-ground-and-the-abyss)
+  - [6.5 III, GA 9 174–175: thrown freedom and the essence of finitude](#65-iii-ga-9-174175-thrown-freedom-and-the-essence-of-finitude)
+- [Research register](#research-register)
+  - [1. Materials and offset](#1-materials-and-offset)
+  - [2. The re-sort](#2-the-re-sort)
+  - [3. Load-bearing points resting on the commentary with no source check](#3-load-bearing-points-resting-on-the-commentary-with-no-source-check)
+  - [4. Source damage met](#4-source-damage-met)
+  - [5. Errors or tensions found in the commentary, the run file or the close readings](#5-errors-or-tensions-found-in-the-commentary-the-run-file-or-the-close-readings)
+  - [6. Directions not taken](#6-directions-not-taken)
+  - [7. Word counts by part](#7-word-counts-by-part)
+  - [8. Style-guide deviations, by rule ID](#8-style-guide-deviations-by-rule-id)
+<!-- toc:end -->
+
 ## The Argument of Heidegger's "On the Essence of Ground" in Its Key Passages
 
 "On the Essence of Ground" has reached most of its readers with two frames already around it, and both are Heidegger's own. The first is the preface he added to the third edition in 1949. It pairs the treatise with the inaugural lecture "What Is Metaphysics?", written in the same year, and assigns each a single task: the lecture "thinks the nothing", the treatise "names the ontological difference".[^o1] On this frame the essay is a document of the question of being, and its long middle, on world and freedom, is the route by which it arrives at the difference between being and beings. The second frame is quieter but harsher. In his own copy of the first edition Heidegger wrote, against the essay's last emphasized sentence, that "freedom has nothing in common with grounding and with ground, any more than with cause and causing".[^o2] The sentence it annotates is the one in which the essay states its result, that the finitude of Dasein reveals itself "in transcendence as freedom for ground". Read inside these two frames, the treatise names something it did not yet know how to think and proves something its author later disowned.
