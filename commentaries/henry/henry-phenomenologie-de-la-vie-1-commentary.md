@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Henry, Phénoménologie de la vie I — De la phénoménologie
 redirect_from:
   - "/commentaries/henry/henry-phenomenologie-de-la vie-1-commentary.html"
 ---

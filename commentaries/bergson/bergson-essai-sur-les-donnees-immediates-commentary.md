@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Bergson, Essai sur les données immédiates de la conscience
 redirect_from:
   - "/commentaries/bergson/Essai_sur_les_donnees_immediates_Commentary.html"
 ---

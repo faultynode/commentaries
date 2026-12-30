@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Descartes, Meditationes de prima philosophia
 redirect_from:
   - "/commentaries/descartes/Meditationes de prima philosophia Commentary.html"
 ---

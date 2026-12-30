@@ -1,3 +1,8 @@
+---
+layout: default
+title: Henry, Phénoménologie de la vie II — De la subjectivité
+---
+
 # Michel Henry, *Phénoménologie de la vie II: De la subjectivité* — A Commentary
 
 <!-- toc:start -->

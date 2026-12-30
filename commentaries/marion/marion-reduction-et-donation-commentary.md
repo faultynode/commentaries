@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Marion, Réduction et donation
 redirect_from:
   - "/commentaries/marion/Reduction et donation Commentary.html"
 ---

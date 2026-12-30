@@ -1,3 +1,8 @@
+---
+layout: default
+title: Freud, Massenpsychologie und Ich-Analyse
+---
+
 # Freud, *Massenpsychologie und Ich-Analyse* (1921): A Commentary
 
 <!-- toc:start -->

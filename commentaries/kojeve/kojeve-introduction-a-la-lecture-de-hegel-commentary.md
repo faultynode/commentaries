@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Kojève, Introduction à la lecture de Hegel
 redirect_from:
   - "/commentaries/kojève/kojève-introduction-à-la-lecture-de-hegel-commentary.html"
 ---

@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Husserl, Hua 15 — Zur Phänomenologie der Intersubjektivität III, 1929–1935
 redirect_from:
   - "/commentaries/husserl/husserl-hua15-commentary.html"
   - "/commentaries/husserl/Hua15 Commentary.html"

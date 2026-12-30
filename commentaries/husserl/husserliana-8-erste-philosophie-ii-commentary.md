@@ -1,3 +1,8 @@
+---
+layout: default
+title: Husserl, Hua 8 — Erste Philosophie II
+---
+
 # Husserl, *Erste Philosophie* (1923/24), Second Part: Theory of the Phenomenological Reduction
 
 <!-- toc:start -->
