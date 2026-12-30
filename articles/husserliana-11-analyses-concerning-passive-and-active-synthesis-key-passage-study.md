@@ -501,6 +501,8 @@ The argument has two steps that the passage keeps apart. The first is about form
 
 The test concerns the commentary's reading and the strength of the principle. The commentary reads the section as concluding that the formation of unities presupposes affective force. That is not what the thesis says; the passage raises it only as a possibility, "even very much suggested", at its end. What the passage asserts is the weaker and better-founded claim: unities form by fusion and contrast, and as formed they affect. The commentary also draws from the section the undoing of the schema of sensuous matter and intentional form from *Ideas* I. That inference needs the right premise, which is not affection but self-constitution: "hyletic objects constitute themselves … they are in constituting becoming", before any act gives them sense.[^64e] The methodical principle, finally, is honest about its status. It is a rule for interpreting the unnoticeable, adopted because the alternative would be unintelligible, and Husserl calls it "bold". It allows the course to say that the unnoticeable is a degree of affection and not its absence, and that is what §35 needs.
 
+Two later readers divide over what such a principle can claim. Anthony Steinbock takes it over as a result: "there is never a pure 'nothing' of affection", and only a gradation can meaningfully be spoken of (Steinbock 2004, 25). James Hart asks how it is known. Of the syntheses that are not themselves given, Hart writes: "is his account a categorial intuition or a transcendental deduction?" (Hart 2004, 147). On the reading given here it is neither. Nothing is intuited where the affection is too weak to notice, and no condition of possible experience is deduced; a series whose upper members are seen is continued to its limit. But this answer holds only as far as the series is one of degrees. Where §34 goes on to suggest that without affection there would be no objects at all, it leaves the series, and Hart's question returns.
+
 The reading carries forward a continuity of affection with no lower bound but zero, and a hyle that forms itself. Both are premises of the in-itself of the past: what has sunk out of affection has not ceased to be formed.
 
 ### 6.5 §35, Hua XI 166–172: the antechamber and the night
@@ -516,6 +518,8 @@ The argument makes the unconscious a degree of consciousness. Affective vivacity
 The test concerns what the definition promises and an attribution. "As will be shown" promises that the zero is not a nothing, and the section itself shows only that it is defined as a degree. The showing comes in §37, where the zero is called a reservoir and its contents are awakened (6.6). The commentary closes its treatment of §35 by contrasting Husserl's unconscious with "the Freudian concept". Freud is not named in the section or anywhere in the Hua XI file, and the contrast has no anchor in the text.[^65e] What the section establishes is narrower and its own: an unconscious inside consciousness, defined by a scale of liveliness, open to awakening. The two figures, the antechamber and the night, mark the scale's two ends: the first degree at which a pull counts in the ego, and the degree at which nothing counts any longer.
 
 The reading carries forward a past that is still there at zero force. Whether that is enough for an in-itself depends on whether the zero can be reversed.
+
+The scale also fixes where the force for such a reversal must come from. Andrea Staiti concludes from these sections that "Past and future things possess no affective force in themselves" (Staiti 2010, 43): what is past can affect only through something that affects now. The conclusion agrees with the text, and it makes the study's question more exact. If the past had a force of its own, its being in itself could be read off from its pull on the ego. Since it has none, the in-itself of the past cannot consist in its affecting. It must consist in what a present awakening finds already formed, and that is what §37 and §45 have to show.
 
 ### 6.6 §37, Hua XI 177–180: the reservoir and the awakening of the far past
 
@@ -887,3 +891,17 @@ Against FORM:
   - §23's question about the future (5.2 → 6.7 → 7.2 → 8.3)
   - "being for itself" of the stream (6.2 → 7.1)
   - the norm of truth at every level (7.3 → 8.3)
+
+### Revision of 30 December 2026: journal articles
+
+The article summaries in the source archive (`summaries/`) were used to find these articles. Every quotation was then checked against the article's own text in `sources/`; nothing is quoted from a summary. The article files are machine-corrected text layers, not proofread against print.
+
+**Cited.**
+
+- Hart, James G., review essay on Edmund Husserl, *Analyses Concerning Passive and Active Synthesis*, *Husserl Studies* 20 (2004), 135–159.
+- Staiti, Andrea, "The Primacy of the Present: Metaphysical Ballast or Phenomenological Finding?", *Research in Phenomenology* 40 (2010), 34–54.
+- Steinbock, Anthony J., "Affection and Attention: On the Phenomenology of Becoming Aware", *Continental Philosophy Review* 37 (2004), 21–43.
+
+**What changed.** 6.4: Steinbock and Hart on the status of the principle that there is no affective nothing. 6.5: Staiti on the source of affective force. Neither changes the study's thesis.
+
+**The opening's restriction.** The study leaves the secondary literature aside. That holds for the text as first written; the two paragraphs named here are the exception.

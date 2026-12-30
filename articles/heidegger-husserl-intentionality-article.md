@@ -310,6 +310,23 @@ accident of reception but a predictable consequence of formal indication.
 Heidegger is not hiding the debt. He is using a method that guarantees the
 debt will be hard to see, and he does not appear to have minded.
 
+The thesis holds for the four volumes used here, and it must not be extended
+beyond them. In the lecture course of the summer of 1925 Heidegger lists in
+the running text, and first of all, among the decisive discoveries of
+phenomenology "*intentionality*", and he derives the task of his own
+analysis from it (GA 20, § 5; Kisiel's translation). The course of 1927
+discusses the two misinterpretations of intentionality at length, again in
+the body of the text, and describes it as "a structure that constitutes the
+*comportmental character* of the Dasein's behavior as such" (GA 24, § 9b;
+Hofstadter's translation). There the equation of intentionality with
+comportment is stated outright. What is confined to the paratext is thus the
+avowal in the courses of 1921–25 used here and in the book of 1927, and
+formal indication alone cannot be the reason, since it did not prevent
+Heidegger from making the same equation before his students in the very year
+in which the book appeared. The explanation from method must be weakened
+accordingly: the method permits the silence of the book, but it does not
+require it.
+
 ---
 
 ## What Husserl was already doing to his own terms
@@ -518,12 +535,12 @@ that reads like a summary and is in fact a definition:
 
 Two words in that sentence have histories in this corpus. *Verhalten* is
 the word that the 1921–22 course glossed, in its second sense, as
-"intentionality objectivated."[^29] [UNSUPPORTED — needs the German text
-of GA 61: the archive holds only the English translation, so that
-"comportment" there renders *Verhalten* is an inference from the
-translator's lexical choice. The identification of GA 19's *Verhalten*
-with GA 61's gloss is the load-bearing step of this section, and it
-would be secured, or broken, by a single glance at the German.] And
+"intentionality objectivated."[^29] The archive's English
+translation of GA 61 has only "comportment" here, but its glossary gives
+*das Verhalten* as the German, and the French translation, since added to the
+archive, prints *(Sich-)Verhalten* at the very sentence that distinguishes
+the two senses. The identification of GA 19's *Verhalten* with GA 61's
+gloss, on which this section rests, is therefore secured as to the word. And
 *Sachlichkeit* — objectivity,
 matter-of-factness, the disposition of one who sticks to the thing at hand
 — is the word under which, one year earlier, Heidegger had described
@@ -632,6 +649,25 @@ the paratext carries an ever larger share of a load that the body text is
 methodologically barred from carrying. That the load is carried in an
 ever-narrower place is a genuine cost of the method, and I do not think it
 can be argued away. It can only be located.
+
+Two readers of the Marburg courses have judged the same evidence in opposite
+ways, and neither speaks of concealment. For Dermot Moran, Heidegger "is
+developing Husserl, focusing in particular on the ontological dimension of
+intentionality, not reversing or abandoning Husserl's account" (Moran 2000,
+39). Where *Sein und Zeit* is silent, the courses speak, and the silence, on
+Moran's view, misled readers into supposing a rejection. He finds "only two
+brief references to intentionality" in the book, since he counts the remark
+on Scheler's intentional acts in § 10 beside the footnote on temporality
+(Moran 2000, 40); my count of one is a count of the noun. For Rudolf Bernet
+the courses themselves are the problem. "Under the guise of saving Husserl,
+Heidegger in fact uses Husserl for his own ends" (Bernet 1990, 136). This is
+a stronger objection than the charge of concealment, because it is not met
+by pointing to avowals. An avowal can itself be a means of appropriation.
+What I have called the ledger shows that the debt was entered. It does not
+show that it was entered at its true value, and on this point I think Bernet
+is right to be suspicious: the
+notes of 1921–22 acknowledge intentionality and redescribe it in the act of
+acknowledging it.
 
 The fourth support I take to be answered by the word *objectivated*
 itself, on the reading given earlier — the demotion is of intentionality
@@ -1342,3 +1378,25 @@ as the thing most likely to need rewriting. That is a prediction about
 texts not in the corpus, and I record it as such rather than relying on it.
 
 [^52]: GA 61:542.
+
+## Revision of 30 December 2026: journal articles
+
+The article summaries in the source archive (`summaries/`) were used to find these articles. Every quotation was then checked against the article's own text in `sources/`; nothing is quoted from a summary. The article files are machine-corrected text layers, not proofread against print.
+
+**Cited.**
+
+- Bernet, Rudolf, "Husserl and Heidegger on Intentionality and Being", *Journal of the British Society for Phenomenology* 21/2 (1990), 136–152.
+- Kisiel, Theodore, "Why Students of Heidegger Will Have to Read Emil Lask", *Man and World* 28 (1995), 197–240 (register entry below only).
+- Moran, Dermot, "Heidegger's Critique of Husserl's and Brentano's Accounts of Intentionality", *Inquiry* 43 (2000), 39–65.
+
+**What changed.**
+
+- "*Sachlichkeit*, or the word that hides by being ordinary": the step marked **[UNSUPPORTED — needs the German text of GA 61 …]** is settled as to the word. The French translation (`heidegger-ga-61-interpretations-phenomenologiques-en-vue-daristote.md` `:639–649`) prints *(Sich-)Verhalten*; the English glossary agrees. Register 3, last entry, is answered to the same extent. The German edition itself is still not in the archive.
+- "The paratextual ledger": the thesis that every avowal is paratextual is now limited to the four volumes, with two counter-instances from GA 20 and GA 24.
+- "The strongest case for suppression": Moran and Bernet.
+
+**On register 4, "Lask".** Kisiel argues that some of the vocabulary has the proximate source which that entry asks about. In *Being and Time* § 18, he holds, Heidegger applies in the analysis of *Bewandtnis* "Lask's alternative word for form and order" to a system of relations (Kisiel 1995, 216). If so, not every coinage came from the encounter with Husserl and the Greeks. The argument of the article concerns *Erschlossenheit*, *Entdecktheit* and *Verhalten*, which Kisiel's point does not touch.
+
+**Still open.** GA 21 and GA 24 are now in the archive. The step marked **[UNSUPPORTED — needs GA 21 or GA 24 …]** has not been tested against them.
+
+**The opening's restriction.** The statement that the corpus consists of four volumes with Husserl's texts holds for the article as first written.

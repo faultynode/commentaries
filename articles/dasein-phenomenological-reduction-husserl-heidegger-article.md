@@ -128,6 +128,8 @@ Is this to say that the analytic is after all a confession? Heidegger guards aga
 
 The analytic of Dasein thus has its own reduction, if one wishes to use the word. Heidegger does use it in the summer of 1927, for the leading back of the gaze from the entity to its being, and says that he adopts Husserl's term "in its wording, but not in its substance" (GA 24, 28–29). In *Being and Time* it does not occur. The reduction of 1927 leads from any entity to its being, and it presupposes Dasein as the entity that understands being. For the operation by which Dasein itself is brought to its concept Heidegger has only the words indifference, neutrality and isolation, and in the texts used here he does not explain how it is related to what he had criticized. Caputo and Marion are therefore right that Dasein is not withdrawn from every reduction, and Caputo is right that its being may not be bracketed; but the reduction of which they speak leads through Dasein to being, and does not yet say how Dasein itself is conceived. Kersten is right that a turn to essence is needed at this point, and that *Being and Time* does not account for it. The reduction that Dasein can undergo is the one that brackets the existing individual and leaves existing in force.
 
+One proposal about where such an operation comes from should be mentioned. Jean-François Courtine suggests that Heidegger's *Destruktion*, though it inherits something from Husserl's dismantling, may equally be understood as a resumption, "with one reversal" *(my translation)*, of the reconstruction by which Natorp had sought to recover the subjectivity that every objectification leaves behind (Courtine 2009, 576). He offers this as a hypothesis about the first Freiburg courses. If it holds, Husserl's method was not the only model at hand for going back behind the determinate case, and the word "construction", by which the course of 1928 names the way to the neutral Dasein, has a history outside Husserl's school. This would explain why Heidegger could take over the term "reduction" in its wording alone.
+
 That the procedure should rest upon the fact of the one who carries it out has so far appeared as a distinction of Heidegger's. We must ask whether Husserl could have accepted it.
 
 ## 5. The fact within the *eidos*
@@ -137,6 +139,8 @@ Husserl's reading of *Being and Time* gives no hint of agreement. At the top of 
 Other notes come closer to the point at issue. Where Heidegger says that the essence of this entity cannot be determined by stating a what, but lies in its having in each case to be its being as its own (SZ, 12), Husserl writes: "But that is absurd."[^15] It is absurd if an essence is by definition a what that remains the same through every variation. Beside the first sentence of § 9 that speaks of the being to which Dasein is delivered over, where Heidegger's text has "to-be", he asks: "Is that given as a phenomenon?"[^16] And at page 20 he asks by what right an essential property of Dasein is claimed "without having brought it to self-givenness". Must not the exemplary case first be uncovered "and then brought into the intuition of essence"?[^17] Together with the note on the priority of an example, this is the demand that Kersten was to renew. The notes do not consider that the example might here be the one who is looking. We have seen that Heidegger supplied something of the missing account in the course of 1928, which Husserl, as far as the texts used here show, did not know.
 
 Within Husserl's own circle the matter was registered at once. A note of Eugen Fink's from 1928/29, which Ronald Bruzina has published, records as "a very serious one" the objection that the certainty of the I's life is the ontic self-certainty of the entity that I myself am, that it is grounded "in the mineness in each case of the life of the I", and that it therefore does not suffice for the idealistic thesis.[^18] Fink concludes that the reduction must be deepened, as an "un-humanizing" that goes back behind the self-apperceptions of subjectivity. Where Heidegger takes mineness as the thing that the reduction misses, Fink takes it as the last thing that the reduction has not yet removed.
+
+A later defender of Husserl has chosen a third way. J. N. Mohanty grants that in an important sense the transcendental *epoché* "is a possibility for an existing human", and denies that this decides anything, since "human" and "existing" have their constitution in transcendental consciousness; he does not find "any viciousness in this seeming circularity" (Mohanty 1978, 334). The circle is not vicious so long as only concepts are in question. But the note that Fink wrote down speaks of the being of the one who constitutes, and to that the constitution of the concept *existing* gives no answer. Mohanty's reply therefore meets Heidegger's objection from the side of sense and leaves it standing from the side of fact. It is from the side of fact that Husserl himself takes it up.
 
 Husserl himself took neither way in the notes of November 1931. Inquiring how other subjects are implied in the *eidos* of the transcendental I, he makes an observation that he calls "very significant": "The *eidos* is constructed by me, the factual phenomenologizing ego." Construction and construct "belong to my factual stock, to my individuality" (Hua XV, 383–84). By itself this says no more than that ideal objects are grasped in actual acts. But the text goes further.
 
@@ -262,3 +266,17 @@ Pages are given as in the text above; the numbers after the file names are lines
 
 - *Zu-sein* is rendered "to-be", *Jemeinigkeit* "mineness", *Jeweiligkeit* "being in each case this one", *Einsatz* "commitment", *Meinheit* also "mineness".
 - Directions not taken: formal indication as a method of its own; the "Dasein in the human being" of the book on Kant; the change in the word "Dasein" after 1930.
+
+## Revision of 30 December 2026: journal articles
+
+The article summaries in the source archive (`summaries/`) were used to find these articles. Every quotation was then checked against the article's own text in `sources/`; nothing is quoted from a summary. The article files are machine-corrected text layers, not proofread against print.
+
+**Cited.**
+
+- Courtine, Jean-François, "Réduction, construction, destruction. D'un dialogue à trois : Natorp, Husserl, Heidegger", *Philosophiques* 36/2 (2009), 559–577.
+- Mohanty, J. N., "Consciousness and Existence: Remarks on the Relation between Husserl and Heidegger", *Man and World* 11 (1978), 324–335.
+
+**What changed.**
+
+- Section 4: Courtine's hypothesis on Natorp and *Destruktion*.
+- Section 5: Mohanty's defence of the circle between the *epoché* and the existing human, with a reply.

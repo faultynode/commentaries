@@ -221,6 +221,8 @@ The step does three things. It discloses the premise of 2.1 as Heidegger's: "bei
 
 The step presupposes what it announces, and it is honest about this. The reading of Hegel will call his "experience" the being of beings, and the reader now knows in which sense: being as presence, one mode of being, decisive but not necessary. The objection that the essay's identifications rest on a premise foreign to Hegel is here granted in full and turned. The next paragraph says that the usage is "neither arbitrary nor a case of mere terminology", since "the language of thinking, grown from its destiny, calls what another thinking has thought into the brightness of its own thinking, in order to free the other into its own essence".[^34c] The essay's method is thus a translation that admits it is one. What it cannot do, by its own account, is think the "concealed time" from which presence comes. That is the first statement of the limit at which the argument will stop (8.1), and a marginal note added later goes further than the essay, calling the difference itself "Beyng" (*Seyn*).[^34d]
 
+The limit has a history in Heidegger's reading of Hegel. Parvis Emad has observed that *Being and Time* leaves Hegel out of the destruction of the history of ontology. The destruction is aimed at Kant, Descartes and Aristotle, and Hegel is brought in at the end, to elucidate what has already been worked out about time. Emad takes this as a sign of nearness: Hegel "displays a proximity to the matter at issue" that the other three do not have (Emad 1983, 160). The essay of 1942–43 confirms the nearness and gives it another ground. In 1927 the question put to Hegel was about time, and the answer was that Hegel's concept of time is the ordinary one. Here time is named once, as what remains concealed behind presence, and it is not held against Hegel. What brings Hegel near is now the relation of being to beings, which Hegel uses at every step. The two texts therefore do not make the same objection twice. The later one gives up the comparison of concepts of time, on which the earlier one rested, and puts in its place the claim that in Hegel's presence something is at work that neither Hegel nor the essay itself has thought.
+
 What the next part must supply is the movement of consciousness. Consciousness has been defined as the original unity of natural and real knowing, existing as a history; but why it moves, and by what measure its shapes are tested, is still open. To a consciousness that counts only beings, Heidegger observes in the seventh section, being is nothing: every step of the exposition leads, for natural consciousness, to nothing, and so Hegel's only defence is that the nothing is "the nothing of that from which it comes" (157). The essay has to show where the course comes from.
 
 [^31a]: Abs. 6, GA 5 144 (:79): "Bewußt-sein sagt: im Zustand des Wissens sein."
@@ -517,6 +519,8 @@ The step is the result that the essay's structure promised in 2.2. Hegel's count
 
 The step presupposes the identification of experience and will (7.2), which the study marked as the least supported step, and the passage itself leaves it open: "it remains to be thought how being comes to this essence." The strongest objection the text allows is that "not without us" makes the absolute dependent on a finite "we", against Hegel's absolute. Heidegger's guard is in the definition of the "we": not finite representers, for whom "for us" would mean "relative to us", but those who expressly heed being. The essay repeats the guard at 207: "for us" means "in itself", appearing from the absoluteness of the absolute into the pure site of its appearing. The study notes that the guard holds only if the "we" are already defined by their relation to being (7.1); it cannot answer an objection that does not grant that definition.
 
+How much depends on the definition of the "we" can be seen from a reader who granted the rest and changed only that. Merleau-Ponty's last course read Hegel's Introduction through this essay, and Hugh Silverman has set the two side by side. Merleau-Ponty accepts from Heidegger that in presenting knowledge as it appears we are already involved, because what is presented is "for us". But this involvement is for Merleau-Ponty not a passive one. On Silverman's account it "prescribes our active engagement in the appearing of knowledge" (Silverman 1977, 215), and the "we" are embodied subjects who bring about the presentation of the absolute from within the field in which they stand. Heidegger also speaks of our contribution, and even of a doing, but the doing is a leaving-out (7.2), and those who do it are defined by nothing except their heed of being. Both versions keep the clause "not without us". They differ over what the absolute would lack without us, a place in which to appear or someone who makes it appear. Hegel's sentence about the lifeless and solitary absolute is compatible with either. The comparison does not refute Heidegger's definition, but it confirms that the definition is a decision and not something that the clause itself supplies.
+
 ### 8.4 Abs. 16, GA 5 205–06: no introduction to being
 
 "The ring has closed", Heidegger says: the last word of the work echoes back into its beginning, and so the sixteen sections usually called the Introduction are already the work's proper beginning (205). The question the passage answers is why they are not an introduction.
@@ -625,3 +629,20 @@ The total is about 17,900, just under the prompt's range of 18,000–30,000 for 
 - *A1:* the opening sets two received readings against each other without named holders, because the study does not use secondary literature (stated in the opening).
 - *W2:* the notes give whole German sentences more often than this rule advises. With no translation to cite, the original has to stand in the notes so that each working rendering can be checked; the body quotes phrases and short sentences in English (W8).
 - *Part 1 as a table:* the prompt calls for it, and the table shows the dependences, which prose could not show at a glance.
+
+## Revision of 30 December 2026: journal articles
+
+The article summaries in the source archive (`summaries/`) were used to find these articles. Every quotation was then checked against the article's own text in `sources/`; nothing is quoted from a summary. The article files are machine-corrected text layers, not proofread against print.
+
+**Cited.**
+
+- Emad, Parvis, "The Place of Hegel in Heidegger's *Being and Time*", *Research in Phenomenology* 13 (1983), 159–173.
+- Silverman, Hugh J., "Heidegger and Merleau-Ponty: Interpreting Hegel", *Research in Phenomenology* 7 (1977), 209–224.
+
+**What changed.** 3.4: the relation of the essay's one statement about time to the treatment of Hegel in *Being and Time*. 8.3: Merleau-Ponty's version of the "we", as a test of the definition on which the study found the passage to depend.
+
+**Limits.** Merleau-Ponty's course is cited only through Silverman; the archive's text of the course was not consulted for this revision. The remark on *Being and Time* rests on Emad and on §82 of that work as the study of its key passages reports it.
+
+**A finding about the archive.** Of the article summaries searched, only Silverman's treats this essay at length. The articles on Hegel by Bernasconi (1982), Ferrarin and Grieder do not discuss it.
+
+**The opening's restriction.** The opening names the secondary literature as its fourth omission. That holds for the text as first written; the two paragraphs named here are the exception.

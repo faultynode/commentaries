@@ -595,6 +595,22 @@ that they are equiprimordial. Henry's demand for the ground of that unity
 is not obviously answerable in Heidegger's own terms, and it is a demand
 Heidegger's own project licenses.
 
+Another reader had put a similar question to the same pages when the book
+appeared. In his copy of the Kantbuch Husserl underlined the phrase in §
+34 which calls time by its nature pure affection of itself, set a
+question mark beside it, and wrote: "self-constitution of immanent time,
+that is, temporalizing of a deeper level" *(my translation)*. Further on
+he notes: "The origin of time is not original time" *(my translation)*
+(on GA 3, 189 and 195; Randbemerkungen, 54, 55). Husserl and Henry thus
+make the same first move. Both hold that what Heidegger calls original
+has been given a name and not yet an account, and both look for the
+account in something prior. They part at the second move. Husserl's
+deeper level is again a temporalizing, a flow that appears to itself, and
+this is exactly the solution that Henry rejects in Husserl as firmly as
+in Heidegger. That two such different readers should stop at the same
+sentence supports the finding that the objection touches a real gap,
+though it does not support Henry's way of filling it.
+
 ### The counter-blow: has Henry hit a reflection theory Heidegger does not hold?
 
 The strongest defence of Heidegger is that Henry's regress is a
@@ -619,6 +635,18 @@ close it — though it is worth noting that the position Heidegger has to
 occupy to survive (that a self-differing unity needs no further ground) is
 exactly the position § 35 attacks. The two objections work as a pincer
 even where each alone is answerable.
+
+Dan Zahavi has drawn the consequence of leaving this round open. He
+agrees with Henry that the self-manifestation of an experience cannot be
+the manifestation of an object, and he reports that Henry finds the
+temporal interpretations of self-affection "ruinous to a correct
+understanding" of it (Zahavi 1999, 228). But he judges Henry's own
+account "problematic and insufficient", because it does not say how a
+subjectivity in "complete self-presence" could have "an inner temporal
+articulation" (Zahavi 1999, 233). This turns the pincer round. If
+Heidegger owes an account of what holds the ekstases together, Henry owes
+an account of how what is held together without distance comes to be
+spread out at all. Neither debt cancels the other.
 
 ### The cost Henry does not price
 
@@ -838,3 +866,16 @@ the purpose of Heidegger's argument."
 [^55]: Ibid.
 
 [^56]: § 25 (`:1501`).
+
+## Revision of 30 December 2026: journal articles
+
+The article summaries in the source archive (`summaries/`) were used to find these articles. Every quotation was then checked against the article's own text in `sources/`; nothing is quoted from a summary. The article files are machine-corrected text layers, not proofread against print.
+
+**Cited.**
+
+- Husserl, Edmund, "Randbemerkungen Husserls zu Heideggers *Sein und Zeit* und *Kant und das Problem der Metaphysik*", *Husserl Studies* 11 (1994), 3–63. The notes are keyed to the fifth edition of the Kantbuch (GA 3).
+- Zahavi, Dan, "Michel Henry and the Phenomenology of the Invisible", *Continental Philosophy Review* 32 (1999), 223–240.
+
+**What changed.** Section IX only: Husserl's marginal notes on KPM § 34 are set beside Henry's second objection, and Zahavi's criticism beside the counter-blow.
+
+**The citation note at the head.** It says that no printed edition of the Kantbuch was available. That holds for the text as first written; the page numbers given here are those of the edition of Husserl's notes.
