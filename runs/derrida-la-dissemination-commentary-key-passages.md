@@ -2,7 +2,7 @@
 
 Commentary: commentaries/derrida/derrida-la-dissemination-commentary.md
 Source: sources/derrida/derrida-la-dissemination.md (French, converted from the Seuil ebook; no page numbers)
-Close readings: outputs/derrida-la-dissemination-commentary-close-readings.md. Rows 1–15 (all of "Prefaces") done 2026-12-30; rows 16–81 still to do.
+Close readings: outputs/derrida-la-dissemination-commentary-close-readings.md. Rows 1–34 (all of "Prefaces" and "Plato's Pharmacy") done 2026-12-30; rows 35–81 still to do.
 
 All 81 rows approved by the user on 2026-12-30.
 
@@ -13,7 +13,7 @@ All 81 rows approved by the user on 2026-12-30.
 - **Opening.** The first words of the commentary's block for the unit, not a translation of the source's first words.
 - **Criterion.** a term, b turn, c target, d wording, e edition.
 - **Line pointers.** A done row gives the source line of the passage as `:n` in the citation column.
-- **To check against the print.** "du moins sur le mode finalement de la déclaration" (:805), "sont ici *homogène* et *continus*" (:863), "la *forme* et l'a-posteriori et de l'empirisme" (:923), "à qui ne va nom mieux donné" (:1057). Quoted as the file has them and flagged in the readings.
+- **To check against the print.** "du moins sur le mode finalement de la déclaration" (:805), "sont ici *homogène* et *continus*" (:863), "la *forme* et l'a-posteriori et de l'empirisme" (:923), "à qui ne va nom mieux donné" (:1057). Quoted as the file has them and flagged in the readings. In "Plato's Pharmacy": "qui les rapportent … les renverse et les fait passer" (:1945) and "le mimène" (:2197), both flagged in the readings; "ton autan de logon" (:1675), given as *ton auton de logon* in the reading of row 26.
 - **Missing figures.** The images the source file refers to are not in the sources repository. Passages that depend on them need the print.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
@@ -33,25 +33,25 @@ All 81 rows approved by the user on 2026-12-30.
 | 13 | Outwork (Hors livre) / Prefaces (:1031–:1033) | ¶93 | Novalis stresses the last word of his sentence: the book… | d | the play of *est* and *et* | done |
 | 14 | Outwork (Hors livre) / Prefaces (:1057–:1059) | ¶104 | This accomplishment shifts the encyclopedic complement of Novalis. Literature too… | d | the grammar of *exception de tout* | done |
 | 15 | Outwork (Hors livre) / Prefaces (:1065–:1099) | ¶107 | It gives rhythm to both pleasure and repetition through a… | d | the word *coupe*; read with the units through ¶112 | done |
-| 16 | Plato's Pharmacy | ¶2 | "A text is a text only if it hides from… | b | a text hides the law of its composition | approved |
-| 17 | Plato's Pharmacy | ¶5 | One must read and write in a single, doubled gesture,… | b | the supplement of reading must be prescribed | approved |
-| 18 | Plato's Pharmacy / 1 | ¶14 | Shortly afterwards Socrates compares the written speech Phaedrus carries to… | a | *pharmakon* enters | approved |
-| 19 | Plato's Pharmacy / 1 | ¶17 | Derrida explains his use of the authoritative Budé translation, by… | d | translation of *pharmakon* as a philosophical question | approved |
-| 20 | Plato's Pharmacy / 2 | ¶17 | Should one suppose that the father is known, and then… | b | "father of *logos*" is declared no simple metaphor | approved |
-| 21 | Plato's Pharmacy / 3 | ¶19 | The system sets to work an original logic. Thoth opposes… | a | Thoth as joker, a floating signifier | approved |
-| 22 | Plato's Pharmacy / 4 | ¶7 | On the other side, the king's reply supposes that the… | b, d | the rendering "remedy" and what it effaces; read with ¶8 | approved |
-| 23 | Plato's Pharmacy / 4 | ¶22 | It is not enough to say that writing is thought… | b | writing as what opens the possibility of opposition | approved |
-| 24 | Plato's Pharmacy / 4 | ¶34 | Why is the supplement dangerous? Not in itself, as a… | a | the supplement is neither being nor nonbeing | approved |
-| 25 | Plato's Pharmacy / 4 | ¶39 | Sophistics, like dialectic, supposes the possibility of repetition, but on… | b | the leaf between philosophy and sophistics | approved |
-| 26 | Plato's Pharmacy / 4 | ¶44 | Despite these resemblances the condemnation differs. For the rhetors writing… | c | Gorgias on *logos* as *pharmakon*; read with ¶48 | approved |
-| 27 | Plato's Pharmacy / 5 | ¶10 | Irony does not consist in dissolving a sophistic charm by… | b | Socratic irony as an exchange of *pharmaka* | approved |
-| 28 | Plato's Pharmacy / II | ¶17 | Is the crossing of these two reversals artificial? There is… | a, b | the *pharmakon* and the *différance* of difference | approved |
-| 29 | Plato's Pharmacy / 6 | ¶7 | But what do *absent* and *present* mean here? Like any… | b | no closed Platonic text | approved |
-| 30 | Plato's Pharmacy / 7 | ¶17 | To put this image in writing would be to remove… | b | perfect imitation is no longer imitation | approved |
-| 31 | Plato's Pharmacy / 8 | ¶16 | The reply is hardly original, since Alcidamas had said nearly… | b, d | writing in the soul; read with ¶17–18 | approved |
-| 32 | Plato's Pharmacy / 9 | ¶13 | The *Timaeus* warns that in such comparisons the letters are… | a | *khōra* | approved |
-| 33 | Plato's Pharmacy / 9 | ¶19 | The scriptural "metaphor" thus intervenes each time difference and relation… | b | parricide of Parmenides as the condition of discourse | approved |
-| 34 | Plato's Pharmacy / 9 | ¶26 | "Let us repeat." The disappearance of the good-father-capital-sun is the… | b, e | possibility and impossibility of truth; the edition prints *différence* with an *e*; read with ¶27–28 | approved |
+| 16 | Plato's Pharmacy (:1329) | ¶2 | "A text is a text only if it hides from… | b | a text hides the law of its composition | done |
+| 17 | Plato's Pharmacy (:1335) | ¶5 | One must read and write in a single, doubled gesture,… | b | the supplement of reading must be prescribed | done |
+| 18 | Plato's Pharmacy / 1 (:1371) | ¶14 | Shortly afterwards Socrates compares the written speech Phaedrus carries to… | a | *pharmakon* enters | done |
+| 19 | Plato's Pharmacy / 1 (:1381) | ¶17 | Derrida explains his use of the authoritative Budé translation, by… | d | translation of *pharmakon* as a philosophical question | done |
+| 20 | Plato's Pharmacy / 2 (:1449) | ¶17 | Should one suppose that the father is known, and then… | b | "father of *logos*" is declared no simple metaphor | done |
+| 21 | Plato's Pharmacy / 3 (:1533) | ¶19 | The system sets to work an original logic. Thoth opposes… | a | Thoth as joker, a floating signifier | done |
+| 22 | Plato's Pharmacy / 4 (:1557, :1559) | ¶7 | On the other side, the king's reply supposes that the… | b, d | the rendering "remedy" and what it effaces; read with ¶8 | done |
+| 23 | Plato's Pharmacy / 4 (:1593) | ¶22 | It is not enough to say that writing is thought… | b | writing as what opens the possibility of opposition | done |
+| 24 | Plato's Pharmacy / 4 (:1641) | ¶34 | Why is the supplement dangerous? Not in itself, as a… | a | the supplement is neither being nor nonbeing | done |
+| 25 | Plato's Pharmacy / 4 (:1651) | ¶39 | Sophistics, like dialectic, supposes the possibility of repetition, but on… | b | the leaf between philosophy and sophistics | done |
+| 26 | Plato's Pharmacy / 4 (:1663, :1677) | ¶44 | Despite these resemblances the condemnation differs. For the rhetors writing… | c | Gorgias on *logos* as *pharmakon*; read with ¶48 | done |
+| 27 | Plato's Pharmacy / 5 (:1705) | ¶10 | Irony does not consist in dissolving a sophistic charm by… | b | Socratic irony as an exchange of *pharmaka* | done |
+| 28 | Plato's Pharmacy / II (:1945) | ¶17 | Is the crossing of these two reversals artificial? There is… | a, b | the *pharmakon* and the *différance* of difference | done |
+| 29 | Plato's Pharmacy / 6 (:1961) | ¶7 | But what do *absent* and *present* mean here? Like any… | b | no closed Platonic text | done |
+| 30 | Plato's Pharmacy / 7 (:2015) | ¶17 | To put this image in writing would be to remove… | b | perfect imitation is no longer imitation | done |
+| 31 | Plato's Pharmacy / 8 (:2093, :2095, :2097) | ¶16 | The reply is hardly original, since Alcidamas had said nearly… | b, d | writing in the soul; read with ¶17–18 | done |
+| 32 | Plato's Pharmacy / 9 (:2167, :2169) | ¶13 | The *Timaeus* warns that in such comparisons the letters are… | a | *khōra* | done |
+| 33 | Plato's Pharmacy / 9 (:2197) | ¶19 | The scriptural "metaphor" thus intervenes each time difference and relation… | b | parricide of Parmenides as the condition of discourse | done |
+| 34 | Plato's Pharmacy / 9 (:2233, :2235, :2237) | ¶26 | "Let us repeat." The disappearance of the good-father-capital-sun is the… | b, e | possibility and impossibility of truth; the edition prints *différence* with an *e*; read with ¶27–28 | done |
 | 35 | The Double Session | ¶4 | One sentence announces what the session will not claim to… | b | the question placed BETWEEN literature and truth | approved |
 | 36 | The Double Session | ¶17 | The title that might hang over the session is now… | d | the homophony *antre* / *entre* | approved |
 | 37 | The Double Session | ¶26 | Third, the book's value is not its own. It copies… | b | the note setting out the logical machine of mimesis | approved |
