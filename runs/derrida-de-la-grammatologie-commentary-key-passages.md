@@ -9,7 +9,7 @@ Close readings: none yet.
 - **Unit.** The paragraph's ordinal under its lowest heading, as in the commentary (¶). A block quotation counts with the paragraph that introduces it; each item of a numbered list is a unit; an epigraph is a unit.
 - **Pointers.** `:n` is the line where the unit begins in the source file as of 2026-12-29 (the contents block is counted).
 - **Source caveat.** The e-book text loses Derrida's crossed-out words. "est" in the heading "Le dehors est le dedans" (`:2022`) and "est" and "chose" in "L'être écrit" ¶ 1 (`:895`) are crossed out; the 40th-anniversary English file keeps them as images. Absence of a crossing-out in this file is no evidence.
-- **Scope.** Nominated during drafting: foreword to the end of Part Two, chapter 3, section I (519 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Third run, 160: chapter 2, 8 + 28 + 13 + 16; chapter 3, section I, 13 + 10 + 65 + 7. Not yet covered: Part Two, chapter 3, sections II–III, and chapter 4.
+- **Scope.** Nominated during drafting: foreword to the end of Part Two, chapter 3 (724 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Third run, 160: chapter 2, 8 + 28 + 13 + 16; chapter 3, section I, 13 + 10 + 65 + 7. Fourth run, 205: chapter 3, section II, 2 + 14 + 40 + 32; section III, 1 + 37 + 10 + 29 + 40. Not yet covered: Part Two, chapter 4.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
 |---|---|---|---|---|---|---|
@@ -57,6 +57,21 @@ Close readings: none yet.
 | 42 | Part Two, ch. 3, Pity ¶¶ 39–40, `:8954`, `:8969` | 39–40 | "The image is death" | a, b, c | imagination as representative expropriation; "structure of presence" and Heidegger's being-toward-death | nominated |
 | 43 | Part Two, ch. 3, Pity ¶ 48, `:9082` | 48 | "The relation to the other and the relation to death are one and the same opening" | b, c | against the non-relational death of *Being and Time*, which is not named | nominated |
 | 44 | Part Two, ch. 3, Pity ¶ 49, `:9098` | 49 | "a soldering for a rupture" | b, c | virtuality defended for Rousseau's coherence, then criticized as a metaphysical concept | nominated |
+| 45 | Part Two, ch. 3, II, Interval ¶¶ 13–14, `:9919`, `:9941` | 13–14 | "The substitution carries music away from birth" | b | harmony as usurper of the mother's name; the supplement as substitution and as increase woven into one history | nominated |
+| 46 | Part Two, ch. 3, II, Print ¶ 13, `:10145` | 13 | "non-relation to the sign as such" | a, b | childhood defined by the sign, and the denial that there is a sign *as such* | nominated |
+| 47 | Part Two, ch. 3, II, Print ¶ 24, `:10309` | 24 | "attention to the signifier has the paradoxical effect of reducing it" | a, b | supplement and signifier distinguished | nominated |
+| 48 | Part Two, ch. 3, II, Print ¶¶ 25, 27, `:10329`, `:10361` | 25, 27 | "The print" | a, b, d | *estampe* as model of art; *itération*/*altération*, *iterum*/*itara* | nominated |
+| 49 | Part Two, ch. 3, II, Print ¶ 39, `:10624` | 39 | "the outside be inside" | b | the logic of supplementarity set against the logic of identity | nominated |
+| 50 | Part Two, ch. 3, II, Turn of Writing ¶ 3, `:10695` | 3 | "a *turn* of language" | a, b | description and declaration fixed as terms of method; north and south inside each language | nominated |
+| 51 | Part Two, ch. 3, II, Turn of Writing ¶ 30, `:11237` | 30 | "Articulation is the becoming-writing of language" | b, d | *survient à l'origine* read in two senses | nominated |
+| 52 | Part Two, ch. 3, III, Wand ¶ 17, `:11650` | 17 | "save for one minute difference" | b | the sign thought from the limit of an immediate sign; mutual supplementarity of gesture and speech | nominated |
+| 53 | Part Two, ch. 3, III, Wand ¶ 33, `:11925` | 33 | "This violence obliges Rousseau" | b, d | *phénomène*/*akoumène*; the voice as concealment and intrusion, beside *Voice and Phenomenon* | nominated |
+| 54 | Part Two, ch. 3, III, Inscription ¶ 6, `:12117` | 6 | "the very dislocation of the proper in general" | a, b | *le propre de l'homme*; man as the articulation of his exclusions | nominated |
+| 55 | Part Two, ch. 3, III, Inscription ¶ 10, `:12182` | 10 | "no text that has Jean-Jacques Rousseau for its author or subject" | b, c, d | the bracketed copula; dialectic and presence in Hegel; the restriction on subordinate propositions | nominated |
+| 56 | Part Two, ch. 3, III, Neume ¶¶ 7–8, `:12324`, `:12345` | 7–8 | "neither to be silent nor to speak" | a, b | *neume*/*pneuma*; pure auto-affection as limit of the origin | nominated |
+| 57 | Part Two, ch. 3, III, Neume ¶ 19, `:12452` | 19 | "consciousness of example" | c | Rousseau's facts read through Husserl's intuition of essence | nominated |
+| 58 | Part Two, ch. 3, III, Finger ¶¶ 12–13, `:12786`, `:12812` | 12–13 | "the necessity of non-necessity" | a, b, c, d | logic as a case of the supplement; *jeu* as play and as slack; affirmation and Nietzsche | nominated |
+| 59 | Part Two, ch. 3, III, Finger ¶ 36, `:13129` | 36 | "a function, indispensable but situated" | a, b, d | the fundamental signified; *dit et interdit*; the conditional and the *as if* | nominated |
 
 ## Corrections to the commentary
 
