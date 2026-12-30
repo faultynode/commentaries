@@ -406,8 +406,9 @@ Conventions the routines rely on:
 | Event | Job | Behaviour |
 |---|---|---|
 | pull request touching `synthesis/**`, `commentaries/**`, `scripts/synthesis*.py` | `validate` | quotes and absences re-checked against the branch's commentaries, then the lexicon's attested renderings; errors fail |
+| pull request or push to `main`, same paths | `outputs` | rebuilds the ledgers, then checks the Stage 4 outputs against them; errors fail a change that touches `synthesis/**` or `scripts/synthesis*`, and warn on any other |
 | push to `main`, same paths | `validate` then `rebuild` | rebuilds `corpus.json`, ledgers, `STATUS.md`, `READINESS.md`, `GAPS.md`; commits `[skip ci]` |
-| manual `workflow_dispatch` | both | |
+| manual `workflow_dispatch` | all | an `outputs` error always fails |
 
 Notes:
 
@@ -419,6 +420,8 @@ Notes:
   generated ledgers with nothing to publish.
 - Both workflows can commit to `main`, so the rebuild pulls with rebase
   and retries with backoff before pushing.
+- `outputs` does not hold up `rebuild`: a stale quotation in an output
+  must not keep the ledgers from being brought up to date.
 - Staleness never fails CI. Use `--strict` locally for a deliberate audit.
 
 ## Troubleshooting

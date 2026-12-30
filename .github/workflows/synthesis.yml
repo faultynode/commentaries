@@ -47,12 +47,53 @@ jobs:
       - name: Check the term lexicon
         run: python3 scripts/synthesis_lexicon.py --check
 
-      # Stage 4 outputs are prose written from the ledgers, and nothing
-      # above re-checks that prose against the records it claims to be
-      # written from. Same grain as the extraction/inheritance validation:
-      # resolve every locator, look up every quote.
+  # Stage 4 outputs are prose written from the ledgers, and nothing in
+  # validate re-checks that prose against the records it claims to be
+  # written from. Same grain as the extraction/inheritance validation:
+  # resolve every locator, look up every quote.
+  #
+  # A separate job, so that a stale quotation does not stop rebuild from
+  # bringing the ledgers up to date.
+  outputs:
+    runs-on: ubuntu-latest
+    steps:
+      # Depth 2: on a pull request HEAD is the merge commit and HEAD^1 the base.
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      # Check against the ledgers as they will be after the merge, not as
+      # last committed. Otherwise the change that makes a quotation stale
+      # passes, and every later pull request fails for it.
+      - name: Rebuild ledgers from the records
+        run: |
+          python3 scripts/synthesis_index.py
+          python3 scripts/synthesis_ledger.py --all
+
+      # Fails only a change to synthesis/ or its scripts. A commentary-only
+      # change gets a warning: its author did not write the outputs, and one
+      # stale quotation on main would otherwise fail every commentary.
+      # Where the changed files cannot be determined, the check fails as usual.
       - name: Check Stage 4 outputs against the ledgers
-        run: python3 scripts/synthesis_check_outputs.py
+        env:
+          EVENT: ${{ github.event_name }}
+          BEFORE: ${{ github.event.before }}
+        run: |
+          if python3 scripts/synthesis_check_outputs.py; then exit 0; fi
+          case "$EVENT" in
+            pull_request) base="HEAD^1" ;;
+            push) base="$BEFORE"; git fetch --quiet --depth=1 origin "$base" || exit 1 ;;
+            *) exit 1 ;;
+          esac
+          changed=$(git diff --name-only --no-renames "$base" HEAD) || exit 1
+          if grep -qE '^(synthesis/|scripts/synthesis)' <<< "$changed"; then
+            exit 1
+          fi
+          echo "::warning title=Stale synthesis output::synthesis/outputs/ no longer matches the ledgers. This change did not touch synthesis/, so it is not blocked. Run scripts/synthesis_check_outputs.py for the list."
 
   rebuild:
     if: github.event_name != 'pull_request'
