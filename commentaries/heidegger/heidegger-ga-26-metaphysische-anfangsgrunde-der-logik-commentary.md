@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Heidegger, GA 26 — Metaphysische Anfangsgründe der Logik
 redirect_from:
   - "/commentaries/heidegger/heidegger-ga-26-metaphysische-anfangsgruende-der-logik-commentary.html"
 ---

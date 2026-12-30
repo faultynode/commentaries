@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Bernet, La vie du sujet
 wordpress_id: 363
 ---
 

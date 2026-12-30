@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Husserl, Hua 14 — Zur Phänomenologie der Intersubjektivität II, 1921–1928
 redirect_from:
   - "/commentaries/husserl/husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-19211928-commentary.html"
 ---

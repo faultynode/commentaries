@@ -1,3 +1,8 @@
+---
+layout: default
+title: Henry, Généalogie de la psychanalyse
+---
+
 # Michel Henry, *Généalogie de la psychanalyse. Le commencement perdu* — Commentary
 
 <!-- toc:start -->

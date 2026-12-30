@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 wordpress_id: 368
 ---
 

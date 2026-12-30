@@ -1,3 +1,8 @@
+---
+layout: default
+title: Husserl, Hua 10 — Lectures on the Phenomenology of Internal Time-Consciousness
+---
+
 # Commentary on Husserl, Lectures on the Phenomenology of Internal Time-Consciousness (Hua X)
 
 <!-- toc:start -->

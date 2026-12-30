@@ -1,3 +1,8 @@
+---
+layout: default
+title: Freud, Das Unbewußte
+---
+
 # Freud, *Das Unbewußte* (1915): Commentary
 
 <!-- toc:start -->

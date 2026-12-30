@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Descartes, Discourse on Method and Essays
 redirect_from:
   - "/commentaries/descartes/Discours de la methode Commentary.html"
 ---

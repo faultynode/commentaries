@@ -1,3 +1,8 @@
+---
+layout: default
+title: Descartes, Regulae ad directionem ingenii
+---
+
 # Descartes, *Regulae ad directionem ingenii*: A Commentary
 
 <!-- toc:start -->

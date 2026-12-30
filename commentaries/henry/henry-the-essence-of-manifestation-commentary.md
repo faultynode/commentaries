@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Henry, L'essence de la manifestation
 wordpress_id: 442
 ---
 

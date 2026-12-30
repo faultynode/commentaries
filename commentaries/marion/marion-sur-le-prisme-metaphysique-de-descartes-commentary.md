@@ -1,3 +1,8 @@
+---
+layout: default
+title: Marion, Sur le prisme métaphysique de Descartes
+---
+
 # Jean-Luc Marion, *Sur le prisme métaphysique de Descartes* — Commentary
 
 <!-- toc:start -->

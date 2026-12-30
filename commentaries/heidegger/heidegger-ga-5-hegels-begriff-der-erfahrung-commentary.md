@@ -1,3 +1,8 @@
+---
+layout: default
+title: Heidegger, GA 5 — Hegel's Concept of Experience
+---
+
 # Heidegger, "Hegel's Concept of Experience" (GA 5: 115–208): A Commentary
 
 <!-- toc:start -->

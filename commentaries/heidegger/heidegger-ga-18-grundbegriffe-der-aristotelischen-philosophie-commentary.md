@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Heidegger, GA 18 — Grundbegriffe der aristotelischen Philosophie
 wordpress_id: 358
 ---
 

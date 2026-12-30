@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Descartes, The Passions of the Soul
 redirect_from:
   - "/commentaries/descartes/Passions de l ame Commentary.html"
 ---
