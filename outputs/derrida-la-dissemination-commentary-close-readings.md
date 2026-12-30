@@ -42,9 +42,32 @@ title: "Derrida, La dissémination: close readings of key passages"
 - [Plato's Pharmacy 9 ¶13: the khōra, or where inscription has a mother](#platos-pharmacy-9-13-the-khōra-or-where-inscription-has-a-mother)
 - [Plato's Pharmacy 9 ¶19: writing is parricidal](#platos-pharmacy-9-19-writing-is-parricidal)
 - [Plato's Pharmacy 9 ¶26–28: truth and nontruth as repetition](#platos-pharmacy-9-2628-truth-and-nontruth-as-repetition)
+- [The Double Session ¶4: the place between is not an answer](#the-double-session-4-the-place-between-is-not-an-answer)
+- [The Double Session ¶17: a title that only the ear confuses](#the-double-session-17-a-title-that-only-the-ear-confuses)
+- [The Double Session ¶26: the machine that judges imitation](#the-double-session-26-the-machine-that-judges-imitation)
+- [The Double Session ¶39: truth has two senses and one interest](#the-double-session-39-truth-has-two-senses-and-one-interest)
+- [The Double Session ¶48, with ¶76: reference without a referent](#the-double-session-48-with-76-reference-without-a-referent)
+- [The Double Session ¶66: open and closed at the same time](#the-double-session-66-open-and-closed-at-the-same-time)
+- [The Double Session ¶67: the graft](#the-double-session-67-the-graft)
+- [The Double Session ¶77: the displacement that looks like the thing displaced](#the-double-session-77-the-displacement-that-looks-like-the-thing-displaced)
+- [The Double Session ¶85–86: the hymen, or difference without the different](#the-double-session-8586-the-hymen-or-difference-without-the-different)
+- [The Double Session ¶107–108: the undecidable is a matter of place](#the-double-session-107108-the-undecidable-is-a-matter-of-place)
+- [The Double Session ¶110: "between" becomes a name](#the-double-session-110-between-becomes-a-name)
+- [The Double Session ¶118–121: who reads](#the-double-session-118121-who-reads)
+- [Double Session II ¶14: a book that repeats the space outside it](#double-session-ii-14-a-book-that-repeats-the-space-outside-it)
+- [Double Session II ¶47–49: rich by poverty](#double-session-ii-4749-rich-by-poverty)
+- [Double Session II ¶51: the plus that is no meaning](#double-session-ii-51-the-plus-that-is-no-meaning)
+- [Double Session II ¶60: no theology of the Text](#double-session-ii-60-no-theology-of-the-text)
+- [Double Session II ¶64: only a wink](#double-session-ii-64-only-a-wink)
+- [Double Session II ¶65: a text is not made of signifiers](#double-session-ii-65-a-text-is-not-made-of-signifiers)
+- [Double Session II ¶68: polysemy is not enough](#double-session-ii-68-polysemy-is-not-enough)
+- [Double Session II ¶69: gold, now, and the sum of zeros](#double-session-ii-69-gold-now-and-the-sum-of-zeros)
+- [Double Session II ¶76: affirmation without a loss](#double-session-ii-76-affirmation-without-a-loss)
+- [Double Session II ¶80: the fold is not a mirror](#double-session-ii-80-the-fold-is-not-a-mirror)
+- [Double Session II ¶109–110: when nothing takes place but the place](#double-session-ii-109110-when-nothing-takes-place-but-the-place)
 <!-- toc:end -->
 
-These readings take up the passages approved in the [key-passage list](../runs/derrida-la-dissemination-commentary-key-passages.md). The [main commentary](../commentaries/derrida/derrida-la-dissemination-commentary.md) reconstructs the argument of the whole book paragraph by paragraph. Each reading here follows one understanding that a passage carries: what Derrida means by a term or a claim, how the wording builds it, what the passage does between its neighbors, and where the understanding goes in the rest of the book and in his other works. The readings follow the order of the book. Those written so far cover "Prefaces," the text that opens the volume under the title "Outwork" (*Hors livre*), and "Plato's Pharmacy."
+These readings take up the passages approved in the [key-passage list](../runs/derrida-la-dissemination-commentary-key-passages.md). The [main commentary](../commentaries/derrida/derrida-la-dissemination-commentary.md) reconstructs the argument of the whole book paragraph by paragraph. Each reading here follows one understanding that a passage carries: what Derrida means by a term or a claim, how the wording builds it, what the passage does between its neighbors, and where the understanding goes in the rest of the book and in his other works. The readings follow the order of the book. Those written so far cover "Prefaces," the text that opens the volume under the title "Outwork" (*Hors livre*), "Plato's Pharmacy," and "The Double Session."
 
 The text is the French of *La dissémination* (Éditions du Seuil, collection "Tel Quel," 1972) in a file converted from the publisher's ebook. The ebook has no page numbers, so passages are cited as in the main commentary, by division, section and paragraph: "Prefaces ¶8," "Double Session II ¶68," "Dissemination 9 ¶11." The English renderings are my own working translations, kept close enough to show the structure under discussion. Note numbers have been dropped from the quoted passages. Barbara Johnson's translation (*Dissemination*, Athlone, 1981) is cited by page where a rendering of hers bears on the understanding. Derrida's other works are cited by section title where the file consulted has no page numbers.
 
@@ -1079,3 +1102,833 @@ What happens next is a demonstration. After a line of dots Plato closes the phar
 In "Signature Event Context" the pattern reappears with writing as its subject: the code is "at once the possibility and the impossibility of writing, of its essential iterability (repetition/alterity)" (*Margins of Philosophy*, "Signature Event Context: Writing and Telecommunication"). "Iterability" is a name for what ¶27 describes, a unit "at once enough the same and enough other to replace by adding." And in the last section of *Dissemination* the formula is applied once more, to the subject who says "I" and finds itself "a unit impossible to put into figures" (Dissemination 11 ¶18). Truth, the sign, the self: each time, what allows a thing to be itself is that it can be again, and elsewhere, and without itself.
 
 The essay had opened by saying that it had already said everything, and that writing, according to the *Phaedrus*, can only repeat itself (I ¶1–2). It is one of the oldest charges against the written word. Here at the end the charge is accepted and is found to cover the accuser, for whatever is true has at least this in common with what is merely written, that it can be said again. "Let us repeat" is the only way to put it.
+
+## The Double Session ¶4: the place between is not an answer
+
+Reads [The Double Session ¶4](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+One may take up a position with regard to a question without answering it, refusing it or rising above it. "The Double Session" says where it will stand toward the question "what is literature?", and the place it names is a preposition. To be *between* literature and truth is to have noticed that the two belong to different sides of the question, one as what is asked about and the other as what the form of asking has already promised to deliver.
+
+> The double session (figure I) of which I shall never have the face or the aplomb to say that it is reserved for the question *what is literature*, this question having henceforth to be received as a quotation already, in which the place of the *what is* would let itself be solicited, as much as the presumed authority by which one submits anything whatever, singularly literature, to the form of its inquisition, this double session of which I shall never have the militant innocence to announce that it is concerned with the question *what is literature*, will find its corner BETWEEN literature and truth, between literature and what *must* be answered to the question *what is?*
+
+French:
+
+> La double séance (tableau I) dont je n’aurai jamais le front ou l’aplomb de dire qu’elle est réservée à la question *qu’est-ce que la littérature*, cette question devant désormais être reçue comme une citation déjà où se laisserait solliciter la place du *qu’est-ce que*, tout autant que l’autorité présumée par laquelle on soumet quoi que ce soit, singulièrement la littérature, à la forme de son inquisition, cette double séance dont je n’aurai jamais l’innocence militante d’annoncer qu’elle est concernée par la question *qu’est-ce que la littérature*, trouvera son coin ENTRE la littérature et la vérité, entre la littérature et ce qu’il *faut* répondre à la question *qu’est-ce que ?*
+
+The main clause is short: this double session will find its corner. Between subject and verb the sentence lodges two disclaimers and a long participial digression, so that a listener has to wait, holding the subject in mind, to learn what will become of it. The session is suspended before suspense has been named as a topic. When the verb arrives it is in the future and concerns a place.
+
+The first disclaimer lacks "the face or the aplomb." *Front* is the forehead, *aplomb* the line of the plummet, and both words describe a bearing: upright, head high. A few paragraphs later they are transferred to the title of a text, which "carries its forehead high" (¶10) and whose heading has an *aplomb* that the blank ruins (¶11). To announce a subject is to do with one's own body what a title does at the top of the page. The second disclaimer lacks "militant innocence," a harsher phrase, for militants are seldom thought innocent. It fits those who march upon the essence of literature in the belief that the question itself is free of all commitment.
+
+In the digression the question is not dismissed. It is "to be received as a quotation already." Quoted, it can be looked at. Its two halves come apart, and one sees that "literature" is the variable and *what is* the constant, able to be put to "anything whatever." Derrida uses "inquisition" where one would expect "inquiry," and the word tells who has the power. The verb *solliciter* means to entreat, and by its Latin origin to shake as a whole. The place of the *what is* will "let itself" be shaken; nobody storms it.
+
+BETWEEN is printed in capitals, the word that a title would capitalize least. And the sentence glosses "truth," its second term, by a paraphrase: "what *must* be answered to the question *what is?*" The italic *must* is the hinge of the whole. Truth enters here under the aspect of an obligation. Whoever accepts the form of the question owes an answer in the form of a presence, such and such a being that literature is. Johnson writes "that by which the question *what is?* wants answering," which gives the need to the question. In the French the pressure falls on the one who replies.
+
+*Coin* is a corner and also a wedge. The lecture will find its corner, and the wedge is found at once: "This double session will itself have been taken in a corner," between the two parts of another text (¶5), and the angle will have "the figure of a refolding" (¶6). On the sheet in the audience's hands Mallarmé's "Mimique" is driven like a wedge into a page of the *Philebus* (¶20). So "between" means less the interval separating two bodies than a thing's being forced into another that it completes. This is the first of many occasions on which the essay finds in an arrangement of the page what it has just said in a sentence.
+
+What the refusal made room for appears late in the first session. If "Mimique" were a treatise on literature, and if it *meant* something, it would state that there is no essence of literature, "no truth of literature, no being-literary of literature," and that the fascination exercised by the *is* is worth what the hymen is worth, which "is not exactly nothing" (¶112). The conclusion is hypothetical, and an instruction follows it: this ought not to prevent anyone from working to know what has been represented under that name, and why. The question "what is literature?" has thus been replaced by one about a history. The place between has turned out to be a workshop.
+
+*Of Grammatology* had put the same question to the sign. To ask what the sign is, Derrida says there, is to submit it to the question of essence, and the answer will have to be given in terms of presence; one gets around this only by challenging the form of the question. He then writes, crossing out the copula, that the sign is that ill-named thing, the only one, "that escapes the instituting question of philosophy" (*Of Grammatology*, part I, chapter 1, "The Written Being/The Being Written"). In that sentence there is still a privileged thing that escapes. In "The Double Session" nothing is said to escape. Literature is no exception that would defeat ontology by being elusive; it stands with truth on either side of a word. One does better, before a question of such authority, to look at where one has been placed by it than to be the first with a reply.
+
+## The Double Session ¶17: a title that only the ear confuses
+
+Reads [The Double Session ¶17](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+What the voice joins, writing keeps apart, and yet the joining says something. Derrida hangs over his lecture a title that is to be pronounced three times and not written. The audience hears one phrase. The reader sees three, and also sees what the listener could not have known, that there was a difference to miss.
+
+> There would be suspended perhaps, over this double session, a title faceted in this way
+>
+> *[pronounce without writing,]*
+>
+> THE CAVE OF MALLARMÉ
+>
+> *[three times*
+>
+> in other words THE "BETWEEN" OF MALLARMÉ
+>
+> in other words THE IN-BETWEEN "MALLARMÉ"
+>
+> It is written as it is pronounced.
+
+French:
+
+> Serait peut-être suspendu, sur cette double séance, un titre ainsi facetté
+>
+> *[prononcer sans écrire,]*
+>
+> L’ANTRE DE MALLARMÉ
+>
+> *[trois fois*
+>
+> autrement dit L’« ENTRE » DE MALLARMÉ
+>
+> autrement dit L’ENTRE-DEUX « MALLARMÉ »
+>
+> Ça s’écrit comme ça se prononce.
+
+*Antre*, cave, and *entre*, between, are pronounced alike. The third version adds a syllable by using *entre-deux*, a space between two, and so is heard as something like "the *antre* of Mallarmé" said by someone who adds "two." The small words "in other words" (*autrement dit*, otherwise said) are here an exact joke: nothing is said otherwise. Only the letters differ, one vowel in the first case, and in the others a matter of quotation marks. Those marks migrate. In the first line there are none. In the second they enclose BETWEEN, so that a preposition is held up as a word belonging to someone. In the third they enclose the proper name, and "Mallarmé" becomes the label of an interval. By the end the owner of the cave is what lies between two.
+
+The bracketed directions address a speaker, and they are impossible for a book, which writes the words "pronounce without writing" and then writes what was not to be written. Perhaps this is why the title is only "suspended perhaps." A conditional and an adverb of doubt hold it in the air.
+
+"It is written as it is pronounced" is what one says of languages with a good spelling. Here it is false, since the three lines are spelled differently, and it can be defended, since each is a correct transcription of the sound. The ideal of an alphabet that would merely record the voice is stated at the one moment when the voice supplies too little for the scribe to go on. He must choose, and nothing that he hears will help him.
+
+A long note hears the objection coming, "triumphant": this is a play that cannot do without being uttered, so that the champion of writing has gone over to the voice. Derrida answers that no "graphocentrism" was ever opposed to logocentrism, and that spoken language already belongs to writing in the generalized sense. The answer is needed because the example cuts both ways. Without the ear there would be no reason to bring a cave and a preposition together. Without the letter there would be nothing to bring. Homophony is a relation that neither medium has by itself.
+
+Since the title had just been discussed as something to be silenced (¶10–12), its behavior here follows a rule. A title names what stands beneath it and commands from the top of the page. This one can be proclaimed as loudly as one likes and will not say what the lecture is about. The first subtitle does the reverse. It is to be written "this time" and not pronounced: "The hymen: BETWEEN Plato and Mallarmé" (¶19). Together they distribute the resources of a title over two senses, neither of which receives all of it.
+
+The pun is repaid seventy paragraphs on. "The hymen enters, into the cave": *L'hymen entre, dans l'antre*, where *entre* is now a verb as well (¶92). Littré is consulted, and gives for *antre* a Sanskrit cognate that means "properly interval" and so rejoins the Latin *inter*. An etymology thus appears to justify the ear. It would be tempting to stop there with a deep kinship of cave and interval. Derrida has a warning ready a little later, when he says that philology and etymology "interest us only secondarily" and that the richness of a word was set out "like a trap" (¶108). The confusion of *antre* and *entre* did not wait for the dictionary's permission.
+
+There is also the other cave. The session is held between Plato and Mallarmé, and a reader of philosophy who hears of a cave knows how the story goes: one is led out of it toward the sun. "One does not come out of the Mallarméan cave as out of the Platonic cavern" (¶103). *Antre* and *caverne* are different words, and the difference is again on the page. A cave whose name is indistinguishable from "between" has no outside in the direction of truth. One has entered it upon hearing the title and has already been told, though not in a way that could be grasped, that there is nothing behind.
+
+The model for a difference that is seen and not heard is of course *différance*. The lecture of that name dwells on the fact that its *a* "is written or is read, but it is not heard," and calls it a mute mark, "discreet like a tomb" (*Margins of Philosophy*, "Différance"). There the silent letter disturbs one word, and the speaker has to say each time which he means. Here a speaker is told to give no help. He says it three times, and the third time the audience knows as much as the first. That repetition without gain is a small image of the entire double session, in which one will be shown the same thing several times and will have to discover, looking down at the sheet, that it was never quite the same.
+
+## The Double Session ¶26: the machine that judges imitation
+
+Reads [The Double Session ¶26](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+Whatever has been said for or against imitation was foreseeable. In a note to this paragraph Derrida reduces Plato's thought about *mimēsis* to two propositions with three consequences each, and claims that every later judgment on art is produced by combining them. A tradition usually thought of as a long debate would then be a device that runs.
+
+> This proposition of neutrality (neither/nor), exported outside the Platonic context, could have, as we shall see in a moment, some surprising effects.
+>
+> […]
+>
+> 1. *Mimēsis* produces the double of the thing. If the double is faithful and perfectly resembling, no qualitative difference separates it from the model.
+>
+> […]
+>
+> 2. Resembling or not, the imitator is something, since there is *mimēsis* and there are mimemes. This nonbeing "exists" in some way (*Sophist*).
+>
+> […]
+>
+> This schema (2 propositions and 6 possible consequences) forms a sort of logical machine; it programs the prototypes of all the propositions inscribed in the discourse of Plato and in those of the tradition. According to a complex but implacable law, this machine distributes all the clichés of the criticism to come.
+
+French:
+
+> Cette proposition de neutralité (ni/ni), exportée hors du contexte platonicien, pourrait avoir, nous le verrons dans un moment, des effets surprenants.
+>
+> […]
+>
+> 1° *La mimesis* produit le double de la chose. Si le double est fidèle et parfaitement ressemblant, aucune différence qualitative ne le sépare du modèle.
+>
+> […]
+>
+> 2° Ressemblant ou non, l’imitant est quelque chose puisqu’il y a de la *mimesis* et des millièmes. Ce non-être « existe » en quelque sorte *(Sophiste)*.
+>
+> […]
+>
+> Ce schéma (2 propositions et 6 conséquences possibles) forme une sorte de machine logique ; elle programme les prototypes de toutes les propositions inscrites dans le discours de Platon et dans ceux de la tradition. Selon une loi complexe mais implacable, cette machine distribue tous les clichés de la critique à venir.
+
+*Note on the text.* The file prints "il y a de la *mimesis* et des millièmes" [thousandths], evidently for *mimèmes*, and the English follows the sense.
+
+The two propositions seem to leave no choice between them. A perfect double adds nothing, so it is nothing. Any double, perfect or not, is there, so it is something. From the first it follows that the imitator is worth nothing by itself, that it is good or bad as its model is, and that, being nothing, it is an evil in itself. From the second it follows that it is added to the model as a supplement, that because it is added it is never the same and so never quite true, and that although inferior in essence it may take the model's place and win the prize. No consequence is absurd. Each has had its defenders, who usually supposed that they were refuting one of the others.
+
+One has only to try it. Art is a transparent window on life: that is the second consequence of the first proposition. Art corrupts even when it shows the good: that is the third. Art enriches nature: the first of the second. No portrait is the man: the second. The copy threatens to replace life: the third. "Distributes" is the word for a dealer or a vending apparatus, and "clichés" is a printer's word before it is a critic's, a plate from which copies are struck. The judgments on copying are themselves run off from a plate.
+
+The vocabulary of machines ("logical machine," "programs," "prototypes," "implacable") keeps the claim away from influence. Later writers need not have read Plato. Nor is Plato reproached with an inconsistency, since the propositions follow with equal right from what a double is. If he had chosen one of them he would have had half a doctrine. It is the whole that is Platonic, including the freedom to contradict it from within.
+
+The sentence from ¶26 that I have placed first puts a limit to this. In Plato the written book is in itself neither good nor bad, neither true nor false, and is worth only what the discourse that it copies is worth. "Neither/nor" expresses there a dependence. The book has no value *of its own*. "Exported" is another word of commerce, and what is to be exported is the bare form, without the model that would fill it. Suppose something neither true nor false that waits for no decision from elsewhere. Eighty paragraphs later that something has a name, the undecidable, "neither true nor false" with regard to the axioms (¶107). The surprising effect is that Plato's lowest estimate of writing has become the description of what his machine cannot process.
+
+Between the two passages the machine is seen at work. For twenty centuries, Derrida says, criticism has repeated that art must not be servile, that it may produce works that are worth more than what they imitate; and with all this, neither the distinction of imitated and imitator nor the priority of the first has been displaced (¶38). To prefer the imitator is still to be served by the apparatus. Then the Mime is introduced as one who keeps the differential structure of *mimēsis* and gives up the assumption that somewhere the being of something is imitated (¶77). He uses the machine without feeding it.
+
+The note does more than set out the scheme, and what precedes the scheme shows a hunter in difficulty. In the *Sophist* the art of imitation is located on both branches of the division, and at the last moment the sophist escapes through a further fork, between faithful copies and semblances. The philosopher-hunter stands there halted "before the bifurcation," unable to go on tracking. The game that got away, Derrida says, will be found again "on the side of Mallarmé's *Mimique*." In that sense the essay on the Mime completes the *Sophist*, and does not bring in the prisoner.
+
+In "Plato's Pharmacy" the same double requirement had been encountered as a law of images. A perfect imitation is no longer one, so that imitation must be "in some point at fault" in order to be what it is (7 ¶17). There it was a paradox. The schema gives it a place in a table, as the second consequence of the second proposition, with a reference to the *Cratylus*. And *Of Grammatology* had found it in Rousseau, for whom imitation is at once the life and the death of art, so that "art and death, art and its death are comprised in the space of the alteration of the originary iteration" (*Of Grammatology*, part II, chapter 3, on imitation). Rousseau is caught between two values of one word. The note in "The Double Session" would say that he had pressed two keys.
+
+What is gained by knowing this is modest. A critic who has seen the table will not find in it a seventh consequence that is true. He will recognize, when he is about to say that art merely reflects or that art surpasses, that the sentence was ready. And he may begin to look for texts in which a double is added to no model, about which the machine has nothing to say.
+
+## The Double Session ¶39: truth has two senses and one interest
+
+Reads [The Double Session ¶39](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+Unveiling is no refuge from correctness. Heidegger had taught that truth as the agreement of a statement with a thing rests on an older truth, the emergence of the thing out of concealment. Derrida accepts the distinction and declines the promotion. Both truths require that what is imitated be there first, and so an appeal from the later to the earlier will not free literature from the order of the model.
+
+> Whether one prefers the one or the other (but it would easily be shown that by reason of the relation imitated/imitator, *preference* can only go, whatever one says, to the imitated), it is at bottom this order of appearance, the pre-cedence of the imitated, that governs the philosophical and critical interpretation of "literature," if not the operation of literary writing. This order of appearance is the order *of appearing*, the process of appearing itself in general. It is the order of *truth*. "Truth" has always meant two things, the history of the essence of truth, the truth of truth, being only the gap and the articulation between these two interpretations or these two processes. In simplifying the Heideggerian analyses but without necessarily putting into them the order of succession that Heidegger seems to recognize in them, one could retain that the process of truth is *on the one hand* unveiling of what keeps itself hidden in forgetting (*alētheia*), veil raised, lifted, from the thing itself, from what is insofar as it is, presents itself, produces itself, being possibly like a determinable hole in being; on the other hand (but this other process is prescribed in the first, in the ambiguity or the duplicity of the presence of the present, of its *appearance* – what appears *and* its appearing –, in the *fold* of the present participle) truth is agreement (*homoiōsis* or *adaequatio*), a relation of resemblance or of equality between a re-presentation and a thing (unveiled present), possibly in the statement of a judgment.
+
+French:
+
+> Qu’on préfère l’un ou l’autre (mais on montrerait facilement qu’en raison du rapport imité/imitant, la *préférence* ne peut, quoi qu’on en dise, aller qu’à l’imité), c’est au fond cet ordre d’apparition, la pré-séance de l’imité, qui règle l’interprétation philosophique et critique de la « littérature » sinon l’opération de l’écriture littéraire. Cet ordre d’apparition est l’ordre *de l’apparition*, le processus de l’apparaître lui-même en général. C’est l’ordre de la *vérité*. « Vérité » a toujours voulu dire deux choses, l’histoire de l’essence de la vérité, la vérité de la vérité, n’étant que l’écart et l’articulation entre ces deux interprétations ou ces deux procès. En simplifiant les analyses heideggeriennes mais sans y mettre nécessairement l’ordre de succession que semble y reconnaître Heidegger, on pourrait retenir que le procès de vérité est *d’une part* dévoilement de ce qui se tient caché dans l’oubli *(aletheia)*, voile soulevé, relevé, de la chose même, de ce qui est en tant qu’il est, se présente, se produit, étant éventuellement comme trou déterminable de l’être ; d’autre part (mais cet autre procès est prescrit dans le premier, dans l’ambiguïté ou la duplicité de la présence du présent, de son *apparence –* ce qui apparaît *et* son apparaître –, dans le *pli* du participe présent) la vérité est accord *(homoiosis* ou *adaequatio)*, rapport de ressemblance ou d’égalité entre une re-présentation et une chose (présent dévoilé), éventuellement dans l’énoncé d’un jugement.
+
+"Order of appearance" is the phrase used for the list of characters in a play. The imitated comes on first and the imitator second. Derrida writes the precedence as *pré-séance*, with a hyphen that lets one see *séance*, the session, inside it. In a lecture called "The Double Session" the claim of the model to come first is a claim to a sitting before the sitting. The next sentence repeats the phrase and moves the stress: "the order of appearance is the order *of appearing*." A matter of who comes first has become a matter of what it is to come forth at all. In French the change requires two italic words and no new vocabulary.
+
+"Truth" is then put into quotation marks and said to have "always" meant two things. "Always" is directed at Heidegger's history, in which one meaning gave way to the other. Derrida says that he simplifies the analyses "without necessarily" following their order of succession, and that Heidegger "seems" to recognize one. The reserve is polite and has consequences. If the essence of truth has a history, one can hope to go back behind its decline. If its history is "only the gap and the articulation" between two interpretations, there is nothing behind the gap.
+
+The parenthesis gives the reason. The second truth is "prescribed in the first," because whatever is present appears, and is thus both what appears *and* its appearing. Correctness does not need an accident or a forgetting in order to arise; a present that shows itself has already supplied the two terms that will have to agree. Derrida finds this doubling in grammar, "in the *fold* of the present participle," with a note to Heidegger's "Moira." The participle, being both noun and verb, names a being and its being at once. The fold is thus a Heideggerian word, taken with acknowledgment, and will become the word on which the second session turns.
+
+The phrase "like a determinable hole in being" is obscure at this point. It allows that what is unveiled might be an absence. A lack that can be located, circumscribed and shown is as good a truth as any. The words quietly extend the analysis to those who hold that the truth uncovered is that there is nothing there.
+
+One clause at the start sets a limit to the entire history. The precedence of the imitated governs the *interpretation* of literature, "if not the operation of literary writing." What criticism and philosophy have said about literature for two thousand years obeys the order of truth. Whether writing has ever obeyed it is left open, in a subordinate clause, and the rest of the lecture is concerned with nothing else.
+
+The use of the paragraph is seen when the Mime has been introduced. He copies nothing. An objection arises: in that case he is "the very movement of truth," no longer as the agreement of copy and model, but "as present unveiling of the present"; he makes appear, he produces (¶74). Derrida calls this one of the most typical and "most tempting metaphysical reappropriations of writing." The temptation has been answered beforehand. If unveiling and agreement are two versions of a single order, then the Mime who no longer agrees with anything has not thereby begun to unveil. That is why Derrida has to insist, against a hasty reading of his own words, that "*there is* a mimicry" (¶76). The double remains.
+
+In the second session it is said outright. "The hymen is therefore not the truth of unveiling. There is no *alētheia*, only a wink of the hymen" (Double Session II ¶64). The refusal to rank the two truths matters most here. A veil that could be raised without loss would confirm the first sense of truth, and a representation that matched what lay behind it would confirm the second. A fold confirms neither.
+
+*Positions* puts the point in a single line when it says of the hymen that it is "neither the veil nor the unveiling" (*Positions*, "Positions"). The interview also explains what is at issue with regard to psychoanalysis: the angle at which castration comes into play in dissemination has in itself "no truth (adequation or unveiling) nor veil." The pair in parentheses is the pair of ¶39, and nothing distinguishes there between a deep and a shallow member. This is a disagreement with Heidegger, and it depends on him for its terms. He showed that truth is an event before it is a property of sentences. Derrida asks what the event and the property have in common, and finds that each is satisfied when something present has the first word.
+
+## The Double Session ¶48, with ¶76: reference without a referent
+
+Reads [The Double Session ¶48 and ¶76](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+To deny that something is imitated is not to deny that there is a double. The two passages seem to contradict each other: there is no imitation, there is a mimicry. Read together they define a relation that points and has nothing at the other end. The pointing does not weaken for that. One might think that a sign deprived of its object would relapse into being a thing, and it is this that the second passage excludes.
+
+> There is no imitation. The Mime imitates nothing. And first of all he does not imitate. There is nothing before the writing of his gestures. Nothing is prescribed to him. No present will have preceded or supervised the tracing of his writing.
+>
+> […]
+>
+> But it is nothing of the kind. *There is* a mimicry. Mallarmé holds to it, as to the simulacrum.
+>
+> […]
+>
+> We are before a mimicry that imitates nothing, before, if one may say so, a double that redoubles no simple, that nothing anticipates, nothing that is not in any case already a double. No simple reference.
+>
+> […]
+>
+> In this speculum without reality, in this mirror of a mirror, there is indeed a difference, a dyad, since there is mime and phantom. But it is a difference without reference, or rather a reference without a referent, without a first or last unity, a phantom that is the phantom of no flesh, wandering, without past, without death, without birth or presence.
+
+French:
+
+> Il n’y a pas d’imitation. Le Mime n’imite rien. Et d’abord il n’imite pas. Il n’y a rien avant l’écriture de ses gestes. Rien ne lui est prescrit. Aucun présent n’aura précédé ni surveillé le tracement de son écriture.
+>
+> […]
+>
+> Mais il n’en est rien. *Il y a* une mimique. Mallarmé y tient, comme au simulacre
+>
+> […]
+>
+> Nous sommes devant une mimique qui n’imite rien, devant, si l’on peut dire, un double qui ne redouble aucun simple, que rien ne prévient, rien qui ne soit en tous cas déjà un double. Aucune référence simple.
+>
+> […]
+>
+> Dans ce speculum sans réalité, dans ce miroir de miroir, il y a bien une différence, une dyade, puisqu’il y a mime et fantôme. Mais c’est une différence sans référence, ou plutôt une référence sans référent, sans unité première ou dernière, fantôme qui n’est le fantôme d’aucune chair, errant, sans passé, sans mort, sans naissance ni présence.
+
+The first three sentences of ¶48 look like one statement made with growing impatience. They say different things. "There is no imitation" clears the stage. "The Mime imitates nothing" could be true of someone who imitates very well something that is nothing. "And first of all he does not imitate" takes away the verb. The order is odd, for what comes "first of all" comes last, when the milder claims have already been granted. Then a run of sentences opens on *nothing* and *no*: nothing before, nothing prescribed, no present. "Prescribed" is meant in its literal sense, written beforehand.
+
+"But it is nothing of the kind" (*Mais il n'en est rien*) is an ordinary phrase of denial that ends on the word *rien*. What it denies is the consequence that an acute objector has drawn. If the Mime follows nothing, he is an origin, and an origin that makes itself manifest is truth in its oldest sense (¶74). The italics of "*There is* a mimicry" then have to restore the very thing whose absence was proclaimed twenty-eight paragraphs before. Restored, it has lost its object and kept its structure.
+
+The sentence describing the double is a string of small corrections. A double that doubles "no simple"; that "nothing anticipates"; "nothing that is not in any case already a double." The last qualification matters. Something does come before the Mime, since Derrida has shown with much bibliographical patience that behind the gestures are a booklet, an epigraph, a play by Gautier and a tale. But nothing comes before him of a different order. One goes back and finds doubles.
+
+The key phrase is reached by a correction as well: "a difference without reference, or rather a reference without a referent." The first version says too much. Without reference the Mime and his phantom would be two items side by side. Mallarmé says that the Mime's play is "a perpetual allusion," and Derrida notes that it is an allusion "to nothing," "without breaking the ice," the word *glace* being both ice and mirror. An allusion to nothing is still an allusion, as a gesture toward the door is still a gesture when there is no door. In place of a missing thing the text offers a figure, and its negations are exact: a phantom "of no flesh" has not died, because it had not lived. The usual ghost is a proof that there was someone. This one is not in mourning.
+
+The formula comes back in ¶88, where the verb used of the referent is *lever*. "The referent being lifted, reference remaining, there is left only the writing of the dream." *Levé* is what one does to a curtain or a siege or a ban, and one lifts a veil too, although nothing was behind this one. Johnson has "The referent is lifted, but reference remains" (p. 211), and the "but" helps the reader over a difficulty that the French leaves standing, two participles side by side with no word to say how they agree. The rest of that sentence draws the consequence for fiction, which will be "without truth or falsity," and for appearance, which with no world behind it is no longer an appearance.
+
+It would be easy to make of this a doctrine of literature closed upon itself, words that refer to words. An earlier paragraph has already closed that road: a writing that refers only to itself carries us "to some other writing" (¶66). And the paragraph on the operation says that the Mime illustrates "*the* nothing," lighting up a space (¶81). Something is thereby shown, though it is no thing: the interval in which there can be reference at all. In ordinary use we look along a pointing finger to what it points at. With the Mime one sees the pointing.
+
+"Plato's Pharmacy" had prepared half of this. The small difference between copy and model is there the condition of the copy's referring; suppress it and there are two originals (7 ¶17). That argument still had an original. "The Double Session" keeps the small difference and removes the original, and it turns out that the difference did not need it. In "Signature Event Context" the removal is generalized to every written mark. A mark must be able to function in the absence of its referent, and the spacing that allows it to be detached separates it from "all forms of present referent"; this is "not the simple negativity of a lacuna, but the emergence of the mark" (*Margins of Philosophy*, "Signature Event Context: Writing and Telecommunication"). What the Mime does on a stage every sign can do. The theater adds that one can watch it, and that he is white from head to foot, like a page on which nothing has yet been written and which already refers.
+
+## The Double Session ¶66: open and closed at the same time
+
+Reads [The Double Session ¶66](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A text opens onto others only by being itself. This is a statement about limits. We tend to picture a boundary that keeps things in and connections that get across it, more or less, so that a text would be open to the degree that it is not closed. Derrida asks for a structure in which the two do not vary inversely, where the reference to another text and the reference of a text to itself occur in the same act.
+
+> But it is nothing of the kind. Such a writing as refers only to itself carries us *at the same time*, indefinitely and systematically, to another writing. At the same time: that is what must be accounted for. A writing that refers only to itself and a writing that refers indefinitely to another writing, that can appear noncontradictory: the reflecting screen never captures anything but writing, without stopping, indefinitely, and the reference confines us within the element of reference. Certainly. But the difficulty has to do with the relation between the medium of writing and the determination of each textual unity. It is necessary that each time, in referring to another text, to another determinate system, each organism refer only to itself as a determinate structure: *at the same time* open and closed.
+
+French:
+
+> Or il n’en est rien. Telle écriture qui ne renvoie qu’à elle-même nous reporte *à la fois*, indéfiniment et systématiquement, à une autre écriture. À la fois : c’est ce dont il faut rendre compte. Une écriture qui ne renvoie qu’à elle-même et une écriture qui renvoie indéfiniment à une autre écriture, cela peut paraître non-contradictoire : l’écran réfléchissant ne capte jamais que de l’écriture, sans arrêt, indéfiniment, et le renvoi nous confine dans l’élément du renvoi. Certes. Mais la difficulté tient au rapport entre le medium de l’écriture et la détermination de chaque unité textuelle. Il faut que chaque fois renvoyant à un autre texte, à un autre système déterminé, chaque organisme ne renvoie qu’à lui-même comme structure déterminée : *à la fois* ouverte et fermée.
+
+"It is nothing of the kind" rejects a hope that the previous paragraph has raised. Margueritte's booklet is so intricate, with its performance before the script and its preface after the performance, that one might take it for a self-contained system in which Mallarmé's references would find "a definitive safety catch" (¶65). The image is of a mechanism in which a wheel is stopped by a notch. One feature of a text, its complexity, is mistaken for another, its completeness.
+
+"Such a writing" (*Telle écriture*) is a singular of the indefinite kind, this or that writing, any that one likes. Its predicate is contradictory: it refers *only* to itself, and it carries us to another. "At the same time" (*à la fois*) is italicized, and then the phrase is repeated by itself with a colon, as a thing to be accounted for. The paragraph consists in rejecting an account that comes too soon.
+
+This account is good, and Derrida grants it with a "Certainly." If everything is writing, then to refer to another writing is still to stay within writing; the contradiction disappears in the element. "The reference confines us within the element of reference." It is roughly the position that has often been ascribed to him. What is wrong with it is that it speaks of an element and forgets the texts. A sea has no contradiction between waves. The difficulty "has to do with the relation between the medium of writing and the determination of each textual unity." There are units: this booklet, that play, "Mimique." A discourse for which they are eddies in a universal textuality has solved the problem by dissolving one of its terms.
+
+The final sentence accordingly repeats the word "determinate," once of the other system and once of the text itself. "It is necessary that": a structural requirement. Two vague things do not refer to each other. It takes a text with a definite build to refer to another with a definite build, and what it brings to the encounter is only what it is. The word "organism" may surprise in a writer who will soon criticize the living unity of the work. It was perhaps chosen for that reason, since an organism is the standard example of a closed whole, and an organism too lives by exchange across a skin. The last three words, "open and closed" after "*at the same time*," leave the conjunction to do what no concept is offered to do.
+
+Proof is given in the next paragraphs, by the most patient sort of evidence. On the flyleaf of the booklet, between author and title on one side and the name of the preface writer on the other, there stands an epigraph by Théophile Gautier. So "that whole mimodrama refers again, through the incision marked in the epigraph, to another text" (¶69). The opening is an "incision," at an assignable place. Gautier's play in turn has a Pierrot who recalls having read the story of the husband who tickled his wife to death (¶70). At each point there is a cut in a definite body, and one can go on "indefinitely"; the inquiry into sources would be "at once interminable and useless," because "the process of reference and grafting is *re-marked in* Mallarmé's text, which therefore has no more an inside than it is properly by Mallarmé" (¶72). That there is always another text can be learned from this one.
+
+Of the many later uses of the thought, the closest is in *Dissemination*. The assertion "there is no outside-the-text" is explained there by the generalized writing having "always already begun," "always *grafted* in an 'earlier' writing" (Dissemination 6 ¶15). Quoted alone, the assertion sounds like the easy account that ¶66 refuses, an ocean without shores. With the grafts, it says that each text begins in another at a determinate point. In the first text of the volume a similar caution was given: to maintain that there is no outside of the text is no claim about a "padded inside of an interiority" (Prefaces ¶64).
+
+The problem reaches back to the first essay of *Writing and Difference*, where Derrida objects to the structuralist critic that he "always presupposes and appeals to the theological simultaneity of the book," which reading would only discover in succession; he notes that Mallarmé had made this unity tremble by saying that the Book is at once "the same and other," being "made up of itself" (*Writing and Difference*, "Force and Signification"). In 1963 the closure was the critics' error, and Mallarmé's phrase was the reply to it. In "The Double Session" closure is granted a place in the truth of the matter. Without it one could not say of what the text is open. The advance is toward a more exact respect for the single work, whose edges are where it touches others.
+
+One can feel the point in reading the present paragraph. It is tightly made, its "at the same time" begins and ends it, and it could be printed alone. Yet it starts with "But it is nothing of the kind," and one has to turn back to learn what.
+
+## The Double Session ¶67: the graft
+
+Reads [The Double Session ¶67](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+One text can live in another without being its origin or its ornament. Margueritte's booklet stands to "Mimique" in both of the relations that seem to be possible: it is a mere accessory, dropped from the later versions, and it is the seed from which the piece came. Derrida asks for a figure in which these are not alternatives, and gardening has one. A graft is brought from outside, it is inserted by a cut, and it is the graft that bears the fruit.
+
+> Giving itself to be read for itself and doing without any external pretext, *Mimique* is also haunted by the phantom of, or grafted onto the arborescence of, another text. Of which *Mimique* explains that it describes a gestural writing that is dictated by nothing and beckons only toward its own initiality, etc. Margueritte's booklet is thus at once, for *Mimique*, a sort of epigraph, of hors-d'oeuvre, and a germ, a seminal incision: both at once, which doubtless only the operation of the *graft* can represent. One would have to explore systematically what is given as the simple etymological unity of the graft and the graph (from *graphion*: stylus for writing), but also the analogy between the forms of textual graft and the grafts called vegetable or, more and more, animal.
+>
+> […]
+>
+> Among other things, it would help us to understand the functioning of a footnote, for example, as well as of an epigraph, and in what way, for one who knows how to read, they sometimes matter more than the so-called principal or capital text. And when the capital title itself becomes a graft, one no longer has to choose between the presence or the absence of the title.
+
+French:
+
+> Se donnant à lire pour elle-même et se passant de tout prétexte extérieur, *Mimique* est aussi hantée par le fantôme ou entée sur l’arborescence d’un autre texte. Dont *Mimique* explique qu’il décrit une écriture gestuelle qui n’est dictée par rien et ne fait signe que vers sa propre initialité, etc. Le livret de Margueritte est donc à la fois, pour *Mimique*, une sorte d’exergue, de hors-d’œuvre, et un germe, une entame séminale : les deux à la fois, ce que seule l’opération de la *greffe* peut sans doute représenter. Il faudrait explorer systématiquement ce qui se donne comme simple unité étymologique de la greffe et du graphe (du *graphion* : poinçon à écrire), mais aussi l’analogie entre les formes de greffe textuelle et les greffes dites végétales ou, de plus en plus, animales.
+>
+> […]
+>
+> Entre autres choses, il nous aiderait à comprendre le fonctionnement d’une note en bas de page, par exemple, aussi bien que d’un exergue, et en quoi, pour qui sait lire, ils importent parfois plus que le texte dit principal ou capital. Et quand le titre capital devient lui-même un greffon, on n’a plus à choisir entre la présence ou l’absence du titre
+
+In the first sentence the graft is made upon the ear. "Haunted by the phantom" is *hantée par le fantôme*, and "grafted onto" is *entée sur*. *Entée* is *hantée* without its silent *h*: a letter's difference, once more, that a listener cannot detect. *Enter* is an old verb for grafting, and it also contains *entre*. The two images belong to different orders. A ghost is the return of something dead, and a graft is the continuation of something living in a foreign body. Joined by "or," they are offered as two descriptions of the same dependence.
+
+What makes it paradoxical is what "Mimique" says of its host. It explains that the other text describes a writing "dictated by nothing." A piece of writing that depends on another praises the other for its independence. The sentence's "etc." is a shrug, for the mirrors go on.
+
+"Both at once" is then said of two botanical and culinary terms, *hors-d'oeuvre*, what is outside the main work, and *germ*, what the work grows from. A preface was described at the beginning of the volume in much this way, as a residue external to the content and as a seed. Between the two Derrida places *entame séminale*, a "seminal incision" or first cut. *Entamer* is to cut into a loaf and so to begin it. The beginning is a wound in something already there.
+
+Only the "operation" of the graft can represent both. A graft is something done, with a knife, at a place, and a treatise on it would have to list techniques. The passage I have omitted does so with evident pleasure: cleft graft, crown graft, bud graft with a pushing or a sleeping eye, flute graft, whistle graft. One should not be content with the encyclopedic catalogue, Derrida says after reciting it. The point of the list is that "influence" and "allusion" are poor words for what may happen when one text is set in another, since the ways of cutting are many and have different results.
+
+The kinship of *graft* and *graph* is mentioned with reserve, as "what is given as" a simple etymological unity. It is a fact about a stylus. That a word for writing and a word for grafting come from the same tool could be a curiosity, and the paragraph asks that it be explored alongside an "analogy" of forms. A note at the end cites Bachelard, for whom the graft is likewise more than a metaphor; but he makes it a concept "for understanding human psychology," and Derrida doubts that it could be kept within a psychology of the imagination. The human being would then be the gardener. Here the gardener has not been introduced.
+
+The gains named at the close are practical. A footnote and an epigraph belong to the margins of a book, and they "sometimes matter more" than the main text "for one who knows how to read." This is a remark on the essay itself, whose machine of *mimēsis*, whose reply about graphocentrism and whose curtain from Hegel are all in notes. It is borne out also by what comes next: the structural element that everyone had overlooked in Margueritte's booklet is an epigraph on the flyleaf (¶68), a graft within the graft. "Graft of the eye and text out of sight," Derrida comments (¶69), using for the bud what gardeners call an eye, and for what stretches beyond view an idiom that means both "as far as the eye can see" and "until sight is lost."
+
+The last sentence settles in passing a question that had occupied the opening of the session, whether to put up a title or suspend it. If a title too is a graft, a piece that comes from elsewhere and is set in at the top, then it neither presides nor is missing. *Dissemination* will turn the concept into a principle. "To write means to graft. It is the same word," and the graft does not come upon something that was proper beforehand (Dissemination 10 ¶2). The heterogeneity of writings "is writing itself," the graft being "numerous from the first" (10 ¶5). In ¶67 a graft is still an operation on a text, which there could have been without it. In the later passage that remainder has been withdrawn.
+
+"Signature Event Context" says why every text can be treated so. Any mark can be lifted out of its chain and set in another; Derrida calls this the "possibility of extraction and of citational grafting that belongs to the structure of every mark, spoken or written" (*Margins of Philosophy*, "Signature Event Context: Writing and Telecommunication"). The philosophical formula makes the possibility universal. The gardener's catalogue remembers what universality omits, that the extraction is made in one place, that it leaves a scar, and that whether it takes has to be seen. When one has understood a text as grafted, one asks of it neither where it comes from nor what it is worth in itself. One looks for the cut.
+
+## The Double Session ¶77: the displacement that looks like the thing displaced
+
+Reads [The Double Session ¶77](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A system of thought can be left without a visible departure. Whoever jumps out of it lands in it, because the jump takes with it the one element that could have made a difference. What displaces the system resembles it almost entirely. Derrida gives this as an account of Mallarmé, who has been called a Platonist and a Hegelian with good reason, and one hears in it a rule for his own conduct.
+
+> Wanting to overturn mimetologism or claiming to escape it at one stroke, simply leaping *with both feet*, one surely and immediately falls back into its system: one suppresses the double or one dialecticizes it, and one finds again the perception of the thing itself, the production of its presence, its truth, as idea, form or matter. In relation to Platonic or Hegelian idealism, the displacement that we name here by convention "Mallarméan" is more subtle and patient, discreet and efficient. It is a simulacrum of Platonism or of Hegelianism that is separated from what it simulates only by a scarcely perceptible veil, of which one may just as well say that it already passes – unnoticed – between Platonism and itself, between Hegelianism and itself. Between Mallarmé's text and itself. It is thus not simply false to say that Mallarmé is a Platonist or a Hegelian. But it is above all not true.
+
+French:
+
+> À vouloir renverser le mimétologisme ou à prétendre lui échapper d’un coup, en sautant simplement à *pieds joints*, on retombe sûrement et immédiatement dans son système : on supprime le double ou on le dialectise et on retrouve la perception de la chose même, la production de sa présence, sa vérité, comme idée, forme ou matière. Par rapport à l’idéalisme platonicien ou hegelien, le déplacement que nous nommons ici par convention « mallarméen », est plus subtil et patient, discret et efficient. C’est un simulacre de platonisme ou de hegelianisme qui n’est séparé de ce qu’il simule que par un voile à peine perceptible, dont on peut tout aussi bien dire qu’il passe déjà – inaperçu – entre le platonisme et lui-même, entre le hegelianisme et lui-même. Entre le texte de Mallarmé et lui-même. Il n’est donc pas simplement faux de dire que Mallarmé est platonicien ou hegelien. Mais ce n’est surtout pas vrai
+
+The leap *à pieds joints*, with the feet together, is a child's or a gymnast's jump, complete in one motion. "Surely and immediately" the jumper is back. The reason follows the colon. To get rid of mimetology one gets rid of the double, of copies, representations and shadows. But the hatred of doubles was mimetology's own. Someone who has done with images and wants the thing has reached the goal Plato set. The other route, to "dialecticize" the double, treats the copy as a stage through which the thing returns to itself, and arrives at the same place by a longer road. The list "as idea, form or matter" is meant to include materialists. A philosophy that puts matter where the idea was has changed the occupant and kept the throne.
+
+"By convention" is a careful phrase. The displacement called "Mallarméan" is not explained by the genius of a poet, and the name could be another. "Subtle and patient, discreet and efficient" are the virtues of a good servant or a good agent.
+
+Then a sentence turns the vocabulary of Platonism on Platonism. A *simulacrum* is for Plato a false copy, one that has the look and not the being of what it resembles. Mallarmé's text is said to be a simulacrum of Platonism itself. It has its Idea with a capital letter, its book, its theater of the soul. It lacks what for a Platonist would be everything, a model. In the sentences before this passage Derrida has said that Mallarmé even "maintains (maintains himself in)" the structure of the phantasm as Plato defines it, the copy of a copy, "except that there is no longer a model, that is to say a copy." Without a first term, "copy" too loses its sense.
+
+How is the simulacrum to be distinguished from what it simulates? Only by "a scarcely perceptible veil." The clause that follows gives away the advantage one might have hoped to draw from this. The veil passes already "between Platonism and itself." Platonism would then never have coincided with its doctrine. The sophist who escaped the division, the good writing named by the bad, the *khōra* described in the language of traces are the evidence for that in the other half of the volume. And lest Mallarmé be left as the one self-identical thing, a sentence without a verb adds: "Between Mallarmé's text and itself."
+
+The two final sentences are a model of how to answer a question that is wrongly put. "Not simply false": those who read Mallarmé as an idealist have the texts. "But it is above all not true." *Surtout pas* is what one says to a child about to touch the stove. Johnson gives "above all *not true*" (p. 207). An assertion that is neither false nor true has slipped into the text some thirty paragraphs before the undecidable is defined, and one may notice that it concerns a historian's label. The one-line paragraph that comes next, "And vice versa," can be attached to it in several ways and says which of them only by not saying (¶78).
+
+Derrida had begun the reading of "Mimique" by marking this danger. The sentence "the scene illustrates only the idea" is a "trap" (¶46); it can be taken as an "idealist" reversal of traditional mimetology, the Mime imitating an idea where others imitate a thing. "Certainly," he said, "one can read Mallarmé's text in this way," and few have refused the invitation (¶47). What one must do is follow "a chain in motion" and "the play of a syntax." The difference between Mallarmé and idealism is thus located outside any proposition that he states.
+
+There is a strategic supplement in a note. Simply to neutralize the oppositions would serve the interests that already dominate, "up to now massively idealist," and so, in this context and against it, one may and must emphasize a "materialism of the idea" (the note to ¶77). It is an odd remark to attach to a passage that has just put matter on a level with idea and form. The note answers that a "strategic dissymmetry" must control the neutralizing moments of any deconstruction. A veil that is nearly invisible needs someone to pull it a little to one side.
+
+The interview *Positions* states the same proximity with respect to Hegel. *Différance* must sign the point of rupture with the system of sublation "at a point of almost absolute proximity with Hegel," where "everything is played out" in what Husserl called subtle nuances and Marx micrology (*Positions*, "Positions"). It speaks there as one who has decided where he stands. "Mallarmé" is a less comfortable name for the operation, since the poet might never have known that he had broken with anything. Nor would it be possible to prove it to someone who, having read the whole of Mallarmé, found in him a Platonist of the Book. One could only reply that it is not false, and ask for the page to be looked at again.
+
+## The Double Session ¶85–86: the hymen, or difference without the different
+
+Reads [The Double Session ¶85 and ¶86](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+Two can be confused without becoming one. The word *hymen* names a marriage and the membrane that a marriage is said to break, and Derrida begins with the marriage, the side of the word that seems to abolish every distance. At the end of the abolition there remains difference, with nothing on either side of it that could be called *this* or *that*. He draws from the fusion of desire and fulfillment what one would have expected from their separation.
+
+> "Hymen" (word, the only one, that recalls that it is a matter of a "supreme spasm") first signs fusion, the consummation of marriage, the identification of the two, the confusion between the two. *Between* two, there is no more difference, but identity.
+>
+> […]
+>
+> Not only is difference abolished (between desire and accomplishment) but the difference between difference and nondifference. Nonpresence, the open void of desire, and presence, the plenitude of enjoyment, come to the same.
+>
+> […]
+>
+> What is thus lifted, then, is not difference but the different, the differents, the decidable exteriority of the differents. Thanks to the confusion and to the continuity of the hymen, not in spite of it, a (pure and impure) difference is inscribed without decidable poles, without independent and irreversible terms. Such a *différance* without presence appears or rather baffles appearing by dislocating a time ordered to the center of the present. The present is no longer a mother-form around which the (present) future and the (present) past are distinguished and gathered.
+
+French:
+
+> « Hymen » (mot, le seul, qui rappelle qu’il s’agit d’un « spasme suprême ») signe d’abord la fusion, la consommation du mariage, l’identification des deux, la confusion entre les deux. *Entre* deux, il n’y a plus de différence, mais identité.
+>
+> […]
+>
+> Non seulement la différence est abolie (entre le désir et l’accomplissement) mais la différence entre la différence et la non-différence. La non-présence, vide ouvert du désir, et la présence, plénitude de la jouissance, reviennent au même.
+>
+> […]
+>
+> Ce qui est ainsi levé, ce n’est donc pas la différence mais le différent, les différents, l’extériorité décidable des différents. Grâce à la confusion et à la continuité de l’hymen, non pas en dépit de lui, s’inscrit une différence (pure et impure) sans pôles décidables, sans termes indépendants et irréversibles. Telle différance sans présence apparaît ou plutôt déjoue l’apparaître en disloquant un temps ordonné au centre du présent. Le présent n’est plus une forme-mère autour de laquelle se distinguent et se rassemblent le (présent) futur et le (présent) passé.
+
+"First signs fusion": the word is given its festive sense, and *consommation* its two meanings of consummating and consuming. In the second sentence a preposition is italicized where it seems to have least to do. "*Between* two, there is no more difference." If the two are one there is no between. The stress falls on the word that contradicts the sentence.
+
+The abolition is then carried further than anyone asked. When the difference between desire and its fulfillment is gone, one would suppose that fulfillment is what remains, since that is what a wedding is for. Derrida adds that "the difference between difference and nondifference" is gone too. The step has a strict consequence. If union has absorbed distance to the point where the two can no longer be told apart, then neither can one say that union has won. Emptiness and fullness "come to the same," and the lines I have omitted deny that this leaves "only the plenitude of the signified, of the imitated or of the thing itself in person." The Hegelian comedy in which opposites unite in a richer third has been stopped by excess of zeal.
+
+A verb governs the turn. "What is thus *lifted*" is *levé*, close to the *relève* that is Derrida's translation of Hegel's *Aufhebung*. What is lifted is "not difference but the different," and the plural follows, "the differents." Johnson has "difference" and "the differends" at this point. The distinction is that between a relation and its terms. We are used to thinking that the terms come first, this and that, and that difference is noted afterward. Take the terms away and the relation should go with them. The hymen is an instance to the contrary: "thanks to the confusion … not in spite of it," a difference is inscribed.
+
+"Such a *différance* without presence": the *a* appears here for the first time in the reading of the hymen, and is lost in the English edition, which prints "difference" (p. 210). In "appears or rather baffles appearing," *déjoue* is to foil a plot. The verb contains "play," *jeu*, and undoes the "appears" that it corrects. A difference without terms cannot come on stage.
+
+Then the subject changes without warning to time. The link is that desire and fulfillment, memory and perpetration were a before and an after. If neither is a term on its own, there is no present in which the one passes into the other. "Mother-form" (*forme-mère*) is nearly a translation of Husserl's idea of the living present as the primal form, with the family image restored, and the parentheses in "the (present) future and the (present) past" let one see how the usual account builds its tenses, by putting "present" before each. Past and future would be modifications of a now. Derrida asks at the end of the paragraph whether what remains without that center may still be called time. He does not answer.
+
+It should be said how much of this is Mallarmé. "In a hymen (whence proceeds the Dream), vicious but sacred, between desire and accomplishment, perpetration and its memory: here anticipating, there recalling, in the future, in the past, *under a false appearance of present*." The words that sound like philosophy are the ones that come from the poem in prose, and Derrida's paragraph is an expansion of its prepositions and its adjective "false."
+
+The other sense of the word is introduced only later. The hymen "is confused with what it appears to derive from," the membrane, "protective screen," which stands between the inside and the outside of a woman and so between desire and fulfillment (¶93). If love or murder really took place "there would be no hymen"; it "takes place only when it does not take place." The reader has now been given both senses, and it is tempting to say that the word is remarkable for uniting them. The temptation is met in ¶108, where the word is declared dispensable. What the fusion taught in ¶85, that the poles go and the between remains, will there be transferred from a noun to a preposition.
+
+That time is at issue connects these lines with the lecture "Différance," which states the point about the trace: it cannot be thought "from the present, or from the presence of the present," and Derrida takes from Levinas the formula of "a past that has never been present" (*Margins of Philosophy*, "Différance"). The hymen is a scene for the formula. A crime is remembered which was not committed; it was mimed, and in the miming it was already a recollection. In place of a past that was never present there is a Pierrot who remembers it on a stage every evening.
+
+And *Positions* lists the hymen among the undecidables: "neither confusion nor distinction, neither identity nor difference, neither consummation nor virginity, neither the veil nor unveiling" (*Positions*, "Positions"). Had one begun from the list, one would have learned that the hymen is neutral. ¶85 and ¶86 show why "neither" is the end of a movement and not its start. One must have gone all the way into the marriage, to the point where nothing separates the two, to find that something still does, and that it belongs to neither.
+
+## The Double Session ¶107–108: the undecidable is a matter of place
+
+Reads [The Double Session ¶107 and ¶108](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+What cannot be decided in a text is not hidden in a word. The two paragraphs introduce "undecidable" by analogy with a theorem, and then take back everything that had been lavished on the word *hymen*. It has the effect that it has because of where it stands, and another word in the same position would do. This is a disappointment for anyone who has enjoyed the etymologies, and it is meant to be one.
+
+> Allusion, Mallarmé says elsewhere "suggestion," is indeed the operation that is here called *by analogy* undecidable. An undecidable proposition, Gödel demonstrated its possibility in 1931, is a proposition that, given a system of axioms that dominates a multiplicity, is neither an analytic or deductive consequence of the axioms, nor in contradiction with them, neither true nor false with regard to these axioms. *Tertium datur*, without synthesis.
+>
+> […]
+>
+> What counts here is not the lexical richness, the semantic infinity of a word or a concept, its depth or its thickness, the sedimentation in it of two contradictory significations (continuity and discontinuity, inside and outside, identity and difference, etc.). What counts here is the formal or syntactic practice that composes and decomposes it. We have indeed pretended to trace everything back to the word *hymen*. But the character of irreplaceable signifier, which everything seemed to grant it, was placed there like a trap. This word, this syllepsis, is not indispensable, philology and etymology interest us only secondarily and the loss of the "hymen" would not be irreparable for *Mimique*. The effect of it is first produced by the syntax that disposes the "between" in such a way that the suspense no longer has to do with anything but the place and not with the content of the words.
+
+French:
+
+> L’allusion, Mallarmé dit ailleurs « suggestion », est bien l’opération qu’on appelle ici *par analogie* indécidable. Une proposition indécidable, Gödel en a démontré la possibilité en 1931, est une proposition qui, étant donné un système d’axiomes qui domine une multiplicité, n’est ni une conséquence analytique ou déductive des axiomes, ni en contradiction avec eux, ni vraie ni fausse au regard de ces axiomes. *Tertium datur*, sans synthèse.
+>
+> […]
+>
+> Ce qui compte ici, ce n’est pas la richesse lexicale, l’infinité sémantique d’un mot ou d’un concept, sa profondeur ou son épaisseur, la sédimentation en lui de deux significations contradictoires (continuité et discontinuité, dedans et dehors, identité et différence, etc.) Ce qui compte ici, c’est la pratique formelle ou syntaxique qui le compose et le décompose. Nous avons bien fait semblant de tout reconduire au mot *hymen*. Mais le caractère de signifiant irremplaçable, que tout semblait lui concéder, était placé là comme un piège. Ce mot, cette syllepse, n’est pas indispensable, la philologie et l’étymologie ne nous intéressent que secondairement et la perte de l’« hymen » ne serait pas irréparable pour *Mimique*. L’effet en est d’abord produit par la syntaxe qui dispose l’« entre » de telle sorte que le suspens ne tienne plus qu’à la place et non au contenu des mots.
+
+The word "undecidable" is put on with gloves. "Here called," "*by analogy*": the italics are the author's. In a formal system one can show that certain sentences are neither derivable nor refutable, and the axioms fix exactly what counts as either. "Mimique" has no axioms. What the analogy carries across is a form, neither/nor with respect to a law that was supposed to govern everything, and the feature that this happens *in* the system and by its own means. The Latin that closes ¶107 denies the logicians' tag *tertium non datur*, no third is given. A third is given. The added words "without synthesis" separate this third from Hegel's, which would gather the two.
+
+Hegel is the unnamed target from there on, and he is named at once. He marveled at words like *Aufhebung*, which means to cancel and to preserve, and saw in such luck the speculative spirit at home in a natural language. A reader of the pages on the hymen, both marriage and membrane, will have been thinking of nothing else. The two sentences beginning "What counts here" are symmetrical, and the first gathers into one pile every reason for admiring a word: richness, infinity, depth, thickness, sediment. All are images of a mass lying below a surface.
+
+"We have indeed pretended" (*Nous avons bien fait semblant*). The verb belongs to the Mime. The lecture has been feigning attachment to a word, and the feint is confessed with the word "trap." Who was to be caught? A critic, no doubt, who would conclude that Derrida had replaced the great signified of the idealists with a magic signifier; and perhaps the listener who had begun to feel that everything was in "hymen." The test proposed is brutal. Replace it by "marriage," "crime," "identity" or "difference," and the effect would be the same "except for a certain economic condensation or accumulation." The word saves time.
+
+What then produces the effect? "The syntax that disposes the 'between.'" In Mallarmé's sentence the hymen is set "between desire and accomplishment, perpetration and its memory," and whatever stands there is held in suspense by the preposition. *Entre* is a "syncategorem," a word that signifies only with others. Derrida gives the general formula a few lines further on, "the irreducible excess of the syntactic over the semantic," and it extends to *pharmakon*, *supplément* and *différance*, whose double value "always has to do with their syntax." The reader of "Plato's Pharmacy" is thereby told how to reread it. A word that meant both remedy and poison was not a jewel of the Greek language. It was in a position where Plato's text needed both.
+
+The formula must not be hardened into its opposite. Two paragraphs later the *between* is said to be not "purely syntactic" either (¶110). And here the text allows a series without a common essence. Between these words one can recognize "a certain law of series," they mark "the points of what never lets itself be mediated, mastered, sublated," and it is asked whether it is chance that all have a singular relation to writing. The question is left.
+
+Earlier in the volume a triumph over Hegel would have been sought in a richer reading of a word, and it is striking how many critics have praised or blamed Derrida for precisely this. The second session applies the rule to the interpreters of Mallarmé. The word's "life of its own," which Richard admires, is opposed there by a play of articulations that breaks the word up and reinscribes it (Double Session II ¶56). There can be no "key words" (Double Session II ¶57). Even "writing," "hymen," "fold" and "text" are privileged by a momentary strategy (Double Session II ¶51).
+
+"White Mythology" had shown what tradition does with such words. Metaphor, from Aristotle on, is a transport of nouns or of what can be made into a noun, and the articles, conjunctions and prepositions, having no sense by themselves, are left out: a carrying across of "categorems and not of syncategorems *as such*" (*Margins of Philosophy*, "White Mythology," on the ellipsis of the sun). The theory of figures thus has a blind spot the size of a preposition. ¶108 has gone to stand in it. *Positions* repeats the warning with regard to the philosophical use. The undecidables are so called "*by analogy* (I underline it)," and resist and disorganize binary opposition "*without ever* constituting a third term" (*Positions*, "Positions"). That Derrida should underline the same two words in both places suggests how little he trusted them to be noticed.
+
+It follows that no list of undecidable words could be learned and applied. One would have to find, in each text, the hinge on which it turns both ways, and it might be a comma. "Hymen" was the longest and the most beautiful thing in the sentence. The place it filled is occupied in French by a word of five letters that everyone reads past.
+
+## The Double Session ¶110: "between" becomes a name
+
+Reads [The Double Session ¶110](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+An empty word may come to mean its own emptiness. Having shown that the force of "Mimique" comes from its syntax, and from the word *between* more than any noun, Derrida stops the argument from resting there. If the empty word is remarked upon, it begins to signify, and then it is no longer simply on the side of syntax. The victory of form over meaning lasts for two paragraphs.
+
+> One is no longer even authorized to say that "between" is a purely syntactic element. Besides its syntactic function, by the re-mark of its semantic void, it sets itself to signifying. Its semantic void *signifies*, but spacing and articulation; it has as its meaning the possibility of syntax and it orders the play of meaning. *Neither purely syntactic, nor purely semantic*, it marks the articulated opening of this opposition.
+
+French:
+
+> On n’est même plus autorisé à dire que « entre » soit un élément purement syntaxique. Outre sa fonction syntaxique, par la re-marque de son vide sémantique, il se met à signifier. Son vide sémantique *signifie*, mais l’espacement et l’articulation ; il a pour sens la possibilité de la syntaxe et il ordonne le jeu du sens. *Ni purement syntaxique, ni purement sémantique*, il marque l’ouverture articulée de cette opposition.
+
+"No longer even" (*même plus*) carries on a series of withdrawals. The word *hymen* was withdrawn in favor of the syntax that disposes it. Now the permission to call that syntax pure is withdrawn as well. The verb "authorized" suggests who gives such permissions, a grammar that divides words into those with a meaning of their own and those without.
+
+The mechanism is named in a phrase, "by the *re-mark* of its semantic void." In ordinary use nobody notices *between*. One looks at what is on either side. If a text insists on it, sets it in capitals, rhymes it with *antre*, lets a whole scene take place in it, then the reader's eye rests on the word, and the word means something. It has acquired no content for that. "Its semantic void *signifies*": the subject of the verb is the void. In a noun one expects the sense to fill the word, and here the vacancy does the signifying. The awkward "but spacing and articulation" gives the direct object after a comma and an adversative, as if to say: it signifies, yes, but do not look for a thing.
+
+"It has as its meaning the possibility of syntax" is the most difficult clause and the most exact. Syntax is the arrangement of words in relations. For there to be such an arrangement, words have to stand apart from each other and be able to be joined. *Between* says that. It is a word in the language that means what allows there to be more than one word. "Orders the play of meaning" is then said of a small preposition as it might be of a law.
+
+The italicized sentence has the form of all the undecidables, neither one nor the other. What it adds comes after the comma: the word "marks the articulated opening of this opposition." It does not stand in the middle, a little formal and a little meaningful. The opposition of syntax and semantics opens at this place, and is "articulated" there, both separated and jointed. In "Plato's Pharmacy" the same structure was found in the pair inside/outside, one member of a series of oppositions and also the possibility of the series (4 ¶22). That was a pair of terms that ruled the others. This is one word, and it rules by being next to nothing.
+
+A long note follows, on grammar and Hebrew. The tradition from Aristotle to Husserl excludes from the realm of meaning the particles that have none by themselves, and the question arises what happens when such a particle is turned into a noun. *Between* "can let itself be nominalized," can receive an article "or even the mark of the plural." Derrida has already written "the betweens," and says of that plural that it is "in some way 'first.'" Then a citation from Spinoza's Hebrew grammar gives a language in which the preposition does take a plural, one that "makes known not the relation of an individual thing with another, but the intervals between things." The remark comes from a philosopher for whom there is a single substance, in a treatise on the grammar of scripture, and Derrida quotes it without comment. It provides him with an attested usage for what in French was a liberty. "The 'between' does not exist," he had just written; and its plural is prior to it.
+
+The paragraph shows its worth in the second session, where the blank has to be described. There a surplus mark appears in the series of blanks which is not one more meaning of "blank," and yet has to be inserted among them, since it has no region of its own outside the text (Double Session II ¶49, ¶51). How can a non-meaning belong to a series of meanings? ¶110 had solved the problem for a preposition. A void re-marked begins to signify and takes its place in the line, and from there on it cannot be told, by looking at the line, whether one is counting a sense or a space. The same account is applied to dissemination itself, whose "quasi 'meaning'" is worked out "according to a scheme that we have tested as to 'between'" (Double Session II ¶76).
+
+Among the texts in *Margins of Philosophy*, "White Mythology" had noted the door by which the particle might enter. Metaphor carries only categorems, it says, not syncategorems *as such*; "for the syncategorem too will be able to give rise to an operation of nominalization" (*Margins of Philosophy*, "White Mythology," on the ellipsis of the sun). There it is a precaution in a survey of rhetoric. In the reading of Mallarmé it becomes an event. Something is lost by it, all the same. As soon as "the between" is a noun with an article, it can be made into a principle, and later readers have not failed to do that. The paragraph protects itself as well as it can by saying that the word signifies *spacing*, a present participle turned noun that will not stand still, and that what it opens is an opposition it does not belong to. A reader who starts to speak of The Between may be referred to Spinoza's grammar, where there are only intervals, and the things they are intervals of.
+
+## The Double Session ¶118–121: who reads
+
+Reads [The Double Session ¶118–121](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A sentence can be built so that its reader and what is read exchange places, and it takes no rare word to do it. The demonstration is made on one line of "Mimique," in which *qui le lit* may mean "whoever reads it" or "which reads him." Neither the grammar nor the context decides. Three published versions show that this was not always so, and that somebody moved a comma.
+
+> In the following sentence, the syntax – and the calculation of the punctuation – forbids us to decide whether the subject of "*reads*" is the role ("*less than a thousand lines, the role, which reads him…*") or some reader or other ("*the role, whoever reads it, at once understands the rules, as if placed before a stage…*"). Who is "*who*"?
+>
+> […]
+>
+> But nothing, in the grammatical code, makes the sentence incorrect if, without changing anything whatever in it, one reads the "*qui*" (subject of this "*lit*") as a relative pronoun whose antecedent would be "*role*."
+>
+> […]
+>
+> The two poles of the reading are not equally current: at least the syntax has arranged an effect of indefinite floating between two possibles.
+>
+> […]
+>
+> But we ask it on the basis of texts, and published ones: how is one to explain that the syntactic alternative is released only in the third version of the text? How is one to explain that, words being displaced, others suppressed, a tense transformed, a comma added, then only does the one-way reading, the only one that can be practiced in the first two versions, come to tip, henceforth without rest? Without assignable reference?
+
+French:
+
+> Dans la phrase suivante, la syntaxe – et le calcul de la ponctuation – nous interdit de décider si le sujet du « *lit* » est le rôle *(« moins qu’un millier de lignes, le rôle, qui le lit… »)* ou un lecteur quelconque *(« le rôle, qui le lit, tout de suite comprend les règles, comme placé devant un tréteau… »)*. Qui est « *qui* » ?
+>
+> […]
+>
+> Mais rien, dans le code grammatical, ne rend la phrase incorrecte si, sans y changer quoi que ce soit, on lit le « *qui* » (sujet de ce « *lit* ») comme un pronom relatif dont l’antécédent serait « *rôle* ».
+>
+> […]
+>
+> Les deux pôles de la lecture ne sont pas également actuels : du moins la syntaxe a-t-elle ménagé un effet de flottaison indéfinie entre deux possibles.
+>
+> […]
+>
+> Mais nous la posons sur textes, et publiés : comment expliquer que l’alternative syntaxique se libère seulement dans la troisième version du texte ? Comment expliquer que des mots étant déplacés, d’autres supprimés, un temps transformé, une virgule ajoutée, alors seulement la lecture à sens unique, la seule que l’on puisse pratiquer dans les deux premières versions, en vienne à basculer, sans repos désormais ? Sans référence assignable ?
+
+Mallarmé's sentence in its final state runs: "*Moins qu'un millier de lignes, le rôle, qui le lit, tout de suite comprend les règles comme placé devant un tréteau, leur dépositaire humble*." On the easy reading *qui* is "whoever," as in old proverbs. The role, whoever reads it at once understands the rules. On the other, *qui* is the relative pronoun with "the role" just before it, and *le* is "him," the Mime from the sentence preceding. Then it is the role that reads the Mime and *comprend*, contains and governs, the rules.
+
+"Who is '*who*'?" is a question that could have a philosophical answer, a theory of the subject. Here it is a question about parsing. That is the originality of the passage. The subject who reads, whose freedom in beginning to read had just been considered (¶114), has been reduced to a pronoun, and its identity depends on the position of two commas. The English has to choose. Johnson contrives "the one that reads," which keeps something of the doubt by making "the one" refer to a person or to the role (p. 224).
+
+Two concessions are made. Statistics of usage would show that the "so-called 'linguistic feeling'" nearly always prefers the first reading. And an objector is given his say: "But what a laborious artifice!" He is answered neither by a proof that the second reading is better nor by a claim that the two are equal. "The two poles of the reading are not equally current." It is worth keeping this sentence in mind when undecidability is spoken of as a balance. One reading is common, and the other is possible, and nothing in the sentence makes the possible one impossible. *Flottaison*, "floating," is a nautical word and has just been illustrated from *Un coup de dés*, a sail that leans to one side or the other. A vessel that leans has not ceased to float.
+
+With ¶121 the tone changes. What happened in Mallarmé's head "does not matter to us here, one now knows why." Then: "However, to those whom Stéphane Mallarmé interests…" The full name, Christian name included, belongs to the biographers. To them a question is put "on the basis of texts, and published ones," the phrase of a scholar who is about to win a point on their own ground. In 1886 the line read *qui le lira comme je viens de le faire, comprendra* [whoever will read it as I have just done, will understand], where the reader is plainly a person like the author. In 1891 it was *qui le lit comprendra* [whoever reads it will understand]. In 1897 the future has become a present, the words have been moved, and a comma falls after *lit*, so that *qui le lit* now stands between two commas like any relative clause. The sentence comes to tip. The verb is *basculer*, to rock as a seesaw or a scale does.
+
+What follows from the evidence? That Mallarmé worked for the ambiguity is the natural conclusion, and Derrida never states it. The paragraph ends in question marks, and the next one offers three hypotheses beginning with "perhaps": he did not know what he was doing, he was not conscious of it, he was not altogether the author of what was then being written (¶122). To these a "burst of laughter" from the bottom of the cave replies. Intention has been made superfluous twice, once by theory and once by giving it all it could wish. If someone intended this sentence, he intended that nobody should be its master, himself included.
+
+The stake of the exercise had been announced in ¶111, where "*le lit*" was said to repeat "the stratagem of the hymen." *Lit* is also a bed. What was between desire and fulfillment is now between reading and being read, and the word on which it depends is a verb of the third person singular. After it comes the formula in which the whole session is contracted, "The question of the text is – for whoever reads it" (¶116), *pour qui le lit*, where one cannot any longer be sure that a person is meant.
+
+"Plato's Pharmacy" opened by saying that a text hides from the first comer the law of its composition and the rule of its game (Plato's Pharmacy ¶2). That was a statement of principle, and one could suspect it of protecting the author. Here a rule of that kind is exhibited, with dates. It was in plain view, and nothing covered it except the reader's habit. Derrida was to say in "Signature Event Context" that a written sentence can always be taken out of the chain in which it was given, and that even the agrammatical example "the green is either" may signify in another context (*Margins of Philosophy*, "Signature Event Context: Writing and Telecommunication"). That argument adds contexts. This one keeps the context, the sentence and every word, "without changing anything whatever," and finds that it is not one sentence.
+
+There is a discipline in this that is easily overlooked behind the laughter. To say that a text means many things costs nothing. Here two readings have been spelled out function by function, the cost of the second has been admitted, and the three states of the line have been compared. One is entitled to call a sentence undecidable after one has tried, with a grammar and the variants, to decide it.
+
+## Double Session II ¶14: a book that repeats the space outside it
+
+Reads [Double Session II ¶14](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+Taking something in may be a way of being opened by it. Critics have said that Mallarmé's theater is a mental one, the stage brought into the book and the book into the mind. Derrida agrees that it is brought in, and asks what happens then to the inside. A stage that has been *inserted* into a book does not become inward. The book acquires a stage, with its distances, and can no longer close.
+
+> To write *insertion*, a word that operates here with all its energy and according to all its possibles ("To put in. To insert a graft under the bark… By extension, to introduce into a text, into a register." Littré), in order to mark the breaking of theater into the book, of spacing into interiority, […] is to the letter to cite: "Other, the art of M. Maeterlinck who, also, inserted theater into the book!"
+>
+> […]
+>
+> Supplementarity is not here, as in appearance or in consciousness in Rousseau, the unilateral movement which, falling outside, loses in space both the life and the warmth of a speech; it is the excess of a signifier which, in its inside, supplements space and repeats the opening. The book then is no longer the reparation but the repetition of spacing, of what is played in it, lost in it, won in it.
+
+French:
+
+> Écrire *insertion*, mot qui opère ici avec toute son énergie et selon tous ses possibles (« Mettre dans. Insérer une greffe sous l’écorce… Par extension, introduire dans un texte, dans un registre. » Littré), pour marquer l’effraction du théâtre dans le livre, de l’espacement dans l’intériorité, […] c’est à la lettre citer : « Autre, l’art de M. Maeterlinck qui, aussi, inséra le théâtre au livre ! »
+>
+> […]
+>
+> La supplémentarité n’est pas ici, comme en apparence ou en conscience chez Rousseau, le mouvement unilatéral qui, tombant au-dehors, perd dans l’espace et la vie et la chaleur d’une parole ; c’est l’excès d’un signifiant qui, en son dedans, supplée l’espace et répète l’ouverture. Le livre alors n’est plus la réparation mais la répétition de l’espacement, de ce qui s’y joue, s’y perd, s’y gagne.
+
+The paragraph has a refrain. Four times a thesis is stated, "to write that…," and four times the answer comes, "is to the letter to cite." Insertion, the open cave, supplementarity, repetition: what seemed to be the commentator's vocabulary is found in Mallarmé with a page number. The refrain also practices what it says. Each quotation is inserted into Derrida's sentence, and the sentence has to open in the middle to receive it, by a parenthesis so long that the verb is almost lost.
+
+"Insertion" is taken from the dictionary in two senses, a gardener's and a registrar's. A graft goes under the bark; an entry goes into a register. The first wounds, the second records, and Derrida wants both, since the theater enters the book as writing and yet "breaks" into it (*effraction*, the word for burglary). The omitted lines speak of a wedge holding a cave open and of the volume "disemboweled" by a paper-knife. An inside that has been broken into in this manner is not made richer by what has been added.
+
+The contrast with Rousseau is placed with care. "In appearance or in consciousness": so Rousseau understands the supplement, as a movement in one direction. Living speech falls into the external space of writing and cools there. The qualification recalls that *Of Grammatology* had found in his text another logic than the one that he declared. In Mallarmé the direction is reversed, yet the sentence avoids saying that space is now recovered by the inner life. "The excess of a signifier" (Derrida still uses the word here) "in its inside, supplements space." It makes up for space and adds space. And it "repeats the opening," so that what comes in with the theater is the very outsideness that one had meant to shut out.
+
+Then a nearly perfect rhyme in French, *réparation* and *répétition*, sets the two conceptions of the book against each other. The book as reparation would heal the dispersion of the world in the unity of a volume. This is how Mallarmé's great Book is commonly imagined. As repetition, the book does again, page by page, what a stage does, and what is played there is also "lost" and "won." The gambler's words anticipate the dice.
+
+Two paragraphs earlier this is said in a phrase about the object itself. The book makes a "block," "but it is a block of leaves," a cubic perfection that is *open* (II ¶13). Nobody who has held a book will deny either half. The next paragraph states what follows for the mind. If the mental world is already a stage, then "the inside of the *mens*, quite as much as the intimacy of the book folded back on itself, has the structure of spacing" (II ¶15). The critics were right that the theatrical world is a mental one, and it was the second term that they left unexamined.
+
+The last of the citations gives the rule in Mallarmé's own terms. A book "supplements all theaters, not by the forgetting that it causes of them but on the contrary by imperiously recalling them." Forgetting is what the Egyptian king feared from written signs, in a story told at length in the first essay of the volume. A supplement that supplants makes one forget. Here is one that takes the place of all theaters and will not let them go. Plato's opposition of living memory and the reminder has no name for this.
+
+Rousseau's supplement had been analyzed in *Of Grammatology* as "a surplus, a plenitude enriching another plenitude," and also as what "adds only to replace," which "insinuates itself *in-the-place-of*" (part II, chapter 2, "'… That Dangerous Supplement…'"). Both meanings are taken over in our paragraph under the names "surplus and vicariance." What Mallarmé adds to Rousseau is a place where the replacing is done without the hope of being done with it. The supplement does not repair a lack of theater. It keeps the lack in repair.
+
+It would be wrong to conclude that the book is praised at the expense of the stage. One could as well say that it has given up its advantage. The reader alone with a volume had been thought to possess in the quiet of a room what others go out to see. But the performance has come in with its curtain, its emptiness and its suspense, and the room has turned out to be a hall.
+
+## Double Session II ¶47–49: rich by poverty
+
+Reads [Double Session II ¶47–49](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A text may be impossible to exhaust without containing very much. We usually explain an endless reading by an excess of meaning, and honor the poet for it. Derrida proposes another cause, a small and regular fold by which the text marks itself, and with this he separates two things that praise confuses, the inexhaustible and the profound.
+
+> To which we would oppose the following hypotheses: summation is impossible without for all that being exceeded by the infinite richness of a content of meaning or of intention; perspective functions as far as the eye can see without having the depth of a horizon of meaning *before* or *in* which we would never have finished advancing. Taking into account this "laterality" conceded in passing, but determining its law, we shall define the limit otherwise: by the angle and the crossing of a re-mark folding the text upon itself without any possibility of covering or of adequation, without reduction of spacing.
+>
+> […]
+>
+> What one does not see, in the abundance of his record, is that these effects of text are rich by a poverty, I would almost say a very singular monotony, very regular also. One does not see it because one believes one sees themes at the place where the nontheme, what cannot become a theme, the very thing that has no meaning, re-marks itself unceasingly, that is to say disappears.
+>
+> […]
+>
+> But belonging to the series of valences, it is always in the position of a supplementary valence, or rather it marks the structurally necessary position of a supplementary inscription, which one can always subtract from or add to the series.
+
+French:
+
+> À quoi nous opposerions les hypothèses suivantes : la sommation est impossible sans être pourtant excédée par la richesse infinie d’un contenu de sens ou de vouloir-dire ; la perspective fonctionne à perte de vue sans avoir la profondeur d’un horizon de sens *devant* ou *dans* lequel nous n’en aurions jamais fini d’avancer. En tenant compte de cette « latéralité » concédée au passage, mais à en déterminer la loi, nous définirons autrement la limite : par l’angle et le croisement d’une re-marque pliant le texte sur lui-même sans aucune possibilité de recouvrement ou d’adéquation, sans réduction de l’espacement.
+>
+> […]
+>
+> Ce qu’on ne voit pas, dans l’abondance de son relevé, c’est que ces effets de texte sont riches par une pauvreté, je dirais presque une monotonie très singulière, très régulière aussi. On ne le voit pas parce qu’on croit voir des thèmes au lieu où le non-thème, ce qui ne peut devenir thème, cela même qui n’a pas de sens, se re-marque sans cesse, c’est-à-dire disparaît.
+>
+> […]
+>
+> Mais appartenant à la série des valences, elle est toujours en position de valence supplémentaire, ou plutôt marque la position structurellement nécessaire d’une inscription supplémentaire, qu’on peut toujours soustraire ou ajouter à la série.
+
+The two hypotheses in II ¶47 are formed alike: one thing "without" another that is usually thought to be its reason. No sum can be made, *and* there is no infinite wealth to defeat the adding. The view extends out of sight, *and* there is no horizon. "Horizon" is a phenomenologist's word. A horizon withdraws as one walks, and it promises more of the same landscape, further determinations of a sense already on its way. The prepositions "*before*" and "*in*" are italicized, for they name the position of the reader that is being taken away: standing before a view, or advancing into it.
+
+What replaces the horizon is an angle. "Fold," "crossing," "angle": the figures have changed from landscape to paper. A folded sheet has a limit within it, produced by nothing but itself. The three denials at the end keep the fold open. It does not lie flat so as to cover itself; its two halves do not match; the space between is not reduced. Someone who folds a page in order to compare its halves will find that they never quite meet.
+
+Then comes the sentence for which the passage deserves to be remembered, "rich by a poverty." Derrida hesitates, "I would almost say," before the word "monotony," which no one uses of a poet to compliment him. He keeps it and adds an adjective, "singular," and then another, "regular." The snow, the swan, the curtain, the page repeat one and the same operation, and it is this sameness that keeps the series from being completed.
+
+The next sentence describes an error of vision. One "believes one sees themes" exactly where what cannot be a theme is at work. Jean-Pierre Richard's record is not faulted for leaving anything out. The abundance itself hides the matter. And what one ought to have seen "re-marks itself unceasingly, that is to say disappears." The equation is startling, for remarking is a means of making visible. But the blank between two words, once marked, is one more white thing among the others. It becomes a theme and is no longer the space between themes.
+
+II ¶49 shows how this happens with an object that opens and closes, the fan. The word turns, by trope, to wing, page, veil and dancer, each of which behaves like a fan in turn; and "in addition" it inscribes among them the movement of opening and closing that relates them. The surplus mark must be "inserted" in the series, having "no transcendental privilege." In the quoted lines it is therefore "always in the position of a supplementary valence," and can be subtracted or added. If one counts it, one has counted a meaning that is none; if one leaves it out, one has forgotten what makes a series of the others. Every list of the senses of "fan" is wrong by one, and which way it is wrong cannot be settled.
+
+This arithmetic is then applied to the blank, with its "*plus*" that is not one value more (II ¶51), and generalized: if polysemy cannot be mastered, "it is not that a finite reading or a finite writing remains incapable of exhausting a superabundance of meaning" (II ¶53). The alternative of the modest reader and the rich text, so congenial to criticism, is refused on both sides. One had taken one's own finitude for the measure of the poem.
+
+Derrida had met a version of the problem in the essay on Lévi-Strauss, where he distinguishes two reasons for the impossibility of totalization. One is classical: there is "too much, more than one can say." The other lies in the nature of the field, in which "instead of being too large, there is something missing from it: a center which arrests and grounds the play of substitutions" (*Writing and Difference*, "Structure, Sign, and Play"). The hypotheses of II ¶47 follow this division closely. But a missing center could still be mourned, and the essay goes on to consider those who are nostalgic for it. A fold cannot be mourned. The text is not short of anything; it has one crease too many.
+
+"White Mythology," from the same period, finds the same excess and the same deficit in the attempt to classify the metaphors of philosophy. One metaphor at least remains outside, that of metaphor itself, and the "extra turn" becomes the "missing turn," so that the inventory "would never find its account there" (*Margins of Philosophy*, "White Mythology," on more metaphor and no more). The image given there is botanical, a *dehiscence* that never becomes a completion. In the case of Mallarmé it is a thing held in the hand, and it opens with a small noise. One can study a fan for a long time without coming upon anything deep.
+
+## Double Session II ¶51: the *plus* that is no meaning
+
+Reads [Double Session II ¶51](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+There is a *plus* that adds nothing, and without it there is nothing to be added up. The blank in Mallarmé is all the white things and also the space that keeps them apart. The space is counted along with the things, though it is not one of them. From this Derrida concludes that no blank is the real one, and he extends the conclusion to his own favorite words.
+
+> The blank from then on (is) the totality, were it infinite, of the polysemic series, *plus* the spaced half-opening, the fan that forms its text. This *plus* is not one more valence, a meaning that would enrich the polysemic series. And as it has no meaning, it is not the proper blank, the transcendental origin of the series.
+>
+> […]
+>
+> But for the reasons that we have just said, there can be no question of making such a representative, for example the blank of the page of writing, the fundamental signified or signifier of the series. Each signifier of the series is folded at the angle of this remark. The signifiers "writing," "hymen," "fold," "tissue," "text," etc., do not escape this common law and only a conceptual strategy can momentarily privilege them as *determinate* signifiers or even as *signifiers*, which to the letter they *are no longer*.
+
+French:
+
+> Le blanc dès lors (est) la totalité, fût-elle infinie, de la série polysémique, *plus* l’entr’ouverture espacée, l’éventail qui en forme le texte. Ce *plus* n’est pas une valence de plus, un sens qui enrichirait la série polysémique. Et comme il n’a pas de sens, il n’est pas le blanc propre, l’origine transcendantale de la série
+>
+> […]
+>
+> Mais pour les raisons que nous venons de dire, il ne peut être question de faire de tel représentant, par exemple le blanc de la page d’écriture, le signifié ou le signifiant fondamental de la série. Chaque signifiant de la série est plié à l’angle de cette remarque. Les signifiants « écriture », « hymen », « pli », « tissu », « texte », etc., n’échappent pas à cette loi commune et seule une stratégie conceptuelle peut momentanément les privilégier en tant que signifiants *déterminés* voire en tant que *signifiants*, ce qu’à la lettre ils *ne sont plus*.
+
+French has one word, *blanc*, for the color white and for a gap in print, and the entire paragraph depends on its not being two. English must waver between "white" and "blank." In the French the page of a poem has *blancs* and so has the snow, and a critic who collects occurrences of the first has collected the second without knowing it.
+
+The verb "is" stands in parentheses in the first sentence. The blank (is) a totality *plus* something. A totality to which something is to be added was not total. The italic *plus* is therefore a mathematical sign and a contradiction in terms, and Derrida immediately says what it is not. It is no further meaning, "one more valence," for then the series would simply be longer. The other possibility seems nobler. Since it has no meaning of its own and lets the meanings be, one could take it as their origin, the pure Blank from which the white things come. This is the solution of negative theology, and it is refused with a logical connective: "*as* it has no meaning, it is not the proper blank." What has no meaning cannot be the proper sense of anything.
+
+Between the two extracts Derrida describes how the *plus* is represented all the same. In "a classical discourse" one would say that it always has a delegate in the series, for instance the margin of the page, one of those "representatives without represented." The page is tempting because it seems to be the literal thing. Snow and swans, one will say, are figures, and what they figure is the white paper that the poet has before him. Much criticism of modern poetry goes no further than this: the poem is about writing. "There can be no question" of it. The page is as much a figure as the swan. If it stood for the spacing, it would be one more thing that is white.
+
+The angle returns, "folded at the angle of this remark," where *remarque* is a comment and also a mark made again. Each signifier has the crease through it, so that none lies flat enough to be a foundation.
+
+After this the sentence that I take to be the most important in the paragraph, since it is addressed to the author. "Writing," "hymen," "fold," "tissue," "text," "do not escape this common law." These are the terms by which the lecture has been explaining Mallarmé. If they are privileged, it is by "a conceptual strategy" and "momentarily." The confession contains two degrees. They are privileged as *determinate* signifiers, this word and not that. They are even privileged as *signifiers*, "which to the letter they *are no longer*." The expression "to the letter" is used against the view that one could take one's stand on the letter.
+
+The first of these admissions belongs with the trap of Double Session ¶108, where the hymen was declared replaceable. The second looks forward to II ¶65, where the word "signifier" is retired. In II ¶60 the refusal of an original Blank is given its formula, no "theology of the Text." The four paragraphs form a single argument against taking the vocabulary of the reading for its result. One might ask why it is needed so often. The reason is given in the structure: a surplus mark that falls outside the series looks like an origin, and each time one points to it one creates the illusion again.
+
+"Plato's Pharmacy" had found a figure in the same situation, the god Thoth, who is excluded from the family of gods and can take the place of any. He is a joker, "a *floating* or available signifier, a neutral card, giving play to play" (3 ¶19). The joker too is in the pack and is not one of the suits. The advance made here is that the wild card is no longer a figure whom one could name. Every white thing in Mallarmé can serve as the blank card, and none is it.
+
+*Positions* states the theoretical result with the help of a carpenter's or a sculptor's pair of words. The writing that re-marks itself cannot be counted in the list of themes. "It must be subtracted from it (hollow) and added to it (relief). The hollow is the relief, but the lack and the surplus can never be stabilized in the plenitude of a form or of an equation" (*Positions*, "Positions"). One sees better there that *plus* has a silent companion. The next paragraph of the lecture speaks of "this *plus* or *minus* of theme" (II ¶52). The advantage of the blank over the fan, as an example, is that the ordinary eye passes over it. A reader who has once been made to see the white on the page will see it for a while, as a thing. Then he goes on reading, and it is again only what lets the words be apart, which is the right way to have it.
+
+## Double Session II ¶60: no theology of the Text
+
+Reads [Double Session II ¶60](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+The illusion that there is an absolute at the bottom of a text is not a mistake that readers bring to it. The text produces it. Derrida denies that there will ever be a Blank with a capital letter, and in the same breath explains why one will always be looked for. A critique that has understood this cannot simply correct others.
+
+> If there is neither total meaning nor proper meaning, it is because the blank *folds*. The fold is not an accident of the blank.
+>
+> […]
+>
+> By reason of this application that nothing will have preceded, there will never be a capital Blank or a theology of the Text. And yet the structural place of this theological lure is prescribed: the supplement of mark produced by the textual work, falling outside the text, like an independent object, without other origin than itself, trace become presence (or sign) again, is inseparable from desire (for reappropriation or for representation). Or rather, it gives birth to it and maintains it in separating itself from it.
+
+French:
+
+> S’il n’y a ni sens total ni sens propre, c’est que le blanc *se plie*. Le pli n’est pas un accident du blanc.
+>
+> […]
+>
+> En raison de cette application que rien n’aura précédée, il n’y aura jamais de Blanc majuscule ou de théologie du Texte. Et pourtant la place structurelle de ce leurre théologique est prescrite : le supplément de marque produit par le travail textuel, tombant hors du texte, comme un objet indépendant, sans autre origine que lui-même, trace redevenue présence (ou signe), est inséparable du désir (de réappropriation ou de représentation). Ou plutôt, elle le fait naître et l’entretient en s’en séparant.
+
+*Se plier* is to fold and also to bend, to submit. The blank "*folds*," in italics: this is the reason given for the absence of a total or a proper meaning, and the second sentence protects it from being understood as something that happened. We think of a sheet that was first flat. If there had been a flat blank, before any mark, then it would be the proper one, and the poems would be so many ways of creasing it. Derrida's sentences between the two extracts say that as soon as the blank has anything to do with a mark, it "marks itself twice." A blank that was never marked could not be seen as blank.
+
+"That nothing will have preceded" puts this into the future perfect. *Application* is the laying of one surface upon another. The extra blank, the space without meaning, is applied to all the white things and to itself, and nothing came before this laying on of itself. From here the denial follows: "never a capital Blank or a theology of the Text." In French the first phrase is *Blanc majuscule*. One is reminded of the capital letters of Mallarmé, his Idea and his Book, and of an entire school that writes them with reverence. "Text" is capitalized in the same way. The phrase warns that writing itself might come to occupy the vacant place of the divine.
+
+"And yet": the second half is less often quoted. A lure is a device that attracts by resembling prey. This one has a "structural place," and that place is "prescribed," written beforehand. The explanation follows in one long subject. The textual work produces a mark in excess. It does not fit among the others, and so it *falls* out. Fallen, it looks like "an independent object," self-made, "without other origin than itself." Those are the attributes of God, and of the fetish. In five words, "trace become presence (or sign) again," the process is told from the side of the trace: what was only a relation is now a thing, or else the sign of a thing.
+
+Desire is mentioned last, and first said to be "inseparable" from this object. "Or rather" (*Ou plutôt*) puts it the right way round. The supplement does not satisfy a desire that existed before it. It gives birth to that desire "and maintains it in separating itself from it." Something that has fallen away can be wanted back. The two parentheses give the two forms that the wanting takes, reappropriation and representation, to have the thing or to have its image. One could hardly say more briefly that the wish for a meaning that would gather a text is a consequence of there being a text.
+
+What is offered here is thus a theory of the believer that is not a reproach. In *Dissemination* the same is said about the illusion that there is an outside from which the theater could be seen: it is structural, and to be aware of it is not enough to make it stop working, as Spinoza and Kant had shown, each in a different way (Dissemination 2 ¶3 and ¶5). In the essay on *Numbers* the book that seems to be full of cabalistic secrets "shelters no secret," and the "obsessive search" for an exit belongs to the structure (7 ¶25).
+
+In this second session the paragraph has a further use. The passages preceding it had shown that the blank adds itself to every series (II ¶51) and that its tropes circulate without end (II ¶59). A listener will have been tempted to reply that Derrida has only found, under another name, what mystics call the ineffable. II ¶60 does not dispute the resemblance. It accounts for it. After it one can read of the dark white of the cave and of the abyss without supposing that a depth has been opened.
+
+The word "theology" had been used in this connection before. In *Of Grammatology* the sign and divinity are said to have "the same place and time of birth. The epoch of the sign is essentially theological. Perhaps it will never end. Its historical closure is, however, designated" (part I, chapter 1, "The Signifier and Truth"). There theology was attached to an epoch and to the concept of the sign, whose intelligible face was turned toward an infinite understanding. Here it does not depend on an epoch. Wherever a mark is made there is a mark too many, and a place in which something like a god can appear.
+
+The passage puts all this into one verb. *Tomber hors du texte* is to fall out of the text, and one can imagine a slip of paper falling from a book one has just opened. It is blank. It might be a bookmark, or a message whose ink has faded, or it might come from the binding. As long as one holds it one does not go on reading.
+
+## Double Session II ¶64: only a wink
+
+Reads [Double Session II ¶64](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+If a veil is what makes seeing possible, truth cannot consist in taking it away. The classical metaphor of unveiling supposes a thing behind and an eye in front, both of them already in order, and a cloth that happens to be between. Derrida supposes that the cloth provides the interval by which there is something to see, and then examines both of the remaining options, to lift it and to leave it down. The eye is lost in either case.
+
+> The white veil that passes between the blanks, the spacing that assures the gap and the contact, doubtless permits the blanks to be seen, determines them. It could therefore be lifted only by blinding us to death, that is to say by closing itself or by bursting itself. But inversely, if it were not lifted, if the hymen remained sealed, the eye would not open any more. The hymen is therefore not the truth of unveiling. There is no *alētheia*, only a wink of the hymen. A rhythmic fall. An *inclined* cadence.
+
+French:
+
+> Le voile blanc qui passe entre les blancs, l’espacement qui assure l’écart et le contact, permet sans doute de voir les blancs, les détermine. Il ne pourrait donc se lever qu’en nous aveuglant à mort, c’est-à-dire en se fermant ou en se crevant. Mais inversement, s’il ne se levait pas, si l’hymen restait scellé, l’œil ne s’ouvrirait pas plus. L’hymen n’est donc pas la vérité de dévoilement. Il n’y a pas d’*aletheia*, seulement un clin de l’hymen. Une chute rythmée. Une cadence *inclinée*.
+
+The sentences come at the end of a page of quotations in which every white in Mallarmé is found to be woven: sails, curtains, sheets, shrouds, vellum. *Voile* is a veil in the masculine and a sail in the feminine. So "the white veil that passes between the blanks" has by now a wealth of cloth behind it, and is explained nevertheless in the driest terms, as "the spacing that assures the gap and the contact." Gap and contact are secured by one thing. A seam does that, or an eyelid.
+
+To "determine" the blanks is to give them edges. White on white is seen only if something, itself white, separates one from the other. "Therefore" it cannot be removed. The violence of what follows, "blinding us to death," is startling after "spacing," and the explanatory clause has a grammatical trick in it: "by closing itself or by bursting itself." One expects the subject to be the veil, but those are things that eyes do, in the idioms *se fermer* and *se crever* (one bursts a tire, and one puts out an eye). The hymen can burst too. Eye, veil and hymen are in one verb. The first session had prepared it with a piece of ornithology: *hymen* is the name of a membrane over the eye of some birds, and "to burst the hymen or burst one's eyelid" is the fate of Pierrots (Double Session ¶98).
+
+"But inversely" examines the pious alternative. Leave the veil in its place, sealed, and "the eye would not open any more." The respect for mystery that never lifts anything is no nearer to seeing than the violence that tears. One understands that seeing requires something between open and closed, and a movement between them.
+
+"The hymen is therefore not the truth of unveiling." The commentary connects the sentence with Heidegger, and it is his word that is denied in the next: "There is no *alētheia*." It is a sweeping negation, softened neither by quotation marks nor by "perhaps," and it is followed by an exception so slight that it seems to be a joke, "only a wink of the hymen." *Clin* is found in *clin d'oeil*, the wink of an eye. The idiom means also an instant. Derrida has taken away the eye and put the hymen there, so that what blinks is the lid itself. A wink is a brief closing by which something is conveyed to somebody, and nothing is thereby revealed. It is not the interruption of a sight. For the person who receives it, it is what there is to see.
+
+The last two phrases have no verbs. *Clin* comes from a verb for leaning, and "*inclined*" takes it up. "Fall," "cadence" and, unspoken, "case" have falling in common. Rhythm had been introduced in the opening pages of the first session by a Greek word that Derrida leaves in Greek, in connection with the regulated return of the blank (Double Session ¶11). What takes the place of truth is thus something periodic. A veil that is raised once and for all has a before and an after. An eyelid falls again.
+
+Johnson turns the last phrase into "A regular, (w)inclined cadence" (p. 261). The parenthesis is hers, and it does openly in English what the etymology did silently. She has understood that the sentence has to wink.
+
+It would be too simple to say that Derrida has replaced Heidegger's unconcealment by concealment, since Heidegger never thought the first without the second. In Double Session ¶39 he had been given credit for the older sense of truth, and "without necessarily" the order of succession. The difference lies in what the play of hiding and showing is a play *of*. For *alētheia* it is being that gives and withholds itself, and we are those to whom this happens. The hymen has nothing to withhold. In "a pure medium, of fiction" what comes and goes is an interval. Whether this is a fair account of Heidegger is another matter, and the lecture does not argue it. It limits itself to a scene in which his word would be out of place.
+
+The next paragraph draws the conclusion for criticism, a "sure revelation of meaning" being now "a hymen without a fold," a "pure unveiling without a break" (II ¶65). "Le facteur de la vérité" carries the matter into psychoanalysis. There Derrida finds, in Lacan's reading of Poe, a truth that is a veiled lack with a woman's figure, and he answers that "lack does not have its place in dissemination" (*The Post Card*, "Le facteur de la vérité"). An unveiling that reveals the absence of a thing is still an unveiling. This helps one to read the little word "only" (*seulement*) in our passage. It does not mean that truth was hoped for and that we must be content with less.
+
+## Double Session II ¶65: a text is not made of signifiers
+
+Reads [Double Session II ¶65](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A signifier is half of something. To say that a text consists of signifiers without signifieds is to go on speaking of the whole of which they were the half. At the point where one would expect him to celebrate the freedom of the signifier, Derrida gives up the word. What does without a signified, he concludes, was never a signifier.
+
+> If there is text, if the hymen is constituted as textual trace, if something of it remains, it is because its undecidability cuts it off (prevents it from depending) from each, therefore from every signified, antithetic or synthetic. Its textuality would not be irreducible if, by the necessity of its functioning, it did not do without (privation and/or independence: the hymen is the structure of *and/or*, between *and/or*) its refill of signified, in the movement in which it leaps from one to the other. In which respect, *stricto sensu*, it is not a sign or a "signifier." And since everything that (becomes) trace owes it to the structure in propagation of the hymen, a text will never be made of "signs" or of "signifiers." (This has not prevented us, of course, from using for convenience the word "signifier" to designate in the old code that which, of the trace, cuts itself off from meaning or from the signified.)
+
+French:
+
+> S’il y a du texte, si l’hymen se constitue en trace textuelle, s’il en reste, c’est parce que son indécidabilité le coupe (l’empêche de dépendre) de chaque, donc de tout signifié, antithétique ou synthétique. Sa textualité ne serait pas irréductible si, par la nécessité de son fonctionnement, il ne se passait pas (privation et / ou indépendance : l’hymen, c’est la structure du *et / ou*, entre *et / ou*) de sa recharge de signifié, dans le mouvement où il saute de l’un à l’autre. En quoi *stricto sensu*, ce n’est pas un signe ou un « signifiant ». Et puisque tout ce qui (devient) trace le doit à la structure en propagation de l’hymen, un texte ne sera jamais fait de « signes » ou de « signifiants ». (Cela ne nous a pas empêché, bien sûr, d’utiliser par commodité le mot « signifiant » pour désigner dans l’ancien code ce qui de la trace se coupe du sens ou du signifié.)
+
+Three hypotheses open the passage and descend in size: if there is text, if the hymen is a textual trace, "if something of it remains." The partitive *du texte*, some text, makes of the noun a stuff, of which there may be more or less. The condition of there being any is a cut. The undecidable is "cut off" from the signified, and a parenthesis glosses the verb by another, "prevents it from *depending*," hanging from. What hangs from nothing is suspended in the sense that the lecture prefers.
+
+From "each, therefore from every signified": the "therefore" would be bad logic elsewhere. That I can do without any given guest does not show that I can do without guests. It holds here because the hymen leaps. At each signified it is already on the way to another, so that there is none on which it hangs. "Antithetic or synthetic" closes the exit through dialectic, which would let it hang from the unity of the opposites.
+
+The next sentence is made of an idiom, *se passer de*, to do without. Derrida stops over it and finds two values: one does without because one lacks, or because one has no need. "Privation and/or independence." A commercial and legal particle, *and/or*, is then promoted to a definition: the hymen is "the structure of *and/or*, between *and/or*." The conjunction itself has a *between*, the slash. And "refill" (*recharge*), a word for ink cartridges and lighters, makes the signified into a replaceable content. One can load the hymen again and again, with marriage, crime or difference. It works between charges.
+
+"*Stricto sensu*": the strict sense of a term is appealed to in order to retire it. By definition a signifier has a signified, as a husband has a wife. To speak of a signifier without a signified is therefore at best a figure. The conclusion is widened from the hymen to "everything that (becomes) trace," and then given the form of a law with a future tense, "a text will never be made of 'signs' or of 'signifiers.'"
+
+The parenthesis at the end is a scholar's courtesy and also a trapdoor. "For convenience" Derrida has used the word on almost every page. The first session spoke of an "empty signifier," the second of the "excess of a signifier," and there will be more, since a note a few pages later still discusses the "signifier *or*." The word belongs to "the old code," and it designated in that code a certain side of the trace, its cutting itself off from meaning. Read back over the lecture with this in mind, and each occurrence has invisible quotation marks. He does not say what the word will be in the new code. "Trace" has been doing that service, without being defined.
+
+It is worth considering what would have been lost without the correction. In Paris, in the winter of 1969, the priority of the signifier was a common property. Writers of different schools agreed that meaning is an effect of the play of signifiers, and Derrida had every reason to be counted among them. The passage shows the disagreement. A supremacy of the signifier reverses the order of the couple and leaves the couple in being. The preface says of such reversals that they are necessary and that they are not enough (Prefaces ¶10). It could be said that the word "signifier" has here been allowed to do the first work and is dismissed when it comes to the second.
+
+The point had been made in II ¶51 in half a sentence, where "writing," "hymen" and "text" are called signifiers that "to the letter" are so no longer. Now it is argued. In the chapter on dissemination that begins immediately afterward the vocabulary changes: marks, traces, seeds, zeros. "The Discourse of Assistance," in *Dissemination*, no longer needs the word in order to say that writing is always grafted in an earlier one (Dissemination 6 ¶15).
+
+*Of Grammatology* had already given the reason in principle. "In the last instance, the difference between signified and signifier is nothing" (part I, chapter 1, "The Written Being/The Being Written"). *Positions*, in the interview with Julia Kristeva, treats the matter as one of tactics. The concept of the sign has played a critical part and has also confirmed the tradition; at a certain moment one ought perhaps to abandon it, "but this moment is very difficult to determine and it is never pure" (*Positions*, "Sémiologie et grammatologie"). Between these statements and II ¶65 there is a difference in tone. In them the old word is retained with regret, for as long as it is needed. Here one watches it being laid down, in the course of describing a particular text, because for the hymen of "Mimique" it was too large by a half.
+
+## Double Session II ¶68: polysemy is not enough
+
+Reads [Double Session II ¶68](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+That a text has many meanings may be the most reassuring thing one can say of it. So long as they are the meanings *of* the text, their number increases its wealth and leaves its unity untouched. Derrida substitutes for polysemy a word that names multiplicity without an owner. The whole difference between them is whether the many were ever one, or could be.
+
+> If there is therefore no thematic unity or total meaning to reappropriate for oneself beyond the textual instances, in an imaginary, an intentionality or a lived experience, the text is no longer the expression or the representation (happy or not) of some *truth* that would come to be diffracted or gathered in a polysemic literature. It is for this hermeneutic concept of *polysemy* that one would have to substitute that of *dissemination*.
+
+French:
+
+> S’il n’y a donc pas d’unité thématique ou de sens total à se réapproprier au-delà des instances textuelles, dans un imaginaire, une intentionnalité ou un vécu, le texte n’est plus l’expression ou la représentation (heureuse ou non) de quelque *vérité* qui viendrait se diffracter ou se rassembler dans une littérature polysémique. C’est à ce concept herméneutique de *polysémie* qu’il faudrait substituer celui de *dissémination*.
+
+The paragraph has two sentences, the first of them a conclusion, "therefore," from thirty pages on blanks and folds. The condition is that nothing lies "beyond the textual instances." An *instance* is an occurrence, and it is also a court; in either sense there is no higher one. The three places in which a unity had been sought are named together, as though they were rooms in one house: the imaginary, which is the word in Richard's title; intentionality, the phenomenologist's; lived experience, that of biography and of Dilthey. Different schools, one address.
+
+"To reappropriate" (*se réapproprier*) implies that the meaning was ours and has been alienated in the text. The reader takes back what is his. Hermeneutics often describes itself in this way, as the overcoming of a distance. Then "(happy or not)," a parenthesis that dismisses with two adjectives a whole aesthetics. Richard speaks of a "happiness of expression." The Romantics spoke of its failure. Both hold that there is something to express.
+
+The two infinitives at the end of the first sentence, "to be diffracted or gathered," are the center of the argument. They seem to be opposites. A truth is broken up into colors or its colors are brought together in white. A white that contains all colors is just what the previous paragraphs had denied of Mallarmé's blank. In this optical figure scattering and gathering belong to the same light. A critic who celebrates diffraction has as firm a belief in the source as one who wants to go back to it. "Polysemic literature" is thus the most liberal form of the belief in *truth*, the only italicized noun of the sentence.
+
+"One would have to substitute" (*il faudrait substituer*) is in the conditional. Two paragraphs before, Derrida had said that one must "try to write" the word *dissemination*. No definition follows in either place. It would be a mistake to look for one, since a concept that replaced another in the same function would have become its heir. What the reader has instead is the word's behavior. It has *semen* and seed in it, and by an accident of sound also *seme*, the unit of meaning. The next paragraphs count zeros and pick out letters from a sonnet.
+
+What is wrong with polysemy is stated most clearly in *Dissemination*. It proposes its multiplicities "within the *horizon*, at least," of an integral reading, a "final parousia of meaning" (Dissemination 9 ¶11). The horizon may be infinitely far away, and need never be reached. It is enough that it be there to orient the walk. In II ¶47 the image had been taken away in the case of the fold; in *Dissemination* it is taken away in the case of number. And there too the distance between the two concepts is said to be at once implacable and very small (9 ¶13). On a given page they may yield the same list. One says of the list that it is not complete, and the other that there is nothing of which it is the list.
+
+In *Positions*, answering a question about the word, Derrida gives polysemy its due. Attention to it is "doubtless a progress" over a reading "anxious to be moored to the tutor meaning, to the *principal* signified." It remains organized nonetheless "in the implicit horizon of a unitary resumption of meaning," a "teleological and totalizing dialectic that must allow at a given moment, however distant, the gathering of the totality of a text in the truth of its meaning" (*Positions*, "Positions"). He names Ricoeur, whose affinity with thematic criticism Richard acknowledges, and so makes explicit whom the adjective "hermeneutic" is aimed at. Dissemination can "be led back neither to a present of simple origin … nor to an eschatological presence." It is notable that this fuller account is found in an interview. The lecture gives the reader two sentences and goes on to an example.
+
+A doubt may be permitted. If dissemination has no horizon, how does one recognize that these effects are all Mallarmé's? The lecture's practice gives an answer that its theory does not: one stays with the letters, and shows page references for each. "Beyond the textual instances" there is nothing to reappropriate; among them there is a great deal to do. A plurality of meanings can be admired from a distance. The other kind has to be followed from place to place, and the paragraph before this one had said, with some humor, that in doing so "one always has some trouble in following" (II ¶67).
+
+## Double Session II ¶69: gold, now, and the sum of zeros
+
+Reads [Double Session II ¶69](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+One can add and add and come to nothing, and this may be the exact description of a surplus. The structure of the supplement is shown by means of money. The word that stands for all value, *or*, gold, is found by Mallarmé in the zeros of a bankruptcy, and by Derrida in every *hors*, *encor* and *trésor* on the page. It is also a conjunction of no great weight, "now" or "well then," with which one gets from a premise to the next.
+
+> According to the structure of supplementarity, what is added would thus always be a blank or a fold: addition gives way to a sort of multiplied division or subtraction that enriches itself with zeros in racing breathless toward the infinite, the plus and the minus being separated/united only by the infinitesimal inconsistency, the almost nothing of the hymen.
+>
+> […]
+>
+> The specie, engine of terrible precision, clean to consciences, loses even a meaning.
+>
+> […]
+>
+> … notion of what sums may be, by the hundred and beyond […] The incapacity of figures, grandiloquent, to translate, here arises from a case; one seeks, with this sign that, if a number is increased and recedes, toward the improbable, it inscribes more zeros: signifying that its total is equivalent spiritually to nothing, almost.
+
+French:
+
+> Selon la structure de supplémentarité, ce qui s’ajoute serait donc toujours un blanc ou un pli : l’addition le cède à une sorte de division ou de soustraction multipliée qui s’enrichit de zéros en s’essoufflant vers l’infini, le plus et le moins n’étant séparés / unis que par l’infime inconsistance, le presque rien de l’hymen.
+>
+> […]
+>
+> Le numéraire, engin de terrible précision, net aux consciences, perd jusqu’à son sens
+>
+> […]
+>
+> notion de ce que peuvent être des sommes, par cent et au-delà […] L’incapacité des chiffres, grandiloquents, à traduire, ici relève d’un cas ; on cherche, avec cet indice que, si un nombre se majore et recule, vers l’improbable, il inscrit plus de zéros : signifiant que son total équivaut spirituellement à rien, presque
+
+*Note on the text.* The file has "perd jusqu'à son sens" in the quotation from Mallarmé here, and "perd jusqu'à un sens" in the note on the same words (II, note on "Or") and in the note's later repetition. Johnson's "loses even a meaning" agrees with the second (p. 262), and the English follows it.
+
+"Would thus always be a blank or a fold" draws the consequence of what had been said of the *plus*. If what is added has no content, then adding cannot increase. The sentence imagines an operation that does not exist in arithmetic, a "multiplied division or subtraction." Yet it "enriches itself," and with zeros. The joke is sound. A zero is nothing, and a zero written to the right of a figure multiplies it by ten. The place does it. "Breathless" (*s'essoufflant*) gives the operation a body, a runner who loses wind as the total grows.
+
+Mallarmé's piece has a commercial occasion. The first version, Derrida notes, still named it, "the collapse of Panama," a scandal in which enormous sums had vanished. The poet as a journalist observes that the public is unable to imagine such figures. A small loss is a fact. When the number is large enough it has no more meaning than a sunset. "Signifying that its total is equivalent spiritually to nothing, almost": the last word, put after a comma, holds the sentence back at its edge. Derrida has already taken it into his own, "the almost nothing of the hymen."
+
+The long note, which makes up most of what there is to say, begins with the page as a visible object. OR is minted on it "in round pieces of all sizes," in *dehORs*, *fantasmagORiques*, *TrésOR*, *hORizon*, *majORe*, *hORs*. The capitals look like coins, and so do the *O*s, which are zeros too, "null inverse of the OR." Then the note states its thesis. The page seems to keep gold as its principal theme. "*Or*, giving change," it is the signifier that it treats. *Donnant le change* means to put off the scent, and literally to give small change. The first word of the sentence is the conjunction, so that Derrida's logical transition is itself a piece of the gold that he is counting. No English can do it. One would need a language in which "now" was a precious metal.
+
+In the same note *or* is a noun, an adverb of time through its derivation from *hora*, and a conjunction. As a noun it ought to have a full meaning, as a conjunction it has hardly any. By the terms set up in the first session the noun is a categorem and the conjunction a syncategorem. "Between" was an empty word that began to signify (Double Session ¶110). *Or* goes the other way, the fullest of nouns exhausted into a particle, "no more noun" (*Plus de nom*, which could be read as "more of the noun"). The limit of thematic criticism, the note says, "is never so dazzling as in the case of 'or.'" The adjective is chosen for its luster.
+
+One understands now why the gold standard should be invoked. Gold is the general equivalent, the one commodity in which the value of all others is expressed. A theme is something like that in a text. It measures the images and is not itself an image. What becomes of measure if the standard is spread among the things measured, and turns up in "horizon" and "outside" as a syllable? The word dissemination does not occur in II ¶69. The operation has begun, one paragraph after its name was proposed.
+
+The connection to the metals of the preface to the volume and of the interludes is plain. Numerals, zeros and squares fill *Dissemination*, where a "marching column" is a column of numbers, mirrors, air, mercury and "*gold*" (Dissemination 8 ¶9), and has no meaning in itself. The two "Trance Partitions" are concerned with alchemy, the aesthetic and the economic, the two paths that Mallarmé says are open to thought. And in "Plato's Pharmacy" the father of *logos* was also a sum of capital, whose interest is his offspring, in a passage on the Greek for the good, the father and the revenue (2 ¶19). There the sun could not be looked at. Gold is the sun's metal, and here it sets on every page, "the golds of sunset."
+
+"White Mythology" treats the same coin from the side of philosophy. It opens on a dialogue by Anatole France in which metaphysicians are compared to knife grinders who, instead of knives, grind down medals and coins until the inscription and the king's head are gone, and then say that the pieces have no more value fixed on them and are of inestimable worth (*Margins of Philosophy*, "White Mythology," Exergue). That is a story of loss: there had been a stamp and it was worn away. In II ¶69 no one has worn anything away. The syllable had always been in circulation, and it needs no effacing, being nearly nothing from the first. One can read a newspaper article on a financial crash so closely that the word for wealth and the word for "well then" cannot be told apart, and it is not certain that one has read it less seriously than the shareholders.
+
+## Double Session II ¶76: affirmation without a loss
+
+Reads [Double Session II ¶76](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+Dissemination has lost nothing. The word suggests waste, seed on stony ground, a treasure squandered, and one may read the preceding pages of milk, foam and scattered letters in that spirit, with regret or with a certain exhilaration. Derrida says that both moods depend on a belief. In order to be dispersed a meaning would first have had to be whole.
+
+> Despite appearance, the endless work of condensation and displacement does not lead us back, finally, to dissemination as to its ultimate meaning or its first truth. The emission is not here that of a message: the *scattered* of Mallarmé. According to a scheme that we have tested as to "between," the quasi "meaning" of dissemination is the impossible return to the rejoined, readjusted unity of a meaning, the barred march of such a *reflection*. Is dissemination for all that the *loss* of such a truth, the *negative* interdiction of acceding to such a signified? Far from thus letting it be supposed that a virgin substance precedes it or supervises it, dispersing itself or forbidding itself in a second negative, dissemination *affirms* the always already divided generation of meaning. It – lets it fall in advance.
+
+French:
+
+> Malgré l’apparence, le travail sans fin de la condensation et du déplacement ne nous reconduit pas, enfin, à la dissémination comme à son sens ultime ou à sa vérité première. L’émission n’est pas ici d’un message : l’*épars* de Mallarmé. Selon un schème que nous avons éprouvé quant à « entre », le quasi « sens » de la dissémination, c’est l’impossible retour à l’unité rejointe, réajointée d’un sens, la marche barrée d’une telle *réflexion*. La dissémination est-elle pour autant la *perte* d’une telle vérité, l’interdiction *négative* d’accéder à un tel signifié ? Loin de laisser ainsi supposer qu’une substance vierge la précède ou la surveille, se dispersant ou s’interdisant dans une négative seconde, la dissémination *affirme* la génération toujours déjà divisée du sens. Elle – le laisse d’avance tomber.
+
+The beginning meets an objection that the lecture has invited. For several pages everything in Mallarmé, stars, sap, milk, lace, has been led back to sperm. Has Derrida not found the ultimate signified after all, and a rather crude one? "Condensation and displacement" are Freud's terms for the dream work, and in Freud there is a thought behind the dream. "Emission" is a pun that serves the reply. Radio stations emit, and so do bodies. In the first case there is a message and in the second there is none.
+
+Then a definition comes, handled with tongs. Dissemination has a "quasi 'meaning,'" and it consists in a negation, "the impossible return." If one were to stop here, the doubt raised in the next sentence would be justified. Something that is defined by a return that cannot be made sounds like exile. "Barred march" (*marche barrée*) could be the state of a road or of an army. The italicized *reflection* names the kind of march that is meant, going out from oneself and returning, the itinerary of spirit.
+
+The question introduces the two forms of nostalgia: *loss* and *interdiction*. Once we had it, or we are not allowed to have it. The first is a story of a golden age, the second a story of the Law, and one may think that each has had its school in psychoanalysis. They agree on the point made in the answer. They both suppose "a virgin substance." The adjective carries more weight than its size, after so many pages on the hymen. The virginity of the page had been shown to be divided "*before* even the paper-knife parts the lips of the book" (II ¶62). What was true of the page is true of meaning. There was no intact state from which it could be led astray.
+
+"Precedes it or supervises it" repeats a pair of verbs from the first session, where no present "will have preceded or supervised the tracing" of the Mime's writing (Double Session ¶48). Origins do two things: they come before, and they watch. The Mime was without a model, and the seed is without a father who would look to its use.
+
+"In a second negative" (*dans une négative seconde*) means a denial that comes after. Against it stands the affirmation: dissemination "*affirms* the always already divided generation of meaning." "Generation" retains the sexual sense and the logical. Meaning does come about. What is denied is only that it ever comes from one. The adverbs "always already" remove the time in which it would have been undivided, and with it the occasion for grief.
+
+The last sentence has a pun and a dash. "It – lets it fall in advance." *Elle – le laisse d'avance tomber*. The feminine subject is dissemination; the masculine object may be the signified or the meaning. To let someone or something drop is in French to give it up without ceremony. Said aloud, *le laisse* can also be heard as other things, and the dash after *Elle* gives a listener the time to hear them. Johnson finds "Dissemination—spills it in advance" (p. 268), which keeps the seed and loses the indifference. The adverb is what matters most. One cannot lose what one has already let go.
+
+A note adds the case that most needs it. Castration, too, is not a loss in this sense, no central truth to which all this would come back. In Freud's essay on the uncanny it is the secret behind which there is no deeper one. *Positions* develops this at length. Dissemination "*affirms* (I do not say produces or constitutes) endless substitution, it neither arrests nor supervises play," and does so "with all the risks but without the metaphysical or romantic pathos of negativity" (*Positions*, "Positions"). The word "pathos" says what it is that I have been calling a mood. And the preface to the volume speaks of a castration that the field of true speech can no longer take back (Prefaces ¶49). In the three places the vocabulary of the wound is retained, and the wounded body is said never to have been whole.
+
+An older text had set out the choice. The last page of "Structure, Sign, and Play" speaks of two interpretations of interpretation: one, "saddened, negative, nostalgic, guilty, Rousseauistic," turned toward the lost origin; the other "Nietzschean," the "joyous affirmation" of the play of the world, which "determines the noncenter otherwise than as loss of the center" (*Writing and Difference*, "Structure, Sign, and Play"). The last phrase is II ¶76 in advance. But the essay adds that there is not today any question of choosing. In the lecture on Mallarmé the word "joyous" is missing, and so is Nietzsche. The affirmation belongs to dissemination and not to a subject who would adopt it as his attitude. One need not be brave, or gay. It is enough to notice, when a unity is mourned, that no one can say when it was seen.
+
+## Double Session II ¶80: the fold is not a mirror
+
+Reads [Double Session II ¶80](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+A text that refers to itself has not become conscious of itself. The two are easily taken for one, because consciousness has long been described as a turning back, and paper too can be turned back on itself. Derrida grants that reflexivity exists. He places it. It is one of the things a fold can produce, when it is regarded from one side.
+
+> Now, the fold is not a reflexivity. If one understands by that the movement of consciousness or of self-presence that plays such a determining role in the dialectic and in the speculative logic of Hegel, in the movement of sublation (*Aufhebung*) and of negativity (essence is reflection, says the great *Logic*), reflexivity is only an effect of the fold as text. In a chapter entitled *Reflexivity*, Richard analyzes the fold according to the dialectical, totalizing and eudemonist motifs that we have already interrogated. He turns the fold, if one may say so, in the sole direction of the "very special dream of intimacy," toward the reserved, protected, "modest" inside of self-consciousness ("Conscious of itself, intimacy becomes reflexivity"):
+
+French:
+
+> Or, le pli n’est pas une réflexivité. Si l’on entend par là ce mouvement de la conscience ou de la présence à soi qui joue un rôle si déterminant dans la dialectique et dans la logique spéculative de Hegel, dans le mouvement de la relève *(Aufhebung)* et de la négativité (l’essence est réflexion, dit la grande *Logique*), la réflexivité n’est qu’un effet du pli comme texte. Dans un chapitre intitulé *la Réflexivité*, Richard analyse le pli selon les motifs dialectiques, totalisants et eudémonistes que nous avons déjà interrogés. Il tourne le pli, si l’on peut dire, dans le seul sens du « rêve très spécial d’intimité », vers le dedans réservé, protégé, « pudique » de la conscience de soi (« Consciente d’elle-même, l’intimité devient réflexivité ») :
+
+The first word, *Or*, is the conjunction whose value in gold was displayed a few pages back, and a reader who has been through the note will hear it. The statement that it introduces is the shortest in the paragraph, and the period sets it apart from its justification. The grammar of the second sentence then does something curious. "If one understands by that" ought to be completed by "then the fold is not reflexive." The main clause says more: "reflexivity is only an effect of the fold as text." A denial of likeness has become an assertion of dependence.
+
+That is the thesis. Hegel's essence, which is reflection, and self-consciousness, which finds itself in its other, would be derived from something that knows nothing of itself. "As text" is to be noticed. A tablecloth has folds. The fold in question is the one by which a mark is marked again. There must be such a thing for anybody to be able to say *I* and then to say of this *I* that it is his. The reflexive pronoun is a fold in the sentence before it is an experience.
+
+"In the sole direction": the French is *dans le seul sens*, and *sens* is both direction and meaning. Richard gives the fold only one way to turn and only one meaning. "Turns" is slightly comic, the critic with a sheet of paper in his hands. The adjectives between quotation marks are his, and they are moral and domestic: very special, intimate, modest. A dream of intimacy is a dream of being alone with oneself. The parenthesis that ends the passage quotes his formula, "Conscious of itself, intimacy becomes reflexivity," in which the step from a closed room to a mind is made without a stair.
+
+The page of Richard quoted next shows what such a fold would be. It is "perfect" because "the exact adequation of two *sames*" is lived in it; each self possesses itself "in another whom it nevertheless knows to be only another self"; and in the folded object "no distance any longer separates, as in the mirror, the self from its image" (quoted at II ¶80). Derrida's reply is given in the next paragraph, and it is moderate. "Even supposing that the mirror unites the self with its image," the analysis closes the fold "deliberately and unilaterally." It makes of the opening a condition of self-adequation, and it reduces "everything that in the fold also marks dehiscence, dissemination, spacing, temporization" (II ¶81). The little word "also" is fair to Richard. There is something in a fold that comes back.
+
+What he leaves out can be verified on any sheet. A fold has two sides that face each other, and an edge that faces outward and belongs to neither. In bringing two halves together it makes two halves. The lecture had given the name of hymen to such a line, a surface that joins and separates and has no inside of its own (II ¶9). Mallarmé's virgin leaf was said to differ from itself before any knife (II ¶62), and it could not therefore serve as an image of a self at home with itself. The closed book has a secret, but it is not *its* secret.
+
+The objection reaches those admirers of modern writing who say that the poem is about the poem. II ¶80 has been taken as a rejection of idealism, and it is one; it is also a rejection of the idea of literature as self-reflection, in which the idealism of consciousness is transferred to works of art. *Positions* makes the distinction in a parenthesis: the writing that re-marks itself is "something quite other than a representation of itself" (*Positions*, "Positions"). To represent oneself one must stand before oneself. A re-mark falls on the mark from no distance, and does not see it.
+
+*Dissemination* contains a sentence that puts this into French with the help of a reflexive verb. The device *s'explique*: "It explains itself, that does not mean that one can explain it," that it lets itself be understood by an observer. It explains itself and in doing so explains every possible observer (Dissemination 2 ¶10). To explicate is to unfold. Here the reflexive pronoun is used for something that nobody does. Derrida has been using it throughout "The Double Session" in just this manner, and frequently puts it in parentheses, "(se) plie," "(s')écrit," as though to show that the "itself" can be removed without the action's ceasing.
+
+One recognizes in this an old argument with Hegel, conducted this time with little noise. The preface to the volume had asked how a preface could be sublated in the circle of the concept, and found that a remainder kept it from closing. At II ¶80 there is no struggle. Hegel's reflection is allowed to be an effect, as a rainbow is an effect. One does not refute a rainbow. One looks for the rain, and it is not a hidden rainbow.
+
+## Double Session II ¶109–110: when nothing takes place but the place
+
+Reads [Double Session II ¶109 and ¶110](../commentaries/derrida/derrida-la-dissemination-commentary.md).
+
+The crisis of literature is that literature happens to no one. The double session had set out to ask what goes on between literature and truth, and it ends by saying that nothing goes on there, except the *there*. The phrase is Mallarmé's. Derrida gives it a clause of his own, which removes the witness.
+
+> Hymen according to verse, blank again, of necessity and chance, configuring the veil, the fold and the pen, writing prepares to receive the seminal jet of a throw of dice. If – it were, literature would hold itself – it in the suspense in which each of the six faces keeps its chance, although prescribed, recognized afterward as such. Chance according to the genetic program. The die limits itself to surfaces. Deserting all depth, each of its faces is also, after the event, the whole die. The crisis of literature takes place when nothing takes place but the place, in the instance where no one is there to know.
+>
+> No one – not knowing – before the throw – which foils it in its falling due – which of the six dice – fall.
+
+French:
+
+> Hymen selon le vers, blanc encore, de la nécessité et du hasard, configurant le voile, le pli et la plume, l’écriture s’apprête à recevoir le jet séminal d’un coup de dés. Si – elle était, la littérature se tiendrait – elle dans le suspens où chacune des six faces garde sa chance, quoique prescrite, après coup reconnue telle quelle. Hasard selon le programme génétique. Le dé se limite à des surfaces. Désertant toute profondeur, chacune de ses faces est aussi, après coup, tout le dé. La crise de la littérature a lieu quand rien n’a lieu que le lieu, dans l’instance où personne n’est là pour savoir.
+>
+> Personne – ne sachant – avant le coup – qui le déjoue en son échéance – lequel des six dés – chute.
+
+*Note on the text.* The rendering keeps the dashes where the file has them. The second paragraph cannot be construed in a single way in French either: *personne* is "no one" and "someone," and *chute* is a noun or a verb. The file's "six dés," six dice, stands where the sentence before leads one to expect the six faces of one; Johnson has "which of the six—(die falling)" (p. 285).
+
+*Un coup de dés* says that nothing will have taken place but the place. Derrida had used the phrase already in describing the spacing between words (II ¶59). At the end he puts it in the present, without quotation marks, page or name, as though it were an ordinary piece of information about when a crisis occurs.
+
+The first sentence recapitulates the evening in one breath: hymen, verse, blank, chance, veil, fold, pen. "Prepares to receive" keeps the event in front of us. The marriage is that of necessity and chance, and the reader who recalls the logic of the hymen knows that in such a marriage neither partner survives as a separate term and nothing is consummated. This is then said of the die. While it is in the air each face "keeps its chance." Afterward one of them will be found to have been "prescribed," recognized "as such" too late for the knowledge to be of use. The reference to a "genetic program" brings in the biology of those years, a chance that follows a text.
+
+"If – it were, literature would hold itself – it in the suspense." The dashes interrupt at the two points where being and holding are attributed to literature. The sentence can be heard as a conditional, "if it existed, it would hold in suspense," and in the first session it had been said that there is "no essence of literature" and that literature hardly is (Double Session ¶112). The second *elle*, set off by its dash, stands there with nothing to do. It is the pronoun of an uncertain subject.
+
+"The die limits itself to surfaces" is a geometrical truth and a critical program. Nobody opens a die to find out what it says. When it has fallen, the face that is up counts as the entire throw. Derrida has spent the second session arguing against depth, and could not have found a more modest emblem. One face is "the whole die" "after the event," *après coup*, where *coup* is also the throw. Freud's term for deferred action thus appears in its place as an idiom of gamblers.
+
+Mallarmé's clause has always had a certain grandeur, as if the place were what remained when all else had perished. The words that Derrida adds take the grandeur away: "in the instance where no one is there to know." A place that is contemplated has at least one event in it, the contemplation. A deserted theater that someone finds sublime is not deserted. If no one is there to know, the crisis cannot be made into an experience. The rest of the sentence is thus not a despairing remark. It guards against the last form in which presence could return, that of a consciousness of absence.
+
+The final sentence shows how this would sound. It says *Personne*, and one cannot tell whether nobody is meant or somebody. It knows nothing, or fails not to know. "Which foils it": the verb is *déjouer*, which had been used of the hymen and of appearing (Double Session ¶86), and which has "play" in it. "In its falling due" (*échéance*) comes from the same Latin word for falling as *chance*, *cadence* and *case*. The die falls, the bill falls due. Then *chute*, "fall," at the very end, where the voice falls. A period follows, and one does not know whether the last word was what happened or the name for it.
+
+The opening of the lecture had foreseen the result. The question of what "happens or does not happen" between literature and truth would remain an epigraph, its title "supervising from very high an event whose absence we shall indeed have to note, at the end of the next evening, again" (Double Session ¶21). *Relever*, to note, to pick up what has fallen. The promise is kept in two sentences, and no conclusion is attached. After so much has been said about titles, a lecture without a peroration is consistent.
+
+Derrida returned to this Mallarmé nearly thirty years afterward, on the occasion of a library. In "Le livre à venir" he reads Blanchot's essay of that name, which finds in *Un coup de dés* a book "gathered through dispersion," and he isolates as its central motif a "tension between gathering and dispersion," which does not resolve itself but enters into a circle (*Papier Machine*, "Le livre à venir"). There he allows the gathering its rights, as he had not in 1969. The two texts can be read against each other. In a library the book is kept, whoever comes or does not. In the last lines of "The Double Session" it is a throw. It has to be thrown again to be read at all, and whoever throws it will not have been there the first time.
