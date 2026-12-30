@@ -6,6 +6,19 @@ taken, texts to acquire. Read before planning a study
 entry through when a later study or an acquisition settles it, and say
 which.
 
+## Journal-article revision of the 23 files in `articles/` (2026-12-30)
+
+All 23 files were set against the journal articles held in `faultynode/sources` (`sources/`, found through `summaries/`). Each file's last section, "Revision of 30 December 2026", lists what was cited, what changed and what was read in summary only.
+
+**Settled.**
+- When Husserl first uses *Abbau* as a term of method: 1921 (Hua XIV Nr. 6), not only the manuscripts of the 1930s. See the genetic-phenomenology study.
+- Whether empathy has a confirmation of its own (Hua XIII study, 7.2): it does, in § 52 of the *Cartesian Meditations*.
+
+**Left open.**
+- Husserl's marginal notes on *Sein und Zeit* and the Kantbuch are held in full and were used only where a reading already raised the same point. They would support a study of their own.
+- GA 65 on transcendence is cited through Dahlstrom, Merleau-Ponty's last Hegel course through Silverman, and Ms. B III 12 IV through Zahavi. None of the three was read directly.
+- Little in the archive's journal articles treats "Hegels Begriff der Erfahrung"; only Silverman (1977) does so at length.
+
 ## nature-husserl-ideas-ii-study (2026-12-09)
 
 Theme: the concept of nature in *Ideen II*. Thesis: nature is privative, an abstract layer (Hua XXXII 266). The late Husserl refuses to identify the universe of realities with the world.
