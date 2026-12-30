@@ -2,9 +2,9 @@
 
 Commentary: commentaries/derrida/derrida-marges-de-la-philosophie-commentary.md
 Source: sources/derrida/derrida-marges-de-la-philosophie.md (faultynode/sources; French, Minuit 1972, electronic ed. 2018)
-Close readings: none yet.
+Close readings: outputs/derrida-marges-de-la-philosophie-commentary-close-readings.md (rows 1–25 of 60 done; the number after "done" is the line of the reading)
 
-**Progress.** All eleven texts done: "Tympan" (52 units), "La différance" (83), "Ousia et grammè" (99), "Le puits et la pyramide" (120), "Les fins de l'homme" (56), "Le cercle linguistique de Genève" (36), "La forme et le vouloir-dire" (47), "Le supplément de copule" (78), "La mythologie blanche" (133), "Qual Quelle" (101), "Signature événement contexte" (68). Nominations 26–41 approved by the user; the rest await a decision.
+**Progress.** All eleven texts done: "Tympan" (52 units), "La différance" (83), "Ousia et grammè" (99), "Le puits et la pyramide" (120), "Les fins de l'homme" (56), "Le cercle linguistique de Genève" (36), "La forme et le vouloir-dire" (47), "Le supplément de copule" (78), "La mythologie blanche" (133), "Qual Quelle" (101), "Signature événement contexte" (68). All 60 nominations approved by the user (26–41 on 2026-12-29, the rest on 2026-12-30).
 
 ## Conventions
 
@@ -32,31 +32,31 @@ Close readings: none yet.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
 |---|---|---|---|---|---|---|
-| 1 | Tympan, src L288 | T ¶9 | "Philosophy has always insisted on this: thinking its other." | b, d | states the book's question through *relever* / *relever de* | nominated |
-| 2 | Tympan, src L397 | T ¶18 | "But to put it in relation with that to which it has no relation…" | a, d | the oblique as strategy, drawn from the anatomy of the eardrum | nominated |
-| 3 | Tympan, src L513 | T ¶29 | "If being is indeed a process of reappropriation…" | a, b | links being, *propre* and hearing-oneself-speak; introduces timbre, style, signature | nominated |
-| 4 | Tympan, src L598 | T ¶35 | "If they appear to keep to the margin of certain great texts…" | b | no blank margin but "another text"; the general text | nominated |
-| 5 | Différance, src L1874 | D ¶17 | "Now the word *différence* (with an *e*) has never been able to refer…" | a, d | the ending *-ance* and the middle voice | nominated |
-| 6 | Différance, src L2068 | D ¶33 | "Let us start again. *Différance* is what makes the movement of signification possible only if…" | a, b, c | joins spacing and temporization; Husserl's retention and protention borrowed and declared inadequate | nominated |
-| 7 | Différance, src L2329 | D ¶52 | "We touch here on the point of greatest obscurity…" | b, c | restricted and general economy; displacement of the *Aufhebung* | nominated |
-| 8 | Différance, src L2389 | D ¶54 | "The structure of delay (*Nachträglichkeit*) in fact forbids…" | b, c | trace against retention; compare Bernet 1982 | nominated |
-| 9 | Différance, src L2439 | D ¶60 | "And yet, is not the thought of the *meaning* or *truth* of being…" | b, c | *différance* "older" than the ontological difference | nominated |
-| 10 | Différance, src L2530 | D ¶69 | "The trace not being a presence but the simulacrum of a presence…" | a, c | effacement as constitutive, turned on Heidegger's "early trace" | nominated |
-| 11 | Différance, src L2664 | D ¶82 | "From this laughter and this dance…" | c | Heideggerian "hope" and the unique word | nominated |
-| 12 | Ousia, src L2933 | O ¶15 | "An immense task is proposed here…" | b, c | not thinking something else but what could not be thought otherwise; the link of truth and presence | nominated |
-| 13 | Ousia, src L3283 | O ¶41 | "These exoteric hypotheses are never questioned again…" | b, c, d | the eluded question and the question *eluded*; credit given to *Being and Time* | nominated |
-| 14 | Ousia, src L3429 | O ¶48 | "Even before the difficult analyses of number…" | b, c | the question of *sense* belongs to the closure, Heidegger's question included | nominated |
-| 15 | Ousia, src L3541, 3564 | O ¶¶55–56 | "It seems at first that Aristotle refuses…" | b, d | time as "impossible possibility"; the play on *maintenant* / *maintenance* | nominated |
-| 16 | Ousia, src L3615 | O ¶59 | "Now if Aristotle takes the difference between time and space as given…" | a, d | *hama* as the pin or key (*clavis*) of metaphysics | nominated |
-| 17 | Ousia, src L3769 | O ¶74 | "What is thus rejected is not the gramme as such…" | b | the gramme between point and circle; nothing else was ever thought under the name of time | nominated |
-| 18 | Ousia, src L3909, 3944 | O ¶¶85, 87 | "There is perhaps no "vulgar concept of time"…" | b, c | the objection to Heidegger: origin, fall and the proper | nominated |
-| 19 | Ousia, src L3985 | O ¶91 | "Beyond *Being and Time*…" | c, d | two gestures in Heidegger; *Gegenwärtigkeit*, *Anwesenheit*, *Wesen* | nominated |
-| 20 | Puits, src L4774, 4791 | P ¶¶27–28 | "Representation is recollected intuition…" | a, d | *Schacht*: the unconscious pit, and its path to the pyramid | nominated |
-| 21 | Puits, src L4942 | P ¶42 | "This "why" can no longer be understood as…" | b | the limit at which asking the meaning of meaning loses pertinence | nominated |
-| 22 | Puits, src L5051 | P ¶53 | "There follows one of the two Remarks…" | a, d | the pyramid passage; *versetzt*, *aufbewahrt* | nominated |
-| 23 | Puits, src L5251 | P ¶70 | "The process of the sign is an *Aufhebung*…" | a, d | where the translation *relève* is explained | nominated |
-| 24 | Puits, src L5497 | P ¶91 | "Beyond the *fact* of alphabetic writing…" | b, c | no purely phonetic writing; Hegel's parenthesis on Leibniz | nominated |
-| 25 | Puits, src L5912, 5934 | P ¶¶114, 116 | "What would a "negative" be that did not let itself be relieved?" | b, c | pure loss, and the machine Hegel could not think | nominated |
+| 1 | Tympan, src L288 | T ¶9 | "Philosophy has always insisted on this: thinking its other." | b, d | states the book's question through *relever* / *relever de* | done (:44) |
+| 2 | Tympan, src L397 | T ¶18 | "But to put it in relation with that to which it has no relation…" | a, d | the oblique as strategy, drawn from the anatomy of the eardrum | done (:68) |
+| 3 | Tympan, src L513 | T ¶29 | "If being is indeed a process of reappropriation…" | a, b | links being, *propre* and hearing-oneself-speak; introduces timbre, style, signature | done (:92) |
+| 4 | Tympan, src L598 | T ¶35 | "If they appear to keep to the margin of certain great texts…" | b | no blank margin but "another text"; the general text | done (:118) |
+| 5 | Différance, src L1874 | D ¶17 | "Now the word *différence* (with an *e*) has never been able to refer…" | a, d | the ending *-ance* and the middle voice | done (:142) |
+| 6 | Différance, src L2068 | D ¶33 | "Let us start again. *Différance* is what makes the movement of signification possible only if…" | a, b, c | joins spacing and temporization; Husserl's retention and protention borrowed and declared inadequate | done (:168) |
+| 7 | Différance, src L2329 | D ¶52 | "We touch here on the point of greatest obscurity…" | b, c | restricted and general economy; displacement of the *Aufhebung* | done (:192) |
+| 8 | Différance, src L2389 | D ¶54 | "The structure of delay (*Nachträglichkeit*) in fact forbids…" | b, c | trace against retention; compare Bernet 1982 | done (:218) |
+| 9 | Différance, src L2439 | D ¶60 | "And yet, is not the thought of the *meaning* or *truth* of being…" | b, c | *différance* "older" than the ontological difference | done (:242) |
+| 10 | Différance, src L2530 | D ¶69 | "The trace not being a presence but the simulacrum of a presence…" | a, c | effacement as constitutive, turned on Heidegger's "early trace" | done (:268) |
+| 11 | Différance, src L2664 | D ¶82 | "From this laughter and this dance…" | c | Heideggerian "hope" and the unique word | done (:294) |
+| 12 | Ousia, src L2933 | O ¶15 | "An immense task is proposed here…" | b, c | not thinking something else but what could not be thought otherwise; the link of truth and presence | done (:320) |
+| 13 | Ousia, src L3283 | O ¶41 | "These exoteric hypotheses are never questioned again…" | b, c, d | the eluded question and the question *eluded*; credit given to *Being and Time* | done (:346) |
+| 14 | Ousia, src L3429 | O ¶48 | "Even before the difficult analyses of number…" | b, c | the question of *sense* belongs to the closure, Heidegger's question included | done (:372) |
+| 15 | Ousia, src L3541, 3564 | O ¶¶55–56 | "It seems at first that Aristotle refuses…" | b, d | time as "impossible possibility"; the play on *maintenant* / *maintenance* | done (:396) |
+| 16 | Ousia, src L3615 | O ¶59 | "Now if Aristotle takes the difference between time and space as given…" | a, d | *hama* as the pin or key (*clavis*) of metaphysics | done (:426) |
+| 17 | Ousia, src L3769 | O ¶74 | "What is thus rejected is not the gramme as such…" | b | the gramme between point and circle; nothing else was ever thought under the name of time | done (:454) |
+| 18 | Ousia, src L3909, 3944 | O ¶¶85, 87 | "There is perhaps no "vulgar concept of time"…" | b, c | the objection to Heidegger: origin, fall and the proper | done (:480) |
+| 19 | Ousia, src L3985 | O ¶91 | "Beyond *Being and Time*…" | c, d | two gestures in Heidegger; *Gegenwärtigkeit*, *Anwesenheit*, *Wesen* | done (:510) |
+| 20 | Puits, src L4774, 4791 | P ¶¶27–28 | "Representation is recollected intuition…" | a, d | *Schacht*: the unconscious pit, and its path to the pyramid | done (:536) |
+| 21 | Puits, src L4942 | P ¶42 | "This "why" can no longer be understood as…" | b | the limit at which asking the meaning of meaning loses pertinence | done (:566) |
+| 22 | Puits, src L5051 | P ¶53 | "There follows one of the two Remarks…" | a, d | the pyramid passage; *versetzt*, *aufbewahrt* | done (:592) |
+| 23 | Puits, src L5251 | P ¶70 | "The process of the sign is an *Aufhebung*…" | a, d | where the translation *relève* is explained | done (:620) |
+| 24 | Puits, src L5497 | P ¶91 | "Beyond the *fact* of alphabetic writing…" | b, c | no purely phonetic writing; Hegel's parenthesis on Leibniz | done (:646) |
+| 25 | Puits, src L5912, 5934 | P ¶¶114, 116 | "What would a "negative" be that did not let itself be relieved?" | b, c | pure loss, and the machine Hegel could not think | done (:672) |
 | 26 | Fins, src L6498 | F ¶11 | "And yet there would be some naivety…" | b, d | authorized opposition "doesn't bother" (*ne gêne pas*); the *form* of democracy | approved |
 | 27 | Fins, src L6547 | F ¶16 | "After the war, under the name of existentialism…" | c, d | "human reality" as a "monstrous" translation of Dasein | approved |
 | 28 | Fins, src L6743 | F ¶28 | "Let us first reconsider, in the order of Hegelian discourse…" | a, b | the *relève* of man; the two ends; the *we* | approved |
@@ -73,22 +73,22 @@ Close readings: none yet.
 | 39 | Forme, src L8767, 8777 | FV ¶¶26–27 | "The medium that receives the imprint would be neutral…" | c, d, e | *Abbildung* / *Einbildung*; *in eigener Farbengebung* against Ricœur's "en couleurs originales" | approved |
 | 40 | Forme, src L8885, 8898 | FV ¶36 | "Now, at the risk of compromising an axiom…" | b | essential incompleteness of expression; no reduplication | approved |
 | 41 | Forme, src L9027, 9172 | FV ¶46 | "One may then think that the *sense of being* has been limited…" | b | form and being as one limit; form as trace (note 14, Plotinus) | approved |
-| 42 | Copule, src L9442 | C ¶15 | "In the second paragraph quoted, it is therefore a question of…" | a, b | the category of category: the concept the linguist uses without examining it | nominated |
-| 43 | Copule, src L9972 | C ¶44 | "What Benveniste thus discovers, by this 'extension'…" | b, c | the transcendental reached from within linguistics | nominated |
-| 44 | Copule, src L10215, 10244 | C ¶¶65–67 | "In all languages a certain function comes to supply…" | a, d | supplement, lexical absence, and the pause as copula | nominated |
-| 45 | Copule, src L10330 | C ¶¶74–75 | "The temptation is strong, scarcely repressible in truth…" | b, c | fall and restitution shared by Heidegger and Benveniste | nominated |
-| 46 | Mythologie, src L10798 | M ¶13 | "Metaphysics, the white mythology that gathers and reflects…" | a, d | the title thesis; white ink | nominated |
-| 47 | Mythologie, src L11199 | M ¶33 | "To the value of wear (*Abnutzung*)…" | a, c | metaphorization and *Aufhebung*/*relève* in Hegel | nominated |
-| 48 | Mythologie, src L11281 | M ¶39 | "The consequence is double and contradictory." | b | why philosophical metaphor can be dominated neither from outside nor from inside | nominated |
-| 49 | Mythologie, src L11968 | M ¶82 | "A name is proper when it has only one sense." | a, c | univocity as *telos*; polysemy against dissemination | nominated |
-| 50 | Mythologie, src L12271 | M ¶100 | "But can one still call metaphors these defining tropes…" | a, c | catachresis in Fontanier; proper sense of second origin | nominated |
-| 51 | Mythologie, src L12802, 12833 | M ¶¶130–133 | "The *other* self-destruction of metaphor…" | b, d | the two deaths of metaphor; heliotrope as flower and stone | nominated |
-| 52 | Qual Quelle, src L13748 | Q ¶20 | "The proper sense derives from derivation." | a, b | the proper separated from the primitive | nominated |
-| 53 | Qual Quelle, src L14060 | Q ¶44 | "But, like the lucid source, the sonorous source…" | a, b | source as *effect*; bears on hearing-oneself-speak in Husserl | nominated |
-| 54 | Qual Quelle, src L14423 | Q ¶74 | "*Point*. And this is why *I* loses itself there…" | b, d | timbre, style, and the event that cannot present itself | nominated |
-| 55 | Qual Quelle, src L14672 | Q ¶90 | "This limit is precisely the one that seems to pass…" | a, c | implex against the Freudian unconscious | nominated |
-| 56 | Signature, src L15376 | S ¶20 | "A written sign comes forward in the absence of the addressee." | a, b | iterability defined; absence as break, not modified presence | nominated |
-| 57 | Signature, src L15588 | S ¶35 | "Let us take up again the case of agrammatical *Sinnlosigkeit*." | c, d | "le vert est ou": citation against Husserl's logical grammar | nominated |
-| 58 | Signature, src L15811, 15829 | S ¶¶51–52 | "I therefore ask the following question…" | b, c | Austin's parasite as condition of the successful performative | nominated |
-| 59 | Signature, src L15866 | S ¶55 | "Could a performative utterance succeed if…" | b | the place kept for intention | nominated |
-| 60 | Signature, src L16013 | S ¶66 | "Despite the general displacement of the classical concept…" | a, b | paleonymy; reversal and displacement | nominated |
+| 42 | Copule, src L9442 | C ¶15 | "In the second paragraph quoted, it is therefore a question of…" | a, b | the category of category: the concept the linguist uses without examining it | approved |
+| 43 | Copule, src L9972 | C ¶44 | "What Benveniste thus discovers, by this 'extension'…" | b, c | the transcendental reached from within linguistics | approved |
+| 44 | Copule, src L10215, 10244 | C ¶¶65–67 | "In all languages a certain function comes to supply…" | a, d | supplement, lexical absence, and the pause as copula | approved |
+| 45 | Copule, src L10330 | C ¶¶74–75 | "The temptation is strong, scarcely repressible in truth…" | b, c | fall and restitution shared by Heidegger and Benveniste | approved |
+| 46 | Mythologie, src L10798 | M ¶13 | "Metaphysics, the white mythology that gathers and reflects…" | a, d | the title thesis; white ink | approved |
+| 47 | Mythologie, src L11199 | M ¶33 | "To the value of wear (*Abnutzung*)…" | a, c | metaphorization and *Aufhebung*/*relève* in Hegel | approved |
+| 48 | Mythologie, src L11281 | M ¶39 | "The consequence is double and contradictory." | b | why philosophical metaphor can be dominated neither from outside nor from inside | approved |
+| 49 | Mythologie, src L11968 | M ¶82 | "A name is proper when it has only one sense." | a, c | univocity as *telos*; polysemy against dissemination | approved |
+| 50 | Mythologie, src L12271 | M ¶100 | "But can one still call metaphors these defining tropes…" | a, c | catachresis in Fontanier; proper sense of second origin | approved |
+| 51 | Mythologie, src L12802, 12833 | M ¶¶130–133 | "The *other* self-destruction of metaphor…" | b, d | the two deaths of metaphor; heliotrope as flower and stone | approved |
+| 52 | Qual Quelle, src L13748 | Q ¶20 | "The proper sense derives from derivation." | a, b | the proper separated from the primitive | approved |
+| 53 | Qual Quelle, src L14060 | Q ¶44 | "But, like the lucid source, the sonorous source…" | a, b | source as *effect*; bears on hearing-oneself-speak in Husserl | approved |
+| 54 | Qual Quelle, src L14423 | Q ¶74 | "*Point*. And this is why *I* loses itself there…" | b, d | timbre, style, and the event that cannot present itself | approved |
+| 55 | Qual Quelle, src L14672 | Q ¶90 | "This limit is precisely the one that seems to pass…" | a, c | implex against the Freudian unconscious | approved |
+| 56 | Signature, src L15376 | S ¶20 | "A written sign comes forward in the absence of the addressee." | a, b | iterability defined; absence as break, not modified presence | approved |
+| 57 | Signature, src L15588 | S ¶35 | "Let us take up again the case of agrammatical *Sinnlosigkeit*." | c, d | "le vert est ou": citation against Husserl's logical grammar | approved |
+| 58 | Signature, src L15811, 15829 | S ¶¶51–52 | "I therefore ask the following question…" | b, c | Austin's parasite as condition of the successful performative | approved |
+| 59 | Signature, src L15866 | S ¶55 | "Could a performative utterance succeed if…" | b | the place kept for intention | approved |
+| 60 | Signature, src L16013 | S ¶66 | "Despite the general displacement of the classical concept…" | a, b | paleonymy; reversal and displacement | approved |
