@@ -5,6 +5,47 @@ title: 'How Can a Now Hold What Is No Longer? The Argument of Husserl''s Lecture
 
 # How Can a Now Hold What Is No Longer?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Husserl's Lectures on Internal Time-Consciousness in Its Key Passages](#the-argument-of-husserls-lectures-on-internal-time-consciousness-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The problem and its exclusions (Introduction, §§1–2)](#2-the-problem-and-its-exclusions-introduction-12)
+  - [2.1 Introduction, Hua X 4: temporal objectivity as individual objectivity](#21-introduction-hua-x-4-temporal-objectivity-as-individual-objectivity)
+  - [2.2 §1, Hua X 5–7 and note: what may be assumed, and a schema withdrawn](#22-1-hua-x-57-and-note-what-may-be-assumed-and-a-schema-withdrawn)
+- [3. Brentano's theory and the negative result (§§3–6)](#3-brentanos-theory-and-the-negative-result-36)
+  - [3.1 §3, Hua X 12: duration of sensation is not sensation of duration](#31-3-hua-x-12-duration-of-sensation-is-not-sensation-of-duration)
+  - [3.2 §6, Hua X 16: the phenomenological core](#32-6-hua-x-16-the-phenomenological-core)
+  - [3.3 §6, Hua X 18–19: the form of time is not a content](#33-6-hua-x-1819-the-form-of-time-is-not-a-content)
+- [4. Perception and retention (§§7–17)](#4-perception-and-retention-717)
+  - [4.1 §7, Hua X 22–23: perceiving a duration takes time](#41-7-hua-x-2223-perceiving-a-duration-takes-time)
+  - [4.2 §8, Hua X 25: retention](#42-8-hua-x-25-retention)
+  - [4.3 §9, Hua X 27: two senses of intentionality](#43-9-hua-x-27-two-senses-of-intentionality)
+  - [4.4 §11, Hua X 29–30: primal impression and retention of retention](#44-11-hua-x-2930-primal-impression-and-retention-of-retention)
+  - [4.5 §§12–13, Hua X 31–34: retention is not an image but an original consciousness](#45-1213-hua-x-3134-retention-is-not-an-image-but-an-original-consciousness)
+  - [4.6 §§16–17, Hua X 39–42: primary memory is perception](#46-1617-hua-x-3942-primary-memory-is-perception)
+- [5. Recollection, temporal position and the one objective time (§§18–33)](#5-recollection-temporal-position-and-the-one-objective-time-1833)
+  - [5.1 §18, Hua X 43: recollection of duration and succession](#51-18-hua-x-43-recollection-of-duration-and-succession)
+  - [5.2 §§23 and 25, Hua X 51–55: recollection posits and places](#52-23-and-25-hua-x-5155-recollection-posits-and-places)
+  - [5.3 §§30–31, Hua X 63–64: the antinomy of temporal position](#53-3031-hua-x-6364-the-antinomy-of-temporal-position)
+  - [5.4 §31, Hua X 65–67: newness as the moment of individuation](#54-31-hua-x-6567-newness-as-the-moment-of-individuation)
+  - [5.5 §§32–33, Hua X 70–72: one time from overlapping fields](#55-3233-hua-x-7072-one-time-from-overlapping-fields)
+- [6. The absolute flow (§§34–39)](#6-the-absolute-flow-3439)
+  - [6.1 §34, Hua X 73: three levels of constitution](#61-34-hua-x-73-three-levels-of-constitution)
+  - [6.2 §35, Hua X 73–74: the flow is not a process](#62-35-hua-x-7374-the-flow-is-not-a-process)
+  - [6.3 §36, Hua X 74–75: absolute subjectivity, and the lack of names](#63-36-hua-x-7475-absolute-subjectivity-and-the-lack-of-names)
+  - [6.4 §37, Hua X 75–76: acts are constituted unities](#64-37-hua-x-7576-acts-are-constituted-unities)
+  - [6.5 §38, Hua X 77–78: one flow, and its "togethers" that are not simultaneities](#65-38-hua-x-7778-one-flow-and-its-togethers-that-are-not-simultaneities)
+  - [6.6 §39, Hua X 80–82: the double intentionality of retention](#66-39-hua-x-8082-the-double-intentionality-of-retention)
+  - [6.7 §39, Hua X 83: self-appearance, and the coincidence that is not complete](#67-39-hua-x-83-self-appearance-and-the-coincidence-that-is-not-complete)
+- [7. Primal consciousness and the limits of time (§§40–45)](#7-primal-consciousness-and-the-limits-of-time-4045)
+  - [7.1 §40, Hua X 84: primal consciousness is not a content](#71-40-hua-x-84-primal-consciousness-is-not-a-content)
+  - [7.2 §41, Hua X 85: punctual evidence is a fiction](#72-41-hua-x-85-punctual-evidence-is-a-fiction)
+  - [7.3 §42, Hua X 88–90: impression as primary consciousness](#73-42-hua-x-8890-impression-as-primary-consciousness)
+  - [7.4 §45, Hua X 96–98: what is not in time](#74-45-hua-x-9698-what-is-not-in-time)
+- [Research register](#research-register)
+<!-- toc:end -->
+
 ## The Argument of Husserl's Lectures on Internal Time-Consciousness in Its Key Passages
 
 The lectures on internal time-consciousness are usually remembered by their vocabulary: primal impression, retention and protention, the diagram of the sinking now, the absolute flow. The commentary on which this study builds names two results in that vocabulary. It calls the account of primary memory as perception in §17 "the central result of the 1905 lectures", and it says of the three levels listed in §34 that "the list states the result of the whole book".[^1] Both judgments are right about their places, and they do not compete, because they answer the same question at two levels. The Introduction asks how "temporal objectivity, individual objectivity in general" can be constituted in subjective time-consciousness, and it adds that even the bare attempt to analyse "the purely subjective time-consciousness" entangles us in "the strangest difficulties, contradictions, confusions".[^2] The second clause is the one the received picture of the lectures tends to pass over. A theory of the tripartite present answers the first clause; it does not yet answer the second, since the consciousness that holds a now together with a just-past is itself something that lasts, and its own lasting has to be conscious too. The standing question of the work, in its own terms, is therefore double: how can a consciousness that is always now be consciousness of what is no longer, and how is that consciousness itself conscious?

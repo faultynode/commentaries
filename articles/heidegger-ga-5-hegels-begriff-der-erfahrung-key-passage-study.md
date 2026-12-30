@@ -5,6 +5,45 @@ title: 'Is Experience the Name of Being? The Argument of Heidegger''s "Hegel''s 
 
 # Is Experience the Name of Being?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Heidegger's "Hegel's Concept of Experience" in Its Key Passages](#the-argument-of-heideggers-hegels-concept-of-experience-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The matter of philosophy and the parousia of the absolute (Abs. 1–4, GA 5 128–42)](#2-the-matter-of-philosophy-and-the-parousia-of-the-absolute-abs-14-ga-5-12842)
+  - [2.1 Abs. 1, GA 5 128: the matter of philosophy in Aristotle's words](#21-abs-1-ga-5-128-the-matter-of-philosophy-in-aristotles-words)
+  - [2.2 Abs. 1, GA 5 130–31: the parousia](#22-abs-1-ga-5-13031-the-parousia)
+  - [2.3 Abs. 2–3, GA 5 132–36: subjectity, and the absolute as release](#23-abs-23-ga-5-13236-subjectity-and-the-absolute-as-release)
+  - [2.4 Abs. 4, GA 5 141: appearing as the parousia, and will](#24-abs-4-ga-5-141-appearing-as-the-parousia-and-will)
+- [3. Consciousness, natural consciousness and skepsis (Abs. 5–6, GA 5 142–56)](#3-consciousness-natural-consciousness-and-skepsis-abs-56-ga-5-14256)
+  - [3.1 Abs. 6, GA 5 144–46: Bewußt-sein](#31-abs-6-ga-5-14446-bewußt-sein)
+  - [3.2 Abs. 6, GA 5 148–50: natural consciousness](#32-abs-6-ga-5-14850-natural-consciousness)
+  - [3.3 Abs. 6, GA 5 152–54: skepsis](#33-abs-6-ga-5-15254-skepsis)
+  - [3.4 Abs. 6, GA 5 154–55: Heidegger's "being" against Hegel's](#34-abs-6-ga-5-15455-heideggers-being-against-hegels)
+- [4. The goal and the standard (Abs. 7–12, GA 5 156–73)](#4-the-goal-and-the-standard-abs-712-ga-5-15673)
+  - [4.1 Abs. 8, GA 5 159–61: the goal, and the first proposition](#41-abs-8-ga-5-15961-the-goal-and-the-first-proposition)
+  - [4.2 Abs. 10–12, GA 5 167–72: the ambiguity of consciousness, and the second proposition](#42-abs-1012-ga-5-16772-the-ambiguity-of-consciousness-and-the-second-proposition)
+- [5. Testing and the difference (Abs. 13, GA 5 173–80)](#5-testing-and-the-difference-abs-13-ga-5-17380)
+  - [5.1 Abs. 13, GA 5 173–74: the third proposition, and the "as"](#51-abs-13-ga-5-17374-the-third-proposition-and-the-as)
+  - [5.2 Abs. 13, GA 5 175: the levelling of the differences](#52-abs-13-ga-5-175-the-levelling-of-the-differences)
+  - [5.3 Abs. 13, GA 5 175–78: the ambiguity of on, and the pre-ontological](#53-abs-13-ga-5-17578-the-ambiguity-of-on-and-the-pre-ontological)
+  - [5.4 Abs. 13, GA 5 178: the "behind" as a "before"](#54-abs-13-ga-5-178-the-behind-as-a-before)
+- [6. Experience as the being of beings (Abs. 14, GA 5 180–87)](#6-experience-as-the-being-of-beings-abs-14-ga-5-18087)
+  - [6.1 Abs. 14, GA 5 180: experience as the name of being](#61-abs-14-ga-5-180-experience-as-the-name-of-being)
+  - [6.2 Abs. 14, GA 5 181–84: being as moving itself, and the dialectical](#62-abs-14-ga-5-18184-being-as-moving-itself-and-the-dialectical)
+  - [6.3 Abs. 14, GA 5 185–86: experiencing as faring](#63-abs-14-ga-5-18586-experiencing-as-faring)
+- [7. The reversal of consciousness and "our contribution" (Abs. 15, GA 5 187–95)](#7-the-reversal-of-consciousness-and-our-contribution-abs-15-ga-5-18795)
+  - [7.1 Abs. 15, GA 5 187–89: the reversal, and the "we" provided with being](#71-abs-15-ga-5-18789-the-reversal-and-the-we-provided-with-being)
+  - [7.2 Abs. 15, GA 5 190–91: leaving-out as a doing, and experience as will](#72-abs-15-ga-5-19091-leaving-out-as-a-doing-and-experience-as-will)
+  - [7.3 Abs. 15, GA 5 195: onto-theology, and "theiology"](#73-abs-15-ga-5-195-onto-theology-and-theiology)
+- [8. Science, phenomenology and the parousia (Abs. 16, GA 5 195–208)](#8-science-phenomenology-and-the-parousia-abs-16-ga-5-195208)
+  - [8.1 Abs. 16, GA 5 197–98: the dialectical-speculative genitive](#81-abs-16-ga-5-19798-the-dialectical-speculative-genitive)
+  - [8.2 Abs. 16, GA 5 202–03: "it is accomplished", and the theology of the absolute](#82-abs-16-ga-5-20203-it-is-accomplished-and-the-theology-of-the-absolute)
+  - [8.3 Abs. 16, GA 5 203–05: "with us" become "not without us"](#83-abs-16-ga-5-20305-with-us-become-not-without-us)
+  - [8.4 Abs. 16, GA 5 205–06: no introduction to being](#84-abs-16-ga-5-20506-no-introduction-to-being)
+- [Research register](#research-register)
+<!-- toc:end -->
+
 ## The Argument of Heidegger's "Hegel's Concept of Experience" in Its Key Passages
 
 "Hegel's Concept of Experience" begins with a typographical fact. In 1807 Hegel set over his work the title "Science of the *Experience* of Consciousness", and the middle word, Heidegger notes, stands "in bold type in the middle between the two other words".[^o1] The essay's question is put to that word alone: what does Hegel think when he uses "experience" in this emphatic way? The answer, Heidegger says, is to come from the piece with which the work begins after the Preface, and he reprints its sixteen sections in full before working through them one by one. Ninety pages later the essay ends with two quotations from Hegel and no comment of its own.

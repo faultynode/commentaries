@@ -5,6 +5,55 @@ title: 'Where Does Truth Begin? The Argument of Husserl''s Analyses Concerning P
 
 # Where Does Truth Begin?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Husserl's Analyses Concerning Passive and Active Synthesis in Its Key Passages](#the-argument-of-husserls-analyses-concerning-passive-and-active-synthesis-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The programme: from thought back to sense (Part 1, Hua XVII)](#2-the-programme-from-thought-back-to-sense-part-1-hua-xvii)
+  - [2.1 P1 §9, Hua XVII 373–374: thinking rests on what lies before it](#21-p1-9-hua-xvii-373374-thinking-rests-on-what-lies-before-it)
+  - [2.2 P1 §10, Hua XVII 377–378: a self-correction of the concept of sense](#22-p1-10-hua-xvii-377378-a-self-correction-of-the-concept-of-sense)
+- [3. Self-giving in perception (Hua XI §§1–4)](#3-self-giving-in-perception-hua-xi-14)
+  - [3.1 §1, Hua XI 3–6: the pretension of outer perception](#31-1-hua-xi-36-the-pretension-of-outer-perception)
+  - [3.2 §4, Hua XI 18–20: inadequacy is no human limitation](#32-4-hua-xi-1820-inadequacy-is-no-human-limitation)
+  - [3.3 §4, Hua XI 20–24: the thing itself as an idea](#33-4-hua-xi-2024-the-thing-itself-as-an-idea)
+- [4. Modalization (Hua XI §§5–15)](#4-modalization-hua-xi-515)
+  - [4.1 §6, Hua XI 30: negation as overpowering](#41-6-hua-xi-30-negation-as-overpowering)
+  - [4.2 §7, Hua XI 30–31: retroactive crossing out](#42-7-hua-xi-3031-retroactive-crossing-out)
+  - [4.3 §11, Hua XI 42–43: the possibility that entices](#43-11-hua-xi-4243-the-possibility-that-entices)
+  - [4.4 §14, Hua XI 51–54: the double sense of decision](#44-14-hua-xi-5154-the-double-sense-of-decision)
+  - [4.5 §14, Hua XI 56–57: negation as putting out of validity](#45-14-hua-xi-5657-negation-as-putting-out-of-validity)
+- [5. Evidence and the question of truth (Hua XI §§16–25)](#5-evidence-and-the-question-of-truth-hua-xi-1625)
+  - [5.1 §18, Hua XI 75–77: passive intention](#51-18-hua-xi-7577-passive-intention)
+  - [5.2 §23, Hua XI 102–104: truth as definitiveness](#52-23-hua-xi-102104-truth-as-definitiveness)
+  - [5.3 §25, Hua XI 114–116: error as commingling](#53-25-hua-xi-114116-error-as-commingling)
+- [6. Association (Hua XI §§26–40)](#6-association-hua-xi-2640)
+  - [6.1 §26, Hua XI 117–119: association redefined](#61-26-hua-xi-117119-association-redefined)
+  - [6.2 §27, Hua XI 125–128: the time-form as an abstraction](#62-27-hua-xi-125128-the-time-form-as-an-abstraction)
+  - [6.3 §32, Hua XI 148–150: affection](#63-32-hua-xi-148150-affection)
+  - [6.4 §34, Hua XI 162–165: constituted only as affecting](#64-34-hua-xi-162165-constituted-only-as-affecting)
+  - [6.5 §35, Hua XI 166–172: the antechamber and the night](#65-35-hua-xi-166172-the-antechamber-and-the-night)
+  - [6.6 §37, Hua XI 177–180: the reservoir and the awakening of the far past](#66-37-hua-xi-177180-the-reservoir-and-the-awakening-of-the-far-past)
+  - [6.7 §40, Hua XI 185–188: expectation as association](#67-40-hua-xi-185188-expectation-as-association)
+- [7. The in-itself of the stream (Hua XI §§45–48)](#7-the-in-itself-of-the-stream-hua-xi-4548)
+  - [7.1 §45, Hua XI 204–209: the past as an in-itself](#71-45-hua-xi-204209-the-past-as-an-in-itself)
+  - [7.2 §§46–47, Hua XI 211–213: the future and the objective world](#72-4647-hua-xi-211213-the-future-and-the-objective-world)
+  - [7.3 §48, Hua XI 218–219: the graded structure as history](#73-48-hua-xi-218219-the-graded-structure-as-history)
+- [8. Active synthesis and the close (Hua XXXI)](#8-active-synthesis-and-the-close-hua-xxxi)
+  - [8.1 §49, Hua XXXI 3–4: two senses of "first"](#81-49-hua-xxxi-34-two-senses-of-first)
+  - [8.2 §65a, Hua XXXI 78: the one in the many](#82-65a-hua-xxxi-78-the-one-in-the-many)
+  - [8.3 §65c, Hua XXXI 81–83: the "as such" and the realm of law-giving](#83-65c-hua-xxxi-8183-the-as-such-and-the-realm-of-law-giving)
+- [Research register](#research-register)
+  - [1. Materials and offset](#1-materials-and-offset)
+  - [2. The re-sort](#2-the-re-sort)
+  - [3. Load-bearing points resting on the commentary or close readings with no fresh source check](#3-load-bearing-points-resting-on-the-commentary-or-close-readings-with-no-fresh-source-check)
+  - [4. Source damage met](#4-source-damage-met)
+  - [5. Errors or tensions found in the commentary, the run file or the close readings](#5-errors-or-tensions-found-in-the-commentary-the-run-file-or-the-close-readings)
+  - [6. Directions not taken](#6-directions-not-taken)
+  - [7. Word counts by part](#7-word-counts-by-part)
+  - [8. Style-guide deviations, by rule ID](#8-style-guide-deviations-by-rule-id)
+<!-- toc:end -->
+
 ## The Argument of Husserl's *Analyses Concerning Passive and Active Synthesis* in Its Key Passages
 
 The *Analyses Concerning Passive and Active Synthesis* are usually read as a catalogue. They describe how a perceived thing shows itself in profiles, how an expectation is disappointed and a sense crossed out, how doubt and possibility arise before any judgment, how a sound grows loud enough to make the ego turn, how a past that has sunk out of sight is awakened. Each of these descriptions has had a career of its own in later phenomenology, and the lectures' reputation rests on them. Read in that way the course is a field survey of the layer of experience beneath judgment, and its unity is the unity of a region.

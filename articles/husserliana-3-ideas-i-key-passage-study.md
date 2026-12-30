@@ -5,6 +5,57 @@ title: 'What Returns from the Brackets? The Argument of Husserl''s Ideas I in It
 
 # What Returns from the Brackets?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Husserl's Ideas I in Its Key Passages](#the-argument-of-husserls-ideas-i-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The ground of the method: Sections One and Two (§§1–62)](#2-the-ground-of-the-method-sections-one-and-two-162)
+  - [2.1 §24, Hua III/1 51: the principle of all principles](#21-24-hua-iii1-51-the-principle-of-all-principles)
+  - [2.2 §§30–32, Hua III/1 61–65: the general thesis and its suspension](#22-3032-hua-iii1-6165-the-general-thesis-and-its-suspension)
+  - [2.3 §§44, 46, Hua III/1 92, 98: the inadequacy of the thing and the contingency of the world](#23-44-46-hua-iii1-92-98-the-inadequacy-of-the-thing-and-the-contingency-of-the-world)
+  - [2.4 §49, Hua III/1 104–106: absolute consciousness and the annihilation of the world](#24-49-hua-iii1-104106-absolute-consciousness-and-the-annihilation-of-the-world)
+  - [2.5 §55, Hua III/1 120–121: unities of sense, and no subjective idealism](#25-55-hua-iii1-120121-unities-of-sense-and-no-subjective-idealism)
+- [3. A descriptive science of essences: method (§§63–75)](#3-a-descriptive-science-of-essences-method-6375)
+  - [3.1 §70, Hua III/1 148: free phantasy and "fiction"](#31-70-hua-iii1-148-free-phantasy-and-fiction)
+  - [3.2 §§72–75, Hua III/1 152–156: a descriptive science, and the Idea in the Kantian sense](#32-7275-hua-iii1-152156-a-descriptive-science-and-the-idea-in-the-kantian-sense)
+- [4. The general structures of pure consciousness (§§76–86)](#4-the-general-structures-of-pure-consciousness-7686)
+  - [4.1 §79, Hua III/1 173–178: reflection, and the necessity that binds even God](#41-79-hua-iii1-173178-reflection-and-the-necessity-that-binds-even-god)
+  - [4.2 §81, Hua III/1 182: the "absolute" that is not the last](#42-81-hua-iii1-182-the-absolute-that-is-not-the-last)
+  - [4.3 §83, Hua III/1 186: the stream of experience grasped as an Idea](#43-83-hua-iii1-186-the-stream-of-experience-grasped-as-an-idea)
+  - [4.4 §85, Hua III/1 194: hyle and noesis](#44-85-hua-iii1-194-hyle-and-noesis)
+  - [4.5 §86, Hua III/1 196–197: function and constitution](#45-86-hua-iii1-196197-function-and-constitution)
+- [5. The noema (§§87–96)](#5-the-noema-8796)
+  - [5.1 §88, Hua III/1 203–205: the noema as the "perceived as such"](#51-88-hua-iii1-203205-the-noema-as-the-perceived-as-such)
+  - [5.2 §89, Hua III/1 205: the same words, a changed sign](#52-89-hua-iii1-205-the-same-words-a-changed-sign)
+  - [5.3 §90, Hua III/1 208: no second tree](#53-90-hua-iii1-208-no-second-tree)
+- [6. Positing, neutrality and expression (§§97–127)](#6-positing-neutrality-and-expression-97127)
+  - [6.1 §98, Hua III/1 230: the noema's esse and Berkeley](#61-98-hua-iii1-230-the-noemas-esse-and-berkeley)
+  - [6.2 §104, Hua III/1 242: primal belief](#62-104-hua-iii1-242-primal-belief)
+  - [6.3 §§109–114, Hua III/1 248–262: the neutrality modification](#63-109114-hua-iii1-248262-the-neutrality-modification)
+  - [6.4 §117, Hua III/1 271–272: every act harbours a "logical"](#64-117-hua-iii1-271272-every-act-harbours-a-logical)
+  - [6.5 §124, Hua III/1 285–287: sense, signification, and the unproductive layer](#65-124-hua-iii1-285287-sense-signification-and-the-unproductive-layer)
+- [7. The noematic sense and the relation to the object (§§128–135)](#7-the-noematic-sense-and-the-relation-to-the-object-128135)
+  - [7.1 §§129–131, Hua III/1 297–303: content, sense and the determinable X](#71-129131-hua-iii1-297303-content-sense-and-the-determinable-x)
+  - [7.2 §135, Hua III/1 310–313: every reality represented, and the question of the actual](#72-135-hua-iii1-310313-every-reality-represented-and-the-question-of-the-actual)
+- [8. Reason and true being (§§136–145)](#8-reason-and-true-being-136145)
+  - [8.1 §136, Hua III/1 316: evidence as a positing with its ground](#81-136-hua-iii1-316-evidence-as-a-positing-with-its-ground)
+  - [8.2 §142, Hua III/1 329: true being and the Idea of adequate consciousness](#82-142-hua-iii1-329-true-being-and-the-idea-of-adequate-consciousness)
+  - [8.3 §§143–144, Hua III/1 331–332: perfect givenness as an Idea in the Kantian sense](#83-143144-hua-iii1-331332-perfect-givenness-as-an-idea-in-the-kantian-sense)
+- [9. Constitution as the problem of reason (§§146–153)](#9-constitution-as-the-problem-of-reason-146153)
+  - [9.1 §§149–150, Hua III/1 347–351: the Idea of the thing as guiding thread](#91-149150-hua-iii1-347351-the-idea-of-the-thing-as-guiding-thread)
+  - [9.2 §§152–153, Hua III/1 355–359: regions, guiding threads, and one title](#92-152153-hua-iii1-355359-regions-guiding-threads-and-one-title)
+- [Research register](#research-register)
+  - [1. Materials and offset](#1-materials-and-offset)
+  - [2. The re-sort](#2-the-re-sort)
+  - [3. Load-bearing points resting on the commentary or run files without a fresh source check](#3-load-bearing-points-resting-on-the-commentary-or-run-files-without-a-fresh-source-check)
+  - [4. Source damage met, and what each reading rests on instead](#4-source-damage-met-and-what-each-reading-rests-on-instead)
+  - [5. Errors and tensions in the commentaries, run files and close readings](#5-errors-and-tensions-in-the-commentaries-run-files-and-close-readings)
+  - [6. Directions not taken](#6-directions-not-taken)
+  - [7. Word counts by part](#7-word-counts-by-part)
+  - [8. Style-guide deviations, by rule ID](#8-style-guide-deviations-by-rule-id)
+<!-- toc:end -->
+
 ## The Argument of Husserl's *Ideas I* in Its Key Passages
 
 *Ideas I* is usually read as two books bound in one cover. The first, Sections One and Two, is the book of the reduction: the general thesis of the natural attitude, its suspension, and the startling claim that consciousness would survive the annihilation of the world. The second, Sections Three and Four, is the book of the noema: a descriptive inventory of noesis and noema, doxic modalities and their neutralization, sense and object, ending in a phenomenology of reason that few readers reach. The received picture lets each half be judged on its own. The first is assessed as a piece of transcendental argument, usually as an idealism that its author denies; the second as a theory of intentionality that, the reduction once granted, can be taken over or criticized without returning to the first. The picture is convenient, and the book's own division into a "fundamental consideration" and a "methodology and problematic" seems to license it.

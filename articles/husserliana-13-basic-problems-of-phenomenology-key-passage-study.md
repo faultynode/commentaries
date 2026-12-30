@@ -5,6 +5,49 @@ title: 'An Experiencing Phenomenology? The Argument of Husserl''s Basic Problems
 
 # An Experiencing Phenomenology?
 
+<!-- toc:start -->
+**Contents**
+
+- [The Argument of Husserl's Basic Problems of Phenomenology (1910/11) in Its Key Passages](#the-argument-of-husserls-basic-problems-of-phenomenology-191011-in-its-key-passages)
+- [1. The argument in outline](#1-the-argument-in-outline)
+- [2. The natural attitude and the natural world-concept (First Chapter, §§1–10)](#2-the-natural-attitude-and-the-natural-world-concept-first-chapter-110)
+  - [2.1 Synopsis, Hua XIII 111: the question of an experiencing phenomenology](#21-synopsis-hua-xiii-111-the-question-of-an-experiencing-phenomenology)
+  - [2.2 §§1 and 4, Hua XIII 113–116: the I who has, and the other who is posited](#22-1-and-4-hua-xiii-113116-the-i-who-has-and-the-other-who-is-posited)
+  - [2.3 §7, Hua XIII 121: the evidence of finding and the evidence of the world](#23-7-hua-xiii-121-the-evidence-of-finding-and-the-evidence-of-the-world)
+  - [2.4 §10, Hua XIII 136–138: the natural world-concept a priori, and the countersense of another world](#24-10-hua-xiii-136138-the-natural-world-concept-a-priori-and-the-countersense-of-another-world)
+- [3. The reduction (Second Chapter, §§11–17)](#3-the-reduction-second-chapter-1117)
+  - [3.1 §11, Hua XIII 139–140: a psychological apriori and a rational psychology](#31-11-hua-xiii-139140-a-psychological-apriori-and-a-rational-psychology)
+  - [3.2 §13, Hua XIII 143–144: the distinctio phaenomenologica](#32-13-hua-xiii-143144-the-distinctio-phaenomenologica)
+  - [3.3 §14, Hua XIII 144–147: the pretension of nature and the remainder](#33-14-hua-xiii-144147-the-pretension-of-nature-and-the-remainder)
+  - [3.4 §15, Hua XIII 147–149: brackets, appropriation, beholding](#34-15-hua-xiii-147149-brackets-appropriation-beholding)
+  - [3.5 §16, Hua XIII 150–151: Descartes performed the reduction and gave it up](#35-16-hua-xiii-150151-descartes-performed-the-reduction-and-gave-it-up)
+  - [3.6 §17, Hua XIII 152–154: independence, and its correction of 1921](#36-17-hua-xiii-152154-independence-and-its-correction-of-1921)
+- [4. Objections (Third Chapter, §§18–22)](#4-objections-third-chapter-1822)
+  - [4.1 §18, Hua XIII 154: not solipsism](#41-18-hua-xiii-154-not-solipsism)
+  - [4.2 §§20–21, Hua XIII 155–157: is there room for a science?](#42-2021-hua-xiii-155157-is-there-room-for-a-science)
+  - [4.3 §22, Hua XIII 158: a title for a method, and perhaps several disciplines](#43-22-hua-xiii-158-a-title-for-a-method-and-perhaps-several-disciplines)
+- [5. Beyond the absolutely given (Fourth Chapter, §§23–30)](#5-beyond-the-absolutely-given-fourth-chapter-2330)
+  - [5.1 §23, Hua XIII 159: the parallel announced](#51-23-hua-xiii-159-the-parallel-announced)
+  - [5.2 §24, Hua XIII 159–161: doubt presupposes givenness](#52-24-hua-xiii-159161-doubt-presupposes-givenness)
+  - [5.3 §25, Hua XIII 162: retention and the first transcendence in immanence](#53-25-hua-xiii-162-retention-and-the-first-transcendence-in-immanence)
+  - [5.4 §§26–27, Hua XIII 163–165: recollection and expectation can deceive](#54-2627-hua-xiii-163165-recollection-and-expectation-can-deceive)
+  - [5.5 §29, Hua XIII 167–169: "so one would like at first at least to think"](#55-29-hua-xiii-167169-so-one-would-like-at-first-at-least-to-think)
+  - [5.6 §30, Hua XIII 169–171: immanence as a division of objects](#56-30-hua-xiii-169171-immanence-as-a-division-of-objects)
+- [6. The whole stream (Fifth Chapter, §§31–35)](#6-the-whole-stream-fifth-chapter-3135)
+  - [6.1 §32, Hua XIII 174: not the a priori, but a world of individual being](#61-32-hua-xiii-174-not-the-a-priori-but-a-world-of-individual-being)
+  - [6.2 §§33–34, Hua XIII 176–179: the stream as a field of experience, and the double reduction](#62-3334-hua-xiii-176179-the-stream-as-a-field-of-experience-and-the-double-reduction)
+  - [6.3 §35, Hua XIII 179–182: the thing as index of a rule of consciousness](#63-35-hua-xiii-179182-the-thing-as-index-of-a-rule-of-consciousness)
+- [7. The multiplicity of monads (Sixth Chapter, §§36–39)](#7-the-multiplicity-of-monads-sixth-chapter-3639)
+  - [7.1 §37, Hua XIII 185–186: the principle of the unity of the stream](#71-37-hua-xiii-185186-the-principle-of-the-unity-of-the-stream)
+  - [7.2 §38, Hua XIII 187–188: empathy is a presentification, not an image](#72-38-hua-xiii-187188-empathy-is-a-presentification-not-an-image)
+  - [7.3 §39, Hua XIII 189–190: no channel between the streams](#73-39-hua-xiii-189190-no-channel-between-the-streams)
+  - [7.4 §39, Hua XIII 190–191: nature as index of the coordination of monads](#74-39-hua-xiii-190191-nature-as-index-of-the-coordination-of-monads)
+- [8. The scope of phenomenological cognition (Seventh Chapter, §§40–42)](#8-the-scope-of-phenomenological-cognition-seventh-chapter-4042)
+  - [8.1 §40, Hua XIII 191–192: nothing said about nature](#81-40-hua-xiii-191192-nothing-said-about-nature)
+  - [8.2 §§41–42, Hua XIII 192–195: at bottom essence-cognition?](#82-4142-hua-xiii-192195-at-bottom-essence-cognition)
+- [Research register](#research-register)
+<!-- toc:end -->
+
 ## The Argument of Husserl's *Basic Problems of Phenomenology* (1910/11) in Its Key Passages
 
 The lecture course that Husserl gave in the winter semester of 1910/11 under the title *Basic Problems of Phenomenology* survives as the manuscript of its first weeks. A note on the title says so: what survives are "only the sheets of the lectures of the first weeks", after which Husserl lectured freely, without a script.[^1] The same note carries a synopsis of the course, and the synopsis states the question the course was meant to answer. Phenomenology, it says, is "not taken here from the outset as a phenomenological doctrine of essence"; instead, "the attempt is made to consider whether an experiencing phenomenology, which is not a doctrine of essence, is possible".[^2] That is the standing question of the course, and it is the course's own. It is also an unusual one for Husserl. Three years earlier, in the lectures on *The Idea of Phenomenology*, and two years later, in *Ideas I*, phenomenology is a science of essences, and its data count for it only as examples. In 1910/11 Husserl asks whether the field opened by the reduction can be a field of experience: whether there can be a science of the individual, factual life of consciousness, as natural science is a science of individual, factual nature.
