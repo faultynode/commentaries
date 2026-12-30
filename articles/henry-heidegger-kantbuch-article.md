@@ -24,6 +24,7 @@ title: 'The Borrowed Abyss: Heidegger''s Kantbuch in Michel Henry''s The Essence
   - [The cost Henry does not price](#the-cost-henry-does-not-price)
   - [The verdict](#the-verdict)
 - [X. Conclusion](#x-conclusion)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Heidegger's *Kantbuch* in Michel Henry's *The Essence of Manifestation*

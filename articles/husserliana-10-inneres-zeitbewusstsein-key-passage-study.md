@@ -44,6 +44,7 @@ title: 'How Can a Now Hold What Is No Longer? The Argument of Husserl''s Lecture
   - [7.3 §42, Hua X 88–90: impression as primary consciousness](#73-42-hua-x-8890-impression-as-primary-consciousness)
   - [7.4 §45, Hua X 96–98: what is not in time](#74-45-hua-x-9698-what-is-not-in-time)
 - [Research register](#research-register)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Husserl's Lectures on Internal Time-Consciousness in Its Key Passages

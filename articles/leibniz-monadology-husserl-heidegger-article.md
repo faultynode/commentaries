@@ -18,6 +18,7 @@ title: 'Why the Monad Needs No Window: Leibniz''s Anticipation of Phenomenology 
   - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
   - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
   - [4. Style-guide notes](#4-style-guide-notes)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Leibniz's Anticipation of Phenomenology in Husserl and Heidegger

@@ -46,6 +46,7 @@ title: 'An Experiencing Phenomenology? The Argument of Husserl''s Basic Problems
   - [8.1 §40, Hua XIII 191–192: nothing said about nature](#81-40-hua-xiii-191192-nothing-said-about-nature)
   - [8.2 §§41–42, Hua XIII 192–195: at bottom essence-cognition?](#82-4142-hua-xiii-192195-at-bottom-essence-cognition)
 - [Research register](#research-register)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Husserl's *Basic Problems of Phenomenology* (1910/11) in Its Key Passages

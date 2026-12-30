@@ -49,6 +49,7 @@ title: 'Does Time Reveal Itself as the Horizon of Being? The Argument of Heidegg
   - [9.3 §§79–81, SZ 406–26: world-time and the ordinary concept of time](#93-7981-sz-40626-world-time-and-the-ordinary-concept-of-time)
   - [9.4 §83, SZ 436–37: the closing questions](#94-83-sz-43637-the-closing-questions)
 - [Research register](#research-register)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Heidegger's *Being and Time* in Its Key Passages

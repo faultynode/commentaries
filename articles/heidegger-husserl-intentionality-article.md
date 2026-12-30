@@ -23,6 +23,7 @@ title: 'Intentionality Objectivated: Heidegger''s Terminological Inheritance, 19
   - [3. Load-bearing points resting on the notes' commentary with no primary](#3-load-bearing-points-resting-on-the-notes-commentary-with-no-primary)
   - [4. Directions opened but not taken](#4-directions-opened-but-not-taken)
   - [5. Places the notes appear wrong or internally in tension](#5-places-the-notes-appear-wrong-or-internally-in-tension)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Heidegger's Terminological Inheritance, 1921–1927

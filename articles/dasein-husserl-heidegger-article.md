@@ -21,6 +21,7 @@ title: 'Nothing But to Be: The Concept of Dasein and Its Relation to Husserl''s 
   - [4. Steps that are mine and not the texts'](#4-steps-that-are-mine-and-not-the-texts)
   - [5. Where the notes are thin or in tension](#5-where-the-notes-are-thin-or-in-tension)
   - [6. Directions not taken](#6-directions-not-taken)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Concept of Dasein and Its Relation to Husserl's Phenomenology

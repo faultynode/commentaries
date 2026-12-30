@@ -54,6 +54,7 @@ title: 'What Returns from the Brackets? The Argument of Husserl''s Ideas I in It
   - [6. Directions not taken](#6-directions-not-taken)
   - [7. Word counts by part](#7-word-counts-by-part)
   - [8. Style-guide deviations, by rule ID](#8-style-guide-deviations-by-rule-id)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Husserl's *Ideas I* in Its Key Passages

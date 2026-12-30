@@ -46,6 +46,7 @@ title: 'An Axiom or a Task? The Argument of Husserl''s Cartesian Meditations in 
   - [8.1 §63, Hua I 177–178: the task of a critique of transcendental experience](#81-63-hua-i-177178-the-task-of-a-critique-of-transcendental-experience)
   - [8.2 §64, Hua I 178–183: self-reflection, not an axiom](#82-64-hua-i-178183-self-reflection-not-an-axiom)
 - [Research register](#research-register)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Husserl's *Cartesian Meditations* in Its Key Passages

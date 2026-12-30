@@ -26,6 +26,7 @@ title: 'What Transcendence Surpasses: Husserl and Heidegger, 1907–1936'
   - [8. Citation gaps](#8-citation-gaps)
   - [9. Acquisition queue](#9-acquisition-queue)
   - [10. Style-guide deviations](#10-style-guide-deviations)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Husserl and Heidegger, 1907–1936

@@ -19,6 +19,7 @@ title: 'An I Only by Equivocation: The Transcendental Ego in Husserl and What Be
   - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
   - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
   - [4. Style-guide notes](#4-style-guide-notes)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Transcendental Ego in Husserl and What Becomes of It in Heidegger

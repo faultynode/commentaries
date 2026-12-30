@@ -23,6 +23,7 @@ title: 'The Look and the Rule: Schema and Image in Husserl and in Heidegger''s R
   - [5. Pointers corrected](#5-pointers-corrected)
   - [6. Citation gaps](#6-citation-gaps)
   - [7. Style-guide notes](#7-style-guide-notes)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Schema and Image in Husserl and in Heidegger's Reading of Kant

@@ -19,6 +19,7 @@ title: 'Who Performs the Reduction? Husserl and Heidegger, 1907–1936'
   - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
   - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
   - [4. Style-guide notes](#4-style-guide-notes)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Husserl and Heidegger, 1907–1936

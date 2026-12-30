@@ -51,6 +51,7 @@ title: 'Is Nature a Layer? The Concept of Nature in Husserl''s Ideas II'
   - [12. The prediction](#12-the-prediction)
   - [13. The review](#13-the-review)
   - [14. Write-back](#14-write-back)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Concept of Nature in Husserl's *Ideas II*

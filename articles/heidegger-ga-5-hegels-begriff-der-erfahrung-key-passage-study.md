@@ -42,6 +42,7 @@ title: 'Is Experience the Name of Being? The Argument of Heidegger''s "Hegel''s 
   - [8.3 Abs. 16, GA 5 203–05: "with us" become "not without us"](#83-abs-16-ga-5-20305-with-us-become-not-without-us)
   - [8.4 Abs. 16, GA 5 205–06: no introduction to being](#84-abs-16-ga-5-20506-no-introduction-to-being)
 - [Research register](#research-register)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Argument of Heidegger's "Hegel's Concept of Experience" in Its Key Passages

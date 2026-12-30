@@ -47,6 +47,7 @@ title: 'Is the World Something Subjective? The Concept of World in Husserl and H
   - [9. Acquisition queue](#9-acquisition-queue)
   - [10. Style-guide and prompt deviations](#10-style-guide-and-prompt-deviations)
   - [11. Word counts](#11-word-counts)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Concept of World in Husserl and Heidegger

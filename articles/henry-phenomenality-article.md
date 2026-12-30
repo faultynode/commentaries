@@ -16,6 +16,7 @@ title: 'The Appearing of Appearing: Phenomenality in Michel Henry''s Phénoméno
 - [V. Duality or foundation: two accounts of one relation](#v-duality-or-foundation-two-accounts-of-one-relation)
   - [Essays cited](#essays-cited)
   - [Limits](#limits)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Phenomenality in Michel Henry's *Phénoménologie de la vie*

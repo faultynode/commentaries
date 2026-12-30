@@ -20,6 +20,7 @@ title: 'The Inverse of the Reduction: Dasein and Phenomenological Method, 1919â€
   - [2. Points where the files limit the claims](#2-points-where-the-files-limit-the-claims)
   - [3. Steps that are mine and not the texts'](#3-steps-that-are-mine-and-not-the-texts)
   - [4. Decisions left open to revision](#4-decisions-left-open-to-revision)
+  - [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## Dasein and Phenomenological Method, 1919â€“1931

@@ -58,6 +58,7 @@ title: 'Genesis without History? The Genetic Method at Work in Husserl''s Lectur
   - [12. The prediction](#12-the-prediction)
   - [13. The review](#13-the-review)
   - [14. Write-back](#14-write-back)
+- [Revision of 30 December 2026: journal articles](#revision-of-30-december-2026-journal-articles)
 <!-- toc:end -->
 
 ## The Genetic Method at Work in Husserl's Lectures on Passive Synthesis
