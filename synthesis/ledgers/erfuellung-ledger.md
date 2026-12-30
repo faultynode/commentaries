@@ -4,11 +4,11 @@
 
 *The Sixth Investigation's dynamic — an empty or signitive intention brought to coincidence (Deckung) with intuition, the series of fulfilments running toward adequation, and disappointment (Enttäuschung) as the negative case — and then what becomes of it: Ideas I's grades of evidence, Hua XI on fulfilled and frustrated protention, Erfahrung und Urteil deriving negation from disappointment, Heidegger's categorial intuition in GA 20. Two traps. First, the matcher anchors at a word start only, so a stem carries its family: 'fulfil' finds fulfilment, fulfillment, fulfilled and fulfilling (1,321 hits in 48 of the 53 documents, and it is what bridges the British/American spelling split between translations), while 'unfulfil' has to be listed separately. Second, the obvious English words are withheld on purpose: 'intuition' (3,427 hits, 49 documents), 'evidence' (2,005 in 52), 'empty', 'intuitive' and 'identification' are ordinary words at this scale, and would both swamp the ranking and make any recorded absence meaningless — 'Evidenz' is the reliable handle, as that lexicon entry already says. 'coincidence', 'fullness', 'in person' and 'verification' are kept, and are the ones to set absent_terms against by hand.*
 
-145 units and 1 recorded absences from 12 commentaries.
+181 units and 3 recorded absences from 12 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -72,13 +72,77 @@
   `husserl-thing-and-space-commentary#h3-s54-the-consciousness-of-unity-in-the-sequences-of-images-and-in-the-kinaestheti` · Thing and Space § 54 · [§54. The consciousness of unity in the sequences of images and in the kinaesthetic sequences](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-consciousness-of-unity-in-the-sequences-of-images-and-in-the-kinaesthetic-sequences)
   > the i-component fulfills itself, penetrates the next phase, is again fulfilled, and so on. Every i is both fulfillment and fulfilling, through its apprehensional function.
 
+- **introduced** · `erfuellung/thing-and-space/013` · *absolutely giving consciousness*
+  As an absolutely giving consciousness, reflective perception of the reduced lived experience possesses its object so that disbelief and doubt are precluded; belief in the ordinary sense is a mere aiming at Being whose goal is not yet given, whereas absolutely giving perception seizes what is self-given.
+  `husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin` · Thing and Space § 8 · [§8. The absolute givenness of perception in phenomenological reflection. Broadening of the concept of perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-absolute-givenness-of-perception-in-phenomenological-reflection-broadening-of-the-concept-of-perception)
+  > In a certain sense, it even precludes belief — for belief in the ordinary sense is a mere *aiming at* Being. In aiming, the goal is not yet given; it must still be attained. In absolutely giving perception, by contrast, the perceptual grasp is a *seizing* of what is self-given.
+
+- **introduced** · `erfuellung/thing-and-space/014` · *presenting and seizing perception*
+  Two kinds of perception are distinguished: one that merely presents its object in the flesh (outer perception, where doubt and disbelief remain possible) and one that also seizes its object in the flesh (reflective perception of the reduced lived experience, where doubt is in principle precluded).
+  `husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin` · Thing and Space § 8 · [§8. The absolute givenness of perception in phenomenological reflection. Broadening of the concept of perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-absolute-givenness-of-perception-in-phenomenological-reflection-broadening-of-the-concept-of-perception)
+  > Second, the perception whose essence it is not only to present but also to **seize** the object itself in the flesh — reflective phenomenological perception, where the lived experience is possessed absolutely, where no gap remains between the consciousness and its object, where doubt is in principle precluded.
+
+- **introduced** · `erfuellung/thing-and-space/015` · *absolute givenness*
+  The presenting/seizing distinction is extended to essences: an essence clarified from intuitions of houses merely presents itself, while the essence of a type of lived experience, grasped in the reduction and in immanent abstraction, is an absolute givenness.
+  `husserl-thing-and-space-commentary#h3-s8-the-absolute-givenness-of-perception-in-phenomenological-reflection-broadenin` · Thing and Space § 8 · [§8. The absolute givenness of perception in phenomenological reflection. Broadening of the concept of perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-absolute-givenness-of-perception-in-phenomenological-reflection-broadening-of-the-concept-of-perception)
+  > On the other hand, an essence can be given absolutely and indubitably: the essence of a type of lived experience, grasped in the phenomenological reduction and in intuitive abstraction, does not merely present itself but is an **absolute givenness** in rigorous "immanent" abstraction.
+
+- **introduced** · `erfuellung/thing-and-space/016` · *having and positing*
+  The self-possession of evident perception consists in a having and a positing that analysis cannot separate; the having is a real (reell) having in which the object is genuinely possessed.
+  `husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc` · Thing and Space § 9 · [§9. Self-posing perceptions and presentational perceptions. Inseparability of perception and belief within self-posing perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#self-posing-perceptions-and-presentational-perceptions-inseparability-of-perception-and-belief-within-self-posing-perception)
+  > The self-possession of evident perception consists in a **having and positing** that analysis cannot separate. The having is a real (*reell*) having — the object is genuinely possessed in the perception.
+
+- **introduced** · `erfuellung/thing-and-space/017` · *self-posing*
+  Self-posing is excluded for the thing: although the thing presents itself in the flesh in every individual perception, there is a necessary transcendence of thinghood.
+  `husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc` · Thing and Space § 9 · [§9. Self-posing perceptions and presentational perceptions. Inseparability of perception and belief within self-posing perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#self-posing-perceptions-and-presentational-perceptions-inseparability-of-perception-and-belief-within-self-posing-perception)
+  > On the contrary, there is a **necessary transcendence of thinghood**: although the thing presents itself in the flesh in every individual perception, self-posing is excluded for it.
+
+- **introduced** · `erfuellung/thing-and-space/018` · *perfection of the presentation*
+  The perceptual nexus, the continuous manifold of perceptions in which the thing is progressively given, exhibits degrees of increase toward the perfection of the presentation, in which something akin to self-posing is carried out.
+  `husserl-thing-and-space-commentary#h3-s9-self-posing-perceptions-and-presentational-perceptions-inseparability-of-perc` · Thing and Space § 9 · [§9. Self-posing perceptions and presentational perceptions. Inseparability of perception and belief within self-posing perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#self-posing-perceptions-and-presentational-perceptions-inseparability-of-perception-and-belief-within-self-posing-perception)
+  > On the other hand, the perceptual *nexus* — the continuous manifold of perceptions through which the thing is progressively given — exhibits "degrees of increase toward the 'perfection' of the presentation, in which something akin to self-posing is carried out."
+
+- **introduced** · `erfuellung/thing-and-space/019` · *identity-consciousness*
+  Perceptions differing in real content are perceptions of the same object through an identity-consciousness, itself given in a self-posing, which binds perception to perception; it is not itself a thing-perception but is in a certain sense a giving consciousness.
+  `husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep` · Thing and Space § 10 · [§10. Identity-consciousness and difference-consciousness in presentational perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#identity-consciousness-and-difference-consciousness-in-presentational-perception)
+  > An **identity-consciousness** — a peculiar phenomenon, itself given in a self-posing — binds perception together with perception. This consciousness is not a perception in the manner of the examples at hand (it is not itself a thing-perception), but it is in a certain sense a giving consciousness
+
+- **revised** · `erfuellung/thing-and-space/020` · *identity-consciousness*
+  The identity-consciousness remains a merely representational identity-consciousness, a mere intending of identity compatible with disbelief and doubt.
+  `husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep` · Thing and Space § 10 · [§10. Identity-consciousness and difference-consciousness in presentational perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#identity-consciousness-and-difference-consciousness-in-presentational-perception)
+  > And the identity-consciousness, although it constitutes the consciousness of identity, remains in a certain sense a merely representational identity-consciousness — a mere intending of identity. It is compatible with disbelief and doubt as to the actuality of the identity.
+
+- **introduced** · `erfuellung/thing-and-space/021` · *conflict*
+  Difference-consciousness arises characteristically when an identity-consciousness is disrupted: an intention toward identity grasps two perceptions of different objects as one, and this intention conflicts with them as given in the intuition that takes them together.
+  `husserl-thing-and-space-commentary#h3-s10-identity-consciousness-and-difference-consciousness-in-presentational-percep` · Thing and Space § 10 · [§10. Identity-consciousness and difference-consciousness in presentational perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#identity-consciousness-and-difference-consciousness-in-presentational-perception)
+  > This arises characteristically when an identity-consciousness is disrupted: if we had an identity-consciousness connecting P₁ and P₂, and then substituted for P₂ a P₁' belonging to another object, the non-identity would "leap out." An intention toward identity grasps P₁ and P₁' as one, but this intention "conflicts" with P₁ and P₁' as given in the intuition that takes them together.
+
+- **presupposed** · `erfuellung/thing-and-space/022` · *empty or full intention*
+  Identity-consciousness has modes and levels: it can be an empty or a full intention, identity being intended in merely symbolic thinking or properly identified on the basis of full intuitions, in which case the synthetic act acquires the character of intuition.
+  `husserl-thing-and-space-commentary#h3-s12-the-relation-of-part-and-whole-in-presentational-perception-partial-and-tota` · Thing and Space § 12 · [§12. The relation of part and whole in presentational perception. Partial and total identification](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-relation-of-part-and-whole-in-presentational-perception-partial-and-total-identification)
+  > It can be an empty or full intention — one can intend identity in merely symbolic thinking without "properly" having it before one's eyes. Proper identification can be carried out on the basis of empty intentions of the members of the conjunction, or on the basis of full intuitions. The synthetic act itself then acquires the character of intuition.
+
+- **introduced** · `erfuellung/thing-and-space/023` · *self-giving consciousness*
+  Where two absolutely self-giving acts are joined through a proper identity-consciousness, that identity-consciousness is necessarily self-giving; the intuition of the relation of an immanent whole to its real parts is likewise absolutely giving.
+  `husserl-thing-and-space-commentary#h3-s12-the-relation-of-part-and-whole-in-presentational-perception-partial-and-tota` · Thing and Space § 12 · [§12. The relation of part and whole in presentational perception. Partial and total identification](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#the-relation-of-part-and-whole-in-presentational-perception-partial-and-total-identification)
+  > Husserl formulates the proposition: where two absolutely self-giving acts are joined through a proper identity-consciousness, the latter is necessarily a self-giving consciousness. In the phenomenological analysis, when we synthesize an immanent whole and its real parts in a self-posing, the intuition of the part-relation is also absolutely giving.
+
+- **presupposed** · `erfuellung/thing-and-space/024` · *absolute evidence*
+  Against the objection that analysis falsifies its object, the synthesis of the perception of the whole with the perception of the part in self-posing identification is absolute evidence that the whole has the part.
+  `husserl-thing-and-space-commentary#h3-s13-rejection-of-a-misunderstanding-articulation-of-the-giving-consciousness-not` · Thing and Space § 13 · [§13. Rejection of a misunderstanding: articulation of the giving consciousness not an articulation of the object](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#rejection-of-a-misunderstanding-articulation-of-the-giving-consciousness-not-an-articulation-of-the-object)
+  > Considered directly: in the self-posing identification, the perception of the whole and the perception of the part are brought into synthesis. This synthesis is **absolute evidence** — the absolutely giving consciousness that the whole has the part.
+
 #### Recorded absences
 
 - **absent** · `husserl-thing-and-space-commentary#h3-s5-presence-in-the-flesh-and-belief-perception-perzeption-and-position-taking`
   Expected because: The section separates presence in the flesh from perceptual belief through unmasked hallucination and perceptual doubt, the cases where the Sixth Investigation's disappointment and conflict would apply.
   [§5. Presence in the flesh and belief. Perception \[Perzeption\] and position-taking](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#presence-in-the-flesh-and-belief-perception-perzeption-and-position-taking)
 
-*Partial pass: Read in full: §§ 4, 5, 32 and 33. § 18: only the paragraphs containing 'fulfil', 'empty' or 'leer'. Units 011-012 (added 2026-11-25) come from § 30 (anticipatory-intention paragraph) and § 54 (i-component paragraph) only. Not read: §§ 8-9, 31, 36-37, 51, 62 (9-17 term hits each), § 84 and the further sections with hits.*
+- **absent** · `husserl-thing-and-space-commentary#h3-s11-resolution-of-a-difficulty-even-intentional-components-of-perception-given-i`
+  Expected because: The section answers how evident assertions about a transcendent object not really immanent in perception are possible, the point where intuitive fulfilment of the intention would be the expected answer; it answers through fittingness for identity-consciousness instead.
+  [§11. Resolution of a difficulty: even intentional components of perception given in the mode of self-posing](https://faultynode.github.io/commentaries/commentaries/husserl/husserl-thing-and-space-commentary.html#resolution-of-a-difficulty-even-intentional-components-of-perception-given-in-the-mode-of-self-posing)
+
+*Partial pass: Read in full: §§ 4, 5, 32 and 33; Chapter 2, §§ 8-13 (units 013-024 and the § 11 absence, added 2026-12-18). § 18: only the paragraphs containing 'fulfil', 'empty' or 'leer'. Units 011-012 (added 2026-11-25) come from § 30 (anticipatory-intention paragraph) and § 54 (i-component paragraph) only. Not read: §§ 31, 36-37, 51, 62 (9-17 term hits each), § 84 and the further sections with hits.*
 
 ### 1913-1928 - Husserl, Hua 3 — Ideas I, Parts 3–4
 
@@ -261,7 +325,67 @@
   `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s22-the-different-relationships-of-intention-and-the-intended-self-secondary-ver` · Hua XI § 22 · [§22. The Different Relationships of Intention and the Intended Self. Secondary Verification](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-different-relationships-of-intention-and-the-intended-self-secondary-verification)
   > Evidence is nothing other than consciousness of the *adaequatio rei et intellectus* carried out in the originality of possessing the self. But does evidence yield truth in the full sense? Truth is definitiveness.
 
-*Partial pass: Read in full: §§ 2, 5, 6, 16, 20, 21 and 22. Not read: §§ 3-4, 18-19, 23 (6-18 term hits each), the remaining sections of Division 2, and the rest of the commentary.*
+- **presupposed** · `erfuellung/hua-11/013` · *fulfillment*
+  In the formation of unity through the transition of appearances the fundamental relationship is intention and fulfillment; the empty pointing ahead acquires fullness and, being determinable indeterminacy, also brings closer determination.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s3-the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal` · Hua XI § 3 · [§3. The Possibility of Our Acquired Knowledge Being Freely at Our Disposal](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal)
+  > The fundamental relationship is intention and fulfillment. The empty pointing ahead acquires corresponding fullness; since its nature is determinable indeterminacy, it also brings closer determination
+
+- **presupposed** · `erfuellung/hua-11/014` · *partial fulfillment*
+  The empty outer horizon achieves partial fulfillment while the unfulfilled part passes into the horizon of new appearance, and what has appeared is retained in empty consciousness.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s3-the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal` · Hua XI § 3 · [§3. The Possibility of Our Acquired Knowledge Being Freely at Our Disposal](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal)
+  > The empty outer horizon intertwined with appearances achieves partial fulfillment; the unfulfilled part passes into the horizon of new appearance.
+
+- **introduced** · `erfuellung/hua-11/015` · *expectation*
+  Which unfulfilled intentions are fulfilled depends on the direction of the perceptual process: along a given line empty intentions become expectations fulfilled from current kinaestheses, while the remaining empty horizons stay in dead potentiality.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s3-the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal` · Hua XI § 3 · [§3. The Possibility of Our Acquired Knowledge Being Freely at Our Disposal](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-possibility-of-our-acquired-knowledge-being-freely-at-our-disposal)
+  > Along a given line, empty intentions are transformed into expectations; these are continuously fulfilled in the sense of arousing and steadily fulfilling expectations stemming from current kinaestheses, while remaining empty horizons are left in dead potentiality.
+
+- **introduced** · `erfuellung/hua-11/016` · *inadequate givenness*
+  Genuine exhibition of a spatial object is not possession on the model of immanence but a partially fulfilled intention containing unfulfilled indications; inadequation is not a lack a higher intellect could overcome.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s4-the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception` · Hua XI § 4 · [§4. The Relation of esse and percipi in Immanent and Transcendent Perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception)
+  > Genuine exhibition is itself not a pure possession on the model of immanence with its *esse* = *percipi*; it is a partially fulfilled intention containing unfulfilled indications.
+
+- **introduced** · `erfuellung/hua-11/017` · *idea of the completely determined object*
+  An unattainable idea in infinity belongs to every external perception, the completely determined object; every perceptual object is a flowing approximation to it, grasping into an emptiness that calls for fulfillment.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s4-the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception` · Hua XI § 4 · [§4. The Relation of esse and percipi in Immanent and Transcendent Perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception)
+  > What we grasp pretends to be its essence, and is, but only in incomplete approximation—grasping something of it while also grasping into an emptiness crying out for fulfillment.
+
+- **introduced** · `erfuellung/hua-11/018` · *prefiguring*
+  A prefiguring intention is one whose pursuit in an appropriate direction of perception yields either fulfillment as determining more closely or disappointment, annulment of sense and crossing out; open counter-possibilities have no such prefiguring.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s4-the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception` · Hua XI § 4 · [§4. The Relation of esse and percipi in Immanent and Transcendent Perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception)
+  > It belongs to the essence of such a prefiguring intention that pursuing an appropriate direction of perception would yield either fulfillment (the process of determining more closely) or, as a counterpart, disappointment, annulment of sense, and crossing out.
+
+- **introduced** · `erfuellung/hua-11/019` · *optimal givenness*
+  Against the threat that perception is an exchange never cashed in, appearances as fulfillments of prefigured intentions point ahead to ideal limits reached by continuous series of fulfillment, for single features rather than the whole object.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s4-the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception` · Hua XI § 4 · [§4. The Relation of esse and percipi in Immanent and Transcendent Perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-relation-of-esse-and-percipi-in-immanent-and-transcendent-perception)
+  > Even in incomplete fulfillment, genuine appearances as fulfillments of prefigured intentions point ahead to ideal limits as goals—these are reached by continuous series of fulfillment.
+
+- **introduced** · `erfuellung/hua-11/020` · *empty presentation*
+  Empty presentations present only in an inauthentic sense; in their synthesis with an intuition an evidence-consciousness arises that the same object emptily meant is genuinely there in intuition.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s18-description-of-the-possible-types-of-empty-presentation` · Hua XI § 18 · [§18. Description of the Possible Types of Empty Presentation](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#description-of-the-possible-types-of-empty-presentation)
+  > In the synthesis, we gain an evidence-consciousness: the same object emptily meant is there in intuition genuinely.
+
+- **introduced** · `erfuellung/hua-11/021` · *passive intention*
+  Presentations awakened in associative synthesis point beyond themselves and gain the character of intention as teleological directedness, which Husserl names passive intention; original retentions lack this directedness.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s18-description-of-the-possible-types-of-empty-presentation` · Hua XI § 18 · [§18. Description of the Possible Types of Empty Presentation](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#description-of-the-possible-types-of-empty-presentation)
+  > They concern presentations that point beyond themselves to other presentations, which thereby gain the character of specific "intention"—teleological directedness, being-intended, meantness. For want of terms, Husserl uses the apposition "passive": passive intention.
+
+- **revised** · `erfuellung/hua-11/022` · *fulfillment of intention*
+  Bringing an empty presentation to intuition has two modes, merely clarifying picturing and specific fulfillment of intention; mere filling of emptiness is not yet fulfillment, which for expectation is identification with the arriving object, i.e. confirmation.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s19-picturing-clarifying-and-confirmation-in-the-syntheses-of-bringing-to-intuit` · Hua XI § 19 · [§19. Picturing, Clarifying, and Confirmation in the Syntheses of Bringing to Intuition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#picturing-clarifying-and-confirmation-in-the-syntheses-of-bringing-to-intuition)
+  > Merely filling emptiness is not yet fulfillment of intention—what occurs beyond what is prefigured is characterized not as mere filling but as determining more closely, and has the character of fulfillment.
+
+- **introduced** · `erfuellung/hua-11/023` · *confirmation*
+  For directed retentions clarifying and confirming are not sharply distinguished: bringing a memory to intuition is necessarily self-giving and thus fulfilling-confirming, and a purely fulfilling confirmation is an ideal limit-case.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s19-picturing-clarifying-and-confirmation-in-the-syntheses-of-bringing-to-intuit` · Hua XI § 19 · [§19. Picturing, Clarifying, and Confirmation in the Syntheses of Bringing to Intuition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#picturing-clarifying-and-confirmation-in-the-syntheses-of-bringing-to-intuition)
+  > A remembering can also be picturing, but it cannot *merely* be picturing; it is simultaneously and necessarily self-giving and thus fulfilling-confirming.
+
+- **introduced** · `erfuellung/hua-11/024` · *open intention*
+  Doxic life in pure passivity takes the shape of passive intention striving toward self-givennesses and issuing in syntheses of fulfillment; external experience leads into infinity because each experience remains an open intention with unfulfilled dimensions.
+  `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary#h3-s23-the-problematic-character-of-a-verification-that-is-possible-for-all-intenti` · Hua XI § 23 · [§23. The Problematic Character of a Verification that is Possible for All Intentions and Its Consequence for Belief in Experience](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary.html#the-problematic-character-of-a-verification-that-is-possible-for-all-intentions-and-its-consequence-for-belief-in-experience)
+  > External experience leads *eo ipso* into infinity—each experience is still an open intention with unfulfilled dimensions.
+
+*Partial pass: Read in full: §§ 2, 3, 4, 5, 6, 16, 17, 18, 19, 20, 21, 22 and 23. Not read: the other sections of Division 2 and Chapter 3 (§§ 1, 7-15, 24-25, 38, 44-48 carry 2-6 term hits each), Part 1, Part 3, the Translator's Introduction, the Supplementary Texts, and the opening overview section.*
 
 ### 1921 - Husserl, Hua 19/2 — Sixth Logical Investigation
 
@@ -414,7 +538,7 @@
 
 *Read alongside the spine, not on it. A commentator's date orders the reception, not the doctrine.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -470,7 +594,7 @@
 
 *Partial pass: § 1, § 3 and § 37 (lines 27-58, 97-148 and the paragraph at line 1843): the paragraphs carrying fulfilment vocabulary. Searched but yielding no unit: §§ 10, 41, 49, 50 and 51 (their hits are "coincidence" in the sense of non-coincidence of being with itself, "verification", "in person", "disappointed"; none is intuitive fulfilment). Not read in full: § 37 beyond the one paragraph, §§ 7, 32, 57 and the rest of the commentary.*
 
-### 1989 - Commentary on Jean-Luc Marion, Réduction et donation: Recherches sur Husserl, Heidegger et la phénoménologie
+### 1989 - Marion, Réduction et donation
 
 `marion-reduction-et-donation-commentary`
 
@@ -516,7 +640,7 @@
 
 *Partial pass: Chapter I, sections 2, 5, 6 and 7: the paragraphs carrying fulfilment vocabulary (lines 48-57 and 72-103). Not read: Chapter I sections 1, 3 and 4, II.3 and II.6, and Chapters II onward otherwise.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -684,14 +808,17 @@
 - `husserliana-4-ideas-ii-commentary` - 47 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 42 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 42 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 41 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 37 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 35 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 35 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 32 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 32 term hits, no record
 - `husserl-natur-und-geist-commentary` - 31 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 30 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 29 term hits, no record
 - `husserliana-9-phenomenological-psychology-commentary` - 29 term hits, no record
+- `derrida-la-dissemination-commentary` - 28 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 28 term hits, no record
 - `husserl-krisis-commentary` - 28 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 26 term hits, no record
@@ -708,6 +835,7 @@
 - `picht-de-anima-commentary` - 11 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 10 term hits, no record
 - `wittgenstein-tractatus-logico-philosophicus-commentary` - 10 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 9 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 9 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 8 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 8 term hits, no record
@@ -718,6 +846,7 @@
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 6 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 5 term hits, no record
 - `descartes-passions-de-lame-commentary` - 4 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 3 term hits, no record
 - `freud-das-unbewusste-commentary` - 3 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 3 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 2 term hits, no record

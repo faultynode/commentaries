@@ -134,7 +134,7 @@
 
 *Partial pass: The care of knowing where the course builds it: SS 7, 12, 16 and 22 in Chapter Two, S 37 in the Descartes chapters and S 50 at the close, with two checked absences in the Descartes material. The remaining SS carry term hits and have not been extracted.*
 
-### 1924 - Commentary on Heidegger, Grundbegriffe der aristotelischen Philosophie (GA 18), pp. 1–268 (Einleitung and Erster Teil)
+### 1924 - Heidegger, GA 18 — Grundbegriffe der aristotelischen Philosophie
 
 `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary`
 
@@ -233,7 +233,7 @@
   The English 'caring for one's own Dasein' occurs in the surrounding discussion of the physician who heals himself; it renders no German term of the family.
   [a) The idea of εὐδαιμονία (Nic. Eth. X, 6). The ontological sense of εὐδαιμονία as the completed being of the ψυχή](https://faultynode.github.io/commentaries/commentaries/heidegger/heidegger-ga-19-platon-sophistes-commentary.html#a-the-idea-of--nic-eth-x-6-the-ontological-sense-of--as-the-completed-being-of-the)
 
-### 1925 - Commentary on Heidegger, Prolegomena zur Geschichte des Zeitbegriffs (GA 20)
+### 1925 - Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 
 `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`
 
@@ -333,6 +333,7 @@
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 59 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 58 term hits, no record
 - `derrida-writing-and-difference-commentary` - 57 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 54 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 52 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 51 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 50 term hits, no record
@@ -349,7 +350,9 @@
 - `husserliana-26-theory-of-meaning-commentary` - 37 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 36 term hits, no record
 - `husserliana-17-formal-and-transcendental-logic-commentary` - 34 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 32 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 30 term hits, no record
+- `derrida-la-dissemination-commentary` - 29 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 29 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 27 term hits, no record
 - `aristotle-de-anima-commentary` - 26 term hits, no record
@@ -359,6 +362,7 @@
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 23 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 19 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 19 term hits, no record
 - `husserl-krisis-commentary` - 19 term hits, no record
 - `picht-de-anima-commentary` - 18 term hits, no record
@@ -367,6 +371,7 @@
 - `franck-chair-et-corps-commentary` - 16 term hits, no record
 - `husserl-prolegomena-commentary` - 16 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 16 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 15 term hits, no record
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 15 term hits, no record
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 14 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 13 term hits, no record

@@ -8,7 +8,7 @@
 
 ## Primary corpus, by composition or delivery date
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -486,7 +486,7 @@
 
 *Partial pass: § 6 a (the always-being as the object of episteme), § 11 b (the temporal character of the as-soon-as/then nexus) and § 23 c (the moment of vision against the aei). The eight other sections with term hits are not extracted.*
 
-### 1925 - Commentary on Heidegger, Prolegomena zur Geschichte des Zeitbegriffs (GA 20)
+### 1925 - Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 
 `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`
 
@@ -969,7 +969,7 @@
 
 *Partial pass: Sections VI and XI, where omnitemporality and the Living Present carry the argument. Sections III, V, VII and X, which also carry term hits, are not extracted.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -1143,7 +1143,7 @@
 
 *Partial pass: The Introduction, which carries 47 of the file's 64 term hits and states the Zeitlichkeit/Temporalität distinction the book turns on. Chapters I and II, which carry the rest, are not extracted.*
 
-### 1986 - Jean-Luc Marion, Sur le prisme métaphysique de Descartes — Commentary
+### 1986 - Marion, Sur le prisme métaphysique de Descartes
 
 `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
 
@@ -1204,7 +1204,7 @@
 
 *Partial pass: §§ 14-15 of III. Ego, which carry 47 of the file's 50 term hits. §§ 12 and 20, with one and two hits, are not extracted.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -1369,17 +1369,20 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
-- `husserliana-10-inneres-zeitbewusstsein-commentary` - 660 term hits, no record
+- `husserliana-10-inneres-zeitbewusstsein-commentary` - 661 term hits, no record
 - `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 599 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 223 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 221 term hits, no record
 - `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 147 term hits, no record
 - `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 143 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 79 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 66 term hits, no record
 - `husserliana-36-transzendentaler-idealismus-commentary` - 59 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 50 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 49 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 38 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 35 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 27 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 25 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 24 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 20 term hits, no record
@@ -1399,6 +1402,7 @@
 - `husserliana-5-ideas-iii-commentary` - 11 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 10 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 8 term hits, no record
+- `derrida-la-dissemination-commentary` - 8 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 8 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 7 term hits, no record
 - `kern-husserl-and-kant-commentary` - 7 term hits, no record
@@ -1415,5 +1419,6 @@
 - `descartes-discours-de-la-methode-commentary` - 1 term hit, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 1 term hit, no record
 - `fichte-science-of-knowing-commentary` - 1 term hit, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 1 term hit, no record
 - `husserl-prolegomena-commentary` - 1 term hit, no record
 - `leibniz-monadology-commentary` - 1 term hit, no record

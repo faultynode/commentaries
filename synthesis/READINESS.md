@@ -20,6 +20,7 @@ A comparative pair (the reading text R takes up the read text P) needs an inheri
 
 Reception commentaries are reading texts by definition. Each needs a Stage 3 pass (`synthesis/prompts/inheritance-prompt.md`) before it can be paired.
 
+- [ ] `franck-heidegger-et-le-christianisme-commentary` (2004)
 - [ ] `henry-phenomenologie-de-la-vie-1-commentary` (1965)
 - [ ] `henry-phenomenologie-de-la-vie-2-commentary` (2003)
 
@@ -28,7 +29,11 @@ Reception commentaries are reading texts by definition. Each needs a Stage 3 pas
 With no entry, a commentary's role (primary or reception) is unrecorded, so it cannot be told apart as R or P, and a pair with it cannot be dated.
 
 - [ ] `bergson-essai-sur-les-donnees-immediates-commentary`
+- [ ] `derrida-de-la-grammatologie-commentary`
+- [ ] `derrida-la-dissemination-commentary`
+- [ ] `derrida-marges-de-la-philosophie-commentary`
 - [ ] `derrida-writing-and-difference-commentary`
+- [ ] `franck-dramatique-des-phenomenes-commentary`
 - [ ] `franck-nietzsche-et-lombre-de-dieu-commentary`
 - [ ] `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary`
 - [ ] `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary`
@@ -83,4 +88,4 @@ Ranked by `scripts/comparative_candidates.py`: engagements weighted by mode (des
 - [ ] `kern-husserl-and-kant-commentary` reads `kant-kritik-der-reinen-vernunft-commentary` - score 18.0 · 7 engagements (2 acknowledged-debt, 2 polemical-rejection, 2 terminological-borrowing, 1 destructive-appropriation) · names *Kritik der reinen Vernunft*
 - [ ] `husserliana-1-cartesianische-meditationen-commentary` reads `descartes-meditationes-de-prima-philosophia-commentary` - score 16.5 · 5 engagements (2 acknowledged-debt, 2 destructive-appropriation, 1 polemical-rejection) · names *Meditationes de prima philosophia*
 - [ ] `marion-sur-le-prisme-metaphysique-de-descartes-commentary` reads `heidegger-sein-und-zeit-commentary` - score 16.5 · 6 engagements (3 polemical-rejection, 2 acknowledged-debt, 1 terminological-borrowing) · names *Sein und Zeit*
-- ... 480 more; see `comparative_candidates.py --all`
+- ... 485 more; see `comparative_candidates.py --all`

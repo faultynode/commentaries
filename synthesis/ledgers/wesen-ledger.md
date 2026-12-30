@@ -51,7 +51,7 @@
 
 *Partial pass: Covers § 21 (the intentional and the meaning-essence) in full and § 23 (matter as a founding act of mere presenting) for its essential-law statement. The rest of the Investigation - Chapter One, the remainder of Chapters Two to Four, and the Appendix - was keyword-scanned only. Note that this commentary's essence-vocabulary is almost entirely 'intentional essence' and 'meaning-essence' in the Investigations' technical sense, not the eidetic sense of later Husserl.*
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -944,7 +944,7 @@
 
 *Partial pass: Covers the eidetic material of section II (the Kantian 'always already effected' reduction, geometry among the pure eidetic sciences, and the aporia of an eidetics of the origin) and of section X (the vague morphological essences, their rigour, and the distinction of idealizing ideation from Wesensschau). Sections I, III-IX and XI were keyword-scanned only; section XI's essence-hits in particular were not read closely.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -1096,7 +1096,7 @@
 
 *Partial pass: Covers Chapter Five (eidetic reduction and archi-facticity) in full. Chapters One, Four and Six, which carry the remaining hits, were keyword-scanned only.*
 
-### 1986 - Jean-Luc Marion, Sur le prisme métaphysique de Descartes — Commentary
+### 1986 - Marion, Sur le prisme métaphysique de Descartes
 
 `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
 
@@ -1129,7 +1129,7 @@
 
 *Partial pass: Covers chapter II §6 (p. 80-82, the Rule XIV figuratum passage) and chapter IV §20 (pp. 276-281, the fifth-Meditation 'true and immutable natures' passage) in full. Chapter I (§§1-5, pp. 1-72), the ego/substance material of chapter III not already read (roughly pp. 160-176), and chapter V (Pascal, pp. 296-324) were only keyword-scanned for the theme's search terms, not read paragraph by paragraph.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -1319,11 +1319,14 @@
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 141 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 122 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 119 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 112 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 110 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 107 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 103 term hits, no record
 - `husserl-natur-und-geist-commentary` - 102 term hits, no record
 - `marion-reduction-et-donation-commentary` - 100 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 99 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 90 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 81 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 77 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 73 term hits, no record
@@ -1331,6 +1334,7 @@
 - `husserliana-39-die-lebenswelt-commentary` - 63 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 61 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 60 term hits, no record
+- `derrida-la-dissemination-commentary` - 59 term hits, no record
 - `derrida-writing-and-difference-commentary` - 58 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 58 term hits, no record
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 52 term hits, no record
@@ -1341,6 +1345,7 @@
 - `franck-heidegger-and-the-problem-of-space-commentary` - 42 term hits, no record
 - `husserliana-43-2-studien-zur-struktur-des-bewusstseins-commentary` - 41 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 36 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 35 term hits, no record
 - `wittgenstein-tractatus-logico-philosophicus-commentary` - 34 term hits, no record
 - `husserl-krisis-commentary` - 31 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 24 term hits, no record

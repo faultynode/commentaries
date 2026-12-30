@@ -191,7 +191,7 @@
 
 *Partial pass: Extracts from central sections on the foundational doctrine of acts (§18 on simple/composite acts, §23 on matter as founding presentation, §32 on double sense of presentation, §35 on nominal-propositional distinction, §37-39 on objectivating acts and modifications, §41-42 on presentation-basis and composite act laws). Focuses on the asymmetric founding relations where higher-order intentional acts (emotions, judgments, nominalizations) depend necessarily on lower acts (perceptions, presentations, objectivations).*
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -1333,7 +1333,7 @@
 
 *Partial pass: Scanned § II (lines 57-140) and § VII (lines 289-368), the two densest sections for this theme. §§ I, III-VI and VIII-XI are not covered.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -1485,7 +1485,7 @@
 
 *Partial pass: The Introduction, Chapter I §§ 1-3, Chapter IV, Chapter VI and the Conclusion, at the places where the commentary states an ontological founding relation. Not covered: Chapter II (The Subjective Body), Chapter III (Movement and Sensing) in its three sections, and Chapter V (Cartesian Dualism).*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -1750,7 +1750,9 @@
 - `husserliana-7-erste-philosophie-i-commentary` - 216 term hits, no record
 - `husserliana-11-analyses-concerning-passive-and-active-synthesis-commentary` - 211 term hits, no record
 - `husserliana-17-formal-and-transcendental-logic-commentary` - 207 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 193 term hits, no record
 - `husserliana-5-ideas-iii-commentary` - 190 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 181 term hits, no record
 - `husserl-prolegomena-commentary` - 179 term hits, no record
 - `marion-sur-le-prisme-metaphysique-de-descartes-commentary` - 175 term hits, no record
 - `heidegger-being-and-time-commentary` - 168 term hits, no record
@@ -1765,6 +1767,7 @@
 - `henry-phenomenologie-de-la-vie-2-commentary` - 100 term hits, no record
 - `derrida-writing-and-difference-commentary` - 93 term hits, no record
 - `husserl-krisis-commentary` - 93 term hits, no record
+- `derrida-la-dissemination-commentary` - 82 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 82 term hits, no record
 - `husserliana-1-cartesianische-meditationen-commentary` - 82 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 81 term hits, no record
@@ -1775,6 +1778,7 @@
 - `descartes-passions-de-lame-commentary` - 63 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 55 term hits, no record
 - `picht-de-anima-commentary` - 53 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 49 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 49 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 46 term hits, no record
 - `freud-das-unbewusste-commentary` - 44 term hits, no record
@@ -1788,4 +1792,5 @@
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 21 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 20 term hits, no record
 - `aristotle-de-anima-commentary` - 17 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 13 term hits, no record
 - `wittgenstein-tractatus-logico-philosophicus-nl-commentary` - 4 term hits, no record

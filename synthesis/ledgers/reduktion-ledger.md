@@ -8,7 +8,7 @@
 
 ## Primary corpus, by composition or delivery date
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -497,7 +497,7 @@
 
 *Partial pass: Covers the Tenth Lecture (the Cartesian Meditations), the Thirteenth (empiricist prejudices), the Fourteenth (the exemplariness of natural science), the Twenty-sixth (the positively constructing line) and the Twenty-seventh (metaphysics and theory of cognition). The Ninth, Eleventh and Seventeenth Lectures and the remaining lectures carrying hits are not covered.*
 
-### 1925 - Commentary on Heidegger, Prolegomena zur Geschichte des Zeitbegriffs (GA 20)
+### 1925 - Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 
 `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`
 
@@ -1000,7 +1000,7 @@
 
 *Partial pass: Covers section II (lines 57-140), which carries the commentary's sustained treatment of the reduction of empirical history, the Kant comparison, and the Tran-Duc-Thao dispute. Sections V, VII, IX, X and XI, which also carry hits, are not covered.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -1303,7 +1303,7 @@
 
 *Partial pass: Covers the Introduction and Chapter I, 'The Question of Being'. The later chapters on space are not covered.*
 
-### 1986 - Jean-Luc Marion, Sur le prisme métaphysique de Descartes — Commentary
+### 1986 - Marion, Sur le prisme métaphysique de Descartes
 
 `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
 
@@ -1349,7 +1349,7 @@
 
 *Partial pass: Covers § 6 (a nothing of ontology), § 8 (cogitatio as the first word on the being of beings), § 9 (causa as the second word) and § 25 (the destitution of metaphysics). The remaining sections of Parts I, III and IV carry hits and are not covered.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -1478,8 +1478,11 @@
 - `henry-genealogie-de-la-psychanalyse-commentary` - 102 term hits, no record
 - `husserliana-36-transzendentaler-idealismus-commentary` - 90 term hits, no record
 - `derrida-writing-and-difference-commentary` - 54 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 43 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 38 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 37 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 31 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 24 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 23 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 21 term hits, no record
@@ -1490,12 +1493,14 @@
 - `descartes-discours-de-la-methode-commentary` - 9 term hits, no record
 - `leibniz-monadology-commentary` - 9 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 8 term hits, no record
+- `derrida-la-dissemination-commentary` - 7 term hits, no record
 - `bergson-essai-sur-les-donnees-immediates-commentary` - 6 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 6 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 6 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 5 term hits, no record
 - `fichte-science-of-knowing-commentary` - 5 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 5 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 4 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 4 term hits, no record
 - `wittgenstein-tractatus-logico-philosophicus-commentary` - 4 term hits, no record
 - `descartes-passions-de-lame-commentary` - 3 term hits, no record

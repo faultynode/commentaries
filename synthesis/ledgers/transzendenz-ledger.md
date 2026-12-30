@@ -126,7 +126,7 @@
 
 *Partial pass: Term-led pass over the whole file (lines 1-399): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
 
-### 1905 to 1928 - Commentary on Husserl, Lectures on the Phenomenology of Internal Time-Consciousness (Hua X)
+### 1905 to 1928 - Husserl, Hua 10 — Lectures on the Phenomenology of Internal Time-Consciousness
 
 `husserliana-10-inneres-zeitbewusstsein-commentary`
 
@@ -227,7 +227,7 @@
 
 *Partial pass: Term-led pass over the whole file (lines 1-384): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -1288,7 +1288,7 @@
 
 *Partial pass: Term-led pass over the whole file (lines 1-971): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read. The First to Fourth and Sixth to Eighth Lectures carry none.*
 
-### 1923-1924 - Husserl, Erste Philosophie (1923/24), Second Part: Theory of the Phenomenological Reduction
+### 1923-1924 - Husserl, Hua 8 — Erste Philosophie II
 
 `husserliana-8-erste-philosophie-ii-commentary`
 
@@ -1408,7 +1408,7 @@
 
 *Partial pass: Term-led pass over the whole file (lines 1-1703): every paragraph containing the transcendence family, including bare transcendent and immanent, was read; paragraphs without such a word were not read.*
 
-### 1928 - Heidegger, Metaphysische Anfangsgründe der Logik im Ausgang von Leibniz (GA 26): A Commentary
+### 1928 - Heidegger, GA 26 — Metaphysische Anfangsgründe der Logik
 
 `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary`
 
@@ -2406,7 +2406,7 @@
 
 *Read alongside the spine, not on it. A commentator's date orders the reception, not the doctrine.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -3050,7 +3050,7 @@
 
 *Partial pass: Read in full: the Conclusion (lines 905-1049). In the opening note, the Introduction and Chapters I-VI (lines 7-904) every paragraph containing a theme term was read, which in this commentary is most of the paragraphs that use 'transcendent being'; paragraphs without a hit were not read, so no absences are claimed.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -3358,15 +3358,19 @@
 - `henry-phenomenologie-de-la-vie-2-commentary` - 56 term hits, no record
 - `derrida-introduction-a-lorigine-de-la-geometrie-commentary` - 46 term hits, no record
 - `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 41 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 34 term hits, no record
 - `derrida-writing-and-difference-commentary` - 30 term hits, no record
 - `heidegger-ga-24-die-grundprobleme-der-phanomenologie-commentary` - 25 term hits, no record
 - `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary` - 20 term hits, no record
 - `heidegger-being-and-time-commentary` - 15 term hits, no record
 - `franck-nietzsche-et-lombre-de-dieu-commentary` - 13 term hits, no record
 - `kern-husserl-and-kant-commentary` - 11 term hits, no record
+- `derrida-la-dissemination-commentary` - 10 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 10 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 10 term hits, no record
 - `picht-de-anima-commentary` - 9 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 8 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 6 term hits, no record
 - `kant-kritik-der-reinen-vernunft-commentary` - 6 term hits, no record
 - `fichte-science-of-knowing-commentary` - 5 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 4 term hits, no record
@@ -3378,6 +3382,7 @@
 - `heidegger-ga-5-hegels-begriff-der-erfahrung-commentary` - 3 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 2 term hits, no record
 - `descartes-passions-de-lame-commentary` - 2 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 2 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 2 term hits, no record
 - `leibniz-monadology-commentary` - 2 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 1 term hit, no record

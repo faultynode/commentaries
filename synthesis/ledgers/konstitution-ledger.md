@@ -8,7 +8,7 @@
 
 ## Primary corpus, by composition or delivery date
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -770,7 +770,7 @@
 
 *Partial pass: The Sixth, Seventeenth, Twenty-fifth and Twenty-seventh Lectures. No unit carries a stratum: the commentary has no chronology.json entry and dates nothing in its own text. The remaining lectures of the critical history have not been extracted; four of the longest of them carry no term of the family at all, and one is recorded as an absence.*
 
-### 1925 - Commentary on Heidegger, Prolegomena zur Geschichte des Zeitbegriffs (GA 20)
+### 1925 - Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 
 `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`
 
@@ -1412,7 +1412,7 @@
 
 *Partial pass: Sections II, VI, VII and XI, where the theme carries the argument: the reduction of constituted geometry, constituted against constituting language, writing as the highest possibility of all constitution, and the non-coincidence of the constituting and constituted moments against Cavailles. Sections I, III, IV, V, VIII, IX and X have not been extracted.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -1621,7 +1621,7 @@
 
 *Partial pass: Chapters Four, Five, Six, Eight and Twelve. The absence list is empty and that is a claim, not a default: every section of this commentary over 300 words carries at least two terms of the family, so there is nowhere in it where the theme was expected and is missing. No unit carries a stratum - the commentary has no chronology.json entry and states no date of its own.*
 
-### 1986 - Jean-Luc Marion, Sur le prisme métaphysique de Descartes — Commentary
+### 1986 - Marion, Sur le prisme métaphysique de Descartes
 
 `marion-sur-le-prisme-metaphysique-de-descartes-commentary`
 
@@ -1687,7 +1687,7 @@
 
 *Partial pass: The introduction, S 10, and the conclusion. The pass records a finding that governs the whole file: in this commentary 'constitution' is almost always the onto-theo-logical constitution of metaphysics - a Heideggerian Verfassung, the make-up or set-up of metaphysics - and not Husserlian Konstitution. Nothing in the text marks the difference. SS 1-9 and 11-25 have not been extracted; three of the longest of them carry no term of the family at all and two are recorded as absences.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -1851,7 +1851,9 @@
 - `henry-phenomenologie-de-la-vie-1-commentary` - 96 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 82 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 76 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 73 term hits, no record
 - `heidegger-ga-19-platon-sophistes-commentary` - 72 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 61 term hits, no record
 - `husserliana-19-2-sixth-logical-investigation-commentary` - 61 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 61 term hits, no record
 - `husserliana-3-ideas-i-commentary` - 59 term hits, no record
@@ -1863,6 +1865,7 @@
 - `husserl-krisis-commentary` - 48 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 48 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 46 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 45 term hits, no record
 - `heidegger-ga-18-grundbegriffe-der-aristotelischen-philosophie-commentary` - 42 term hits, no record
 - `heidegger-ga-3-kant-und-das-problem-der-metaphysik-commentary` - 40 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 40 term hits, no record
@@ -1875,6 +1878,7 @@
 - `derrida-writing-and-difference-commentary` - 23 term hits, no record
 - `husserl-prolegomena-commentary` - 22 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 20 term hits, no record
+- `derrida-la-dissemination-commentary` - 17 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 12 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 11 term hits, no record
 - `heidegger-ga-17-einfuhrung-in-die-phanomenologische-forschung-commentary` - 11 term hits, no record
@@ -1882,6 +1886,7 @@
 - `aristotle-de-anima-commentary` - 8 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 8 term hits, no record
 - `leibniz-monadology-commentary` - 7 term hits, no record
+- `franck-heidegger-et-le-christianisme-commentary` - 6 term hits, no record
 - `fichte-science-of-knowing-commentary` - 5 term hits, no record
 - `mohanty-philosophy-of-edmund-husserl-commentary` - 5 term hits, no record
 - `descartes-meditationes-de-prima-philosophia-commentary` - 4 term hits, no record

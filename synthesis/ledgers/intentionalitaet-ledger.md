@@ -223,7 +223,7 @@
 
 *Partial pass: Covers the doctrinal core of the Fifth Investigation: Chapter Two (SS 9-21) on the descriptive essence of the act as intentional experience, the warding-off of the 'immanent object', the ego-relation, the act-class against Natorp, intentional feelings, the real/intentional content distinction and the three concepts of intentional content (object, matter/quality, intentional essence); the Appendix (image-theory, the analytic identity of intentional and real object); and Chapter Five SS 37-39 on the objectivating act, positing/non-positing modification, and nominalization. Not covered: the Introduction, Chapter One (ego, inner perception), Chapters Three-Four (matter/quality debates, judgment), Chapter Five SS 40-43, Chapter Six.*
 
-### 1907 - Husserl's Thing and Space (1907)
+### 1907 - Husserl, Thing and Space
 
 `husserl-thing-and-space-commentary`
 
@@ -1720,7 +1720,7 @@
 
 *Partial pass: No units: the theme's technical terms do not occur in this commentary at all. Four absences are recorded at the sections where the theme was expected and where the term-density ranking pointed - the five modes of aletheuein, the recapitulation on matter-directedness and sophistry, the delimitation of dialectic and sophistry against First Philosophy, and the orthotes of euboulia. Not covered in the sense of a reading pass: the commentary was read only for this theme's terms and for the four sections named, so nothing here is a claim about the course's doctrine beyond the recorded absences. A structural pass - looking for the work intentionality does rather than for the word - is a separate task, as gap-004 says for sorge.*
 
-### 1925 - Commentary on Heidegger, Prolegomena zur Geschichte des Zeitbegriffs (GA 20)
+### 1925 - Heidegger, GA 20 — Prolegomena zur Geschichte des Zeitbegriffs
 
 `heidegger-ga-20-prolegomena-zur-geschichte-des-zeitbegriffs-commentary`
 
@@ -2721,7 +2721,7 @@
 
 *Partial pass: Covers Sections V, VII (opening) and XI: the non-reell noema as root of all repeatability, the immediate eidetics practised by speech, intentional content / noematic Kernschicht and translatability, bound vs. free idealities and omnitemporality, the geometrical object's de jure bond to transcendental subjectivity, writing as an autonomous transcendental field, virtual intentionality haunting the text, the graphic body as Leib, writing as the highest possibility of constitution, crisis as degradation of expression into indication, the Absolute of intentional historicity and the undecidable genitive, the Living Present as dialectic-of-the-dialectic-with-the-non-dialectic, and 'intentionality is traditionality / the root of historicity'. Not covered: Sections I-IV, VI, VIII-X.*
 
-### 1963 - Michel Henry, L'essence de la manifestation
+### 1963 - Henry, L'essence de la manifestation
 
 `henry-the-essence-of-manifestation-commentary`
 
@@ -3065,7 +3065,7 @@
 
 *Partial pass: Covers the introduction and core doctrine of intentionality across Chapters One-Four with emphasis on: Ch. Two §§123-125 (intentionality as first structure), Ch. Three §§139-163 (intentional analysis, noematic correlation, horizon-structure), Ch. Four §169 (constitution through intentional life). Also covers selected passages from Chapters Five-Seven establishing intentionality in relation to eidetic analysis, idealism, and solipsism. Not fully covered: later applications in Chapters Eight-Twelve, the full development of intentionality through alterity and pairing.*
 
-### 1994 - Rudolf Bernet, La vie du sujet: Recherches sur l'interprétation de Husserl dans la phénoménologie — Commentary
+### 1994 - Bernet, La vie du sujet
 
 `bernet-la-vie-du-sujet-commentary`
 
@@ -3585,9 +3585,11 @@
 - `husserliana-8-erste-philosophie-ii-commentary` - 116 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 90 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 81 term hits, no record
+- `franck-dramatique-des-phenomenes-commentary` - 51 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 49 term hits, no record
 - `marion-reduction-et-donation-commentary` - 43 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 30 term hits, no record
+- `derrida-marges-de-la-philosophie-commentary` - 16 term hits, no record
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 15 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 14 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 14 term hits, no record
@@ -3599,6 +3601,8 @@
 - `lacan-seminar-3-the-psychoses-commentary` - 6 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 5 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 4 term hits, no record
+- `derrida-de-la-grammatologie-commentary` - 3 term hits, no record
+- `derrida-la-dissemination-commentary` - 2 term hits, no record
 - `franck-heidegger-and-the-problem-of-space-commentary` - 2 term hits, no record
 - `husserl-prolegomena-commentary` - 2 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 1 term hit, no record
