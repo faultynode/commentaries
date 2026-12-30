@@ -32,7 +32,7 @@ Range: p. 34 (end of the first essay), pp. 35–103, pp. 125–162. Missing from
 
 ## Corrections to the commentary
 
-- **DP 10–11 (pp. 131–133), commentary section "I".** The commentary reports "when I was over there" as Husserl's wording. That is Franck's French (*lorsque j'étais là-bas*). The German is hypothetical: *wenn ich dort wäre*, "if I were there" (Hua 1, 147; compare 148). The block reports Franck accurately but should say that the past tense is his, since the argument from an impossible past depends on it. Not applied.
+- **DP 10–11 (pp. 131–133), commentary section "I".** The commentary reports "when I was over there" as Husserl's wording. That is Franck's French (*lorsque j'étais là-bas*). The German is hypothetical: *wenn ich dort wäre*, "if I were there" (Hua 1, 147; compare 148). The block reports Franck accurately but should say that the past tense is his, since the argument from an impossible past depends on it. Applied 2026-12-30, at the user's request, in the blocks for pp. 131–132 and 132–133.
 
 ## Not verifiable in the corpus
 
