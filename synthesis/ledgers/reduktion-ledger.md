@@ -756,6 +756,57 @@
 
 *Partial pass: Covers § 6 (the task of a destruction of the history of ontology) and § 7 (the phenomenological method of the investigation). §§ 21, 40, 69 and 75 and the other sections carrying hits are not covered.*
 
+### 1929 to 1931 - Husserl Cartesian Meditations Analysis
+
+`husserliana-1-cartesianische-meditationen-commentary`
+
+- **introduced** · `reduktion/hua1/001` · *epochē, bracketing of the objective world*
+  The universal setting-out-of-play of all position-takings toward the objective world does not leave a nothing but yields the meditator's pure life and the universe of phenomena.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-8-the-ego-cogito-as-transcendental-subjectivity` · Hua I § 8 · [§ 8. The "Ego Cogito" as Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-ego-cogito-as-transcendental-subjectivity)
+  > this phenomenological *epochē* or this bracketing of the objective world — does not confront us with a nothing
+
+- **introduced** · `reduktion/hua1/002` · *epochē*
+  The epoché is the radical and universal method by which I apprehend myself purely as ego with my own pure conscious life, in which the entire objective world is for me.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-8-the-ego-cogito-as-transcendental-subjectivity` · Hua I § 8 · [§ 8. The "Ego Cogito" as Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-ego-cogito-as-transcendental-subjectivity)
+  > The *epochē* is, as can also be said, the radical and universal method whereby I apprehend myself purely as the ego together with my own pure conscious life
+
+- **presupposed** · `reduktion/hua1/003` · *transcendental reduction*
+  The indubitability in which the ego is given through the transcendental reduction corresponds to the concept of apodicticity, though the range of that apodicticity remains a problem.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-9-the-range-of-apodictic-evidence-of-the-i-am` · Hua I § 9 · [§ 9. The Range of Apodictic Evidence of the "I Am"](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-range-of-apodictic-evidence-of-the-i-am)
+  > the sense of the indubitability in which the ego comes to givenness through the transcendental reduction truly corresponds to our earlier concept of apodicticity
+
+- **criticized** · `reduktion/hua1/004` · *transcendental reduction*
+  It lies in the sense of the transcendental reduction that at the outset it can posit nothing but the ego, so the science begins as pure egology and seems to condemn us to transcendental solipsism.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-13-the-necessity-of-initially-excluding-problems-of-the-range-of-transcendenta` · Hua I § 13 · [§ 13. The Necessity of Initially Excluding Problems of the Range of Transcendental Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-necessity-of-initially-excluding-problems-of-the-range-of-transcendental-cognition)
+  > Certainly it lies in the sense of the transcendental reduction that it can at the outset posit as existing nothing other than the ego and what is contained in the ego itself.
+
+- **revised** · `reduktion/hua1/005` · *transcendental-phenomenological reduction*
+  Pure consciousness-psychology parallels transcendental phenomenology exactly but must be kept strictly apart from it, their confusion constituting transcendental psychologism.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-14-the-stream-of-cogitationes-cogito-and-cogitatum` · Hua I § 14 · [§ 14. The Stream of Cogitationes. Cogito and Cogitatum](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-stream-of-cogitationes-cogito-and-cogitatum)
+  > Pure consciousness-psychology is indeed an exact parallel to transcendental consciousness-phenomenology, but both must be strictly kept apart, while their confusion characterizes the transcendental psychologism that makes a genuine philosophy impossible.
+
+- **presupposed** · `reduktion/hua1/006` · *phenomenological reduction*
+  Consistently carried out, the reduction leaves noetically the endless pure conscious life and noematically the intended world purely as such, so the world is retained qua cogitata.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-15-natural-and-transcendental-reflection` · Hua I § 15 · [§ 15. Natural and Transcendental Reflection](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#natural-and-transcendental-reflection)
+  > Thus, in the consistent carrying out of the phenomenological reduction, there remains noetically the openly endless pure conscious life, and on the side of its noematic correlate, the intended world purely as such.
+
+- **introduced** · `reduktion/hua1/007` · *eidetic intuition (beside the reduction)*
+  Beside the phenomenological reduction, eidetic intuition is the fundamental form of all particular transcendental methods.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-34-principled-elaboration-of-the-phenomenological-method-transcendental-analys` · Hua I § 34 · [§ 34. Principled Elaboration of the Phenomenological Method. Transcendental Analysis as Eidetic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#principled-elaboration-of-the-phenomenological-method-transcendental-analysis-as-eidetic)
+  > Beside the phenomenological reduction, eidetic intuition is the fundamental form of all particular transcendental methods.
+
+- **criticized** · `reduktion/hua1/008` · *transcendental reduction (and the solus ipse)*
+  The objection is pressed that reducing myself through the epoché to my absolute transcendental ego makes me the solus ipse, since the reduction binds me to my own stream of experiences.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-42-exposition-of-the-problem-of-the-experience-of-others-in-contrast-to-the-ob` · Hua I § 42 · [§ 42. Exposition of the Problem of the Experience of Others in Contrast to the Objection of Solipsism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#exposition-of-the-problem-of-the-experience-of-others-in-contrast-to-the-objection-of-solipsism)
+  > the transcendental reduction binds me to the stream of my pure consciousness-experiences and to the unities constituted through their actualities and potentialities
+
+- **revised** · `reduktion/hua1/009` · *transcendental reduction (as source of the monadology)*
+  The idealism reached is a monadology drawing its content purely from the phenomenological interpretation of the transcendental experience the reduction discloses.
+  `husserliana-1-cartesianische-meditationen-commentary#h3-s-62-survey-characterization-of-the-intentional-interpretation-of-the-experience` · Hua I § 62 · [§ 62. Survey Characterization of the Intentional Interpretation of the Experience of Others](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#survey-characterization-of-the-intentional-interpretation-of-the-experience-of-others)
+  > This idealism proved to be a monadology that draws its content purely from the phenomenological interpretation of the transcendental experience disclosed in the transcendental reduction
+
+*Partial pass: Covers §§ 8, 9, 13, 14, 15 and 34, and §§ 42 and 62 of the Fifth Meditation. The Third Meditation and the remaining sections of the Fourth and Fifth carry hits and are not covered.*
+
 ### 1929 to 1937 - Husserl formal and transcendental logic
 
 `husserliana-17-formal-and-transcendental-logic-commentary`
@@ -820,57 +871,6 @@
   [§104. Transcendental Phenomenology as the Self-Explication of Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#transcendental-phenomenology-as-the-self-explication-of-transcendental-subjectivity)
 
 *Partial pass: Covers the Introduction, §§ 66-68, and Part II chapters 5-7 (§§ 92-106) together with the Concluding Word, read in full. Part I (§§ 1-54) and Part II chapters 1-4 (§§ 55-91) were checked for the theme's terms and read only where they occur; the appendices were not read in full.*
-
-### 1929 to 1931 - Husserl Cartesian Meditations Analysis
-
-`husserliana-1-cartesianische-meditationen-commentary`
-
-- **introduced** · `reduktion/hua1/001` · *epochē, bracketing of the objective world*
-  The universal setting-out-of-play of all position-takings toward the objective world does not leave a nothing but yields the meditator's pure life and the universe of phenomena.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-8-the-ego-cogito-as-transcendental-subjectivity` · Hua I § 8 · [§ 8. The "Ego Cogito" as Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-ego-cogito-as-transcendental-subjectivity)
-  > this phenomenological *epochē* or this bracketing of the objective world — does not confront us with a nothing
-
-- **introduced** · `reduktion/hua1/002` · *epochē*
-  The epoché is the radical and universal method by which I apprehend myself purely as ego with my own pure conscious life, in which the entire objective world is for me.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-8-the-ego-cogito-as-transcendental-subjectivity` · Hua I § 8 · [§ 8. The "Ego Cogito" as Transcendental Subjectivity](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-ego-cogito-as-transcendental-subjectivity)
-  > The *epochē* is, as can also be said, the radical and universal method whereby I apprehend myself purely as the ego together with my own pure conscious life
-
-- **presupposed** · `reduktion/hua1/003` · *transcendental reduction*
-  The indubitability in which the ego is given through the transcendental reduction corresponds to the concept of apodicticity, though the range of that apodicticity remains a problem.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-9-the-range-of-apodictic-evidence-of-the-i-am` · Hua I § 9 · [§ 9. The Range of Apodictic Evidence of the "I Am"](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-range-of-apodictic-evidence-of-the-i-am)
-  > the sense of the indubitability in which the ego comes to givenness through the transcendental reduction truly corresponds to our earlier concept of apodicticity
-
-- **criticized** · `reduktion/hua1/004` · *transcendental reduction*
-  It lies in the sense of the transcendental reduction that at the outset it can posit nothing but the ego, so the science begins as pure egology and seems to condemn us to transcendental solipsism.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-13-the-necessity-of-initially-excluding-problems-of-the-range-of-transcendenta` · Hua I § 13 · [§ 13. The Necessity of Initially Excluding Problems of the Range of Transcendental Cognition](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-necessity-of-initially-excluding-problems-of-the-range-of-transcendental-cognition)
-  > Certainly it lies in the sense of the transcendental reduction that it can at the outset posit as existing nothing other than the ego and what is contained in the ego itself.
-
-- **revised** · `reduktion/hua1/005` · *transcendental-phenomenological reduction*
-  Pure consciousness-psychology parallels transcendental phenomenology exactly but must be kept strictly apart from it, their confusion constituting transcendental psychologism.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-14-the-stream-of-cogitationes-cogito-and-cogitatum` · Hua I § 14 · [§ 14. The Stream of Cogitationes. Cogito and Cogitatum](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#the-stream-of-cogitationes-cogito-and-cogitatum)
-  > Pure consciousness-psychology is indeed an exact parallel to transcendental consciousness-phenomenology, but both must be strictly kept apart, while their confusion characterizes the transcendental psychologism that makes a genuine philosophy impossible.
-
-- **presupposed** · `reduktion/hua1/006` · *phenomenological reduction*
-  Consistently carried out, the reduction leaves noetically the endless pure conscious life and noematically the intended world purely as such, so the world is retained qua cogitata.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-15-natural-and-transcendental-reflection` · Hua I § 15 · [§ 15. Natural and Transcendental Reflection](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#natural-and-transcendental-reflection)
-  > Thus, in the consistent carrying out of the phenomenological reduction, there remains noetically the openly endless pure conscious life, and on the side of its noematic correlate, the intended world purely as such.
-
-- **introduced** · `reduktion/hua1/007` · *eidetic intuition (beside the reduction)*
-  Beside the phenomenological reduction, eidetic intuition is the fundamental form of all particular transcendental methods.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-34-principled-elaboration-of-the-phenomenological-method-transcendental-analys` · Hua I § 34 · [§ 34. Principled Elaboration of the Phenomenological Method. Transcendental Analysis as Eidetic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#principled-elaboration-of-the-phenomenological-method-transcendental-analysis-as-eidetic)
-  > Beside the phenomenological reduction, eidetic intuition is the fundamental form of all particular transcendental methods.
-
-- **criticized** · `reduktion/hua1/008` · *transcendental reduction (and the solus ipse)*
-  The objection is pressed that reducing myself through the epoché to my absolute transcendental ego makes me the solus ipse, since the reduction binds me to my own stream of experiences.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-42-exposition-of-the-problem-of-the-experience-of-others-in-contrast-to-the-ob` · Hua I § 42 · [§ 42. Exposition of the Problem of the Experience of Others in Contrast to the Objection of Solipsism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#exposition-of-the-problem-of-the-experience-of-others-in-contrast-to-the-objection-of-solipsism)
-  > the transcendental reduction binds me to the stream of my pure consciousness-experiences and to the unities constituted through their actualities and potentialities
-
-- **revised** · `reduktion/hua1/009` · *transcendental reduction (as source of the monadology)*
-  The idealism reached is a monadology drawing its content purely from the phenomenological interpretation of the transcendental experience the reduction discloses.
-  `husserliana-1-cartesianische-meditationen-commentary#h3-s-62-survey-characterization-of-the-intentional-interpretation-of-the-experience` · Hua I § 62 · [§ 62. Survey Characterization of the Intentional Interpretation of the Experience of Others](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-1-cartesianische-meditationen-commentary.html#survey-characterization-of-the-intentional-interpretation-of-the-experience-of-others)
-  > This idealism proved to be a monadology that draws its content purely from the phenomenological interpretation of the transcendental experience disclosed in the transcendental reduction
-
-*Partial pass: Covers §§ 8, 9, 13, 14, 15 and 34, and §§ 42 and 62 of the Fifth Meditation. The Third Meditation and the remaining sections of the Fourth and Fifth carry hits and are not covered.*
 
 ### 1935 - Krisis Commentary
 
@@ -1469,21 +1469,24 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 589 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 409 term hits, no record
-- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 306 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 261 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 153 term hits, no record
 - `marion-reduction-et-donation-commentary` - 132 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 115 term hits, no record
 - `henry-genealogie-de-la-psychanalyse-commentary` - 102 term hits, no record
 - `husserliana-36-transzendentaler-idealismus-commentary` - 90 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 40 term hits, no record
+- `derrida-writing-and-difference-commentary` - 54 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 38 term hits, no record
 - `kojeve-introduction-a-la-lecture-de-hegel-commentary` - 37 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 23 term hits, no record
 - `lacan-seminar-3-the-psychoses-commentary` - 23 term hits, no record
 - `husserliana-4-ideas-ii-commentary` - 21 term hits, no record
 - `lacan-seminar-2-the-ego-in-freuds-theory-and-in-the-technique-of-psychoanalysis-commentary` - 21 term hits, no record
 - `lacan-seminar-11-the-four-fundamental-concepts-of-psychoanalysis-commentary` - 17 term hits, no record
 - `descartes-regulae-ad-directionem-ingenii-commentary` - 12 term hits, no record
+- `heidegger-ga-19-platon-sophistes-commentary` - 11 term hits, no record
 - `descartes-discours-de-la-methode-commentary` - 9 term hits, no record
 - `leibniz-monadology-commentary` - 9 term hits, no record
 - `husserliana-28-vorlesungen-uber-ethik-und-wertlehre-commentary` - 8 term hits, no record
@@ -1493,8 +1496,8 @@
 - `descartes-meditationes-de-prima-philosophia-commentary` - 5 term hits, no record
 - `fichte-science-of-knowing-commentary` - 5 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 5 term hits, no record
-- `heidegger-ga-19-platon-sophistes-commentary` - 4 term hits, no record
 - `husserliana-19-1-fifth-logical-investigation-commentary` - 4 term hits, no record
+- `wittgenstein-tractatus-logico-philosophicus-commentary` - 4 term hits, no record
 - `descartes-passions-de-lame-commentary` - 3 term hits, no record
 - `freud-gw-13-massenpsychologie-und-ich-analyse-commentary` - 3 term hits, no record
 - `heidegger-ga-61-phenomenological-interpretations-of-aristotle-commentary` - 3 term hits, no record

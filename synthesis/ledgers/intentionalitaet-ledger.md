@@ -4,7 +4,7 @@
 
 *Partly worked already: commentaries/heidegger/heidegger-husserl-intentionality-article.md is a Stage 4 output written before this pipeline existed. Extract the commentaries, not that article.*
 
-632 units and 16 recorded absences from 33 commentaries.
+649 units and 20 recorded absences from 33 commentaries.
 
 ## Primary corpus, by composition or delivery date
 
@@ -792,16 +792,52 @@
   > Could it not be unreal while the manifold harmonious propositions ran their conscious course? The consciousness-subject itself judges about reality, asks about it, conjectures, doubts, and performs "adjudications of reason."
 
 - **introduced** · `intentionalitaet/hua3-i/016` · *the problem of phenomenological constitution*
-  Every objective region constitutes itself in consciousness, and the regional idea of the thing, its identical X with its determining sense-content posited as being, prescribes rules for determinately ordered, infinitely progressing manifolds of appearances.
+  Every objective region constitutes itself in consciousness; taking the region material thing as guiding thread yields the problem of the general constitution of the objectualities of the region Thing in transcendental consciousness, with a method that holds for every region.
   `husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of` · Ideas I § 149 · [§ 149. The Reason-Theoretical Problems of the Regional Ontologies. The Problem of Phenomenological Constitution](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of-phenomenological-constitution)
-  > The regional idea of the thing—its identical X with its determining sense-content, posited as being—**prescribes rules for manifolds of appearances**.
+  > the **problem of the general “constitution” of the objectualities of the region Thing in transcendental consciousness**, or more briefly, “the phenomenological constitution of the thing in general.”
 
 - **revised** · `intentionalitaet/hua3-i/017` · *constitution across regions*
   Every distinctive type of realities carries with it its own constitutive phenomenology and thereby a new concrete doctrine of reason, the founded unities being genuinely novel and never reducible to mere sums of other realities.
   `husserliana-3-ideas-i-commentary#h2-s-152-transfer-of-the-problem-of-transcendental-constitution-to-other-regions` · Ideas I § 152 · [§ 152. Transfer of the Problem of Transcendental Constitution to Other Regions](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#transfer-of-the-problem-of-transcendental-constitution-to-other-regions)
   > **Every distinctive type of such realities carries with it its own constitutive phenomenology** and thereby a new concrete doctrine of reason.
 
-*Partial pass: Covers Ideas I SS 114-135 and 148-153 as summarised by this commentary: neutrality vs. positionality as a universal consciousness-difference, the extended concept of act and act-stirrings, founded noeses and the new dimension of value-sense, the archontic thesis and the objectivating character of all acts, polythetic/monothetic conversion and nominalization, the expressive Logos layer (Sinn/Bedeutung), the noematic content/sense and the determinable X, the noematic proposition, object-consciousness correlation and the turn to reason, and the problem of phenomenological constitution across regions. Not covered: SS 111-113, 126-127, and the phenomenology-of-reason chapter (SS 136-147).*
+- **introduced** · `intentionalitaet/hua3-i/018` · *group of possible noemata*
+  To every noema there corresponds by essence an ideally closed group of possible noemata unified by synthetic coincidence; where the noema is harmonious, the group contains originarily giving noemata in which the others are fulfilled and from which positional ones draw confirmation.
+  `husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of` · Ideas I § 149 · [§ 149. The Reason-Theoretical Problems of the Regional Ontologies. The Problem of Phenomenological Constitution](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of-phenomenological-constitution)
+  > To every noema there corresponds by essence an **ideally closed group of possible noemata**, unified by their capacity for synthetic unification through coincidence.
+
+- **introduced** · `intentionalitaet/hua3-i/019` · *boundlessness in progression (Grenzenlosigkeit im Fortgang)*
+  The rule that the inadequately given region thing prescribes for possible perceptions consists in ideal possibilities, belonging to the essence of the thing-noema, of boundlessness in progression of harmonious intuitions, with parallel boundlessness in the series of the corresponding noeses.
+  `husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of` · Ideas I § 149 · [§ 149. The Reason-Theoretical Problems of the Regional Ontologies. The Problem of Phenomenological Constitution](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of-phenomenological-constitution)
+  > to the essence of such a thing-noema there belong, with absolute insight, ideal possibilities of **“boundlessness in progression”** (*Grenzenlosigkeit im Fortgang*) of harmonious intuitions, along typically prefigured directions, with parallel boundlessness in the continuous series of the corresponding noeses.
+
+- **introduced** · `intentionalitaet/hua3-i/020` · *the “etc.” of the thing-noema*
+  The Idea Thing is grasped with evidence and adequately in the consciousness of the boundlessness of harmonious intuitions, and the “etc.” is an insightful and absolutely indispensable moment of the thing-noema.
+  `husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of` · Ideas I § 149 · [§ 149. The Reason-Theoretical Problems of the Regional Ontologies. The Problem of Phenomenological Constitution](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of-phenomenological-constitution)
+  > The **“etc.” is an insightful and absolutely indispensable moment of the thing-noema**.
+
+- **revised** · `intentionalitaet/hua3-i/021` · *the determinable X*
+  The regional Idea of the thing is grasped as the identical persisting through determinate infinities of course, announced in infinite series of noemata; the determinable X of § 131 receives its full sense as the identical in an infinity given as an Idea.
+  `husserliana-3-ideas-i-commentary#h2-s-149-the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of` · Ideas I § 149 · [§ 149. The Reason-Theoretical Problems of the Regional Ontologies. The Problem of Phenomenological Constitution](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#the-reason-theoretical-problems-of-the-regional-ontologies-the-problem-of-phenomenological-constitution)
+  > The determinable X of §131 here receives its full sense: it is the identical in an infinity that is given as an Idea, not the sum of perceptions so far.
+
+- **presupposed** · `intentionalitaet/hua3-i/022` · *necessary correlate*
+  In the noematic sphere the question is what the positing intuition-propositions and the mere appearances look like in which one and the same thing comes to givenness as the necessary correlate of an appearance-manifold.
+  `husserliana-3-ideas-i-commentary#h2-s-150-continuation-the-region-thing-as-transcendental-guiding-thread` · Ideas I § 150 · [§ 150. Continuation. The Region Thing as Transcendental Guiding Thread](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#continuation-the-region-thing-as-transcendental-guiding-thread)
+  > What do the mere appearances look like that bring one and the same thing “to appearance”—the thing that belongs to this appearance-manifold as a **necessary correlate**?
+
+- **presupposed** · `intentionalitaet/hua3-i/023` · *manifolds of appearances*
+  The regional idea of the thing, posited as being, prescribes rules for determinately ordered, in infinitum progressing series of appearances, whose organization is connected with the partial ideas of the thing-idea and within which the thing-schema constitutes its own layer.
+  `husserliana-3-ideas-i-commentary#h2-s-150-continuation-the-region-thing-as-transcendental-guiding-thread` · Ideas I § 150 · [§ 150. Continuation. The Region Thing as Transcendental Guiding Thread](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#continuation-the-region-thing-as-transcendental-guiding-thread)
+  > The regional idea of the thing, posited as being, **prescribes rules for manifolds of appearances**—not arbitrary manifolds but determinately ordered, in infinitum progressing series of appearances
+
+#### Recorded absences
+
+- **absent** · `husserliana-3-ideas-i-commentary#h2-s-151-layers-of-the-transcendental-constitution-of-the-thing-supplements`
+  Expected because: § 150 frames the investigations of thing-constitution as noetic and noematic questions; § 151 sets out the levels and layers of that constitution without noetic-noematic or intentional vocabulary.
+  [§ 151. Layers of the Transcendental Constitution of the Thing. Supplements](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-3-ideas-i-commentary.html#layers-of-the-transcendental-constitution-of-the-thing-supplements)
+
+*Partial pass: Covers Ideas I SS 114-135 and 148-153 as summarised by this commentary: neutrality vs. positionality as a universal consciousness-difference, the extended concept of act and act-stirrings, founded noeses and the new dimension of value-sense, the archontic thesis and the objectivating character of all acts, polythetic/monothetic conversion and nominalization, the expressive Logos layer (Sinn/Bedeutung), the noematic content/sense and the determinable X, the noematic proposition, object-consciousness correlation and the turn to reason, and the problem of phenomenological constitution across regions. Not covered: SS 111-113, 126-127, and the phenomenology-of-reason chapter (SS 136-147). P6 refresh 2026-12-12: SS 149-151 re-read in the rewritten file; unit 016 re-quoted, units 018-023 added from SS 149-150, one absence recorded at SS 151.*
 
 ### 1913-1928 - Husserl, Hua 3 — Ideas I, Parts 3–4
 
@@ -1018,7 +1054,78 @@
   `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h2-iv` · [IV](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#iv)
   > The consciousness of presentness arises from the interplay of the retentional and protentional intentionality of the passively experienced primal stream.
 
-*Partial pass: Covers editors' introduction (Sections I-V): intentional consciousness framework, problems with intentional apprehension schema, the question of whether the primal process is intentional, double intentionality (transverse/longitudinal), passive/genetic intentionality. Not covered: the six main text groups (Texts 1-22).*
+- **presupposed** · `intentionalitaet/hua33/015` · *second intentionality*
+  Every outer perception is an interweaving of a double objectivation: a continuous course of inner perceptions of immanent temporalities, through which a second intentionality runs that constitutes the outer object through representation.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-1-outer-perception-is-founded-in-the-time-objects-of-immanent-perception` · Hua XXXIII Text Nr. 9 § 1 · [§ 1\. Outer Perception Is Founded in the Time-Objects of Immanent Perception](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#outer-perception-is-founded-in-the-time-objects-of-immanent-perception)
+  > Every outer perception is an interweaving of a double objectivation: outer perception is in its essence a continuous course of "inner" perceptions (perceptions of immanent temporalities), through which a second intentionality runs
+
+- **presupposed** · `intentionalitaet/hua33/016` · *intentionalities*
+  The stream of experiencing with all its intentionalities is in flow whether or not it is grasped; only attentive turning actualizes the constitutive system into a perception of an object.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-2-living-functioning-and-apprehending-grasping-of-differently-constituted-imma` · Hua XXXIII Text Nr. 9 § 2 · [§ 2\. Living Functioning and Apprehending Grasping of Differently Constituted Immanent Time-Objects](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#living-functioning-and-apprehending-grasping-of-differently-constituted-immanent-time-objects)
+  > under all circumstances, the stream of experiencing with all its intentionalities and constitutions is in flow, whether we are grasping or not
+
+- **revised** · `intentionalitaet/hua33/017` · *intentional nature*
+  No consciousness that modifies by its own intentional nature is an apprehending of its modificate; Husserl calls it wrong to have regarded phantasy as an apprehending with phantasmata as apprehension-contents.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-various-concepts-of-apprehension-in-outer-and-immanent-perception-the-intent` · Hua XXXIII Text Nr. 9 § 3 · [§ 3\. Various Concepts of Apprehension in Outer and Immanent Perception. The Intentional Modification of Retention, Phantasy, or Recollection Implies No New Apprehension](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#various-concepts-of-apprehension-in-outer-and-immanent-perception-the-intentional-modification-of-retention-phantasy-or-recollection-implies-no-new-apprehension)
+  > no consciousness that in itself modifies (by its own intentional nature) is an apprehending regarding its modificate. It was wrong to regard phantasy as a peculiar apprehending with "phantasmata" as apprehension-contents
+
+- **presupposed** · `intentionalitaet/hua33/018` · *intentionalities*
+  Immanent perception consists of continua of intentionalities with wholly non-independent phases, including punctual ur-data, and protentions and retentions, which are modifications and not apprehensions.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-4-does-the-relation-of-the-time-constituting-flow-to-the-core-data-still-have` · Hua XXXIII Text Nr. 9 § 4 · [§ 4\. Does the Relation of the Time-Constituting Flow to the Core-Data Still Have the Form of an Apprehension of a Reell Content?](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#does-the-relation-of-the-time-constituting-flow-to-the-core-data-still-have-the-form-of-an-apprehension-of-a-reell-content)
+  > He finds continua of intentionalities whose phases are wholly non-independent, among which are sensory ur-data (ur-sensation-data) with merely punctual and fleeting existence
+
+- **introduced** · `intentionalitaet/hua33/019` · *intentionally objectual*
+  Two possibilities are set out: either a constitutive process runs before any grasping in which events are intentionally objectual, constituted as time-objects without attention, or ur-experiences follow one another without the apprehension that would make time-consciousness possible.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-5-does-the-constitution-of-time-objects-require-a-grasping-perception-is-there` · Hua XXXIII Text Nr. 10 § 5 · [§ 5\. Does the Constitution of Time-Objects Require a Grasping Perception? Is There a Non-Temporal and Unconscious Primal Experience?](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#does-the-constitution-of-time-objects-require-a-grasping-perception-is-there-a-non-temporal-and-unconscious-primal-experience)
+  > The "first possibility" is that before any grasping, a constitutive process already runs wherein events are intentionally objectual—constituted as time-objects without the favor of attention.
+
+- **criticized** · `intentionalitaet/hua33/020` · *non-intentional*
+  Husserl tests the hypothesis of unconscious, non-intentional, non-constituted processes and finds that recourse to apprehended novelty- and modification-moments to yield time leads to infinite regress and is fundamentally wrong.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-6-further-consideration-of-the-hypothesis-that-the-constitution-of-temporality` · Hua XXXIII Text Nr. 10 § 6 · [§ 6\. Further Consideration of the Hypothesis That the Constitution of Temporality Is a Matter of a Subsequent Apprehension of a Non-Temporal and Unconscious Primal Process](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#further-consideration-of-the-hypothesis-that-the-constitution-of-temporality-is-a-matter-of-a-subsequent-apprehension-of-a-non-temporal-and-unconscious-primal-process)
+  > Husserl tests the hypothesis of "unconscious," non-intentional, non-constituted processes.
+
+- **presupposed** · `intentionalitaet/hua33/021` · *intentional experiences*
+  Under the first possibility the primal process is a consciousness-process of intentional experiences constituting time even without grasping; Husserl argues that a primal process not conscious of itself is unthinkable.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-a-precision-of-the-question` · Hua XXXIII Text Nr. 10, Supplement V a) · [a) Precision of the Question](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#a-precision-of-the-question)
+  > Under (1), the primal process is constantly time-constituting—a consciousness-process of intentional experiences constituting time with time-filling objects even without grasping.
+
+- **criticized** · `intentionalitaet/hua33/022` · *intentionality*
+  If the ur-process and its phases are not intentional experiences, it is unclear how grasping can reach them; Husserl says whoever finds no stumbling-block here has not understood what is proper to intentionality.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-7-the-danger-of-infinite-regress-in-originary-consciousness-of-the-present-pri` · Hua XXXIII Text Nr. 11 § 7 · [§ 7\. The Danger of Infinite Regress in Originary Consciousness of the Present Primal Process. The Question of the Grasping of a Non-Intentional Consciousness](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#the-danger-of-infinite-regress-in-originary-consciousness-of-the-present-primal-process-the-question-of-the-grasping-of-a-non-intentional-consciousness)
+  > The deeper difficulty: if the ur-process and its phases are not intentional experiences, how can the grasping reach them?
+
+- **introduced** · `intentionalitaet/hua33/023` · *immanent intentionality*
+  At the transition-point where retentional and protentional stretches meet, a single momentary consciousness is signified with two extensions of immanent intentionality, the zero-point of mediacy.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-9-attempted-solution-immediate-consciousness-of-the-present-of-the-primal-proc` · Hua XXXIII Text Nr. 11 § 9 · [§ 9\. Attempted Solution: Immediate Consciousness of the Present of the Primal Process as Limit of the Two-Sided Continuity of Retentional and Protentional Mediacy](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#attempted-solution-immediate-consciousness-of-the-present-of-the-primal-process-as-limit-of-the-two-sided-continuity-of-retentional-and-protentional-mediacy)
+  > a single consciousness is here signified as momentary consciousness, with two extensions of immanent intentionality
+
+- **presupposed** · `intentionalitaet/hua33/024` · *most primordial intentionality*
+  The primal process of ur-springing impression and ur-springing retention is the seat of the most primordial intentionality, from which the first objective time arises; apprehension-moments taken as data lead to infinite regress.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-1-outline-of-the-analysis-of-the-flow-of-ur-impressional-givennesses-and-reten` · Hua XXXIII Text Nr. 12 § 1 · [§ 1\. Outline of the Analysis of the Flow of Ur-Impressional Givennesses and Retentional Fading-Modifications Using the Model of Apprehension and Apprehended Content. The Objection of the Infinite Regress](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#outline-of-the-analysis-of-the-flow-of-ur-impressional-givennesses-and-retentional-fading-modifications-using-the-model-of-apprehension-and-apprehended-content-the-objection-of-the-infinite-regress)
+  > This primal process is the seat of the most primordial intentionality, from which the first "objective" time with the first transcendental events arises.
+
+- **revised** · `intentionalitaet/hua33/025` · *intentional apprehension*
+  In the alternative model the primal process before any grasping involves no apprehension or representation; only the ego's reflectively perceiving grasping of ur-data and fadings requires an intentional apprehension.
+  `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-2-development-of-the-alternative-model-the-primal-process-in-its-arising-and-m` · Hua XXXIII Text Nr. 12 § 2 · [§ 2\. Development of the Alternative Model: The Primal Process in Its Arising and Modifying Fading Implies No Apprehension. Only the Reflectively Perceiving Grasping of Ur-Data and Their Fadings by the Ego—i.e., the Constitution of Temporal Objectivities—Requires an Intentional Apprehension. Peculiarities of the Perception of Fading-Modifications](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#development-of-the-alternative-model-the-primal-process-in-its-arising-and-modifying-fading-implies-no-apprehension-only-the-reflectively-perceiving-grasping-of-ur-data-and-their-fadings-by-the-egoie-the-constitution-of-temporal-objectivitiesrequires-an-intentional-apprehension-peculiarities-of-the-perception-of-fading-modifications)
+  > before any grasping, the primal process is a mere process of ur-arising and fading without any apprehension or representation
+
+#### Recorded absences
+
+- **absent** · `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-the-perceivability-of-temporal-objects-of-various-levels-perception-with-and`
+  Expected because: The section reaches the self-consciousness of the last primal process, the point at which the question whether that process is intentional arises.
+  The section states the last primal process as consciousness and consciousness of itself without the theme's vocabulary.
+  [§ 3\. The Perceivability of Temporal Objects of Various Levels. Perception with and without Grasping](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#the-perceivability-of-temporal-objects-of-various-levels-perception-with-and-without-grasping)
+
+- **absent** · `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-5-counter-view-retention-is-not-founded-in-reell-given-present-data`
+  Expected because: The counter-view sets out the structure of ur-presence and retentional modification against the apprehension model, where the rest of Text Nr. 11 uses the vocabulary of intentionality.
+  [§ 5\. Counter-View: Retention Is Not Founded in Reell Given, Present Data](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#counter-view-retention-is-not-founded-in-reell-given-present-data)
+
+- **absent** · `husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary#h4-s-3-investigation-of-the-aporias-of-the-constitution-of-ur-data-and-fadings-as-t`
+  Expected because: The section resolves the regress in favour of the alternative model, which § 2 framed as confining intentional apprehension to the ego's grasping.
+  The section calls the primal process pre-objectivating and does not use the theme's terms.
+  [§ 3\. Investigation of the Aporias of the Constitution of Ur-Data and Fadings as Time-Objects (in Both Competing Models). The Danger of the Infinite Regress](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-33-die-bernauer-manuskripte-uber-das-zeitbewusstsein-commentary.html#investigation-of-the-aporias-of-the-constitution-of-ur-data-and-fadings-as-time-objects-in-both-competing-models-the-danger-of-the-infinite-regress)
+
+*Partial pass: Covers the editors' introduction (Sections I-V): intentional consciousness framework, problems with the intentional apprehension schema, whether the primal process is intentional, double intentionality, passive/genetic intentionality. Also covers Part III, Texts Nr. 9-12 with Supplements V-X (lines 592-751): double objectivation in outer perception, modification as non-apprehending, the two possibilities for the primal process, the regress and the non-intentional primal process, the alternative model without apprehension. Not covered: Parts I-II (Texts 1-8) and Texts 13-22.*
 
 ### 1919 - Husserl Natur und Geist 1919 Commentary
 
@@ -2156,132 +2263,6 @@
 
 *Partial pass: Covers the points where Sein und Zeit engages and displaces intentionality: being-in-the-world as a unitary phenomenon that leaves no worldless subject to be bridged to a world; being-in as dwelling rather than categorial containment, and the chair-and-wall argument that touching presupposes a disclosed world; knowing as a founded mode of being-in-the-world in which subject and object do not coincide with Dasein and world, the manufactured transcendence-problem, knowing as grounded in an already-being-alongside-the-world, Dasein as always already 'outside' so that even thought, memory, forgetting, and error are modifications of being-in ('intentionality out-radicalized'), and knowing as creating no commercium; the senselessness of the external-world problem, cognition as a founded mode of access to the real, and the demand for proof as itself the Cartesian confession; truth as the disclosedness of Dasein, being-true as being-discovering with discoveredness derivative, 'Dasein is in the truth' as a constitutional statement, truth as a wresting from concealment, and the apophantic 'as' founded in the hermeneutic 'as'; and the change-over from circumspect concern to theoretical discovery as a modification of the understanding of being, the mathematical projection of nature, thematization as freeing beings into objecthood, transcendence as prior to objectification, and Heidegger's note that the intentionality of consciousness grounds in Dasein's ecstatic temporality. Not covered: the temporality, death, conscience, and historicity analyses.*
 
-### 1929 to 1937 - Husserl formal and transcendental logic
-
-`husserliana-17-formal-and-transcendental-logic-commentary`
-
-- **introduced** · `intentionalitaet/ftl/001` · *Besinnung / sense-explication*
-  Reflection (Besinnung) is the attempt at the actual production of the sense 'itself' that in mere meaning is only meant or presupposed, carrying the vaguely hovering intending sense over into the fulfilled, clear sense and thereby providing it with the evidence of clear possibility.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
-  > Reflection (*Besinnung*) means nothing other than the attempt at the actual production of the sense "itself" that in mere meaning is meant, presupposed
-
-- **introduced** · `intentionalitaet/ftl/002` · *intentional explication of the sense of logic*
-  The method of the work is an intentional explication of the genuine sense of formal logic that places the traditional theoretical formations back into the living intention of the logicians and, inseparably, goes back to the intentionality of the scientists from which the objective stocks of scientific theory sprang.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
-  > And inseparably from this, it goes back to the intentionality of the scientists, from which the objective stocks of concrete scientific theory sprang — since the logician orients himself by the given sciences.
-
-- **introduced** · `intentionalitaet/ftl/003` · *unthematic constituting intentionality*
-  The un-philosophical positivity of the sciences consists in nothing other than that, through a failure to understand their own achievements as achievements of an intentionality that remains unthematic for them, they are unable to clarify the genuine sense of being of their domains.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
-  > the sciences, through a failure to understand their own achievements as achievements of an intentionality that remains unthematic for them, are unable to clarify the genuine sense of being of their domains
-
-- **introduced** · `intentionalitaet/ftl/004` · *the domain as consciousness-achievement*
-  What a science has before it as its domain is, according to sense and being, domain for the researchers from sources of their own consciousness-achievement, and the finished theory of that domain is a result from an act-achievement that produces its entire sense and truth-sense.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
-  > What science has before it as its domain, given to theoretical work, is according to sense and being domain for the researchers from sources of their own consciousness-achievement
-
-- **introduced** · `intentionalitaet/ftl/005` · *two-sidedness / constitutive correlate*
-  Every objective-logical formation has its subjective correlate in its constitutive intentionalities, and essentially to every form of the formations there corresponds a system of performing intentionality.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its` · FTL, Preparatory Considerations § 8 · [§8. The Two-Sidedness of Logic; The Subjective and the Objective Direction of Its Thematic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its-thematic)
-  > Every objective-logical formation has its "subjective" correlate in its constitutive intentionalities, and essentially to every form of the formations corresponds a system of performing intentionality.
-
-- **introduced** · `intentionalitaet/ftl/006` · *anonymity of functioning intentionality*
-  While the constituting intentionality is in execution, running as life accomplishing objectification, it is 'unconscious' in the sense that it makes thematic but is not itself thematic, remaining hidden until uncovered by reflection.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its` · FTL, Preparatory Considerations § 8 · [§8. The Two-Sidedness of Logic; The Subjective and the Objective Direction of Its Thematic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its-thematic)
-  > While the corresponding intentionality is in execution, while it runs as life accomplishing objectification, it is "unconscious" — meaning it makes thematic but is not itself thematic.
-
-- **introduced** · `intentionalitaet/ftl/007` · *objectual direction of judging*
-  When we judge we are not directed at the judgment but at the objects-about-which, the predicates, the relations; the judgment being passed is something we have but not as an object, and without a change of orientation into a second-level judging we could get no concept of judgment at all.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality` · FTL Part I § 42 (a) · [a) Judging is Not Directed at the Judgment but at the Thematic Objectuality](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality)
-  > Judging, we are not directed at the judgment but at the "objects about which" (substrate-objects), at the predicates, at the relations, etc.
-
-- **introduced** · `intentionalitaet/ftl/008` · *categorial form as positional correlate*
-  Property as a form originally arises in simple categorical judging and collection in collecting, not as a real psychic datum but as an intentional positional correlate, one of the derivation-forms of the something-in-general that derive from it through the judging itself.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something` · FTL Part I § 42 (c) · [c) The Typology of Syntactic Object-Forms as That of the Modes of the Something](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something)
-  > Property as a form originally arises in simple categorical judging, collection in collecting — not as a real psychic datum but as an intentional positional correlate.
-
-- **introduced** · `intentionalitaet/ftl/009` · *constitutive idealism (nature)*
-  Although we say the unity of universal experience called nature is and has its properties 'before' our judging, only from our judging and for possible judgers does it a priori have the 'being' and the 'it is how it is'.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality` · FTL Part I § 42 (g) · [g) Objectuality Already Given to Thinking versus Categorial Thought-Objectuality — Illustrated by Nature](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality--illustrated-by-nature)
-  > But only from our judging and for possible judgers does it a priori have the "being" and the "it is how it is."
-
-- **introduced** · `intentionalitaet/ftl/010` · *evidence as self-giving*
-  Evidence designates the intentional accomplishment of self-giving: it is the general distinguished form of intentionality, of consciousness of something, in which the objectual conscious in it is conscious in the mode of self-grasping and being-with-it-itself, with perception as its primordial mode.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving` · FTL Part II § 59 · [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
-  > Evidence designates the intentional accomplishment of self-giving. More precisely, it is the general distinguished form of "intentionality," of "consciousness of something," in which the objectual conscious in it is conscious in the mode of self-grasping
-
-- **introduced** · `intentionalitaet/ftl/011` · *evidence as original institution of sense and being*
-  The self-givings, the acts creating evident right, are creative original-institutions of right and of truth as correctness, because they are originally constituting, originally instituting sense and being for the respective objectualities.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving` · FTL Part II § 59 · [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
-  > The self-givings, the acts creating evident right, are creative original-institutions of right, of truth as correctness — because they are originally constituting, originally instituting sense and being for the respective objectualities.
-
-- **introduced** · `intentionalitaet/ftl/012` · *the fundamental lawfulness of intentionality*
-  Every consciousness of something belongs a priori in an openly endless manifold of possible consciousness-modes synthetically joinable to one consciousness as consciousness of 'the same', a manifold that essentially includes the modes of evidence-consciousness, so that consciousness has a universal teleological structure oriented toward reason.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e` · FTL Part II § 60 · [§60. The Fundamental Lawfulness of Intentionality and the Universal Function of Evidence](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-evidence)
-  > Every consciousness of something belongs a priori in an openly endless manifold of possible consciousness-modes synthetically joinable to one consciousness as consciousness of "the same."
-
-- **introduced** · `intentionalitaet/ftl/013` · *correlation of object-category and evidence-category*
-  Category of objectuality and category of evidence are correlates: to every fundamental kind of objectualities belongs a fundamental kind of experience, of evidence, and a corresponding evidence-style in the possible heightening of the perfection of self-having.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e` · FTL Part II § 60 · [§60. The Fundamental Lawfulness of Intentionality and the Universal Function of Evidence](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-evidence)
-  > Category of objectuality and category of evidence are correlates. To every fundamental kind of objectualities belongs a fundamental kind of "experience," of evidence, and a corresponding evidence-style in the possible heightening of the perfection of self-having.
-
-- **introduced** · `intentionalitaet/ftl/014` · *object as identity-pole*
-  Phenomenological reflection must make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself, as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL Part II § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
-  > make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself — as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them.
-
-- **introduced** · `intentionalitaet/ftl/015` · *experience as original institution of being*
-  Experience is the original institution of the for-us-being of objects and of their objectual sense, and this holds equally for irreal objects, so that everywhere evident self-giving is to be characterized as a process of constitution, a self-forming of the experience-object.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL Part II § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
-  > Experience is the original institution of the for-us-being of objects and of their objectual sense. This holds equally for irreal objects.
-
-- **introduced** · `intentionalitaet/ftl/016` · *ideality / transcendence of intentional unities*
-  In the sense of every experienceable object, even a physical one, lies a certain ideality over against the constituting psychic manifolds; this is the general ideality of all intentional unities over against the manifolds constituting them, and in it consists the transcendence of all kinds of objectualities over against the consciousness of them.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL Part II § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
-  > This is the general ideality of all intentional unities over against the manifolds constituting them. Therein consists the "transcendence" of all kinds of objectualities over against the consciousness of them.
-
-- **introduced** · `intentionalitaet/ftl/017` · *producing activity as self-giving of logical formations*
-  In judging, something irreal is intentionally constituted, and the originally acquiring activity that produces the logical formations is the 'evidence' for these idealities: this evidencing consciousness-activity is the original constitution, more precisely the original institution, of the ideal objectualities of the logical kind.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s63-originally-producing-activity-as-the-self-giving-of-the-logical-formations-a` · FTL Part II § 63 · [§63. Originally Producing Activity as the Self-Giving of the Logical Formations and the Sense of Talk of Their Production](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#originally-producing-activity-as-the-self-giving-of-the-logical-formations-and-the-sense-of-talk-of-their-production)
-  > this originally acquiring activity is the "evidence" for these idealities. This evidencing consciousness-activity — here a spontaneous activity difficult to research — is the "original constitution," more precisely the original institution of the ideal objectualities of the logical kind.
-
-- **introduced** · `intentionalitaet/ftl/018` · *shifting of intentional aimings*
-  The equivocations that beset the basic logical concepts are not coined verbal equivocations to be resolved by attending to word-meanings, but inner shiftings of intentionality and its accomplishment, demanded by essential connections and resolvable only through reflective interrogation of the intentional aimings.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-shifting-of-intentional-aimings-and-equivocation` · FTL Part II § 70 (a) · [a) Shifting of Intentional Aimings and Equivocation](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-shifting-of-intentional-aimings-and-equivocation)
-  > What is at stake is not coined equivocations to be resolved by attending to words and word-meanings, but inner shiftings of intentionality and its accomplishment, connected and demanded by essential connections.
-
-- **introduced** · `intentionalitaet/ftl/019` · *intentional analysis as uncovering of implications*
-  Every sense-formation can be questioned according to its essentially belonging sense-history, and this fundamental fact, in its universality encompassing the entire intentional life, determines the proper sense of intentional analysis as the uncovering of intentional implications.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s85-the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judg` · FTL Part II § 85 · [§85. The Genuine Tasks of the So-Called Judgment-Theory. The Sense-Genesis of Judgments as Guiding Thread to the Seeking of the Level-Order of Evidences](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judgments-as-guiding-thread-to-the-seeking-of-the-level-order-of-evidences)
-  > This fundamental fact, in its universality encompassing the entire intentional life, determines the proper sense of intentional analysis as uncovering of intentional implications.
-
-- **introduced** · `intentionalitaet/ftl/020` · *the intentionality of experience*
-  At the transition from the experience-judgment (the judgment of origin) it is to be discovered that certainty and its modalities, intending intention and fulfillment, identical being and identical sense, evident self-having, and truth as sense-correctness are not exclusively peculiar to the predicative sphere but already belong to the intentionality of experience.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s86-the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-t` · FTL Part II § 86 · [§86. The Evidence of Pre-Predicative Experience as the First-in-Itself Theme of the Transcendental Judgment-Theory. The Experience-Judgment as the Judgment of Origin](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-the-transcendental-judgment-theory-the-experience-judgment-as-the-judgment-of-origin)
-  > that certainty and certainty-modalities, intending intention and fulfillment, identical being and identical sense, evident self-having, being-truth, truth as sense-correctness — that all this is not exclusively peculiar to the predicative sphere but already belongs to the intentionality of experience.
-
-- **introduced** · `intentionalitaet/ftl/021` · *intentional modification*
-  One and the same object can a priori be conscious in very different consciousness-modes among which the experiencing, original mode has a priority, and intentional modification has the peculiarity that it in itself points back to the non-modified.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica` · FTL, Appendix II § 2 (a) · [a) Original Consciousness and Intentional Modification. Static Intentional Explication. Explication of the "Meaning" and of the Meant "Itself." The Manifold of Possible Consciousness-Modes of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-original-consciousness-and-intentional-modification-static-intentional-explication-explication-of-the-meaning-and-of-the-meant-itself-the-manifold-of-possible-consciousness-modes-of-the-same)
-  > Intentional modification has the peculiarity that it in itself points back to the non-modified.
-
-- **introduced** · `intentionalitaet/ftl/022` · *double intentionality in categorial activity*
-  Where the original form is one producing in synthetic activity, a double intentionality and self-giving are intertwined: the activity producing the judgment itself merely as judgment, and the activity of original formation or making-evident of the categorial objectuality itself.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica` · FTL, Appendix II § 2 (a) · [a) Original Consciousness and Intentional Modification. Static Intentional Explication. Explication of the "Meaning" and of the Meant "Itself." The Manifold of Possible Consciousness-Modes of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-original-consciousness-and-intentional-modification-static-intentional-explication-explication-of-the-meaning-and-of-the-meant-itself-the-manifold-of-possible-consciousness-modes-of-the-same)
-  > a double intentionality and self-giving are intertwined: the activity producing the judgment itself (merely as judgment) originally, and the activity of original formation (making-evident) of the categorial objectuality itself.
-
-- **introduced** · `intentionalitaet/ftl/023` · *Urstiftung of apperception*
-  For every fundamental kind of objectualities no non-original consciousness-mode is essentially possible unless the corresponding original consciousness-mode has previously occurred in the synthetic unity of immanent temporality as the genetically originally-instituting one, so that the type of the experience has been instituted in a prior original-instituting genesis.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th` · FTL, Appendix II § 2 (b) · [b) Intentional Explication of Genesis. Genetic as Well as Static Originality of the Experiencing Givenness-Mode. "Original Institution" of the "Apperception" for Every Object-Category](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-the-experiencing-givenness-mode-original-institution-of-the-apperception-for-every-object-category)
-  > no non-original consciousness-mode is essentially possible unless the corresponding original consciousness-mode has previously occurred in the synthetic unity of immanent temporality as the genetically "originally instituting" one.
-
-- **introduced** · `intentionalitaet/ftl/024` · *retentional sedimentation / the 'unconscious'*
-  The continuous retentional self-modification is accompanied by a graduality of prominence and has its limit where the previously prominent flows into the general background, the so-called 'unconscious', which is not a phenomenological nothing but itself a limit-mode of consciousness.
-  `husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · FTL, Appendix II § 2 (c) · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
-  > a graduality of prominence goes hand in hand with the modification, and this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is nothing less than a phenomenological nothing but itself a limit-mode of consciousness.
-
-*Partial pass: Covers the strands of FTL and its commentary where intentionality is directly thematic: Besinnung as the actual production of the meant sense and the whole work as an intentional explication of the sense of formal logic that goes back to the constituting intentionality of logicians and scientists; the diagnosis that the positive sciences fail to grasp their achievements as achievements of an intentionality unthematic for them; the two-sidedness of logic and the constitutive correlate of every objective-logical formation; the anonymity of functioning intentionality; the objectual direction of judging and categorial forms as intentional positional correlates; the constitutive-idealist thesis about nature; evidence as the distinguished mode of intentionality (self-giving) and as original institution of sense and being; the fundamental lawfulness of intentionality (the open manifold of consciousness-modes of the same, the teleology toward reason); the correlation of object-category and evidence-category; the object as identity-pole; the ideality/transcendence of all intentional unities; static vs. genetic intentional analysis, the Urstiftung of apperception for every object-category, and retentional sedimentation into the 'unconscious' as a limit-mode of consciousness. Not covered: the technical apophantic-analytics/formal-ontology material (§§ 12-54), the psychologism chapters in full, the idealizing presuppositions of logic, and the transcendental-phenomenological conclusion.*
-
 ### 1929 to 1931 - Husserl Cartesian Meditations Analysis
 
 `husserliana-1-cartesianische-meditationen-commentary`
@@ -2407,6 +2388,132 @@
   > There occurs an intentional reaching-over, a living mutual awakening, a mutual overlapping covering according to objective sense. As its performance, there takes place a transfer of sense upon the paired.
 
 *Partial pass: Covers the Cartesian Meditations' account of intentionality: the cogito/cogitatum structure and intentionality as the fundamental property of consciousness, the epoche's retention of the intentional relation and of the world qua cogitatum, the alteration of experience by reflection and the splitting of the ego into a disinterested spectator, the noematic and noetic directions of description, synthesis as the mode of connection exclusively proper to consciousness, identification as the fundamental (passive) form of synthesis in inner time-consciousness and the universal cogito, actuality and potentiality of intentional life and the intentional horizon, the cogitatum qua cogitatum as never finished, the distinctive character of intentional analysis (disclosure of implied potentialities, the More of the meant, penetration of the anonymous cogitative life), the intentional object as transcendental clue, every object as a rule-structure of the transcendental ego, the ego as inseparable from intentional objectualities, motivation as the form of egological genesis, active and passive genesis, association as a title of intentionality, and the mediate intentionality of the experience of others (appresentation, pairing). Not covered: the Cartesian way and the doctrine of evidence, the verification/reason material of the Third Meditation, the ego-pole/monad and transcendental-idealism material of the Fourth Meditation, and most of the Fifth Meditation's constitution of intersubjectivity.*
+
+### 1929 to 1937 - Husserl formal and transcendental logic
+
+`husserliana-17-formal-and-transcendental-logic-commentary`
+
+- **introduced** · `intentionalitaet/ftl/001` · *Besinnung / sense-explication*
+  Reflection (Besinnung) is the attempt at the actual production of the sense 'itself' that in mere meaning is only meant or presupposed, carrying the vaguely hovering intending sense over into the fulfilled, clear sense and thereby providing it with the evidence of clear possibility.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
+  > Reflection (*Besinnung*) means nothing other than the attempt at the actual production of the sense "itself" that in mere meaning is meant, presupposed
+
+- **introduced** · `intentionalitaet/ftl/002` · *intentional explication of the sense of logic*
+  The method of the work is an intentional explication of the genuine sense of formal logic that places the traditional theoretical formations back into the living intention of the logicians and, inseparably, goes back to the intentionality of the scientists from which the objective stocks of scientific theory sprang.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
+  > And inseparably from this, it goes back to the intentionality of the scientists, from which the objective stocks of concrete scientific theory sprang — since the logician orients himself by the given sciences.
+
+- **introduced** · `intentionalitaet/ftl/003` · *unthematic constituting intentionality*
+  The un-philosophical positivity of the sciences consists in nothing other than that, through a failure to understand their own achievements as achievements of an intentionality that remains unthematic for them, they are unable to clarify the genuine sense of being of their domains.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
+  > the sciences, through a failure to understand their own achievements as achievements of an intentionality that remains unthematic for them, are unable to clarify the genuine sense of being of their domains
+
+- **introduced** · `intentionalitaet/ftl/004` · *the domain as consciousness-achievement*
+  What a science has before it as its domain is, according to sense and being, domain for the researchers from sources of their own consciousness-achievement, and the finished theory of that domain is a result from an act-achievement that produces its entire sense and truth-sense.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h2-introduction` · FTL, Introduction · [INTRODUCTION](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#introduction)
+  > What science has before it as its domain, given to theoretical work, is according to sense and being domain for the researchers from sources of their own consciousness-achievement
+
+- **introduced** · `intentionalitaet/ftl/005` · *two-sidedness / constitutive correlate*
+  Every objective-logical formation has its subjective correlate in its constitutive intentionalities, and essentially to every form of the formations there corresponds a system of performing intentionality.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its` · FTL, Preparatory Considerations § 8 · [§8. The Two-Sidedness of Logic; The Subjective and the Objective Direction of Its Thematic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its-thematic)
+  > Every objective-logical formation has its "subjective" correlate in its constitutive intentionalities, and essentially to every form of the formations corresponds a system of performing intentionality.
+
+- **introduced** · `intentionalitaet/ftl/006` · *anonymity of functioning intentionality*
+  While the constituting intentionality is in execution, running as life accomplishing objectification, it is 'unconscious' in the sense that it makes thematic but is not itself thematic, remaining hidden until uncovered by reflection.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h3-s8-the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its` · FTL, Preparatory Considerations § 8 · [§8. The Two-Sidedness of Logic; The Subjective and the Objective Direction of Its Thematic](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-two-sidedness-of-logic-the-subjective-and-the-objective-direction-of-its-thematic)
+  > While the corresponding intentionality is in execution, while it runs as life accomplishing objectification, it is "unconscious" — meaning it makes thematic but is not itself thematic.
+
+- **introduced** · `intentionalitaet/ftl/007` · *objectual direction of judging*
+  When we judge we are not directed at the judgment but at the objects-about-which, the predicates, the relations; the judgment being passed is something we have but not as an object, and without a change of orientation into a second-level judging we could get no concept of judgment at all.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality` · FTL Part I § 42 (a) · [a) Judging is Not Directed at the Judgment but at the Thematic Objectuality](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-judging-is-not-directed-at-the-judgment-but-at-the-thematic-objectuality)
+  > Judging, we are not directed at the judgment but at the "objects about which" (substrate-objects), at the predicates, at the relations, etc.
+
+- **introduced** · `intentionalitaet/ftl/008` · *categorial form as positional correlate*
+  Property as a form originally arises in simple categorical judging and collection in collecting, not as a real psychic datum but as an intentional positional correlate, one of the derivation-forms of the something-in-general that derive from it through the judging itself.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something` · FTL Part I § 42 (c) · [c) The Typology of Syntactic Object-Forms as That of the Modes of the Something](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-typology-of-syntactic-object-forms-as-that-of-the-modes-of-the-something)
+  > Property as a form originally arises in simple categorical judging, collection in collecting — not as a real psychic datum but as an intentional positional correlate.
+
+- **introduced** · `intentionalitaet/ftl/009` · *constitutive idealism (nature)*
+  Although we say the unity of universal experience called nature is and has its properties 'before' our judging, only from our judging and for possible judgers does it a priori have the 'being' and the 'it is how it is'.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality` · FTL Part I § 42 (g) · [g) Objectuality Already Given to Thinking versus Categorial Thought-Objectuality — Illustrated by Nature](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#g-objectuality-already-given-to-thinking-versus-categorial-thought-objectuality--illustrated-by-nature)
+  > But only from our judging and for possible judgers does it a priori have the "being" and the "it is how it is."
+
+- **introduced** · `intentionalitaet/ftl/010` · *evidence as self-giving*
+  Evidence designates the intentional accomplishment of self-giving: it is the general distinguished form of intentionality, of consciousness of something, in which the objectual conscious in it is conscious in the mode of self-grasping and being-with-it-itself, with perception as its primordial mode.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving` · FTL Part II § 59 · [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
+  > Evidence designates the intentional accomplishment of self-giving. More precisely, it is the general distinguished form of "intentionality," of "consciousness of something," in which the objectual conscious in it is conscious in the mode of self-grasping
+
+- **introduced** · `intentionalitaet/ftl/011` · *evidence as original institution of sense and being*
+  The self-givings, the acts creating evident right, are creative original-institutions of right and of truth as correctness, because they are originally constituting, originally instituting sense and being for the respective objectualities.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s59-generalities-on-evidence-as-self-giving` · FTL Part II § 59 · [§59. Generalities on Evidence as Self-Giving](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#generalities-on-evidence-as-self-giving)
+  > The self-givings, the acts creating evident right, are creative original-institutions of right, of truth as correctness — because they are originally constituting, originally instituting sense and being for the respective objectualities.
+
+- **introduced** · `intentionalitaet/ftl/012` · *the fundamental lawfulness of intentionality*
+  Every consciousness of something belongs a priori in an openly endless manifold of possible consciousness-modes synthetically joinable to one consciousness as consciousness of 'the same', a manifold that essentially includes the modes of evidence-consciousness, so that consciousness has a universal teleological structure oriented toward reason.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e` · FTL Part II § 60 · [§60. The Fundamental Lawfulness of Intentionality and the Universal Function of Evidence](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-evidence)
+  > Every consciousness of something belongs a priori in an openly endless manifold of possible consciousness-modes synthetically joinable to one consciousness as consciousness of "the same."
+
+- **introduced** · `intentionalitaet/ftl/013` · *correlation of object-category and evidence-category*
+  Category of objectuality and category of evidence are correlates: to every fundamental kind of objectualities belongs a fundamental kind of experience, of evidence, and a corresponding evidence-style in the possible heightening of the perfection of self-having.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s60-the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-e` · FTL Part II § 60 · [§60. The Fundamental Lawfulness of Intentionality and the Universal Function of Evidence](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-fundamental-lawfulness-of-intentionality-and-the-universal-function-of-evidence)
+  > Category of objectuality and category of evidence are correlates. To every fundamental kind of objectualities belongs a fundamental kind of "experience," of evidence, and a corresponding evidence-style in the possible heightening of the perfection of self-having.
+
+- **introduced** · `intentionalitaet/ftl/014` · *object as identity-pole*
+  Phenomenological reflection must make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself, as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL Part II § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
+  > make understandable how the transcendent object consists within the sight-sphere of synthetic experience itself — as the identity-pole immanent to the individual experiences and yet transcendent in the identity surpassing them.
+
+- **introduced** · `intentionalitaet/ftl/015` · *experience as original institution of being*
+  Experience is the original institution of the for-us-being of objects and of their objectual sense, and this holds equally for irreal objects, so that everywhere evident self-giving is to be characterized as a process of constitution, a self-forming of the experience-object.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s61-evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthet` · FTL Part II § 61 · [§61. Evidence in General in the Function of All Objects, Real or Irreal, as Synthetic Unities](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#evidence-in-general-in-the-function-of-all-objects-real-or-irreal-as-synthetic-unities)
+  > Experience is the original institution of the for-us-being of objects and of their objectual sense. This holds equally for irreal objects.
+
+- **introduced** · `intentionalitaet/ftl/016` · *ideality / transcendence of intentional unities*
+  In the sense of every experienceable object, even a physical one, lies a certain ideality over against the constituting psychic manifolds; this is the general ideality of all intentional unities over against the manifolds constituting them, and in it consists the transcendence of all kinds of objectualities over against the consciousness of them.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s62-the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-conscious` · FTL Part II § 62 · [§62. The Ideality of All Kinds of Objectualities vis-à-vis Constituting Consciousness. The Positivistic Misinterpretation of Nature as a Kind of Psychologism](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-ideality-of-all-kinds-of-objectualities-vis-a-vis-constituting-consciousness-the-positivistic-misinterpretation-of-nature-as-a-kind-of-psychologism)
+  > This is the general ideality of all intentional unities over against the manifolds constituting them. Therein consists the "transcendence" of all kinds of objectualities over against the consciousness of them.
+
+- **introduced** · `intentionalitaet/ftl/017` · *producing activity as self-giving of logical formations*
+  In judging, something irreal is intentionally constituted, and the originally acquiring activity that produces the logical formations is the 'evidence' for these idealities: this evidencing consciousness-activity is the original constitution, more precisely the original institution, of the ideal objectualities of the logical kind.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s63-originally-producing-activity-as-the-self-giving-of-the-logical-formations-a` · FTL Part II § 63 · [§63. Originally Producing Activity as the Self-Giving of the Logical Formations and the Sense of Talk of Their Production](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#originally-producing-activity-as-the-self-giving-of-the-logical-formations-and-the-sense-of-talk-of-their-production)
+  > this originally acquiring activity is the "evidence" for these idealities. This evidencing consciousness-activity — here a spontaneous activity difficult to research — is the "original constitution," more precisely the original institution of the ideal objectualities of the logical kind.
+
+- **introduced** · `intentionalitaet/ftl/018` · *shifting of intentional aimings*
+  The equivocations that beset the basic logical concepts are not coined verbal equivocations to be resolved by attending to word-meanings, but inner shiftings of intentionality and its accomplishment, demanded by essential connections and resolvable only through reflective interrogation of the intentional aimings.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h5-a-shifting-of-intentional-aimings-and-equivocation` · FTL Part II § 70 (a) · [a) Shifting of Intentional Aimings and Equivocation](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-shifting-of-intentional-aimings-and-equivocation)
+  > What is at stake is not coined equivocations to be resolved by attending to words and word-meanings, but inner shiftings of intentionality and its accomplishment, connected and demanded by essential connections.
+
+- **introduced** · `intentionalitaet/ftl/019` · *intentional analysis as uncovering of implications*
+  Every sense-formation can be questioned according to its essentially belonging sense-history, and this fundamental fact, in its universality encompassing the entire intentional life, determines the proper sense of intentional analysis as the uncovering of intentional implications.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s85-the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judg` · FTL Part II § 85 · [§85. The Genuine Tasks of the So-Called Judgment-Theory. The Sense-Genesis of Judgments as Guiding Thread to the Seeking of the Level-Order of Evidences](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-genuine-tasks-of-the-so-called-judgment-theory-the-sense-genesis-of-judgments-as-guiding-thread-to-the-seeking-of-the-level-order-of-evidences)
+  > This fundamental fact, in its universality encompassing the entire intentional life, determines the proper sense of intentional analysis as uncovering of intentional implications.
+
+- **introduced** · `intentionalitaet/ftl/020` · *the intentionality of experience*
+  At the transition from the experience-judgment (the judgment of origin) it is to be discovered that certainty and its modalities, intending intention and fulfillment, identical being and identical sense, evident self-having, and truth as sense-correctness are not exclusively peculiar to the predicative sphere but already belong to the intentionality of experience.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-s86-the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-t` · FTL Part II § 86 · [§86. The Evidence of Pre-Predicative Experience as the First-in-Itself Theme of the Transcendental Judgment-Theory. The Experience-Judgment as the Judgment of Origin](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#the-evidence-of-pre-predicative-experience-as-the-first-in-itself-theme-of-the-transcendental-judgment-theory-the-experience-judgment-as-the-judgment-of-origin)
+  > that certainty and certainty-modalities, intending intention and fulfillment, identical being and identical sense, evident self-having, being-truth, truth as sense-correctness — that all this is not exclusively peculiar to the predicative sphere but already belongs to the intentionality of experience.
+
+- **introduced** · `intentionalitaet/ftl/021` · *intentional modification*
+  One and the same object can a priori be conscious in very different consciousness-modes among which the experiencing, original mode has a priority, and intentional modification has the peculiarity that it in itself points back to the non-modified.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica` · FTL, Appendix II § 2 (a) · [a) Original Consciousness and Intentional Modification. Static Intentional Explication. Explication of the "Meaning" and of the Meant "Itself." The Manifold of Possible Consciousness-Modes of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-original-consciousness-and-intentional-modification-static-intentional-explication-explication-of-the-meaning-and-of-the-meant-itself-the-manifold-of-possible-consciousness-modes-of-the-same)
+  > Intentional modification has the peculiarity that it in itself points back to the non-modified.
+
+- **introduced** · `intentionalitaet/ftl/022` · *double intentionality in categorial activity*
+  Where the original form is one producing in synthetic activity, a double intentionality and self-giving are intertwined: the activity producing the judgment itself merely as judgment, and the activity of original formation or making-evident of the categorial objectuality itself.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-a-original-consciousness-and-intentional-modification-static-intentional-explica` · FTL, Appendix II § 2 (a) · [a) Original Consciousness and Intentional Modification. Static Intentional Explication. Explication of the "Meaning" and of the Meant "Itself." The Manifold of Possible Consciousness-Modes of the Same](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#a-original-consciousness-and-intentional-modification-static-intentional-explication-explication-of-the-meaning-and-of-the-meant-itself-the-manifold-of-possible-consciousness-modes-of-the-same)
+  > a double intentionality and self-giving are intertwined: the activity producing the judgment itself (merely as judgment) originally, and the activity of original formation (making-evident) of the categorial objectuality itself.
+
+- **introduced** · `intentionalitaet/ftl/023` · *Urstiftung of apperception*
+  For every fundamental kind of objectualities no non-original consciousness-mode is essentially possible unless the corresponding original consciousness-mode has previously occurred in the synthetic unity of immanent temporality as the genetically originally-instituting one, so that the type of the experience has been instituted in a prior original-instituting genesis.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-th` · FTL, Appendix II § 2 (b) · [b) Intentional Explication of Genesis. Genetic as Well as Static Originality of the Experiencing Givenness-Mode. "Original Institution" of the "Apperception" for Every Object-Category](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#b-intentional-explication-of-genesis-genetic-as-well-as-static-originality-of-the-experiencing-givenness-mode-original-institution-of-the-apperception-for-every-object-category)
+  > no non-original consciousness-mode is essentially possible unless the corresponding original consciousness-mode has previously occurred in the synthetic unity of immanent temporality as the genetically "originally instituting" one.
+
+- **introduced** · `intentionalitaet/ftl/024` · *retentional sedimentation / the 'unconscious'*
+  The continuous retentional self-modification is accompanied by a graduality of prominence and has its limit where the previously prominent flows into the general background, the so-called 'unconscious', which is not a phenomenological nothing but itself a limit-mode of consciousness.
+  `husserliana-17-formal-and-transcendental-logic-commentary#h4-c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modifica` · FTL, Appendix II § 2 (c) · [c) The Time-Form of Intentional Genesis and Its Constitution. Retentional Modification. Sedimentation in the Background of Non-Prominence (Unconsciousness)](https://faultynode.github.io/commentaries/commentaries/husserl/husserliana-17-formal-and-transcendental-logic-commentary.html#c-the-time-form-of-intentional-genesis-and-its-constitution-retentional-modification-sedimentation-in-the-background-of-non-prominence-unconsciousness)
+  > a graduality of prominence goes hand in hand with the modification, and this has its limit where the previously prominent flows into the general background — the so-called "unconscious," which is anything but a phenomenological nothing; it is itself a limit-mode of consciousness.
+
+*Partial pass: Covers the strands of FTL and its commentary where intentionality is directly thematic: Besinnung as the actual production of the meant sense and the whole work as an intentional explication of the sense of formal logic that goes back to the constituting intentionality of logicians and scientists; the diagnosis that the positive sciences fail to grasp their achievements as achievements of an intentionality unthematic for them; the two-sidedness of logic and the constitutive correlate of every objective-logical formation; the anonymity of functioning intentionality; the objectual direction of judging and categorial forms as intentional positional correlates; the constitutive-idealist thesis about nature; evidence as the distinguished mode of intentionality (self-giving) and as original institution of sense and being; the fundamental lawfulness of intentionality (the open manifold of consciousness-modes of the same, the teleology toward reason); the correlation of object-category and evidence-category; the object as identity-pole; the ideality/transcendence of all intentional unities; static vs. genetic intentional analysis, the Urstiftung of apperception for every object-category, and retentional sedimentation into the 'unconscious' as a limit-mode of consciousness. Not covered: the technical apophantic-analytics/formal-ontology material (§§ 12-54), the psychologism chapters in full, the idealizing presuppositions of logic, and the transcendental-phenomenological conclusion.*
 
 ### 1935 - Krisis Commentary
 
@@ -3470,12 +3577,12 @@
 
 *Where the theme's terms occur but no extraction pass has run. Silence in the sections above is silence about these files, not evidence of absence in them.*
 
+- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 383 term hits, no record
+- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 308 term hits, no record
 - `henry-phenomenologie-de-la-vie-1-commentary` - 229 term hits, no record
-- `husserliana-15-zur-phanomenologie-der-intersubjektivitat-dritter-teil-commentary` - 186 term hits, no record
 - `husserliana-13-zur-phanomenologie-der-intersubjektivitat-erster-teil-1905-1920-commentary` - 138 term hits, no record
 - `husserliana-36-transzendentaler-idealismus-commentary` - 121 term hits, no record
 - `husserliana-8-erste-philosophie-ii-commentary` - 116 term hits, no record
-- `husserliana-14-zur-phanomenologie-der-intersubjektivitat-zweiter-teil-1921-1928-commentary` - 100 term hits, no record
 - `henry-phenomenologie-de-la-vie-2-commentary` - 90 term hits, no record
 - `heidegger-ga-26-metaphysische-anfangsgrunde-der-logik-commentary` - 81 term hits, no record
 - `husserliana-10-inneres-zeitbewusstsein-commentary` - 49 term hits, no record
@@ -3484,6 +3591,8 @@
 - `husserliana-23-phantasie-bildbewusstsein-erinnerung-commentary` - 15 term hits, no record
 - `derrida-la-voix-et-le-phenomene-commentary` - 14 term hits, no record
 - `husserliana-13-basic-problems-of-phenomenology-commentary` - 14 term hits, no record
+- `derrida-writing-and-difference-commentary` - 13 term hits, no record
+- `franck-nietzsche-et-lombre-de-dieu-commentary` - 10 term hits, no record
 - `lacan-seminar-1-freuds-papers-on-technique-commentary` - 10 term hits, no record
 - `heidegger-ga-9-vom-wesen-des-grundes-commentary` - 9 term hits, no record
 - `husserliana-26-theory-of-meaning-commentary` - 7 term hits, no record
