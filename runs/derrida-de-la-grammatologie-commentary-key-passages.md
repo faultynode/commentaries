@@ -9,7 +9,7 @@ Close readings: none yet.
 - **Unit.** The paragraph's ordinal under its lowest heading, as in the commentary (¶). A block quotation counts with the paragraph that introduces it; each item of a numbered list is a unit; an epigraph is a unit.
 - **Pointers.** `:n` is the line where the unit begins in the source file as of 2026-12-29 (the contents block is counted).
 - **Source caveat.** The e-book text loses Derrida's crossed-out words. "est" in the heading "Le dehors est le dedans" (`:2022`) and "est" and "chose" in "L'être écrit" ¶ 1 (`:895`) are crossed out; the 40th-anniversary English file keeps them as images. Absence of a crossing-out in this file is no evidence.
-- **Scope.** Nominated during drafting: foreword to the end of Part Two, chapter 3 (724 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Third run, 160: chapter 2, 8 + 28 + 13 + 16; chapter 3, section I, 13 + 10 + 65 + 7. Fourth run, 205: chapter 3, section II, 2 + 14 + 40 + 32; section III, 1 + 37 + 10 + 29 + 40. Not yet covered: Part Two, chapter 4.
+- **Scope.** Nominated during drafting: the whole book (857 units). First run, 171: 3 + 7 + 2 + 8 + 16 + 17 + 17 + 26 + 58 + 17. Second run, 188: Part One, chapter 3, 6 + 21 + 18 + 17; Part Two epigraph 1; introduction 8; chapter 1, 20 + 30 + 67. The lead-in to a list counts with its first item. Third run, 160: chapter 2, 8 + 28 + 13 + 16; chapter 3, section I, 13 + 10 + 65 + 7. Fourth run, 205: chapter 3, section II, 2 + 14 + 40 + 32; section III, 1 + 37 + 10 + 29 + 40. Fifth run, 133: chapter 4, 4 + 30 + 41 + 22 + 27 + 9.
 
 | # | citation | unit | opening (English) | criterion | reason | status |
 |---|---|---|---|---|---|---|
@@ -72,6 +72,22 @@ Close readings: none yet.
 | 57 | Part Two, ch. 3, III, Neume ¶ 19, `:12452` | 19 | "consciousness of example" | c | Rousseau's facts read through Husserl's intuition of essence | nominated |
 | 58 | Part Two, ch. 3, III, Finger ¶¶ 12–13, `:12786`, `:12812` | 12–13 | "the necessity of non-necessity" | a, b, c, d | logic as a case of the supplement; *jeu* as play and as slack; affirmation and Nietzsche | nominated |
 | 59 | Part Two, ch. 3, III, Finger ¶ 36, `:13129` | 36 | "a function, indispensable but situated" | a, b, d | the fundamental signified; *dit et interdit*; the conditional and the *as if* | nominated |
+| 60 | Part Two, ch. 4, Metaphor ¶ 14, `:13624` | 14 | "because the proper must be both at the origin and at the end" | b | the proper given up in designation and given back in expression | nominated |
+| 61 | Part Two, ch. 4, Metaphor ¶ 19, `:13700` | 19 | "by representing a false representative" | a, b, d | sign of a sign in the first word; three relations told apart | nominated |
+| 62 | Part Two, ch. 4, Metaphor ¶ 22, `:13741` | 22 | "the first encounter with the other *as other*" | b | *autre que moi* / *autre que soi-même*; fear and pity | nominated |
+| 63 | Part Two, ch. 4, History ¶ 9, `:13975` | 9 | "The sign is always the sign of the fall" | b, c | experience, sensualism and onto-theology, as far as Hegel and Husserl | nominated |
+| 64 | Part Two, ch. 4, History ¶ 16, `:14095` | 16 | "something else that has no name" | a, b, c | history as epoch; Hegel's formula taken literally; forgetting and repression both found inadequate | nominated |
+| 65 | Part Two, ch. 4, History ¶ 17, `:14133` | 17 | "abbreviation of signs" | c | Nietzsche against the unnamed Heidegger; *aletheia* placed beside *adequatio* | nominated |
+| 66 | Part Two, ch. 4, History ¶¶ 28–29, `:14264`, `:14281` | 28–29 | "indispensable but insufficient" | b, c, d | *manier*, *maintenir*, *manière*; a transcendental aesthetic after Husserl | nominated |
+| 67 | Part Two, ch. 4, History ¶ 33, `:14358` | 33 | "there is no thing itself" | b | pure representation as the first figure; *pharmakon* | nominated |
+| 68 | Part Two, ch. 4, History ¶ 41, `:14482` | 41 | "an ethico-metaphysical convenience" | b, c | what structural analysis gains by leaving the origin to chance | nominated |
+| 69 | Part Two, ch. 4, Alphabet ¶ 5, `:14538` | 5 | "the strange graphic of *différance*" | b, c | critique of representation and its naivety; against those who only reverse the scheme | nominated |
+| 70 | Part Two, ch. 4, Theorem ¶ 3, `:14857` | 3 | "*some supplement at the source*" | a, b, d | *du supplément à la source* read two ways; supplement distinguished from signifier and representative | nominated |
+| 71 | Part Two, ch. 4, Theorem ¶ 16, `:15023` | 16 | "neither conscious nor unconscious" | b, d | the rule for reading A apart from its interpretation as B; Artaud and Bataille | nominated |
+| 72 | Part Two, ch. 4, Theorem ¶ 25, `:15217` | 25 | "which is to put outside the outside" | b, d | *élider*, *éluder*, *se jouer de*; representation as condition of presence | nominated |
+| 73 | Part Two, ch. 4, Supplement of Origin ¶ 1, `:15296` | 1 | "supplement of origin" | a, b, d | *supplément originaire* corrected to *supplément d'origine*; exteriority as constitutive | nominated |
+| 74 | Part Two, ch. 4, Supplement of Origin ¶ 3, `:15331` | 3 | "But do we say anything else?" | b, c | Saussure and Rousseau; deconstruction's debt to the logic it deconstructs | nominated |
+| 75 | Part Two, ch. 4, Supplement of Origin ¶¶ 8–9, `:15388`, `:15401` | 8–9 | "no more a signifier than a signified" | b, c | against enthroning writing; the dream and the last word left to Rousseau's note | nominated |
 
 ## Corrections to the commentary
 
