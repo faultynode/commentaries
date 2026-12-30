@@ -1,4 +1,6 @@
 ---
+layout: default
+title: Husserl, Thing and Space
 wordpress_id: 362
 ---
 
